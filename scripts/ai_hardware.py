@@ -158,13 +158,22 @@ def main():
     if not R.empty:
         reps = sorted(R.rep.unique(), key=lambda r: list(NAME).index(r) if r in NAME else 99)
         mir["partners"] = [NAME.get(r, str(r)) for r in reps]
+        cov = {}
+        for r in reps:
+            pr = R[R.rep == r]
+            cov[NAME.get(r, str(r))] = [str(pr.period.min()), str(pr.period.max()), int(pr.period.nunique())]
+        print("mirror coverage:", cov)
+        mir["coverage"] = cov
         for r in reps:
             row = []
+            rl = R[R.rep == r].period.max(); rl0 = rl - 11
             for k in mir["stages"]:
                 codes = next(c for i, _, c, _ in STAGES if i == k)
                 pm = R[(R.rep == r) & R.cmd.isin(codes)].groupby("period").value.sum().reindex(idx)
                 mx = ser("X", codes, int(r))
-                a, b = l12(pm), l12(mx)
+                wa = pm[(pm.index >= rl0) & (pm.index <= rl)]; wb = mx[(mx.index >= rl0) & (mx.index <= rl)]
+                a = wa.sum() if wa.notna().sum() >= 8 else np.nan
+                b = wb.sum() if wb.notna().sum() >= 8 else np.nan
                 row.append(r3(a / b, 2) if np.isfinite(a) and np.isfinite(b) and b > 0 else None)
                 if k in ("servers", "logic"):
                     pts = []

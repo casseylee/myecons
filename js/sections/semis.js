@@ -25,6 +25,7 @@ export default {
       <h2 class="h">The innovation gap</h2><div class="grid" id="inn"></div>
       <h2 class="h">Trading partners in the chain</h2><div id="flmap"></div><div class="grid" id="fl"></div>
       <h2 class="h">Supply-chain dynamics <small>what monthly co-movement says about how the chain is organised</small></h2><div id="dyn"></div>
+      <h2 class="h">AI hardware through Malaysia <small>following AI chips, boards and servers by proxy</small></h2><div id="aih"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
       <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
@@ -220,6 +221,7 @@ export default {
       c13.querySelector(".note").textContent = `Source: ${cite}.`; c13.querySelector(".btns").hidden = true;
     }
     await dynamics(ctx, $("#dyn"));
+    await aiHardware(ctx, $("#aih"));
     if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia; industry census, patents, policy and risk analysis from Cassey Lee and Francis E. Hutchinson, "Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential", Trends in Southeast Asia TRS16/26 (ISEAS, 2026).`;
   },
 };
@@ -317,5 +319,110 @@ async function dynamics(ctx, host) {
   }
   const cav = document.createElement("p"); cav.className = "note";
   cav.innerHTML = `<b>Reading these results.</b> Correlation shows co-movement, not a physical flow: pair it with the trade-flow diagram above. Values mix prices and volumes (memory prices especially), so the quantity check matters. Consignment processing, re-exports through Singapore and Hong Kong, and Taiwan's absence from Comtrade (it appears as "Other Asia, nes") blur bilateral signals. Assembly and test turnaround can be shorter than a month, so a same-month peak is still consistent with a tight link. ${D.method}`;
+  host.appendChild(cav);
+}
+
+
+// ---- AI hardware through Malaysia (MyEcons analysis of monthly UN Comtrade data) ----
+async function aiHardware(ctx, host) {
+  const D = await ctx.analysis("ai_hardware.json");
+  const intro = document.createElement("p"); intro.className = "lede";
+  intro.innerHTML = `No trade code says "AI": a GPU or AI accelerator shares HS 854231 with ordinary processors, and an AI server shares HS 847150 with any other. This module follows the products AI hardware travels in at each stage (processors, high-bandwidth memory, accelerator boards, servers, and the networking, power and cooling equipment of data centres) and sharpens the proxies three ways: growth over 2021, before the AI build-out; value per unit, since AI servers and accelerators cost far more than ordinary ones; and mirror data, comparing what partners report importing from Malaysia with what Malaysia reports exporting to them. A before-and-after test brackets Malaysia's July 2025 permit requirement for US-origin high-performance AI chips. The method follows Epoch AI's work on AI-chip trade.`;
+  host.appendChild(intro);
+  if (!D || !D.index) {
+    const p = document.createElement("p"); p.className = "note";
+    p.textContent = "Results will appear after the next monthly Comtrade download.";
+    host.appendChild(p); return;
+  }
+  const yr = s => +s.slice(0, 4) + (+s.slice(5, 7) - 0.5) / 12;
+  const SN = Object.fromEntries(D.stages.map(s => [s.id, s.name]));
+  const src = `MyEcons analysis of monthly UN Comtrade data (Malaysia's reported trade unless stated; Taiwan is "Other Asia, nes"), ${D.span[0]} to ${D.span[1]}. Latest 12 months: ${D.latest12[0]} to ${D.latest12[1]}. Proxies, not counts of AI chips. Only derived statistics are published.`;
+  const mult = (k, f) => (D.multiples.find(m => m.stage === k && m.flow === f) || {}).multiple;
+  const uvS = D.unit_values.servers || [], uvP = D.unit_values.processors || [];
+  const pt = D.permit_test?.results || [];
+  const usd = v => v == null ? "–" : "US$" + (v >= 1000 ? Math.round(v).toLocaleString("en-GB") : ctx.fmt(v));
+
+  // findings
+  const fx = [];
+  if (mult("servers", "exports") != null) fx.push(["Scale", `Server exports ${ctx.fmt(mult("servers", "exports"))}× their 2021 level`, `Latest 12 months against 2021. Accelerator boards and computer parts: exports ${ctx.fmt(mult("boards", "exports"))}×, imports ${ctx.fmt(mult("boards", "imports"))}×. Processors: exports ${ctx.fmt(mult("logic", "exports"))}×.`]);
+  const us = uvS.filter(u => u.base && u.latest).sort((a, b) => b.latest / b.base - a.latest / a.base)[0];
+  if (us) fx.push(["Unit values", `${us.name}: ${usd(us.latest)} a unit`, `Against ${usd(us.base)} on average in 2021, ${ctx.fmt(us.latest / us.base)}× as much. A rise of this size is what a shift towards AI servers, which cost far more per machine, would look like. ${uvS.filter(u => u !== us).map(u => `${u.name}: ${usd(u.base)} → ${usd(u.latest)}`).join("; ")}.`]);
+  const rs = (D.retained || []).find(r => r.stage === "servers");
+  const dc = ["network", "power", "cooling"].map(k => [k, mult(k, "imports")]).filter(([, v]) => v != null);
+  if (rs) fx.push(["Stays or passes through", rs.latest > rs.base + 20 ? `Server imports ${ctx.fmt(mult("servers", "imports"))}× 2021: far more servers now stay in Malaysia` : "Most servers still pass through", `Net server imports as a share of server imports: ${ctx.fmt(rs.base)}% in 2021 (Malaysia exported far more servers than it imported), ${ctx.fmt(rs.latest)}% in the latest 12 months. Consistent with the data-centre build-out: imports of data-centre equipment against 2021 are ${dc.map(([k, v]) => `${SN[k].toLowerCase()} ${ctx.fmt(v)}×`).join(", ")}.`]);
+  const sv = pt.find(r => r.stage === "servers");
+  if (sv) fx.push(["July 2025 permit", `Server exports to China and Hong Kong ${sv.china_hk >= 0 ? "+" : ""}${ctx.fmt(sv.china_hk)}% after the permit rule`, `Compared with ${sv.others >= 0 ? "+" : ""}${ctx.fmt(sv.others)}% to all other destinations (${sv.pre[0]}–${sv.pre[1]} against ${sv.post[0]}–${sv.post[1]}): a gap of ${ctx.fmt(sv.diff_logpts)} log points.${sv.china_reported != null ? ` China's own records of server imports from Malaysia: ${sv.china_reported >= 0 ? "+" : ""}${ctx.fmt(sv.china_reported)}%.` : ""}`]);
+  const M = D.mirror;
+  if (M?.latest?.length) {
+    const si = M.stages.indexOf("servers"); let w = null;
+    M.latest.forEach((r, i) => { const v = r[si]; if (v != null && (!w || Math.abs(Math.log(v)) > Math.abs(Math.log(w.v)))) w = { v, p: M.partners[i] }; });
+    if (w) fx.push(["Mirror gap", `${w.p} records ${ctx.fmt(w.v)}× the servers Malaysia says it sent there`, `Ratio of partner-reported imports from Malaysia to Malaysia-reported exports, latest 12 months each partner has reported. Around 1.0–1.1 is normal (freight and insurance); large gaps point to rerouting, timing or, often for computer parts and servers, the two sides declaring the same goods under different codes.`]);
+  }
+  const kf = document.createElement("div"); kf.className = "findings";
+  kf.innerHTML = fx.map(([h, b, t]) => `<div class="card finding"><span class="kicker">${h}</span><h3>${b}</h3><p>${t}</p></div>`).join("");
+  host.appendChild(kf);
+
+  const g1 = document.createElement("div"); g1.className = "grid"; host.appendChild(g1);
+  // index by stage
+  const c1 = ctx.card(g1, { title: "Trade by stage of the AI hardware chain", subtitle: `12-month totals, ${D.base_year} = 100`, wide: true, note: `${D.stages.map(s => `${s.name}: ${s.note}`).join(". ")}. ${src}` });
+  const ctl1 = document.createElement("div"); ctl1.className = "controls";
+  ctl1.innerHTML = `<label>Flow <select><option value="exports">Malaysia's exports</option><option value="imports">Malaysia's imports</option></select></label>`;
+  c1.querySelector(".plot").before(ctl1);
+  const draw1 = f => { c1.querySelector(".plot").innerHTML = ""; c1.querySelectorAll(".legend").forEach(e => e.remove());
+    ctx.lineChart(c1, D.index.filter(x => x.flow === f).map(x => ({ name: SN[x.stage], points: x.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: `${D.base_year} = 100`, file: "ai_hardware_index", events: [{ x: yr(D.permit), title: "Malaysia's permit rule for US-origin AI chips" }] }); };
+  ctl1.querySelector("select").onchange = e => draw1(e.target.value); draw1("exports");
+  const c2 = ctx.card(g1, { title: "How far above 2021", subtitle: "latest 12 months as a multiple of 2021", note: src });
+  ctx.groupedBars(c2, D.stages.map(s => ({ name: s.name, values: [mult(s.id, "imports"), mult(s.id, "exports")] })), ["Imports", "Exports"], { unit: "× 2021", file: "ai_hardware_multiples" });
+  // retained
+  if (D.retained?.length) {
+    const c3 = ctx.card(g1, { title: "Passing through or staying?", subtitle: "net imports as % of imports, 12-month totals", note: `Near zero: goods come in and go out again (assembly or transit). Strongly positive: goods stay, for example servers and equipment for data centres being built in Malaysia. Negative: Malaysia exports more than it imports (it makes the product). ${src}` });
+    ctx.lineChart(c3, D.retained.map(r => ({ name: SN[r.stage], points: r.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "% of imports", zero: false, file: "ai_hardware_retained" });
+  }
+  // unit values
+  if (uvS.length) {
+    const c4 = ctx.card(g1, { title: "Value per server", subtitle: "US$ per unit, 3-month average, HS 847150", note: `Units as reported to Comtrade. AI servers cost many times more than ordinary servers, so a jump in value per unit signals a change in mix towards AI machines. ${src}` });
+    ctx.lineChart(c4, uvS.map(u => ({ name: u.name.replace("Server ", ""), points: u.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "US$ per unit", file: "server_unit_values" });
+  }
+  if (uvP.length) {
+    const c5 = ctx.card(g1, { title: "Value per processor", subtitle: "US$ per unit, 3-month average, HS 854231", note: `Ordinary microcontrollers cost cents to a few dollars; AI accelerators thousands. Rising value per unit means a heavier mix of high-end chips. ${src}` });
+    ctx.lineChart(c5, uvP.map(u => ({ name: u.name.replace("Processor ", ""), points: u.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "US$ per unit", file: "processor_unit_values" });
+  }
+  // partner shares
+  if (D.shares?.length) {
+    const c6 = ctx.card(g1, { title: "Who supplies and who buys", subtitle: `partner shares, ${D.base_year} against the latest 12 months, %`, note: src });
+    const ctl = document.createElement("div"); ctl.className = "controls";
+    ctl.innerHTML = `<label>Series <select>${D.shares.map((x, i) => `<option value="${i}">${SN[x.stage]}: ${x.flow === "imports" ? "imports by source" : "exports by destination"}</option>`).join("")}</select></label>`;
+    c6.querySelector(".plot").before(ctl);
+    const draw6 = i => { const x = D.shares[i]; c6.querySelector(".plot").innerHTML = ""; c6.querySelectorAll(".legend").forEach(e => e.remove());
+      ctx.groupedBars(c6, x.rows.map(r => ({ name: r.partner, values: [r.base, r.latest] })), [String(D.base_year), "Latest 12 months"], { unit: "% share", file: "ai_partner_shares" }); };
+    ctl.querySelector("select").onchange = e => draw6(+e.target.value);
+    const def = D.shares.findIndex(x => x.stage === "servers" && x.flow === "exports"); ctl.querySelector("select").value = Math.max(0, def); draw6(Math.max(0, def));
+  }
+  // permit test
+  if (D.permit_test?.lines?.length) {
+    const c7 = ctx.card(g1, { title: "Before and after the July 2025 permit rule", subtitle: "Malaysia's exports, 3-month average, index: July 2024–June 2025 average = 100", note: `Since 14 July 2025, exporting, transshipping or moving in transit high-performance US-origin AI chips through Malaysia needs a Strategic Trade Permit (MITI). The rule names chips, but servers and boards carry them, so all three are shown. A fall to China and Hong Kong relative to other destinations would be consistent with the rule biting; the test cannot separate it from US tariffs, demand or rerouting through third countries. ${pt.map(r => `${SN[r.stage]}: China and Hong Kong ${r.china_hk >= 0 ? "+" : ""}${ctx.fmt(r.china_hk)}%, others ${r.others >= 0 ? "+" : ""}${ctx.fmt(r.others)}%`).join("; ")}. ${src}` });
+    const ctl = document.createElement("div"); ctl.className = "controls";
+    const sts = [...new Set(D.permit_test.lines.map(l => l.stage))];
+    ctl.innerHTML = `<label>Product <select>${sts.map(k => `<option value="${k}">${SN[k]}</option>`).join("")}</select></label>`;
+    c7.querySelector(".plot").before(ctl);
+    const draw7 = k => { c7.querySelector(".plot").innerHTML = ""; c7.querySelectorAll(".legend").forEach(e => e.remove());
+      ctx.lineChart(c7, D.permit_test.lines.filter(l => l.stage === k).map(l => ({ name: l.name, points: l.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "index", file: "permit_test", events: [{ x: yr(D.permit), title: "Permit rule, 14 July 2025" }] }); };
+    ctl.querySelector("select").onchange = e => draw7(e.target.value); draw7(sts[0]);
+  }
+  // mirror table
+  if (M?.latest?.length) {
+    const c8 = ctx.card(g1, { title: "Mirror check: do the two sides agree?", subtitle: "partner-reported imports from Malaysia ÷ Malaysia-reported exports to that partner, latest 12 months", note: `About 1.0–1.1 is normal: importers value goods including freight and insurance. Well above 1: the partner records more from Malaysia than Malaysia records sending (goods routed via third places but declared as Malaysian origin, or under-reported exports). Well below 1: goods recorded as sent to that partner but declared elsewhere on arrival. ${src}` });
+    const cell = v => { if (v == null) return `<td class="mx na">–</td>`; const d = Math.log(v), a = Math.min(1, Math.abs(d) / 1.2), col = d > 0 ? "var(--s2)" : "var(--s1)";
+      return `<td class="mx" style="background:color-mix(in srgb, ${col} ${Math.abs(d) < 0.1 ? 0 : Math.round(a * 70)}%, transparent)">${ctx.fmt(v)}</td>`; };
+    c8.querySelector(".plot").innerHTML = `<div class="scroll"><table class="matrix"><thead><tr><th>Partner</th>${M.stages.map(k => `<th>${SN[k]}</th>`).join("")}</tr></thead><tbody>${M.partners.map((p, i) => `<tr><td>${p}</td>${M.latest[i].map(cell).join("")}</tr>`).join("")}</tbody></table></div>`;
+    c8.querySelector(".btns").hidden = true;
+    const an = (M.annual || []).filter(a => a.stage === "servers");
+    if (an.length) {
+      const c9 = ctx.card(g1, { title: "Mirror gap for servers over time", subtitle: "partner-reported ÷ Malaysia-reported, by year", note: src });
+      ctx.lineChart(c9, an.map(a => ({ name: a.partner, points: a.points.map(([y, v]) => ({ x: y, label: String(y), value: v })) })), { unit: "ratio", zero: false, file: "mirror_servers" });
+    }
+  }
+  const cav = document.createElement("p"); cav.className = "note";
+  cav.innerHTML = `<b>What this can and cannot show.</b> These are proxies: every code used also carries non-AI goods, so growth over 2021 and rising unit values are evidence of AI hardware, not a count of it. Malaysia's own contribution in AI chip packaging cannot be separated, because chips enter and leave under the same code and much assembly and test work is done on consignment. Export-controlled chips cannot be told apart from others. Unit values depend on the units reported; mirror gaps also reflect timing, valuation and classification differences. References: Epoch AI, customs-based estimates of AI-chip trade (2025–26); WTO working paper ERSD-2026-09 on measuring AI-enabling goods.`;
   host.appendChild(cav);
 }
