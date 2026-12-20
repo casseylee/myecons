@@ -22,13 +22,14 @@ export default {
       <h2 class="h">Electronics and technology goods</h2><div class="grid" id="tk"></div>
       <h2 class="h">Global value chains <small>ADB multiregional input–output tables</small></h2><div class="grid" id="gv"></div>
       <h2 class="h">Investment and trade agreements</h2><div class="grid" id="fd"></div>
+      <h2 class="h">Geoeconomics <small>Malaysia between the major powers</small></h2><div class="grid" id="ge"></div>
       <p class="from-seasc" id="src"></p>`;
     const g = main.querySelector("#g");
     ctx.line(g, { title: "Trade openness", ids: ["NE.TRD.GNFS.ZS"], geos: ["MYS", "THA", "VNM", "IDN"] });
     ctx.line(g, { title: "Monthly exports and imports", ids: ["exports_m", "imports_m"], names: ["Exports", "Imports"], from: 2010, events: true });
 
-    const F = ["trade_composition.csv", "trade_series.csv", "trade_top_partners.csv", "tech_trade.csv", "tech_meta.json", "gvc.csv", "gvc_sectors.csv", "gvc_partners.csv", "gvc_meta.json", "net_partners.csv", "ext_fdi.csv", "agreement_members.csv", "agreements.csv", "trade_meta.json", "meta.json"];
-    const [tc, ts, tp, tt, tm, gvc, gsec, gpar, gm, np, fdi, am, ag, trm, meta] = await Promise.all(F.map(f => ctx.seasc(f)));
+    const F = ["trade_composition.csv", "trade_series.csv", "trade_top_partners.csv", "tech_trade.csv", "tech_meta.json", "gvc.csv", "gvc_sectors.csv", "gvc_partners.csv", "gvc_meta.json", "net_partners.csv", "ext_fdi.csv", "agreement_members.csv", "agreements.csv", "trade_meta.json", "meta.json", "geoecon.json", "geoecon_unga.csv"];
+    const [tc, ts, tp, tt, tm, gvc, gsec, gpar, gm, np, fdi, am, ag, trm, meta, geo, unga] = await Promise.all(F.map(f => ctx.seasc(f)));
     const my = rows => (rows || []).filter(r => r.country === "MYS");
     const srcTrade = `Source: ${trm?.source || "UN Comtrade"}; computed by SEASC.`;
 
@@ -122,6 +123,38 @@ export default {
         rows.map(a => `<tr><td>${(a.in_force || "–").slice(0, 7)}</td><td><b>${a.short_name}</b> · ${a.name}</td><td>${a.type || ""}</td><td>${a.status || ""}</td></tr>`).join("")}</tbody></table></div>`;
       c.querySelector(".btns").hidden = true;
     }
-    if (meta) main.querySelector("#src").textContent = `Trade, value-chain, investment and agreement analysis is computed by SEASC (seasc.org) and synced to MyEcons on ${meta.synced}.`;
+    // --- Geoeconomics
+    const ge = main.querySelector("#ge");
+    if (geo?.index?.MYS) {
+      const P = ["CHN", "USA", "JPN", "EU", "ASEAN"], idx = geo.index.MYS;
+      const comp = (geo.index_components || []).map(c => c[1].replace(/^\w/, ch => ch.toLowerCase())).join(", ");
+      const c = ctx.card(ge, { title: "Who matters most to Malaysia's economy", subtitle: "economic weight of each power in Malaysia's external ties, %", note: `Composite of ${comp}, as available each year. Computed by SEASC.`, wide: true });
+      ctx.lineChart(c, P.map(k => ({ name: nm(k), points: Object.entries(idx).filter(([, v]) => v.w[k] != null).map(([y, v]) => ({ x: +y, label: y, value: v.w[k] })) })), { unit: "% weight", events: ctx.eventMarks(), file: "power_weights" });
+      const S = geo.series.MYS, CH = { x: "Exports", m: "Imports", vsrc: "Foreign value added in Malaysia's exports", vdst: "Final demand absorbing Malaysian value added", fdi: "Inward FDI positions" };
+      const box = document.createElement("div"); ge.appendChild(box);
+      const draw = ch => {
+        box.innerHTML = "";
+        const cc = ctx.card(box, { title: "China against the US, channel by channel", subtitle: `${CH[ch]}, % share of Malaysia's total` });
+        const sel = document.createElement("div"); sel.className = "controls";
+        sel.innerHTML = `<label>Channel <select>${Object.entries(CH).map(([k, v]) => `<option value="${k}" ${k === ch ? "selected" : ""}>${v}</option>`).join("")}</select></label>`;
+        cc.querySelector("figcaption").after(sel);
+        sel.querySelector("select").onchange = e => draw(e.target.value);
+        cc.querySelector(".note").textContent = "Sources: UN Comtrade, ADB MRIO, IMF; computed by SEASC.";
+        ctx.lineChart(cc, ["CHN", "USA", "JPN", "EU"].filter(k => S[k]?.[ch]).map(k => ({ name: nm(k), points: S[k][ch][0].map((y, i) => ({ x: y, label: String(y), value: S[k][ch][1][i] })).filter(p => p.value != null) })), { unit: "% share", file: "china_us_" + ch });
+      };
+      draw("x");
+    }
+    const un = (unga || []).filter(r => r.country === "MYS");
+    if (un.length) {
+      const c = ctx.card(ge, { title: "Voting with the powers at the UN", subtitle: "share of UN General Assembly votes on which Malaysia voted the same way", note: "Source: UN General Assembly recorded votes (UN Digital Library; Voeten dataset); computed by SEASC." });
+      ctx.lineChart(c, ["CHN", "RUS", "USA", "JPN"].map(k => ({ name: k === "RUS" ? "Russia" : nm(k), points: un.filter(r => r.partner === k && r.agree !== "").map(r => ({ x: +r.year, label: r.year, value: +r.agree * 100 })) })), { unit: "% of votes", zero: false, file: "unga_alignment" });
+    }
+    const fo = geo?.survey?.forced;
+    if (fo) {
+      const yrs = Object.keys(fo).sort();
+      const c = ctx.card(ge, { title: "If forced to choose: China or the US?", subtitle: "% of respondents who would align with China (ISEAS State of Southeast Asia survey)", note: "The ASEAN average weights member states equally. Source: ISEAS–Yusof Ishak Institute, The State of Southeast Asia survey reports; compiled by SEASC." });
+      ctx.lineChart(c, [{ name: "Malaysia", points: yrs.map(y => ({ x: +y, label: y, value: fo[y].v.MYS })) }, { name: "ASEAN average", points: yrs.map(y => ({ x: +y, label: y, value: fo[y].v.ASEAN })), color: "var(--text2)" }], { unit: "% choosing China", zero: false, file: "forced_choice" });
+    }
+    if (meta) main.querySelector("#src").textContent = `Trade, value-chain, investment, agreement and geoeconomic analysis is computed by SEASC (seasc.org) and synced to MyEcons on ${meta.synced}.`;
   },
 };

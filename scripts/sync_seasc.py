@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "seasc"
 RAW = "https://raw.githubusercontent.com/casseylee/scsea-dashboard/main/data/{f}"
 KEEP = ["MYS", "THA", "IDN", "PHL", "VNM", "SGP"]
+# SEASC's own economies; only these are dropped when not in KEEP. Partner codes (CHN, USA, ...) stay.
+SEA = {"BRN", "KHM", "IDN", "LAO", "MYS", "MMR", "PHL", "SGP", "THA", "TLS", "VNM"}
+DROP = SEA - set(KEEP)
 
 LIST = "https://api.github.com/repos/casseylee/scsea-dashboard/contents/data"
 # Files whose content is not country-specific are copied whole.
@@ -53,17 +56,17 @@ def filter_csv(raw):
     if "country" not in head:
         return rows
     i = head.index("country")
-    return [head] + [r for r in body if r and r[i] in KEEP]
+    return [head] + [r for r in body if r and r[i] not in DROP]
 
 
 def keep_countries(obj):
     """Recursively drop dict entries keyed by other countries and list items for them."""
     if isinstance(obj, dict):
-        if "country" in obj and obj["country"] not in KEEP:
+        if isinstance(obj.get("country"), str) and obj["country"] in DROP:
             return None
         out = {}
         for k, v in obj.items():
-            if len(k) == 3 and k.isupper() and k not in KEEP and k not in {"TFP", "GDP", "FDI"}:
+            if k in DROP:
                 continue
             v2 = keep_countries(v)
             if v2 is not None or v is None:
