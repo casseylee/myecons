@@ -340,3 +340,39 @@ export function scatter(c, pts, opts = {}) {
   new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
   attachTableAndCsv(c, pts.map(p => [p.label, p.x, p.y]), ["Name", opts.xname || "x", opts.yname || "y"], opts.file || "scatter");
 }
+
+// Horizontal grouped bars: items [{name, values:[v1, v2, ...]}], groups ["2010", "2022"]
+export function groupedBars(c, items, groups, opts = {}) {
+  if (!items.length) return empty(c);
+  const plot = c.querySelector(".plot");
+  const draw = () => {
+    plot.innerHTML = "";
+    const W = Math.max(plot.clientWidth || 600, 280), bh = 9, gap = 8, G = groups.length;
+    const m = { l: Math.min(Math.max(120, W * 0.4), Math.max(...items.map(d => d.name.length)) * 6.2 + 12), r: 60, t: 4, b: 4 };
+    const maxc = Math.floor((m.l - 12) / 6.0), cut = t => t.length > maxc ? t.slice(0, maxc - 1) + "…" : t;
+    const H = m.t + m.b + items.length * (G * bh + gap);
+    const all = items.flatMap(d => d.values).filter(v => v != null);
+    const lo = Math.min(0, ...all), hi = Math.max(0, ...all);
+    const X = v => m.l + (v - lo) / ((hi - lo) || 1) * (W - m.l - m.r);
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
+    items.forEach((d, i) => {
+      const y0 = m.t + i * (G * bh + gap);
+      const nm = el("text", { x: m.l - 6, y: y0 + G * bh / 2 + 4, class: "tick", "text-anchor": "end" }, svg); nm.textContent = cut(d.name);
+      d.values.forEach((v, j) => {
+        if (v == null) return;
+        const y = y0 + j * bh, a = X(Math.min(0, v)), z = X(Math.max(0, v));
+        const r = el("rect", { x: a, y, width: Math.max(1, z - a), height: bh - 1, rx: 2, style: `fill:${SERIES[j % 8]}` }, svg);
+        const t = el("text", { x: z + 4, y: y + bh - 1, class: "tick small" }, svg); t.textContent = fmt(v, opts.unit || "");
+        r.addEventListener("mousemove", evt => showTip(`<div class="tt">${d.name}</div>${d.values.map((w, k) => `<div><i style="background:${SERIES[k % 8]}"></i>${groups[k]}: <b>${fmt(w, opts.unit || "")}</b></div>`).join("")}${opts.unit ? `<div class="tu">${opts.unit}</div>` : ""}`, evt));
+        r.addEventListener("mouseleave", hideTip);
+      });
+    });
+    el("line", { x1: X(0), x2: X(0), y1: 0, y2: H, class: "zero" }, svg);
+  };
+  draw();
+  new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
+  const lg = document.createElement("div"); lg.className = "legend";
+  lg.innerHTML = groups.map((g, i) => `<span><i style="background:${SERIES[i % 8]}"></i>${g}</span>`).join("");
+  plot.after(lg);
+  attachTableAndCsv(c, items.map(d => [d.name, ...d.values]), ["Name", ...groups], opts.file || "grouped");
+}

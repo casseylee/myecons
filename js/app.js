@@ -1,5 +1,5 @@
 // MyEcons app shell: loads the data files, builds the navigation and routes between sections.
-import { card, lineChart, barChart, stackedBars, heatmap, scatter, empty, fmt } from "./charts.js";
+import { card, lineChart, barChart, stackedBars, heatmap, scatter, groupedBars, empty, fmt } from "./charts.js";
 
 import home from "./sections/home.js";
 import profiles from "./sections/profiles.js";
@@ -99,7 +99,8 @@ export function makeCtx(D) {
       barChart(c, items, { unit: s0.unit, file: title.replace(/\W+/g, "_") });
       return c;
     },
-    card, lineChart, barChart, stackedBars, heatmap, scatter, empty, fmt,
+    card, lineChart, barChart, stackedBars, heatmap, scatter, groupedBars, empty, fmt,
+    manual: f => fetch("data/manual/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     analysis: f => fetch("data/analysis/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     // Results synced from SEASC (data/seasc/); loaded on demand and cached.
     seasc: (() => {

@@ -1,0 +1,77 @@
+{
+  "source": "Lee, Cassey and Francis E. Hutchinson (2026). Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential. Trends in Southeast Asia TRS16/26. Singapore: ISEAS – Yusof Ishak Institute.",
+  "headline": {"jobs_2022": 258079, "exports_2024_usd_bn": 95.6, "global_trade_share": 7, "global_atp_share": 13,
+               "clusters": ["Penang", "Selangor", "Melaka", "Negeri Sembilan", "Johor", "Kedah"]},
+  "census": {
+    "source": "DOSM, Economic Census (Manufacturing), as tabulated in Lee and Hutchinson (2026), Tables 1–3.",
+    "rows": [
+      {"code": "2", "name": "Manufacturing sector", "firms": [13171, 22230], "workers": [1110375, 1483241], "per_firm": [84, 67], "salary": [27145, 45555], "output_pw": [436, 791], "va": [20.5, 22.5]},
+      {"code": "26", "name": "Electrical, electronic and optical products", "firms": [687, 1247], "workers": [347658, 402959], "per_firm": [506, 323], "salary": [27981, 58125], "output_pw": [520, 1028], "va": [18.0, 19.5]},
+      {"code": "261", "name": "Semiconductors (electronic components and boards)", "firms": [366, 646], "workers": [182510, 258079], "per_firm": [499, 400], "salary": [31533, 59760], "output_pw": [498, 1037], "va": [19.8, 22.3]},
+      {"code": "26101", "name": "Diodes, transistors and similar devices", "firms": [155, 202], "workers": [66281, 107304], "per_firm": [428, 531], "salary": [33645, 72287], "output_pw": [548, 1361], "va": [21.2, 25.3]},
+      {"code": "26102", "name": "Integrated circuits micro assemblies", "firms": [52, 95], "workers": [42372, 48402], "per_firm": [815, 509], "salary": [39194, 58790], "output_pw": [549, 954], "va": [16.6, 23.6]},
+      {"code": "26103", "name": "Capacitors and resistors", "firms": [29, 69], "workers": [10827, 13773], "per_firm": [373, 200], "salary": [20729, 43525], "output_pw": [199, 455], "va": [20.8, 15.9]},
+      {"code": "26104", "name": "Printed circuit boards", "firms": [81, 111], "workers": [51702, 72897], "per_firm": [638, 657], "salary": [25773, 47515], "output_pw": [473, 844], "va": [21.9, 15.6]},
+      {"code": "26105", "name": "Display components", "firms": [15, 13], "workers": [6314, 1211], "per_firm": [421, 93], "salary": [23225, 66645], "output_pw": [264, 1538], "va": [15.5, 6.5]},
+      {"code": "26109", "name": "Other electronic components", "firms": [34, 156], "workers": [5014, 14492], "per_firm": [147, 93], "salary": [32055, 46686], "output_pw": [603, 410], "va": [12.5, 17.4]}
+    ],
+    "years": [2010, 2022],
+    "units": {"salary": "RM per worker a year", "output_pw": "RM thousand per worker", "va": "% of gross output"}
+  },
+  "value_capture": {
+    "source": "Altman Solon (2022), cited in Said and Tan (2024), via Lee and Hutchinson (2026).",
+    "segments": [["Fabless design and integrated device makers", 57], ["Wafer fabrication", 19], ["Capital equipment", 12], ["Assembly, test and packaging (ATP)", 6]],
+    "note": "Shares of the industry's global value added; the remaining 6% is not attributed in the source."
+  },
+  "patents": {
+    "source": "Rasiah et al. (2024), via Lee and Hutchinson (2026), Table 4. Semiconductor patents filed in the United States.",
+    "periods": ["1981–90", "1991–2000", "2001–11", "2012–20"],
+    "rows": {"South Korea": {"national": [104, 2759, 13595, 23843], "foreign": [2, 76, 697, 1339]},
+             "Taiwan": {"national": [2, 3341, 12398, 21521], "foreign": [0, 256, 873, 1404]},
+             "Malaysia": {"national": [0, 0, 7, 34], "foreign": [0, 6, 309, 644]},
+             "Thailand": {"national": [0, 0, 0, 39], "foreign": [0, 3, 48, 68]}}
+  },
+  "rd": {"Malaysia": 1.0, "South Korea": 5.2, "Taiwan": 3.5, "Malaysia target 2030": 3.5, "year": 2022,
+         "note": "R&D spending, % of GDP. About 60% of Malaysian research is done by government-linked bodies and public universities; private firms do almost 80% in Korea and Taiwan."},
+  "nss": {
+    "launched": "2024-05",
+    "phases": [["Building on our foundations", "Modernise OSAT; grow existing Malaysian fabrication; FDI in trailing-edge chips; support Malaysian IP; attract high-end equipment makers; upskilling; unclog infrastructure"],
+               ["Moving to the frontier", "Attract FDI in advanced chip manufacturing; build local chip champions; develop home-grown users of power chips"],
+               ["Innovating at the frontier", "World-class Malaysian design, advanced packaging and manufacturing-equipment firms"]],
+    "targets": [["Investment", "RM500 billion in IC design, advanced packaging and wafer fabrication"],
+                ["Company growth", "10 Malaysian design and advanced-packaging firms with RM1–5 billion revenue; 100 firms with about RM1 billion"],
+                ["R&D hub", "A global R&D hub for semiconductors"],
+                ["Training", "60,000 skilled Malaysian engineers"],
+                ["Fiscal support", "RM25 billion in targeted incentives"]],
+    "funding_rm_bn": [["Local companies (RM1 billion-plus revenue)", 10.8], ["Capital grants", 10.0], ["Training and R&D hub", 3.25], ["Training 60,000 engineers", 1.2]],
+    "secured_rm_bn": 63, "secured_as_of": "2025-03",
+    "investments": [["Texas Instruments", "advanced testing and assembly", 14.6], ["Intel", "advanced packaging", 12.0], ["Micron Technology", "solid-state drives", 4.4], ["Lam Research", "wafer-fabrication equipment", 1.0]],
+    "china_fdi_2019_23_rm_bn": 90.3
+  },
+  "timeline": [
+    ["early 1970s", "Penang courts US, Japanese and European chipmakers with tailored incentives and dedicated infrastructure; the industry's first plants open in the early 1970s"],
+    ["2022", "Malaysia–US memorandum of cooperation on semiconductor supply-chain resilience"],
+    ["2023-09", "New Industrial Master Plan 2030 names E&E a priority sector: IC design champions, new wafer fabs, specialty chemicals"],
+    ["2024-05", "National Semiconductor Strategy launched, with RM25 billion of fiscal support"],
+    ["2024-08", "GEAR-uP mobilises government-linked investment companies; Khazanah and KWAP fund the semiconductor ecosystem"],
+    ["2025-03", "US$250 million agreement with ARM gives Malaysian designers access to chip blueprints for ten years"],
+    ["2025-04", "Semiconductors exempted from US reciprocal tariffs; Section 232 investigation opens"],
+    ["2025-12", "Section 232 concludes: 25% US tariff on a narrow range of chips and chip-making equipment, with wide exemptions"]
+  ],
+  "pitfalls": [
+    "Concentration in assembly, test and packaging, which captures only about 6% of the industry's global value added",
+    "Domestic value added per unit of output is no higher than in manufacturing as a whole",
+    "Little home-grown technology: foreign firms account for more than 90% of US semiconductor patents from Malaysia (2012–20)",
+    "R&D at about 1% of GDP, mostly in the public sector and weakly linked to firms",
+    "State-backed foundries (Silterra, 1st Silicon) have made losses on mature technology, so firms source leading-edge wafers from Taiwan and China",
+    "Thin venture and angel finance; bank-dominated funding",
+    "Human capital: falling PISA scores, only 17% of upper-secondary students in the STEM stream against a 60% target, and skilled emigration",
+    "Plans are strong on paper but weaker on follow-up, monitoring and coordination across agencies and states"
+  ],
+  "risks": [
+    "Vietnam is catching up in assembly and test (up to 8% of global capacity against Malaysia's 9%), with India a future competitor",
+    "\"Malaysia washing\": low-technology relocation to avoid tariffs on China could crowd out higher-value investment",
+    "US export-control scrutiny of advanced AI chips passing through Malaysia and Singapore",
+    "Uncertain US tariff policy on semiconductors and the fragmentation of the global industry"
+  ]
+}

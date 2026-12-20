@@ -17,16 +17,25 @@ export default {
   id: "semis", title: "Semiconductors",
   async render(main, ctx) {
     main.innerHTML = `<h2 class="h">Semiconductors</h2>
-      <p class="lede">Malaysia has been a hub for chip assembly, packaging and testing since the 1970s, when Penang's free-trade zone drew the first US chipmakers. Where does it stand in today's global chip value chain, how far has it moved up it, and how exposed is it to a shock in Taiwan?</p>
+      <p class="lede" id="lede">Malaysia has been a hub for chip assembly, packaging and testing since the 1970s. Where does it stand in today's global chip value chain, how far has it moved up it, and how exposed is it to a shock in Taiwan?</p>
       <div class="findings" id="kf"></div>
+      <h2 class="h">Inside the industry <small>firms, jobs, pay and value added, 2010 and 2022</small></h2><div class="grid" id="in"></div>
       <h2 class="h">Chips</h2><div class="grid" id="ch"></div>
       <h2 class="h">Along the value chain <small>from materials to finished electronics</small></h2><div class="grid" id="vc"></div>
+      <h2 class="h">The innovation gap</h2><div class="grid" id="inn"></div>
       <h2 class="h">Trading partners in the chain</h2><div class="grid" id="fl"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
+      <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
+      <h2 class="h">Pitfalls and risks</h2><div class="grid" id="risk"></div>
       <p class="from-seasc" id="src"></p>`;
     const $ = s => main.querySelector(s);
     const [tt, tm, fl, gs, gm, ns, sw, cyc, meta] = await Promise.all(["tech_trade.csv", "tech_meta.json", "tech_flows.json", "gvc_sectors.csv", "gvc_meta.json", "net_sectors.csv", "shock_watch.json", "tech_cycles.csv", "meta.json"].map(f => ctx.seasc(f)));
+    const P = await ctx.manual("semis_paper.json"), cite = "Lee and Hutchinson (2026)";
+    if (P) {
+      const h = P.headline;
+      $("#lede").innerHTML = `Malaysia has been a hub for chip assembly, packaging and testing since the early 1970s, when Penang courted US, Japanese and European chipmakers with tailored incentives and dedicated infrastructure. The industry has since spread to clusters in ${h.clusters.slice(1).join(", ").replace(/, ([^,]*)$/, " and $1")}. It employs some ${Math.round(h.jobs_2022 / 1000)},000 workers, exported about US$${h.exports_2024_usd_bn} billion in 2024, and handles an estimated ${h.global_trade_share}% of global semiconductor trade and ${h.global_atp_share}% of global assembly, test and packaging (${cite}). Where does it stand in the value chain, how far has it moved up, and how exposed is it?`;
+    }
     if (!tt?.length) { $("#ch").innerHTML = `<p class="empty">Semiconductor data appear after the next sync with SEASC.</p>`; return; }
     const B = tm?.basket || {}, lab = k => (B[k]?.label || k).replace(/ \((.*)\)$/, " ($1)");
     const row = (c, k, y) => tt.find(r => r.country === c && r.item === k && (!y || r.year === String(y)));
@@ -139,6 +148,54 @@ export default {
       c17.querySelector(".note").textContent = "Scenario assumptions from Bloomberg Economics and others, as documented by SEASC.";
       c17.querySelector(".btns").hidden = true;
     }
-    if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia.`;
+    if (P) {
+      const C = P.census, R = C.rows, sub = R.filter(r => r.code.length === 5);
+      const inn = $("#in"), cs = `Source: ${C.source}`;
+      const [mf, ee, sc] = [R[0], R[1], R[2]];
+      const t = ctx.card(inn, { title: "Semiconductors against manufacturing as a whole", subtitle: "DOSM census of manufacturing, 2010 → 2022", wide: true, note: `Semiconductors = MSIC 2610, "manufacture of electronic components and boards". ${cs}` });
+      const f = (r, k, i) => k === "va" ? r[k][i].toFixed(1) + "%" : k === "salary" ? "RM" + r[k][i].toLocaleString("en-GB") : k === "output_pw" ? "RM" + r[k][i].toLocaleString("en-GB") + "k" : r[k][i].toLocaleString("en-GB");
+      t.querySelector(".plot").innerHTML = `<div class="scroll"><table><thead><tr><th></th><th>Firms</th><th>Workers</th><th>Workers per firm</th><th>Pay per worker (RM a year)</th><th>Output per worker</th><th>Value added, % of output</th></tr></thead><tbody>${
+        [mf, ee, sc].map(r => `<tr><td>${r.name}</td>${["firms", "workers", "per_firm", "salary", "output_pw", "va"].map(k => `<td>${f(r, k, 0)} → <b>${f(r, k, 1)}</b></td>`).join("")}</tr>`).join("")}</tbody></table></div>
+        <p class="note" style="margin-top:8px">Semiconductor firms are large and pay well above the manufacturing average (about RM60,000 against RM45,600 a worker in 2022), and output per worker is far higher. Yet value added as a share of output, ${sc.va[1]}%, is barely above manufacturing as a whole (${mf.va[1]}%): a high-technology label without a correspondingly high domestic value added (${cite}).</p>`;
+      t.querySelector(".btns").hidden = true;
+      const c1 = ctx.card(inn, { title: "Jobs by sub-sector", subtitle: "workers", note: cs });
+      ctx.groupedBars(c1, sub.map(r => ({ name: r.name, values: r.workers })), C.years.map(String), { unit: "workers", file: "semis_workers" });
+      const c2 = ctx.card(inn, { title: "Value added by sub-sector", subtitle: "% of gross output", note: cs });
+      ctx.groupedBars(c2, [sc, mf, ...sub].map(r => ({ name: r.name, values: r.va })), C.years.map(String), { unit: "% of output", file: "semis_value_added" });
+      const c3 = ctx.card(inn, { title: "Pay per worker by sub-sector", subtitle: "RM a year", note: cs });
+      ctx.groupedBars(c3, [sc, mf, ...sub].map(r => ({ name: r.name, values: r.salary })), C.years.map(String), { unit: "RM", file: "semis_pay" });
+      const vcap = P.value_capture, c4 = ctx.card(inn, { title: "Where the industry's value is captured worldwide", subtitle: "% of global semiconductor value added by segment", note: `${vcap.note} Source: ${vcap.source}` });
+      ctx.barChart(c4, vcap.segments.map(([n, v]) => ({ name: n, value: v, highlight: n.startsWith("Assembly") })), { sort: false, unit: "% of value added", file: "value_capture" });
+
+      const ie = $("#inn"), pt = P.patents;
+      const c5 = ctx.card(ie, { title: "Semiconductor patents filed in the United States", subtitle: "by firms based in each economy, per period", note: `Source: ${pt.source}` });
+      ctx.groupedBars(c5, Object.entries(pt.rows).map(([k, v]) => ({ name: k, values: v.national.map((x, i) => x + v.foreign[i]) })), pt.periods, { unit: "patents", file: "semis_patents" });
+      const c6 = ctx.card(ie, { title: "Who owns the technology", subtitle: "share of patents filed by foreign-owned firms, 2012–20, %", note: `Over 90% of Malaysia's semiconductor patents come from foreign firms; in Korea and Taiwan the innovators are overwhelmingly domestic. Source: ${pt.source}` });
+      ctx.barChart(c6, Object.entries(pt.rows).map(([k, v]) => ({ name: k, value: 100 * v.foreign[3] / (v.foreign[3] + v.national[3]), extra: `<div class="tu">${v.national[3] + v.foreign[3]} patents</div>` })), { unit: "% foreign", file: "patents_foreign_share" });
+      const c7 = ctx.card(ie, { title: "R&D spending", subtitle: `% of GDP, ${P.rd.year}`, note: `${P.rd.note} Source: ${cite}.` });
+      ctx.barChart(c7, ["South Korea", "Taiwan", "Malaysia target 2030", "Malaysia"].map(k => ({ name: k, value: P.rd[k], highlight: k === "Malaysia" })), { sort: false, unit: "% of GDP", file: "rd_spending" });
+
+      const pol = $("#pol"), N = P.nss;
+      const c8 = ctx.card(pol, { title: "National Semiconductor Strategy: phases and targets", subtitle: `launched ${N.launched}; implementation mainly 2025–30, funding to 2038`, wide: true, note: `Source: National Semiconductor Strategy, as summarised in ${cite}.` });
+      c8.querySelector(".plot").innerHTML = `<div class="grid2"><div><h4>Phases</h4><ol class="plain">${N.phases.map(([a, b]) => `<li><b>${a}</b>: ${b}</li>`).join("")}</ol></div><div><h4>Targets</h4><table><tbody>${N.targets.map(([a, b]) => `<tr><td><b>${a}</b></td><td>${b}</td></tr>`).join("")}</tbody></table></div></div>`;
+      c8.querySelector(".btns").hidden = true;
+      const c9 = ctx.card(pol, { title: "Where the RM25 billion goes", subtitle: "NSS fiscal support, RM billion", note: `Source: ${cite}.` });
+      ctx.barChart(c9, N.funding_rm_bn.map(([n, v]) => ({ name: n, value: v })), { unit: "RM billion", file: "nss_funding" });
+      const c10 = ctx.card(pol, { title: "Recent investments", subtitle: `RM billion; RM${N.secured_rm_bn} billion secured under the NSS by ${N.secured_as_of}`, note: `Chinese FDI in the industry totalled about RM${N.china_fdi_2019_23_rm_bn} billion in 2019–23, mostly in assembly, testing and fabless design. Source: ${cite}.` });
+      ctx.barChart(c10, N.investments.map(([n, w, v]) => ({ name: `${n}: ${w}`, value: v })), { unit: "RM billion", file: "semis_investments" });
+      const c11 = ctx.card(pol, { title: "Timeline", subtitle: "policy and external milestones" });
+      c11.querySelector(".plot").innerHTML = `<ol class="timeline">${P.timeline.map(([d, x]) => `<li class="policy"><time>${d}</time><span>${x}</span></li>`).join("")}</ol>`;
+      c11.querySelector(".note").textContent = `Source: ${cite}.`;
+      c11.querySelector(".btns").hidden = true;
+
+      const rk = $("#risk");
+      const c12 = ctx.card(rk, { title: "Pitfalls", subtitle: "why upgrading has been partial" });
+      c12.querySelector(".plot").innerHTML = `<ul class="plain">${P.pitfalls.map(x => `<li>${x}</li>`).join("")}</ul>`;
+      c12.querySelector(".note").textContent = `Source: ${cite}.`; c12.querySelector(".btns").hidden = true;
+      const c13 = ctx.card(rk, { title: "Risks ahead", subtitle: "competition, tariffs and technology controls" });
+      c13.querySelector(".plot").innerHTML = `<ul class="plain">${P.risks.map(x => `<li>${x}</li>`).join("")}</ul><p class="note">The window to capture relocating supply chains is judged to be the next five to ten years.</p>`;
+      c13.querySelector(".note").textContent = `Source: ${cite}.`; c13.querySelector(".btns").hidden = true;
+    }
+    if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia; industry census, patents, policy and risk analysis from Cassey Lee and Francis E. Hutchinson, "Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential", Trends in Southeast Asia TRS16/26 (ISEAS, 2026).`;
   },
 };
