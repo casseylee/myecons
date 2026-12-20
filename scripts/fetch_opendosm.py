@@ -20,6 +20,9 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 API = "https://api.data.gov.my/data-catalogue?id={id}"
+# Datasets kept whole in data/dosm_raw/ for MyEcons analysis scripts (not shown directly as indicators).
+RAW = ["hh_income", "hies_malaysia_percentile", "hies_state_percentile", "hies_state", "hh_income_parlimen", "hh_income_dun",
+       "lfs_qtr_state", "lfs_year_state", "lfs_qtr", "population_state"]
 # Rows that are not states: "Supra" is DOSM's extra-regional category in state GDP
 # (offshore activity not assigned to a state). Their data are kept but not listed as states.
 NOT_STATES = {"Supra", "Malaysia"}
@@ -127,6 +130,20 @@ def main():
             print(f"  ! {s['id']} skipped: {e}")
             failed.append(s["id"])
             parts.append(old[old["indicator"] == s["id"]])
+
+    rawdir = DATA / "dosm_raw"
+    rawdir.mkdir(exist_ok=True)
+    for ds in RAW:
+        df = cache.get(ds)
+        if df is None:
+            print(f"Fetching raw {ds}")
+            df = get_dataset(ds)
+        if df is not None and len(df):
+            df.to_csv(rawdir / f"{ds}.csv", index=False)
+            schema[ds] = schema_of(df)
+            print(f"  raw {ds}: {len(df)} rows, columns {list(df.columns)}")
+        else:
+            print(f"  ! raw {ds} not fetched")
 
     out = pd.concat(parts, ignore_index=True) if parts else old
     out = out.drop_duplicates(["geo", "indicator", "period"], keep="last")
