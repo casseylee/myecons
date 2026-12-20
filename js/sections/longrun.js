@@ -73,6 +73,12 @@ export default {
         <p class="note" style="margin-top:8px">Overall, Malaysia moves at ${sc.overall}× the regional pace. ${sc.stalled.length} indicators are effectively stalled.</p>`;
       c2.querySelector(".btns").hidden = true;
     }
+    const tc = await ctx.seasc("tech_cycles.csv"), tin = (tc || []).filter(r => r.series === "tin" && r.country === "WLD");
+    if (tin.length) {
+      const sp2 = main.querySelector("#sp");
+      const c3 = ctx.card(sp2, { title: "The tin super-cycle", subtitle: "real tin price, deviation from long-run trend, %: super-cycle (20–70 years) and short cycle (2–8 years)", note: "Tin was the backbone of Malaysia's colonial and early post-independence economy. Christiano–Fitzgerald filter on World Bank real prices. Computed by SEASC.", wide: true });
+      ctx.lineChart(c3, [{ name: "Super-cycle", points: tin.map(r => ({ x: +r.year, label: r.year, value: +r.long * 100 })) }, { name: "Short cycle", points: tin.map(r => ({ x: +r.year, label: r.year, value: +r.short * 100 })), color: "var(--text2)" }], { unit: "% from trend", events: ctx.eventMarks(), file: "tin_cycle" });
+    }
     if (meta) main.querySelector("#src").textContent = `Break tests and speed of change are computed by SEASC (seasc.org) and synced to MyEcons on ${meta.synced}.`;
   },
 };

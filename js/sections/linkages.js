@@ -70,6 +70,11 @@ export default {
       const c = ctx.card(tk, { title: `Malaysia's share of world exports, ${y}`, subtitle: "% of world exports of each product; hover for revealed comparative advantage", note: `Source: ${tm.source}; computed by SEASC.` });
       ctx.barChart(c, items, { unit: "% of world exports", file: "world_export_shares" });
       const c2 = ctx.card(tk, { title: "Share of world exports over time", subtitle: "% of world exports", note: "Source: UN Comtrade; computed by SEASC." });
+      const cyc = await ctx.seasc("tech_cycles.csv"), cy = k => (cyc || []).filter(r => r.series === "ict_x" && r.country === k).map(r => ({ x: +r.year, label: r.year, value: +r.short * 100 }));
+      if (cy("MYS").length) {
+        const c3 = ctx.card(tk, { title: "The electronics cycle", subtitle: "electronics and ICT exports, short-cycle component (2–8 years), % deviation from trend", note: "Christiano–Fitzgerald band-pass filter on real export values. Computed by SEASC from UN Comtrade." });
+        ctx.lineChart(c3, [{ name: "Malaysia", points: cy("MYS") }, { name: "World", points: cy("WLD"), color: "var(--text2)" }], { unit: "% from trend", events: ctx.eventMarks(), file: "electronics_cycle" });
+      }
       ctx.lineChart(c2, ["ic", "semi", "hdd", "solar"].filter(k => basket[k]).map(k => ({ name: basket[k].label.replace(/ \(.*\)/, ""), points: pts(tech.filter(r => r.item === k && r.xw !== ""), "xw") })), { unit: "% of world exports", file: "world_export_share_trend" });
     }
 
