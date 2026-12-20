@@ -1,0 +1,1985 @@
+{
+ "opr_decisions": {
+  "rows": 142,
+  "columns": [
+   "date",
+   "opr",
+   "corridor_ceiling",
+   "corridor_floor"
+  ],
+  "date_col": "date",
+  "first": "2004-05-26",
+  "last": "2026-11-05",
+  "categories": {},
+  "sample": [
+   {
+    "date": "2004-05-26",
+    "opr": "2.7",
+    "corridor_ceiling": "2.95",
+    "corridor_floor": "2.45"
+   },
+   {
+    "date": "2004-08-25",
+    "opr": "2.7",
+    "corridor_ceiling": "2.95",
+    "corridor_floor": "2.45"
+   }
+  ]
+ },
+ "srr_decisions": {
+  "rows": 96,
+  "columns": [
+   "date",
+   "institution",
+   "srr",
+   "liquidity_ratio",
+   "liquidity_ratio_upper",
+   "primary_liquidity_ratio"
+  ],
+  "date_col": "date",
+  "first": "1959-01-01",
+  "last": "2025-05-16",
+  "categories": {
+   "institution": [
+    "commercial_banks",
+    "finance_companies",
+    "merchant_banks"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1959-01-01",
+    "institution": "commercial_banks",
+    "srr": "2.5",
+    "liquidity_ratio": "",
+    "liquidity_ratio_upper": "",
+    "primary_liquidity_ratio": ""
+   },
+   {
+    "date": "1959-12-16",
+    "institution": "commercial_banks",
+    "srr": "4",
+    "liquidity_ratio": "",
+    "liquidity_ratio_upper": "",
+    "primary_liquidity_ratio": ""
+   }
+  ]
+ },
+ "interest_rates_monthly": {
+  "rows": 5891,
+  "columns": [
+   "date",
+   "institution",
+   "rate",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1997-01-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "commercial_banks",
+    "investment_banks"
+   ],
+   "rate": [
+    "average_lending_rate",
+    "base_lending_rate",
+    "base_rate",
+    "fixed_deposit_12m",
+    "fixed_deposit_1m",
+    "fixed_deposit_3m",
+    "fixed_deposit_6m",
+    "fixed_deposit_9m",
+    "savings_deposit",
+    "weighted_average_lending_rate",
+    "weighted_base_lending_rate",
+    "weighted_base_rate",
+    "weighted_fixed_deposit_12m",
+    "weighted_fixed_deposit_1m",
+    "weighted_fixed_deposit_3m",
+    "weighted_fixed_deposit_6m",
+    "weighted_fixed_deposit_9m",
+    "weighted_savings_deposit"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1997-01-01",
+    "institution": "commercial_banks",
+    "rate": "fixed_deposit_1m",
+    "value": "7.16"
+   },
+   {
+    "date": "1997-01-01",
+    "institution": "commercial_banks",
+    "rate": "fixed_deposit_3m",
+    "value": "7.22"
+   }
+  ]
+ },
+ "interest_rates_annual": {
+  "rows": 652,
+  "columns": [
+   "date",
+   "institution",
+   "rate",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1980-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "institution": [
+    "commercial_banks",
+    "investment_banks"
+   ],
+   "rate": [
+    "average_lending_rate",
+    "base_lending_rate",
+    "base_rate",
+    "fixed_deposit_12m",
+    "fixed_deposit_1m",
+    "fixed_deposit_3m",
+    "fixed_deposit_6m",
+    "fixed_deposit_9m",
+    "savings_deposit",
+    "weighted_average_lending_rate",
+    "weighted_base_lending_rate",
+    "weighted_base_rate",
+    "weighted_fixed_deposit_12m",
+    "weighted_fixed_deposit_1m",
+    "weighted_fixed_deposit_3m",
+    "weighted_fixed_deposit_6m",
+    "weighted_fixed_deposit_9m",
+    "weighted_savings_deposit"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1980-01-01",
+    "institution": "commercial_banks",
+    "rate": "fixed_deposit_1m",
+    "value": "6.12"
+   },
+   {
+    "date": "1980-01-01",
+    "institution": "commercial_banks",
+    "rate": "fixed_deposit_3m",
+    "value": "6.23"
+   }
+  ]
+ },
+ "benchmark_yields_monthly": {
+  "rows": 2130,
+  "columns": [
+   "date",
+   "instrument",
+   "tenure",
+   "average",
+   "end_of_period",
+   "volume"
+  ],
+  "date_col": "date",
+  "first": "2006-09-01",
+  "last": "2026-11-01",
+  "categories": {
+   "instrument": [
+    "gii",
+    "mgs"
+   ],
+   "tenure": [
+    "10y",
+    "15y",
+    "20y",
+    "30y",
+    "3y",
+    "5y",
+    "7y"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2006-09-01",
+    "instrument": "gii",
+    "tenure": "5y",
+    "average": "3.96",
+    "end_of_period": "3.96",
+    "volume": "25000000"
+   },
+   {
+    "date": "2006-09-01",
+    "instrument": "mgs",
+    "tenure": "10y",
+    "average": "4.17",
+    "end_of_period": "4.17",
+    "volume": "560000000"
+   }
+  ]
+ },
+ "mgs_yields_annual": {
+  "rows": 264,
+  "columns": [
+   "date",
+   "tenure",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1993-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "tenure": [
+    "10y",
+    "15y",
+    "1y",
+    "20y",
+    "2y",
+    "3y",
+    "4y",
+    "5y"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1993-01-01",
+    "tenure": "1y",
+    "value": "5.7"
+   },
+   {
+    "date": "1993-01-01",
+    "tenure": "2y",
+    "value": "5.5"
+   }
+  ]
+ },
+ "tbill_bnb_rates_annual": {
+  "rows": 196,
+  "columns": [
+   "date",
+   "instrument",
+   "tenure",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1980-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "instrument": [
+    "bank_negara_bills",
+    "treasury_bills"
+   ],
+   "tenure": [
+    "12m",
+    "1m",
+    "2m",
+    "3m",
+    "6m",
+    "9m"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1980-01-01",
+    "instrument": "treasury_bills",
+    "tenure": "3m",
+    "value": "4.047"
+   },
+   {
+    "date": "1980-01-01",
+    "instrument": "treasury_bills",
+    "tenure": "6m",
+    "value": "4.321"
+   }
+  ]
+ },
+ "exchangerates": {
+  "rows": 1795,
+  "columns": [
+   "date",
+   "indicator",
+   "USD",
+   "EUR",
+   "JPY",
+   "GBP",
+   "SGD",
+   "AUD",
+   "CAD",
+   "CNY",
+   "CHF",
+   "THB",
+   "IDR",
+   "VND",
+   "KHR",
+   "MMK",
+   "PHP",
+   "BND",
+   "KRW",
+   "HKD",
+   "TWD",
+   "INR",
+   "PKR",
+   "NPR",
+   "SAR",
+   "AED",
+   "EGP",
+   "NZD",
+   "XDR"
+  ],
+  "date_col": "date",
+  "first": "1997-01-01",
+  "last": "2026-11-01",
+  "categories": {
+   "indicator": [
+    "avg",
+    "end",
+    "high",
+    "low",
+    "start"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1997-01-01",
+    "indicator": "avg",
+    "USD": "2.4912",
+    "EUR": "",
+    "JPY": "0.0212",
+    "GBP": "4.151",
+    "SGD": "1.7724",
+    "AUD": "",
+    "CAD": "",
+    "CNY": "",
+    "CHF": "1.7956",
+    "THB": "",
+    "IDR": "",
+    "VND": "",
+    "KHR": "",
+    "MMK": "",
+    "PHP": "",
+    "BND": "",
+    "KRW": "",
+    "HKD": "0.3219",
+    "TWD": "",
+    "INR": "",
+    "PKR": "",
+    "NPR": "",
+    "SAR": "",
+    "AED": "",
+    "EGP": "",
+    "NZD": "",
+    "XDR": "3.5339"
+   },
+   {
+    "date": "1997-01-01",
+    "indicator": "end",
+    "USD": "2.4862",
+    "EUR": "",
+    "JPY": "0.020471",
+    "GBP": "4.0376",
+    "SGD": "1.7664",
+    "AUD": "",
+    "CAD": "",
+    "CNY": "",
+    "CHF": "1.7481",
+    "THB": "",
+    "IDR": "",
+    "VND": "",
+    "KHR": "",
+    "MMK": "",
+    "PHP": "",
+    "BND": "",
+    "KRW": "",
+    "HKD": "0.321",
+    "TWD": "",
+    "INR": "",
+    "PKR": "",
+    "NPR": "",
+    "SAR": "",
+    "AED": "",
+    "EGP": "",
+    "NZD": "",
+    "XDR": "3.4691"
+   }
+  ]
+ },
+ "exchangerates_annual": {
+  "rows": 547,
+  "columns": [
+   "date",
+   "currency",
+   "end_of_period",
+   "average"
+  ],
+  "date_col": "date",
+  "first": "1970-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "currency": [
+    "chf",
+    "cny",
+    "eur",
+    "gbp",
+    "hkd",
+    "idr",
+    "jpy",
+    "sgd",
+    "thb",
+    "usd",
+    "xdr"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1970-01-01",
+    "currency": "xdr",
+    "end_of_period": "3.0775",
+    "average": "3.0612"
+   },
+   {
+    "date": "1970-01-01",
+    "currency": "usd",
+    "end_of_period": "3.0775",
+    "average": "3.0797"
+   }
+  ]
+ },
+ "monetary_aggregates_monthly": {
+  "rows": 1038,
+  "columns": [
+   "date",
+   "aggregate",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1998-01-01",
+  "last": "2026-10-01",
+  "categories": {
+   "aggregate": [
+    "m1",
+    "m2",
+    "m3"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1998-01-01",
+    "aggregate": "m3",
+    "value": "393796600000"
+   },
+   {
+    "date": "1998-01-01",
+    "aggregate": "m2",
+    "value": "294849500000"
+   }
+  ]
+ },
+ "monetary_aggregates_annual": {
+  "rows": 167,
+  "columns": [
+   "date",
+   "aggregate",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1969-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "aggregate": [
+    "m1",
+    "m2",
+    "m3"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1969-01-01",
+    "aggregate": "m2",
+    "value": "3718500000"
+   },
+   {
+    "date": "1969-01-01",
+    "aggregate": "m1",
+    "value": "1882300000"
+   }
+  ]
+ },
+ "m3_factors_monthly": {
+  "rows": 1826,
+  "columns": [
+   "date",
+   "factor",
+   "factor_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "2013-01-01",
+  "last": "2026-10-01",
+  "categories": {
+   "factor": [
+    "claims_on_private_sector",
+    "claims_on_private_sector_loans",
+    "claims_on_private_sector_securities",
+    "net_claims_on_government",
+    "net_claims_on_government_deposits",
+    "net_claims_on_government_gross",
+    "net_foreign_assets",
+    "net_foreign_assets_banking_system",
+    "net_foreign_assets_bnm",
+    "other_influences",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2013-01-01",
+    "factor": "total",
+    "factor_level": "0",
+    "value": "1375858010085.56"
+   },
+   {
+    "date": "2013-01-01",
+    "factor": "net_claims_on_government",
+    "factor_level": "1",
+    "value": "61056111019.25"
+   }
+  ]
+ },
+ "credit_private_sector_monthly": {
+  "rows": 384,
+  "columns": [
+   "date",
+   "component",
+   "component_level",
+   "outstanding"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "component": [
+    "corporate_bonds",
+    "loans",
+    "loans_business",
+    "loans_household",
+    "total",
+    "total_of_which_business_credit"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "component": "total",
+    "component_level": "0",
+    "outstanding": "2430112568671.26"
+   },
+   {
+    "date": "2021-07-01",
+    "component": "loans",
+    "component_level": "1",
+    "outstanding": "1911998006350.04"
+   }
+  ]
+ },
+ "loans_sector_monthly": {
+  "rows": 15616,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "sector",
+   "sector_level",
+   "applied",
+   "approved",
+   "disbursed",
+   "repaid",
+   "outstanding",
+   "impaired"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "sector": [
+    "accommodation_food",
+    "administrative_support",
+    "agriculture",
+    "agriculture_crops_livestock",
+    "agriculture_crops_livestock_animal_production",
+    "agriculture_crops_livestock_cocoa",
+    "agriculture_crops_livestock_oil_palm",
+    "agriculture_crops_livestock_others",
+    "agriculture_crops_livestock_rubber",
+    "agriculture_fishing",
+    "agriculture_forestry",
+    "construction",
+    "construction_buildings",
+    "construction_buildings_non_residential",
+    "construction_buildings_others",
+    "construction_buildings_residential",
+    "construction_civil_engineering",
+    "construction_specialised",
+    "education_health_others",
+    "electricity_gas",
+    "finance_insurance",
+    "household",
+    "information_communication",
+    "manufacturing",
+    "manufacturing_basic_metals",
+    "manufacturing_basic_metals_iron_steel",
+    "manufacturing_basic_metals_others",
+    "manufacturing_basic_metals_tin_smelting",
+    "manufacturing_beverages",
+    "manufacturing_chemicals",
+    "manufacturing_electrical_machinery",
+    "manufacturing_fabricated_metals",
+    "manufacturing_food",
+    "manufacturing_food_others",
+    "manufacturing_food_palm_oil",
+    "manufacturing_machinery_and_equipment",
+    "manufacturing_non_metallic_minerals",
+    "manufacturing_others",
+    "manufacturing_paper",
+    "manufacturing_printing",
+    "manufacturing_rubber_plastic",
+    "manufacturing_textiles",
+    "manufacturing_tobacco",
+    "manufacturing_transport_equipment",
+    "manufacturing_wood",
+    "mining",
+    "mining_metal_ores",
+    "mining_metal_ores_others",
+    "mining_metal_ores_tin",
+    "mining_others",
+    "mining_petroleum_gas",
+    "other_sectors",
+    "professional_technical",
+    "real_estate",
+    "total",
+    "transport_storage",
+    "water_waste",
+    "wholesale_retail",
+    "wholesale_retail_others",
+    "wholesale_retail_retail",
+    "wholesale_retail_wholesale"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "sector": "total",
+    "sector_level": "0",
+    "applied": "73248890396.22",
+    "approved": "36034858669.57",
+    "disbursed": "148853397157.24",
+    "repaid": "155020134122.21",
+    "outstanding": "1864155431775.38",
+    "impaired": "33778526124.24"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "sector": "agriculture",
+    "sector_level": "1",
+    "applied": "721295841.27",
+    "approved": "337084222.6",
+    "disbursed": "4034068334.33",
+    "repaid": "4135670012.8",
+    "outstanding": "38127296930.7",
+    "impaired": "1355453250.83"
+   }
+  ]
+ },
+ "loans_purpose_monthly": {
+  "rows": 6656,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "purpose",
+   "purpose_level",
+   "applied",
+   "approved",
+   "disbursed",
+   "repaid",
+   "outstanding",
+   "impaired"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "purpose": [
+    "construction",
+    "credit_card",
+    "fixed_assets",
+    "fixed_assets_others",
+    "fixed_assets_vehicles",
+    "fixed_assets_vehicles_cars",
+    "fixed_assets_vehicles_others",
+    "non_residential_property",
+    "non_residential_property_commercial_complexes",
+    "non_residential_property_industrial",
+    "non_residential_property_land",
+    "non_residential_property_others",
+    "non_residential_property_shophouses",
+    "other_purposes",
+    "personal_uses",
+    "personal_uses_consumer_durables",
+    "personal_uses_others",
+    "residential_property",
+    "residential_property_300k_to_500k",
+    "residential_property_500k_to_1m",
+    "residential_property_above_1m",
+    "residential_property_of_which_sold_to_cagamas",
+    "residential_property_up_to_300k",
+    "securities",
+    "total",
+    "working_capital"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "purpose": "total",
+    "purpose_level": "0",
+    "applied": "73248890396.22",
+    "approved": "36034858669.57",
+    "disbursed": "148853397157.24",
+    "repaid": "155020134122.21",
+    "outstanding": "1864155431775.38",
+    "impaired": "33778526124.24"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "purpose": "securities",
+    "purpose_level": "1",
+    "applied": "2938598584.41",
+    "approved": "2107439573.51",
+    "disbursed": "4196223732.53",
+    "repaid": "3822018439.67",
+    "outstanding": "85853718985.63",
+    "impaired": "355391029.82"
+   }
+  ]
+ },
+ "household_loans_purpose_monthly": {
+  "rows": 3072,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "purpose",
+   "purpose_level",
+   "outstanding"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "purpose": [
+    "credit_card",
+    "fixed_assets_vehicles_cars",
+    "non_residential_property",
+    "other_purposes",
+    "personal_uses",
+    "residential_property",
+    "residential_property_300k_to_500k",
+    "residential_property_500k_to_1m",
+    "residential_property_above_1m",
+    "residential_property_up_to_300k",
+    "securities",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "purpose": "total",
+    "purpose_level": "0",
+    "outstanding": "1095099956351.97"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "purpose": "securities",
+    "purpose_level": "1",
+    "outstanding": "68931093098.92"
+   }
+  ]
+ },
+ "loans_location_monthly": {
+  "rows": 4864,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "location",
+   "location_level",
+   "outstanding"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "location": [
+    "Abroad",
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Malaysia",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "Total",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "location": "Total",
+    "location_level": "0",
+    "outstanding": "1864155431775.38"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "location": "Malaysia",
+    "location_level": "1",
+    "outstanding": "1842920145617.86"
+   }
+  ]
+ },
+ "sme_loans_sector_monthly": {
+  "rows": 6400,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "sector",
+   "sector_level",
+   "applied",
+   "approved",
+   "disbursed",
+   "repaid",
+   "outstanding",
+   "impaired"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "commercial_banks",
+    "development_financial_institutions",
+    "financial_institutions",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "sector": [
+    "accommodation_food",
+    "administrative_support",
+    "agriculture",
+    "construction",
+    "education_health_others",
+    "electricity_gas",
+    "finance_insurance",
+    "information_communication",
+    "manufacturing",
+    "mining",
+    "other_sectors",
+    "professional_technical",
+    "real_estate",
+    "total",
+    "transport_storage",
+    "water_waste",
+    "wholesale_retail",
+    "wholesale_retail_others",
+    "wholesale_retail_retail",
+    "wholesale_retail_wholesale"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "financial_institutions",
+    "institution_level": "0",
+    "sector": "total",
+    "sector_level": "0",
+    "applied": "18096322512.88",
+    "approved": "10709469134.37",
+    "disbursed": "26891506784.16",
+    "repaid": "28788294243.19",
+    "outstanding": "325095371744.94",
+    "impaired": "11303274404.81"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "financial_institutions",
+    "institution_level": "0",
+    "sector": "agriculture",
+    "sector_level": "1",
+    "applied": "598817817.61",
+    "approved": "192948427.32",
+    "disbursed": "863786914.13",
+    "repaid": "1086103750.34",
+    "outstanding": "13312512920.09",
+    "impaired": "669295624.41"
+   }
+  ]
+ },
+ "sme_loans_size_monthly": {
+  "rows": 1600,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "size",
+   "size_level",
+   "applied",
+   "approved",
+   "disbursed",
+   "repaid",
+   "outstanding",
+   "impaired"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "commercial_banks",
+    "development_financial_institutions",
+    "financial_institutions",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "size": [
+    "individual_for_business",
+    "medium",
+    "micro",
+    "small",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "financial_institutions",
+    "institution_level": "0",
+    "size": "total",
+    "size_level": "0",
+    "applied": "18096322512.88",
+    "approved": "10709469134.37",
+    "disbursed": "26891506784.16",
+    "repaid": "28788294243.19",
+    "outstanding": "325095371744.94",
+    "impaired": "11303274404.81"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "financial_institutions",
+    "institution_level": "0",
+    "size": "individual_for_business",
+    "size_level": "1",
+    "applied": "24708036.26",
+    "approved": "17433996.6",
+    "disbursed": "45077046.85",
+    "repaid": "50997952.47",
+    "outstanding": "945162315.65",
+    "impaired": "43992026.97"
+   }
+  ]
+ },
+ "loans_mfrs9_monthly": {
+  "rows": 1024,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "stage",
+   "stage_level",
+   "loans",
+   "provisions",
+   "gross_impaired_ratio",
+   "net_impaired_ratio"
+  ],
+  "date_col": "date",
+  "first": "2021-07-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ],
+   "stage": [
+    "stage_1",
+    "stage_2",
+    "stage_3",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "stage": "total",
+    "stage_level": "0",
+    "loans": "1864155431775.38",
+    "provisions": "34540883410",
+    "gross_impaired_ratio": "1.8",
+    "net_impaired_ratio": "1.2"
+   },
+   {
+    "date": "2021-07-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "stage": "stage_1",
+    "stage_level": "1",
+    "loans": "1641531545246.22",
+    "provisions": "",
+    "gross_impaired_ratio": "",
+    "net_impaired_ratio": ""
+   }
+  ]
+ },
+ "banking_capital_monthly": {
+  "rows": 664,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "cet1_capital",
+   "tier1_capital",
+   "total_capital",
+   "risk_weighted_assets",
+   "cet1_ratio",
+   "tier1_ratio",
+   "total_capital_ratio"
+  ],
+  "date_col": "date",
+  "first": "2013-01-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2013-01-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "cet1_capital": "149981153651",
+    "tier1_capital": "161195777594",
+    "total_capital": "179100912142",
+    "risk_weighted_assets": "1210030257174",
+    "cet1_ratio": "12.4",
+    "tier1_ratio": "13.3",
+    "total_capital_ratio": "14.8"
+   },
+   {
+    "date": "2013-01-01",
+    "institution": "commercial_banks",
+    "institution_level": "1",
+    "cet1_capital": "121084369000",
+    "tier1_capital": "132235992943",
+    "total_capital": "145003116213",
+    "risk_weighted_assets": "988537836113",
+    "cet1_ratio": "12.2",
+    "tier1_ratio": "13.4",
+    "total_capital_ratio": "14.7"
+   }
+  ]
+ },
+ "lcr_monthly": {
+  "rows": 548,
+  "columns": [
+   "date",
+   "institution",
+   "institution_level",
+   "lcr",
+   "hqla",
+   "net_cash_outflows"
+  ],
+  "date_col": "date",
+  "first": "2015-06-01",
+  "last": "2026-10-01",
+  "categories": {
+   "institution": [
+    "banking_system",
+    "commercial_banks",
+    "investment_banks",
+    "islamic_banks"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2015-06-01",
+    "institution": "banking_system",
+    "institution_level": "0",
+    "lcr": "118.38",
+    "hqla": "482410588349.36",
+    "net_cash_outflows": "407509077251.21"
+   },
+   {
+    "date": "2015-06-01",
+    "institution": "commercial_banks",
+    "institution_level": "1",
+    "lcr": "123.77",
+    "hqla": "354074207427.99",
+    "net_cash_outflows": "286072923650.07"
+   }
+  ]
+ },
+ "banking_loan_fund_ratios_monthly": {
+  "rows": 238,
+  "columns": [
+   "date",
+   "deposits",
+   "debt",
+   "equity",
+   "loans",
+   "loan_to_fund_ratio",
+   "loan_to_fund_and_equity_ratio",
+   "bnm_money_market_borrowings",
+   "bnm_repo",
+   "bnm_debt_securities",
+   "bnm_srr",
+   "bnm_others",
+   "bnm_total"
+  ],
+  "date_col": "date",
+  "first": "2007-01-01",
+  "last": "2026-10-01",
+  "categories": {},
+  "sample": [
+   {
+    "date": "2007-01-01",
+    "deposits": "766840251000",
+    "debt": "15503480000",
+    "equity": "63943148000",
+    "loans": "575148412000",
+    "loan_to_fund_ratio": "73.5",
+    "loan_to_fund_and_equity_ratio": "68",
+    "bnm_money_market_borrowings": "154460843000",
+    "bnm_repo": "33748198200.51",
+    "bnm_debt_securities": "26850000000",
+    "bnm_srr": "19578622240.17",
+    "bnm_others": "27451176614.67",
+    "bnm_total": "262088840055.35"
+   },
+   {
+    "date": "2007-02-01",
+    "deposits": "777620970040",
+    "debt": "17407701000",
+    "equity": "66349938000",
+    "loans": "579146818000",
+    "loan_to_fund_ratio": "72.8",
+    "loan_to_fund_and_equity_ratio": "67.2",
+    "bnm_money_market_borrowings": "157629480989.63",
+    "bnm_repo": "35929511472.99",
+    "bnm_debt_securities": "33100000000",
+    "bnm_srr": "19344200129.66",
+    "bnm_others": "38008305191.09",
+    "bnm_total": "284011497783.37"
+   }
+  ]
+ },
+ "external_reserves_monthly": {
+  "rows": 2768,
+  "columns": [
+   "date",
+   "item",
+   "item_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1998-01-01",
+  "last": "2026-10-01",
+  "categories": {
+   "item": [
+    "net_international_reserves",
+    "net_international_reserves_gross",
+    "net_international_reserves_gross_gold_fx",
+    "net_international_reserves_gross_imf_position",
+    "net_international_reserves_gross_sdr",
+    "net_international_reserves_liabilities",
+    "net_official_reserves",
+    "other_official_reserves"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1998-01-01",
+    "item": "net_official_reserves",
+    "item_level": "0",
+    "value": "56714400000"
+   },
+   {
+    "date": "1998-01-01",
+    "item": "net_international_reserves",
+    "item_level": "1",
+    "value": "56559000000"
+   }
+  ]
+ },
+ "external_reserves_annual": {
+  "rows": 288,
+  "columns": [
+   "date",
+   "item",
+   "item_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1990-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "item": [
+    "net_international_reserves",
+    "net_international_reserves_gross",
+    "net_international_reserves_gross_gold_fx",
+    "net_international_reserves_gross_imf_position",
+    "net_international_reserves_gross_sdr",
+    "net_international_reserves_liabilities",
+    "net_official_reserves",
+    "other_official_reserves"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1990-01-01",
+    "item": "net_official_reserves",
+    "item_level": "0",
+    "value": "27025100000"
+   },
+   {
+    "date": "1990-01-01",
+    "item": "net_international_reserves",
+    "item_level": "1",
+    "value": "27025100000"
+   }
+  ]
+ },
+ "external_debt_annual": {
+  "rows": 1121,
+  "columns": [
+   "date",
+   "instrument",
+   "instrument_level",
+   "maturity",
+   "maturity_level",
+   "sector",
+   "sector_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1971-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "instrument": [
+    "non_resident_debt_securities",
+    "non_resident_deposits",
+    "offshore_borrowing",
+    "others",
+    "total"
+   ],
+   "maturity": [
+    "medium_long_term",
+    "short_term",
+    "total"
+   ],
+   "sector": [
+    "federal_government",
+    "others",
+    "private_sector",
+    "private_sector_banking",
+    "private_sector_non_bank",
+    "public_sector",
+    "public_sector_federal_government",
+    "public_sector_public_enterprises",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1971-01-01",
+    "instrument": "offshore_borrowing",
+    "instrument_level": "1",
+    "maturity": "total",
+    "maturity_level": "0",
+    "sector": "total",
+    "sector_level": "0",
+    "value": "1653000000"
+   },
+   {
+    "date": "1971-01-01",
+    "instrument": "offshore_borrowing",
+    "instrument_level": "1",
+    "maturity": "total",
+    "maturity_level": "0",
+    "sector": "public_sector",
+    "sector_level": "1",
+    "value": "1496000000"
+   }
+  ]
+ },
+ "external_debt_quarterly": {
+  "rows": 3805,
+  "columns": [
+   "date",
+   "instrument",
+   "instrument_level",
+   "maturity",
+   "maturity_level",
+   "sector",
+   "sector_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1990-01-01",
+  "last": "2026-07-01",
+  "categories": {
+   "instrument": [
+    "non_resident_debt_securities",
+    "non_resident_deposits",
+    "offshore_borrowing",
+    "others",
+    "total"
+   ],
+   "maturity": [
+    "medium_long_term",
+    "short_term",
+    "total"
+   ],
+   "sector": [
+    "federal_government",
+    "others",
+    "private_sector",
+    "private_sector_banking",
+    "private_sector_non_bank",
+    "public_sector",
+    "public_sector_federal_government",
+    "public_sector_public_enterprises",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1990-01-01",
+    "instrument": "offshore_borrowing",
+    "instrument_level": "1",
+    "maturity": "total",
+    "maturity_level": "0",
+    "sector": "total",
+    "sector_level": "0",
+    "value": "39969000000"
+   },
+   {
+    "date": "1990-01-01",
+    "instrument": "offshore_borrowing",
+    "instrument_level": "1",
+    "maturity": "total",
+    "maturity_level": "0",
+    "sector": "public_sector",
+    "sector_level": "1",
+    "value": "35515000000"
+   }
+  ]
+ },
+ "debt_service_ratio_annual": {
+  "rows": 46,
+  "columns": [
+   "date",
+   "instrument",
+   "instrument_level",
+   "debt_service_ratio"
+  ],
+  "date_col": "date",
+  "first": "1980-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "instrument": [
+    "offshore_borrowing",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1980-01-01",
+    "instrument": "offshore_borrowing",
+    "instrument_level": "1",
+    "debt_service_ratio": "4.3"
+   },
+   {
+    "date": "1981-01-01",
+    "instrument": "offshore_borrowing",
+    "instrument_level": "1",
+    "debt_service_ratio": "7.1"
+   }
+  ]
+ },
+ "foreign_holdings_debt_monthly": {
+  "rows": 2292,
+  "columns": [
+   "date",
+   "security",
+   "security_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "2011-01-01",
+  "last": "2026-11-01",
+  "categories": {
+   "security": [
+    "foreign_currency",
+    "ringgit",
+    "ringgit_bank_negara_bills",
+    "ringgit_bank_negara_negotiable_notes",
+    "ringgit_bnm_sukuk_ijarah",
+    "ringgit_gii",
+    "ringgit_government_housing_sukuk",
+    "ringgit_islamic_treasury_bills",
+    "ringgit_mgs",
+    "ringgit_private_conventional",
+    "ringgit_private_sukuk",
+    "ringgit_treasury_bills"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2011-01-01",
+    "security": "ringgit",
+    "security_level": "0",
+    "value": "129229545075.36"
+   },
+   {
+    "date": "2011-01-01",
+    "security": "ringgit_bank_negara_bills",
+    "security_level": "1",
+    "value": "34395566000"
+   }
+  ]
+ },
+ "federal_finance_annual": {
+  "rows": 840,
+  "columns": [
+   "date",
+   "item",
+   "item_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1970-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "item": [
+    "net_domestic_borrowing",
+    "net_domestic_borrowing_gross",
+    "net_domestic_borrowing_repayment",
+    "net_foreign_borrowing",
+    "net_foreign_borrowing_gross",
+    "net_foreign_borrowing_repayment",
+    "overall_balance",
+    "overall_balance_covid19_fund",
+    "overall_balance_current",
+    "overall_balance_current_opex",
+    "overall_balance_current_revenue",
+    "overall_balance_net_devex",
+    "overall_balance_net_devex_gross",
+    "overall_balance_net_devex_loan_recoveries",
+    "use_of_assets"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1970-01-01",
+    "item": "overall_balance",
+    "item_level": "0",
+    "value": "-475000000"
+   },
+   {
+    "date": "1970-01-01",
+    "item": "overall_balance_current",
+    "item_level": "1",
+    "value": "237000000"
+   }
+  ]
+ },
+ "federal_finance_quarterly": {
+  "rows": 1830,
+  "columns": [
+   "date",
+   "item",
+   "item_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1996-01-01",
+  "last": "2026-04-01",
+  "categories": {
+   "item": [
+    "net_domestic_borrowing",
+    "net_domestic_borrowing_gross",
+    "net_domestic_borrowing_repayment",
+    "net_foreign_borrowing",
+    "net_foreign_borrowing_gross",
+    "net_foreign_borrowing_repayment",
+    "overall_balance",
+    "overall_balance_covid19_fund",
+    "overall_balance_current",
+    "overall_balance_current_opex",
+    "overall_balance_current_revenue",
+    "overall_balance_net_devex",
+    "overall_balance_net_devex_gross",
+    "overall_balance_net_devex_loan_recoveries",
+    "use_of_assets"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1996-01-01",
+    "item": "overall_balance",
+    "item_level": "0",
+    "value": "3292000000"
+   },
+   {
+    "date": "1996-01-01",
+    "item": "overall_balance_current",
+    "item_level": "1",
+    "value": "4474000000"
+   }
+  ]
+ },
+ "federal_revenue_annual": {
+  "rows": 1131,
+  "columns": [
+   "date",
+   "category",
+   "category_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1970-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "category": [
+    "direct_taxes",
+    "direct_taxes_companies_income",
+    "direct_taxes_individuals_income",
+    "direct_taxes_others",
+    "direct_taxes_petroleum_income",
+    "direct_taxes_stamp_duties",
+    "indirect_taxes",
+    "indirect_taxes_excise_duties",
+    "indirect_taxes_export_duties",
+    "indirect_taxes_goods_services",
+    "indirect_taxes_import_duties",
+    "indirect_taxes_others",
+    "indirect_taxes_sales",
+    "indirect_taxes_service",
+    "non_revenue_receipts",
+    "non_tax_revenue",
+    "non_tax_revenue_interest_investment_returns",
+    "non_tax_revenue_licences_permits",
+    "non_tax_revenue_others",
+    "non_tax_revenue_petroleum_royalty",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1970-01-01",
+    "category": "total",
+    "category_level": "0",
+    "value": "2400000000"
+   },
+   {
+    "date": "1970-01-01",
+    "category": "direct_taxes",
+    "category_level": "1",
+    "value": "685000000"
+   }
+  ]
+ },
+ "federal_opex_annual": {
+  "rows": 542,
+  "columns": [
+   "date",
+   "object",
+   "object_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1976-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "object": [
+    "asset_acquisition",
+    "debt_service_charges",
+    "debt_service_charges_domestic",
+    "debt_service_charges_external",
+    "emoluments",
+    "grants_transfers",
+    "others",
+    "retirement_charges",
+    "subsidies_social_assistance",
+    "supplies_services",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1976-01-01",
+    "object": "total",
+    "object_level": "0",
+    "value": "5528000000"
+   },
+   {
+    "date": "1976-01-01",
+    "object": "emoluments",
+    "object_level": "1",
+    "value": "1534000000"
+   }
+  ]
+ },
+ "federal_devex_annual": {
+  "rows": 784,
+  "columns": [
+   "date",
+   "function",
+   "function_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1970-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "function": [
+    "defence_security",
+    "economic_services",
+    "economic_services_agriculture_rural_development",
+    "economic_services_others",
+    "economic_services_public_utilities",
+    "economic_services_trade_industry",
+    "economic_services_transport",
+    "general_administration",
+    "social_services",
+    "social_services_community",
+    "social_services_education",
+    "social_services_health",
+    "social_services_housing",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1970-01-01",
+    "function": "total",
+    "function_level": "0",
+    "value": "725000000"
+   },
+   {
+    "date": "1970-01-01",
+    "function": "defence_security",
+    "function_level": "1",
+    "value": "172000000"
+   }
+  ]
+ },
+ "federal_debt_holder_quarterly": {
+  "rows": 1985,
+  "columns": [
+   "date",
+   "instrument",
+   "instrument_level",
+   "holder",
+   "holder_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "2008-01-01",
+  "last": "2026-07-01",
+  "categories": {
+   "instrument": [
+    "mgii",
+    "mgs",
+    "others",
+    "total",
+    "treasury_bills"
+   ],
+   "holder": [
+    "banking_institutions",
+    "central_bank",
+    "development_financial_institutions",
+    "employees_provident_fund",
+    "foreign_holders",
+    "insurance_companies",
+    "kwap",
+    "non_bank_financial_institutions",
+    "others",
+    "total"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2008-01-01",
+    "instrument": "total",
+    "instrument_level": "0",
+    "holder": "total",
+    "holder_level": "0",
+    "value": "256841600000"
+   },
+   {
+    "date": "2008-01-01",
+    "instrument": "treasury_bills",
+    "instrument_level": "1",
+    "holder": "total",
+    "holder_level": "0",
+    "value": "4320000000"
+   }
+  ]
+ },
+ "federal_debt_currency_quarterly": {
+  "rows": 1905,
+  "columns": [
+   "date",
+   "currency",
+   "currency_level",
+   "maturity",
+   "maturity_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1999-10-01",
+  "last": "2026-07-01",
+  "categories": {
+   "currency": [
+    "foreign_currency",
+    "foreign_currency_jpy",
+    "foreign_currency_others",
+    "foreign_currency_usd",
+    "myr",
+    "total"
+   ],
+   "maturity": [
+    "1_to_3_years",
+    "3_to_5_years",
+    "above_5_years",
+    "total",
+    "up_to_1_year"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1999-10-01",
+    "currency": "total",
+    "currency_level": "0",
+    "maturity": "total",
+    "maturity_level": "0",
+    "value": "112119000000"
+   },
+   {
+    "date": "1999-10-01",
+    "currency": "myr",
+    "currency_level": "1",
+    "maturity": "total",
+    "maturity_level": "0",
+    "value": "93750000000"
+   }
+  ]
+ },
+ "payments_per_capita_annual": {
+  "rows": 90,
+  "columns": [
+   "date",
+   "method",
+   "method_level",
+   "volume",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "2020-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "method": [
+    "cash_in_circulation",
+    "cheques",
+    "e_payments",
+    "e_payments_atm",
+    "e_payments_charge_card",
+    "e_payments_credit_card",
+    "e_payments_debit_card",
+    "e_payments_emoney",
+    "e_payments_instant_transfer",
+    "e_payments_interbank_direct_debit",
+    "e_payments_interbank_giro",
+    "e_payments_internet_banking",
+    "e_payments_intrabank_direct_debit",
+    "e_payments_mobile_banking",
+    "e_payments_rentas_third_party"
+   ]
+  },
+  "sample": [
+   {
+    "date": "2020-01-01",
+    "method": "cash_in_circulation",
+    "method_level": "0",
+    "volume": "",
+    "value": "3611.8"
+   },
+   {
+    "date": "2020-01-01",
+    "method": "cheques",
+    "method_level": "0",
+    "volume": "1.8",
+    "value": "30077.9"
+   }
+  ]
+ },
+ "capital_raised_private_annual": {
+  "rows": 1064,
+  "columns": [
+   "date",
+   "component",
+   "component_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1970-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "component": [
+    "net_funds_raised",
+    "net_issues_bonds",
+    "net_issues_bonds_new",
+    "net_issues_bonds_new_asset_backed",
+    "net_issues_bonds_new_cagamas",
+    "net_issues_bonds_new_convertible",
+    "net_issues_bonds_new_islamic",
+    "net_issues_bonds_new_medium_term_notes",
+    "net_issues_bonds_new_straight",
+    "net_issues_bonds_new_with_warrants",
+    "net_issues_bonds_redeemed_cagamas",
+    "net_issues_bonds_redeemed_corporate",
+    "new_issues_shares",
+    "new_issues_shares_initial_public_offers",
+    "new_issues_shares_preference",
+    "new_issues_shares_private_placements",
+    "new_issues_shares_rights",
+    "new_issues_shares_special",
+    "new_issues_shares_warrants"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1970-01-01",
+    "component": "net_funds_raised",
+    "component_level": "0",
+    "value": "76300000"
+   },
+   {
+    "date": "1970-01-01",
+    "component": "new_issues_shares",
+    "component_level": "1",
+    "value": "76300000"
+   }
+  ]
+ },
+ "capital_raised_public_annual": {
+  "rows": 742,
+  "columns": [
+   "date",
+   "component",
+   "component_level",
+   "value"
+  ],
+  "date_col": "date",
+  "first": "1970-01-01",
+  "last": "2025-01-01",
+  "categories": {
+   "component": [
+    "government_holdings",
+    "net_funds_raised",
+    "new_issues",
+    "new_issues_advance_subscriptions",
+    "new_issues_government_housing_sukuk",
+    "new_issues_khazanah_bonds",
+    "new_issues_mgii",
+    "new_issues_mgs",
+    "new_issues_savings_bonds",
+    "redeemed_government_housing_sukuk",
+    "redeemed_khazanah_bonds",
+    "redeemed_mgii",
+    "redeemed_mgs",
+    "redeemed_savings_bonds"
+   ]
+  },
+  "sample": [
+   {
+    "date": "1970-01-01",
+    "component": "net_funds_raised",
+    "component_level": "0",
+    "value": "329000000"
+   },
+   {
+    "date": "1970-01-01",
+    "component": "new_issues",
+    "component_level": "1",
+    "value": "395000000"
+   }
+  ]
+ }
+}
