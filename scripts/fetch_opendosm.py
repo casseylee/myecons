@@ -22,7 +22,7 @@ DATA = ROOT / "data"
 API = "https://api.data.gov.my/data-catalogue?id={id}"
 # Datasets kept whole in data/dosm_raw/ for MyEcons analysis scripts (not shown directly as indicators).
 RAW = ["hh_income", "hies_malaysia_percentile", "hies_state_percentile", "hies_state", "hh_income_parlimen", "hh_income_dun",
-       "lfs_qtr_state", "lfs_year_state", "lfs_qtr", "population_state"]
+       "lfs_qtr_state", "lfs_qtr", "population_state"]
 # Rows that are not states: "Supra" is DOSM's extra-regional category in state GDP
 # (offshore activity not assigned to a state). Their data are kept but not listed as states.
 NOT_STATES = {"Supra", "Malaysia"}
