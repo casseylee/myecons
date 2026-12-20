@@ -1,0 +1,163 @@
+{
+ "gdp_qtr_real": {
+  "rows": 136,
+  "columns": [
+   "date",
+   "value",
+   "series"
+  ],
+  "date_min": "2015-01-01",
+  "date_max": "2026-07-01",
+  "categories": {}
+ },
+ "gdp_qtr_real_supply": {
+  "rows": 952,
+  "columns": [
+   "date",
+   "value",
+   "sector",
+   "series"
+  ],
+  "date_min": "2015-01-01",
+  "date_max": "2026-07-01",
+  "categories": {}
+ },
+ "cpi_headline": {
+  "rows": 7882,
+  "columns": [
+   "date",
+   "index",
+   "division"
+  ],
+  "date_min": "1980-01-01",
+  "date_max": "2026-11-01",
+  "categories": {}
+ },
+ "ipi": {
+  "rows": 413,
+  "columns": [
+   "date",
+   "index",
+   "series",
+   "index_sa"
+  ],
+  "date_min": "2015-01-01",
+  "date_max": "2026-10-01",
+  "categories": {}
+ },
+ "lfs_month": {
+  "rows": 202,
+  "columns": [
+   "lf",
+   "date",
+   "p_rate",
+   "u_rate",
+   "ep_ratio",
+   "lf_outside",
+   "lf_employed",
+   "lf_unemployed"
+  ],
+  "date_min": "2010-01-01",
+  "date_max": "2026-10-01",
+  "categories": {}
+ },
+ "trade_sitc_1d": {
+  "rows": 4873,
+  "columns": [
+   "date",
+   "exports",
+   "imports",
+   "section"
+  ],
+  "date_min": "1990-01-01",
+  "date_max": "2026-11-01",
+  "categories": {}
+ },
+ "gdp_state_real_supply": {
+  "rows": 2163,
+  "columns": [
+   "date",
+   "state",
+   "value",
+   "sector",
+   "series"
+  ],
+  "date_min": "2015-01-01",
+  "date_max": "2025-01-01",
+  "categories": {}
+ },
+ "hh_income_state": {
+  "rows": 319,
+  "columns": [
+   "date",
+   "state",
+   "income_mean",
+   "income_median"
+  ],
+  "date_min": "1970-01-01",
+  "date_max": "2024-01-01",
+  "categories": {}
+ },
+ "hh_poverty_state": {
+  "rows": 310,
+  "columns": [
+   "date",
+   "state",
+   "poverty_absolute",
+   "poverty_hardcore",
+   "poverty_relative"
+  ],
+  "date_min": "1970-01-01",
+  "date_max": "2024-01-01",
+  "categories": {}
+ },
+ "hh_inequality_state": {
+  "rows": 289,
+  "columns": [
+   "date",
+   "gini",
+   "state"
+  ],
+  "date_min": "1974-01-01",
+  "date_max": "2024-01-01",
+  "categories": {}
+ },
+ "hh_income_district": {
+  "rows": 480,
+  "columns": [
+   "date",
+   "state",
+   "district",
+   "income_mean",
+   "income_median"
+  ],
+  "date_min": "2019-01-01",
+  "date_max": "2024-01-01",
+  "categories": {}
+ },
+ "hh_poverty_district": {
+  "rows": 480,
+  "columns": [
+   "date",
+   "state",
+   "district",
+   "poverty_absolute",
+   "poverty_relative"
+  ],
+  "date_min": "2019-01-01",
+  "date_max": "2024-01-01",
+  "categories": {}
+ },
+ "hh_inequality_district": {
+  "rows": 480,
+  "columns": [
+   "date",
+   "gini",
+   "state",
+   "district"
+  ],
+  "date_min": "2019-01-01",
+  "date_max": "2024-01-01",
+  "categories": {}
+ }
+}
