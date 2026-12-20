@@ -1377,6 +1377,180 @@
    "section": "profiles",
    "source": "MyEcons",
    "geo_col": "state"
+  },
+  {
+   "id": "inc_b40_share",
+   "label": "Bottom 40% (B40) share of household income",
+   "unit": "% of total",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_m40_share",
+   "label": "Middle 40% (M40) share of household income",
+   "unit": "% of total",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_t20_share",
+   "label": "Top 20% (T20) share of household income",
+   "unit": "% of total",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_t10_share",
+   "label": "Top 10% share of household income",
+   "unit": "% of total",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_palma",
+   "label": "Palma ratio (top 10% share / bottom 40% share)",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_s80s20",
+   "label": "Top 20% to bottom 20% income ratio",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_b40_mean",
+   "label": "Mean monthly income, B40",
+   "unit": "RM",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_m40_mean",
+   "label": "Mean monthly income, M40",
+   "unit": "RM",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_t20_mean",
+   "label": "Mean monthly income, T20",
+   "unit": "RM",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_b40_max",
+   "label": "B40 upper threshold (40th percentile)",
+   "unit": "RM a month",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_m40_max",
+   "label": "M40 upper threshold (80th percentile)",
+   "unit": "RM a month",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "inc_b40_share_state",
+   "label": "B40 share of household income",
+   "unit": "% of state total",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "inc_palma_state",
+   "label": "Palma ratio",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "inc_b40_max_state",
+   "label": "B40 upper threshold",
+   "unit": "RM a month",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "seat_parlimen_p90p10",
+   "label": "Gap between richer and poorer parliament seats (90th / 10th percentile of median income)",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "seat_dun_p90p10",
+   "label": "Gap between richer and poorer state seats (90th / 10th percentile of median income)",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "lfs_u_state_q",
+   "label": "Unemployment rate",
+   "unit": "%",
+   "freq": "Q",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "lfs_p_state_q",
+   "label": "Labour force participation rate",
+   "unit": "%",
+   "freq": "Q",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "lfs_emp_state_q",
+   "label": "Employed persons",
+   "unit": "thousand",
+   "freq": "Q",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "lfs_u_dispersion_q",
+   "label": "Spread of unemployment rates across states",
+   "unit": "standard deviation, percentage points",
+   "freq": "Q",
+   "section": "profiles",
+   "source": "MyEcons"
+  },
+  {
+   "id": "lfs_u_range_q",
+   "label": "Gap between highest and lowest state unemployment rate",
+   "unit": "percentage points",
+   "freq": "Q",
+   "section": "profiles",
+   "source": "MyEcons"
   }
  ]
 }

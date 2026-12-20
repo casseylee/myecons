@@ -116,3 +116,5 @@ ul.plain { padding-left: 18px; margin: 4px 0; } ul.plain li { margin: 4px 0; }
 svg circle.sdot { fill: var(--s1); stroke: var(--surface); stroke-width: 2; cursor: default; }
 svg line.fit { stroke: var(--s2); stroke-width: 2; stroke-dasharray: 6 4; }
 svg text.small { font-size: 10px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .grid2 h4 { margin: 6px 0; }
+@media (max-width: 820px) { .grid2 { grid-template-columns: 1fr; } }

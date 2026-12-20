@@ -24,6 +24,7 @@ on:
       - scripts/build_bnm.py
       - scripts/analysis_states.py
       - scripts/dosm_breaks.py
+      - scripts/analysis_income.py
 
 permissions:
   contents: write
@@ -60,7 +61,10 @@ jobs:
       - name: Compute BNM indicators (needs WDI nominal GDP)
         run: python scripts/build_bnm.py || echo "build_bnm failed; keeping previous bnm_series.csv"
       - name: MyEcons analysis of state and district data
-        run: pip install --quiet numpy && python scripts/analysis_states.py || echo "analysis_states failed; keeping previous outputs"
+        run: |
+          pip install --quiet numpy
+          python scripts/analysis_states.py || echo "analysis_states failed; keeping previous outputs"
+          python scripts/analysis_income.py || echo "analysis_income failed; keeping previous outputs"
       - name: Build series.csv and meta.json
         run: python scripts/build_series.py
       - name: Break tests on DOSM monthly and quarterly series

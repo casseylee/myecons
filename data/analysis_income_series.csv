@@ -1,0 +1,2130 @@
+geo,indicator,freq,period,value
+MYS,inc_b40_share,A,2019,15.96
+MYS,inc_m40_share,A,2019,37.2
+MYS,inc_t20_share,A,2019,46.85
+MYS,inc_t10_share,A,2019,30.75
+MYS,inc_palma,A,2019,1.927
+MYS,inc_s80s20,A,2019,7.96
+MYS,inc_b40_mean,A,2019,3152.0
+MYS,inc_m40_mean,A,2019,7348.0
+MYS,inc_t20_mean,A,2019,18510.0
+MYS,inc_b40_max,A,2019,4849.0
+MYS,inc_m40_max,A,2019,10959.0
+MYS,inc_b40_share,A,2022,16.27
+MYS,inc_m40_share,A,2022,38.14
+MYS,inc_t20_share,A,2022,45.59
+MYS,inc_t10_share,A,2022,29.33
+MYS,inc_palma,A,2022,1.803
+MYS,inc_s80s20,A,2022,7.68
+MYS,inc_b40_mean,A,2022,3401.0
+MYS,inc_m40_mean,A,2022,7971.0
+MYS,inc_t20_mean,A,2022,19054.0
+MYS,inc_b40_max,A,2022,5251.0
+MYS,inc_m40_max,A,2022,11819.0
+MYS,inc_b40_share,A,2024,16.66
+MYS,inc_m40_share,A,2024,38.2
+MYS,inc_t20_share,A,2024,45.14
+MYS,inc_t10_share,A,2024,29.55
+MYS,inc_palma,A,2024,1.773
+MYS,inc_s80s20,A,2024,7.41
+MYS,inc_b40_mean,A,2024,3814.0
+MYS,inc_m40_mean,A,2024,8744.0
+MYS,inc_t20_mean,A,2024,20668.0
+MYS,inc_b40_max,A,2024,5858.0
+MYS,inc_m40_max,A,2024,12681.0
+Johor,inc_b40_share_state,A,2019,17.93
+Johor,inc_palma_state,A,2019,1.555
+Johor,inc_b40_max_state,A,2019,5399.0
+Johor,inc_b40_share_state,A,2022,17.62
+Johor,inc_palma_state,A,2022,1.547
+Johor,inc_b40_max_state,A,2022,5735.0
+Johor,inc_b40_share_state,A,2024,18.82
+Johor,inc_palma_state,A,2024,1.395
+Johor,inc_b40_max_state,A,2024,6567.0
+Kedah,inc_b40_share_state,A,2019,18.84
+Kedah,inc_palma_state,A,2019,1.444
+Kedah,inc_b40_max_state,A,2019,3709.0
+Kedah,inc_b40_share_state,A,2022,18.58
+Kedah,inc_palma_state,A,2022,1.505
+Kedah,inc_b40_max_state,A,2022,3754.0
+Kedah,inc_b40_share_state,A,2024,19.16
+Kedah,inc_palma_state,A,2024,1.314
+Kedah,inc_b40_max_state,A,2024,3936.0
+Kelantan,inc_b40_share_state,A,2019,17.99
+Kelantan,inc_palma_state,A,2019,1.642
+Kelantan,inc_b40_max_state,A,2019,3029.0
+Kelantan,inc_b40_share_state,A,2022,17.59
+Kelantan,inc_palma_state,A,2022,1.719
+Kelantan,inc_b40_max_state,A,2022,3062.0
+Kelantan,inc_b40_share_state,A,2024,18.93
+Kelantan,inc_palma_state,A,2024,1.478
+Kelantan,inc_b40_max_state,A,2024,3522.0
+Melaka,inc_b40_share_state,A,2019,17.18
+Melaka,inc_palma_state,A,2019,1.691
+Melaka,inc_b40_max_state,A,2019,5109.0
+Melaka,inc_b40_share_state,A,2022,17.9
+Melaka,inc_palma_state,A,2022,1.573
+Melaka,inc_b40_max_state,A,2022,5216.0
+Melaka,inc_b40_share_state,A,2024,19.81
+Melaka,inc_palma_state,A,2024,1.337
+Melaka,inc_b40_max_state,A,2024,5916.0
+Negeri Sembilan,inc_b40_share_state,A,2019,16.94
+Negeri Sembilan,inc_palma_state,A,2019,1.767
+Negeri Sembilan,inc_b40_max_state,A,2019,4209.0
+Negeri Sembilan,inc_b40_share_state,A,2022,17.79
+Negeri Sembilan,inc_palma_state,A,2022,1.556
+Negeri Sembilan,inc_b40_max_state,A,2022,4335.0
+Negeri Sembilan,inc_b40_share_state,A,2024,17.92
+Negeri Sembilan,inc_palma_state,A,2024,1.604
+Negeri Sembilan,inc_b40_max_state,A,2024,4692.0
+Pahang,inc_b40_share_state,A,2019,20.54
+Pahang,inc_palma_state,A,2019,1.283
+Pahang,inc_b40_max_state,A,2019,3899.0
+Pahang,inc_b40_share_state,A,2022,21.34
+Pahang,inc_palma_state,A,2022,1.144
+Pahang,inc_b40_max_state,A,2022,4163.0
+Pahang,inc_b40_share_state,A,2024,21.12
+Pahang,inc_palma_state,A,2024,1.24
+Pahang,inc_b40_max_state,A,2024,4329.0
+Perak,inc_b40_share_state,A,2019,17.9
+Perak,inc_palma_state,A,2019,1.645
+Perak,inc_b40_max_state,A,2019,3659.0
+Perak,inc_b40_share_state,A,2022,18.01
+Perak,inc_palma_state,A,2022,1.556
+Perak,inc_b40_max_state,A,2022,3789.0
+Perak,inc_b40_share_state,A,2024,18.34
+Perak,inc_palma_state,A,2024,1.58
+Perak,inc_b40_max_state,A,2024,3966.0
+Perlis,inc_b40_share_state,A,2019,19.11
+Perlis,inc_palma_state,A,2019,1.279
+Perlis,inc_b40_max_state,A,2019,3869.0
+Perlis,inc_b40_share_state,A,2022,19.38
+Perlis,inc_palma_state,A,2022,1.32
+Perlis,inc_b40_max_state,A,2022,4092.0
+Perlis,inc_b40_share_state,A,2024,19.7
+Perlis,inc_palma_state,A,2024,1.331
+Perlis,inc_b40_max_state,A,2024,4273.0
+Pulau Pinang,inc_b40_share_state,A,2019,18.46
+Pulau Pinang,inc_palma_state,A,2019,1.494
+Pulau Pinang,inc_b40_max_state,A,2019,5309.0
+Pulau Pinang,inc_b40_share_state,A,2022,17.72
+Pulau Pinang,inc_palma_state,A,2022,1.578
+Pulau Pinang,inc_b40_max_state,A,2022,5582.0
+Pulau Pinang,inc_b40_share_state,A,2024,18.13
+Pulau Pinang,inc_palma_state,A,2024,1.513
+Pulau Pinang,inc_b40_max_state,A,2024,6367.0
+Sabah,inc_b40_share_state,A,2019,16.31
+Sabah,inc_palma_state,A,2019,1.807
+Sabah,inc_b40_max_state,A,2019,3489.0
+Sabah,inc_b40_share_state,A,2022,16.74
+Sabah,inc_palma_state,A,2022,1.794
+Sabah,inc_b40_max_state,A,2022,3837.0
+Sabah,inc_b40_share_state,A,2024,17.04
+Sabah,inc_palma_state,A,2024,1.725
+Sabah,inc_b40_max_state,A,2024,4123.0
+Sarawak,inc_b40_share_state,A,2019,16.56
+Sarawak,inc_palma_state,A,2019,1.702
+Sarawak,inc_b40_max_state,A,2019,3719.0
+Sarawak,inc_b40_share_state,A,2022,16.88
+Sarawak,inc_palma_state,A,2022,1.664
+Sarawak,inc_b40_max_state,A,2022,4155.0
+Sarawak,inc_b40_share_state,A,2024,18.08
+Sarawak,inc_palma_state,A,2024,1.497
+Sarawak,inc_b40_max_state,A,2024,4668.0
+Selangor,inc_b40_share_state,A,2019,16.99
+Selangor,inc_palma_state,A,2019,1.792
+Selangor,inc_b40_max_state,A,2019,6959.0
+Selangor,inc_b40_share_state,A,2022,18.54
+Selangor,inc_palma_state,A,2022,1.549
+Selangor,inc_b40_max_state,A,2022,8388.0
+Selangor,inc_b40_share_state,A,2024,21.08
+Selangor,inc_palma_state,A,2024,1.348
+Selangor,inc_b40_max_state,A,2024,9572.0
+Terengganu,inc_b40_share_state,A,2019,19.61
+Terengganu,inc_palma_state,A,2019,1.323
+Terengganu,inc_b40_max_state,A,2019,4719.0
+Terengganu,inc_b40_share_state,A,2022,20.8
+Terengganu,inc_palma_state,A,2022,1.293
+Terengganu,inc_b40_max_state,A,2022,5153.0
+Terengganu,inc_b40_share_state,A,2024,21.58
+Terengganu,inc_palma_state,A,2024,1.124
+Terengganu,inc_b40_max_state,A,2024,5884.0
+W.P. Kuala Lumpur,inc_b40_share_state,A,2019,19.53
+W.P. Kuala Lumpur,inc_palma_state,A,2019,1.469
+W.P. Kuala Lumpur,inc_b40_max_state,A,2019,9149.0
+W.P. Kuala Lumpur,inc_b40_share_state,A,2022,18.2
+W.P. Kuala Lumpur,inc_palma_state,A,2022,1.698
+W.P. Kuala Lumpur,inc_b40_max_state,A,2022,8882.0
+W.P. Kuala Lumpur,inc_b40_share_state,A,2024,18.63
+W.P. Kuala Lumpur,inc_palma_state,A,2024,1.671
+W.P. Kuala Lumpur,inc_b40_max_state,A,2024,9632.0
+W.P. Labuan,inc_b40_share_state,A,2019,19.58
+W.P. Labuan,inc_palma_state,A,2019,1.297
+W.P. Labuan,inc_b40_max_state,A,2019,5909.0
+W.P. Labuan,inc_b40_share_state,A,2022,21.91
+W.P. Labuan,inc_palma_state,A,2022,1.117
+W.P. Labuan,inc_b40_max_state,A,2022,6022.0
+W.P. Labuan,inc_b40_share_state,A,2024,19.59
+W.P. Labuan,inc_palma_state,A,2024,1.287
+W.P. Labuan,inc_b40_max_state,A,2024,6313.0
+W.P. Putrajaya,inc_b40_share_state,A,2019,18.86
+W.P. Putrajaya,inc_palma_state,A,2019,1.565
+W.P. Putrajaya,inc_b40_max_state,A,2019,8649.0
+W.P. Putrajaya,inc_b40_share_state,A,2022,18.78
+W.P. Putrajaya,inc_palma_state,A,2022,1.56
+W.P. Putrajaya,inc_b40_max_state,A,2022,8956.0
+W.P. Putrajaya,inc_b40_share_state,A,2024,19.78
+W.P. Putrajaya,inc_palma_state,A,2024,1.214
+W.P. Putrajaya,inc_b40_max_state,A,2024,9624.0
+MYS,seat_parlimen_p90p10,A,2024,2.625
+MYS,seat_dun_p90p10,A,2024,2.397
+Johor,lfs_u_state_q,Q,2017-Q1,3.0
+Johor,lfs_p_state_q,Q,2017-Q1,67.4
+Johor,lfs_emp_state_q,Q,2017-Q1,1634.6
+Johor,lfs_u_state_q,Q,2017-Q2,3.5
+Johor,lfs_p_state_q,Q,2017-Q2,67.0
+Johor,lfs_emp_state_q,Q,2017-Q2,1616.0
+Johor,lfs_u_state_q,Q,2017-Q3,4.0
+Johor,lfs_p_state_q,Q,2017-Q3,66.9
+Johor,lfs_emp_state_q,Q,2017-Q3,1607.7
+Johor,lfs_u_state_q,Q,2017-Q4,3.1
+Johor,lfs_p_state_q,Q,2017-Q4,67.1
+Johor,lfs_emp_state_q,Q,2017-Q4,1632.6
+Johor,lfs_u_state_q,Q,2018-Q1,2.8
+Johor,lfs_p_state_q,Q,2018-Q1,68.9
+Johor,lfs_emp_state_q,Q,2018-Q1,1691.7
+Johor,lfs_u_state_q,Q,2018-Q2,3.0
+Johor,lfs_p_state_q,Q,2018-Q2,69.1
+Johor,lfs_emp_state_q,Q,2018-Q2,1703.5
+Johor,lfs_u_state_q,Q,2018-Q3,3.3
+Johor,lfs_p_state_q,Q,2018-Q3,69.8
+Johor,lfs_emp_state_q,Q,2018-Q3,1713.1
+Johor,lfs_u_state_q,Q,2018-Q4,2.7
+Johor,lfs_p_state_q,Q,2018-Q4,70.1
+Johor,lfs_emp_state_q,Q,2018-Q4,1739.0
+Johor,lfs_u_state_q,Q,2019-Q1,2.8
+Johor,lfs_p_state_q,Q,2019-Q1,70.1
+Johor,lfs_emp_state_q,Q,2019-Q1,1743.2
+Johor,lfs_u_state_q,Q,2019-Q2,2.7
+Johor,lfs_p_state_q,Q,2019-Q2,74.9
+Johor,lfs_emp_state_q,Q,2019-Q2,1869.1
+Johor,lfs_u_state_q,Q,2019-Q3,2.8
+Johor,lfs_p_state_q,Q,2019-Q3,66.6
+Johor,lfs_emp_state_q,Q,2019-Q3,1666.2
+Johor,lfs_u_state_q,Q,2019-Q4,2.7
+Johor,lfs_p_state_q,Q,2019-Q4,69.1
+Johor,lfs_emp_state_q,Q,2019-Q4,1736.0
+Johor,lfs_u_state_q,Q,2020-Q1,3.2
+Johor,lfs_p_state_q,Q,2020-Q1,68.3
+Johor,lfs_emp_state_q,Q,2020-Q1,1714.4
+Johor,lfs_u_state_q,Q,2020-Q2,4.6
+Johor,lfs_p_state_q,Q,2020-Q2,67.2
+Johor,lfs_emp_state_q,Q,2020-Q2,1673.0
+Johor,lfs_u_state_q,Q,2020-Q3,3.6
+Johor,lfs_p_state_q,Q,2020-Q3,70.1
+Johor,lfs_emp_state_q,Q,2020-Q3,1792.2
+Johor,lfs_u_state_q,Q,2020-Q4,3.9
+Johor,lfs_p_state_q,Q,2020-Q4,68.1
+Johor,lfs_emp_state_q,Q,2020-Q4,1752.4
+Johor,lfs_u_state_q,Q,2021-Q1,3.9
+Johor,lfs_p_state_q,Q,2021-Q1,67.9
+Johor,lfs_emp_state_q,Q,2021-Q1,1722.6
+Johor,lfs_u_state_q,Q,2021-Q2,3.8
+Johor,lfs_p_state_q,Q,2021-Q2,67.6
+Johor,lfs_emp_state_q,Q,2021-Q2,1698.6
+Johor,lfs_u_state_q,Q,2021-Q3,4.0
+Johor,lfs_p_state_q,Q,2021-Q3,68.7
+Johor,lfs_emp_state_q,Q,2021-Q3,1735.2
+Johor,lfs_u_state_q,Q,2021-Q4,3.6
+Johor,lfs_p_state_q,Q,2021-Q4,69.5
+Johor,lfs_emp_state_q,Q,2021-Q4,1774.2
+Johor,lfs_u_state_q,Q,2022-Q1,3.2
+Johor,lfs_p_state_q,Q,2022-Q1,68.8
+Johor,lfs_emp_state_q,Q,2022-Q1,1780.7
+Johor,lfs_u_state_q,Q,2022-Q2,2.9
+Johor,lfs_p_state_q,Q,2022-Q2,69.4
+Johor,lfs_emp_state_q,Q,2022-Q2,1795.0
+Johor,lfs_u_state_q,Q,2022-Q3,2.5
+Johor,lfs_p_state_q,Q,2022-Q3,69.7
+Johor,lfs_emp_state_q,Q,2022-Q3,1818.1
+Johor,lfs_u_state_q,Q,2022-Q4,2.4
+Johor,lfs_p_state_q,Q,2022-Q4,69.3
+Johor,lfs_emp_state_q,Q,2022-Q4,1812.2
+Johor,lfs_u_state_q,Q,2023-Q1,2.6
+Johor,lfs_p_state_q,Q,2023-Q1,69.8
+Johor,lfs_emp_state_q,Q,2023-Q1,1830.1
+Johor,lfs_u_state_q,Q,2023-Q2,2.4
+Johor,lfs_p_state_q,Q,2023-Q2,69.9
+Johor,lfs_emp_state_q,Q,2023-Q2,1838.7
+Johor,lfs_u_state_q,Q,2023-Q3,2.5
+Johor,lfs_p_state_q,Q,2023-Q3,70.6
+Johor,lfs_emp_state_q,Q,2023-Q3,1863.2
+Johor,lfs_u_state_q,Q,2023-Q4,2.3
+Johor,lfs_p_state_q,Q,2023-Q4,71.1
+Johor,lfs_emp_state_q,Q,2023-Q4,1891.8
+Johor,lfs_u_state_q,Q,2024-Q1,2.2
+Johor,lfs_p_state_q,Q,2024-Q1,71.4
+Johor,lfs_emp_state_q,Q,2024-Q1,2067.2
+Johor,lfs_u_state_q,Q,2024-Q2,2.3
+Johor,lfs_p_state_q,Q,2024-Q2,71.8
+Johor,lfs_emp_state_q,Q,2024-Q2,2081.6
+Johor,lfs_u_state_q,Q,2024-Q3,2.3
+Johor,lfs_p_state_q,Q,2024-Q3,71.3
+Johor,lfs_emp_state_q,Q,2024-Q3,2092.8
+Johor,lfs_u_state_q,Q,2024-Q4,2.3
+Johor,lfs_p_state_q,Q,2024-Q4,71.5
+Johor,lfs_emp_state_q,Q,2024-Q4,2098.2
+Johor,lfs_u_state_q,Q,2025-Q1,2.6
+Johor,lfs_p_state_q,Q,2025-Q1,71.4
+Johor,lfs_emp_state_q,Q,2025-Q1,2093.6
+Johor,lfs_u_state_q,Q,2025-Q2,2.2
+Johor,lfs_p_state_q,Q,2025-Q2,71.8
+Johor,lfs_emp_state_q,Q,2025-Q2,2114.7
+Johor,lfs_u_state_q,Q,2025-Q3,2.1
+Johor,lfs_p_state_q,Q,2025-Q3,72.1
+Johor,lfs_emp_state_q,Q,2025-Q3,2147.3
+Johor,lfs_u_state_q,Q,2025-Q4,2.3
+Johor,lfs_p_state_q,Q,2025-Q4,71.8
+Johor,lfs_emp_state_q,Q,2025-Q4,2123.8
+Johor,lfs_u_state_q,Q,2026-Q1,2.4
+Johor,lfs_p_state_q,Q,2026-Q1,71.6
+Johor,lfs_emp_state_q,Q,2026-Q1,2132.9
+Johor,lfs_u_state_q,Q,2026-Q2,2.3
+Johor,lfs_p_state_q,Q,2026-Q2,71.7
+Johor,lfs_emp_state_q,Q,2026-Q2,2143.1
+Johor,lfs_u_state_q,Q,2026-Q3,2.4
+Johor,lfs_p_state_q,Q,2026-Q3,71.5
+Johor,lfs_emp_state_q,Q,2026-Q3,2138.5
+Kedah,lfs_u_state_q,Q,2017-Q1,2.5
+Kedah,lfs_p_state_q,Q,2017-Q1,65.0
+Kedah,lfs_emp_state_q,Q,2017-Q1,910.8
+Kedah,lfs_u_state_q,Q,2017-Q2,3.0
+Kedah,lfs_p_state_q,Q,2017-Q2,65.8
+Kedah,lfs_emp_state_q,Q,2017-Q2,921.4
+Kedah,lfs_u_state_q,Q,2017-Q3,2.7
+Kedah,lfs_p_state_q,Q,2017-Q3,63.8
+Kedah,lfs_emp_state_q,Q,2017-Q3,898.7
+Kedah,lfs_u_state_q,Q,2017-Q4,3.1
+Kedah,lfs_p_state_q,Q,2017-Q4,65.4
+Kedah,lfs_emp_state_q,Q,2017-Q4,919.2
+Kedah,lfs_u_state_q,Q,2018-Q1,3.0
+Kedah,lfs_p_state_q,Q,2018-Q1,64.1
+Kedah,lfs_emp_state_q,Q,2018-Q1,915.8
+Kedah,lfs_u_state_q,Q,2018-Q2,2.5
+Kedah,lfs_p_state_q,Q,2018-Q2,63.8
+Kedah,lfs_emp_state_q,Q,2018-Q2,916.1
+Kedah,lfs_u_state_q,Q,2018-Q3,3.1
+Kedah,lfs_p_state_q,Q,2018-Q3,62.3
+Kedah,lfs_emp_state_q,Q,2018-Q3,893.3
+Kedah,lfs_u_state_q,Q,2018-Q4,3.0
+Kedah,lfs_p_state_q,Q,2018-Q4,64.5
+Kedah,lfs_emp_state_q,Q,2018-Q4,930.1
+Kedah,lfs_u_state_q,Q,2019-Q1,3.0
+Kedah,lfs_p_state_q,Q,2019-Q1,64.1
+Kedah,lfs_emp_state_q,Q,2019-Q1,928.5
+Kedah,lfs_u_state_q,Q,2019-Q2,2.8
+Kedah,lfs_p_state_q,Q,2019-Q2,64.0
+Kedah,lfs_emp_state_q,Q,2019-Q2,936.2
+Kedah,lfs_u_state_q,Q,2019-Q3,3.2
+Kedah,lfs_p_state_q,Q,2019-Q3,62.4
+Kedah,lfs_emp_state_q,Q,2019-Q3,911.9
+Kedah,lfs_u_state_q,Q,2019-Q4,3.1
+Kedah,lfs_p_state_q,Q,2019-Q4,62.4
+Kedah,lfs_emp_state_q,Q,2019-Q4,914.1
+Kedah,lfs_u_state_q,Q,2020-Q1,3.7
+Kedah,lfs_p_state_q,Q,2020-Q1,64.5
+Kedah,lfs_emp_state_q,Q,2020-Q1,946.2
+Kedah,lfs_u_state_q,Q,2020-Q2,4.1
+Kedah,lfs_p_state_q,Q,2020-Q2,64.0
+Kedah,lfs_emp_state_q,Q,2020-Q2,937.9
+Kedah,lfs_u_state_q,Q,2020-Q3,4.4
+Kedah,lfs_p_state_q,Q,2020-Q3,62.6
+Kedah,lfs_emp_state_q,Q,2020-Q3,919.5
+Kedah,lfs_u_state_q,Q,2020-Q4,4.0
+Kedah,lfs_p_state_q,Q,2020-Q4,62.1
+Kedah,lfs_emp_state_q,Q,2020-Q4,918.7
+Kedah,lfs_u_state_q,Q,2021-Q1,3.6
+Kedah,lfs_p_state_q,Q,2021-Q1,63.2
+Kedah,lfs_emp_state_q,Q,2021-Q1,940.3
+Kedah,lfs_u_state_q,Q,2021-Q2,3.9
+Kedah,lfs_p_state_q,Q,2021-Q2,64.2
+Kedah,lfs_emp_state_q,Q,2021-Q2,959.0
+Kedah,lfs_u_state_q,Q,2021-Q3,3.8
+Kedah,lfs_p_state_q,Q,2021-Q3,66.1
+Kedah,lfs_emp_state_q,Q,2021-Q3,990.1
+Kedah,lfs_u_state_q,Q,2021-Q4,3.8
+Kedah,lfs_p_state_q,Q,2021-Q4,64.9
+Kedah,lfs_emp_state_q,Q,2021-Q4,975.3
+Kedah,lfs_u_state_q,Q,2022-Q1,3.4
+Kedah,lfs_p_state_q,Q,2022-Q1,65.8
+Kedah,lfs_emp_state_q,Q,2022-Q1,997.3
+Kedah,lfs_u_state_q,Q,2022-Q2,3.3
+Kedah,lfs_p_state_q,Q,2022-Q2,65.7
+Kedah,lfs_emp_state_q,Q,2022-Q2,999.8
+Kedah,lfs_u_state_q,Q,2022-Q3,3.0
+Kedah,lfs_p_state_q,Q,2022-Q3,66.3
+Kedah,lfs_emp_state_q,Q,2022-Q3,1017.3
+Kedah,lfs_u_state_q,Q,2022-Q4,3.3
+Kedah,lfs_p_state_q,Q,2022-Q4,66.2
+Kedah,lfs_emp_state_q,Q,2022-Q4,1022.5
+Kedah,lfs_u_state_q,Q,2023-Q1,2.8
+Kedah,lfs_p_state_q,Q,2023-Q1,66.3
+Kedah,lfs_emp_state_q,Q,2023-Q1,1027.3
+Kedah,lfs_u_state_q,Q,2023-Q2,2.6
+Kedah,lfs_p_state_q,Q,2023-Q2,66.5
+Kedah,lfs_emp_state_q,Q,2023-Q2,1036.7
+Kedah,lfs_u_state_q,Q,2023-Q3,2.3
+Kedah,lfs_p_state_q,Q,2023-Q3,66.4
+Kedah,lfs_emp_state_q,Q,2023-Q3,1043.8
+Kedah,lfs_u_state_q,Q,2023-Q4,2.1
+Kedah,lfs_p_state_q,Q,2023-Q4,67.0
+Kedah,lfs_emp_state_q,Q,2023-Q4,1060.2
+Kedah,lfs_u_state_q,Q,2024-Q1,2.7
+Kedah,lfs_p_state_q,Q,2024-Q1,66.8
+Kedah,lfs_emp_state_q,Q,2024-Q1,964.2
+Kedah,lfs_u_state_q,Q,2024-Q2,2.6
+Kedah,lfs_p_state_q,Q,2024-Q2,66.4
+Kedah,lfs_emp_state_q,Q,2024-Q2,966.3
+Kedah,lfs_u_state_q,Q,2024-Q3,2.5
+Kedah,lfs_p_state_q,Q,2024-Q3,66.5
+Kedah,lfs_emp_state_q,Q,2024-Q3,966.8
+Kedah,lfs_u_state_q,Q,2024-Q4,2.3
+Kedah,lfs_p_state_q,Q,2024-Q4,66.8
+Kedah,lfs_emp_state_q,Q,2024-Q4,975.4
+Kedah,lfs_u_state_q,Q,2025-Q1,2.4
+Kedah,lfs_p_state_q,Q,2025-Q1,66.9
+Kedah,lfs_emp_state_q,Q,2025-Q1,983.1
+Kedah,lfs_u_state_q,Q,2025-Q2,2.4
+Kedah,lfs_p_state_q,Q,2025-Q2,66.9
+Kedah,lfs_emp_state_q,Q,2025-Q2,983.0
+Kedah,lfs_u_state_q,Q,2025-Q3,2.4
+Kedah,lfs_p_state_q,Q,2025-Q3,66.5
+Kedah,lfs_emp_state_q,Q,2025-Q3,981.3
+Kedah,lfs_u_state_q,Q,2025-Q4,2.5
+Kedah,lfs_p_state_q,Q,2025-Q4,66.5
+Kedah,lfs_emp_state_q,Q,2025-Q4,976.5
+Kedah,lfs_u_state_q,Q,2026-Q1,2.4
+Kedah,lfs_p_state_q,Q,2026-Q1,66.3
+Kedah,lfs_emp_state_q,Q,2026-Q1,974.9
+Kedah,lfs_u_state_q,Q,2026-Q2,2.5
+Kedah,lfs_p_state_q,Q,2026-Q2,66.3
+Kedah,lfs_emp_state_q,Q,2026-Q2,976.4
+Kedah,lfs_u_state_q,Q,2026-Q3,2.7
+Kedah,lfs_p_state_q,Q,2026-Q3,66.2
+Kedah,lfs_emp_state_q,Q,2026-Q3,972.8
+Kelantan,lfs_u_state_q,Q,2017-Q1,3.4
+Kelantan,lfs_p_state_q,Q,2017-Q1,61.1
+Kelantan,lfs_emp_state_q,Q,2017-Q1,669.9
+Kelantan,lfs_u_state_q,Q,2017-Q2,3.0
+Kelantan,lfs_p_state_q,Q,2017-Q2,62.5
+Kelantan,lfs_emp_state_q,Q,2017-Q2,694.5
+Kelantan,lfs_u_state_q,Q,2017-Q3,3.5
+Kelantan,lfs_p_state_q,Q,2017-Q3,60.0
+Kelantan,lfs_emp_state_q,Q,2017-Q3,665.1
+Kelantan,lfs_u_state_q,Q,2017-Q4,4.2
+Kelantan,lfs_p_state_q,Q,2017-Q4,61.6
+Kelantan,lfs_emp_state_q,Q,2017-Q4,682.3
+Kelantan,lfs_u_state_q,Q,2018-Q1,4.0
+Kelantan,lfs_p_state_q,Q,2018-Q1,61.4
+Kelantan,lfs_emp_state_q,Q,2018-Q1,695.3
+Kelantan,lfs_u_state_q,Q,2018-Q2,4.8
+Kelantan,lfs_p_state_q,Q,2018-Q2,60.6
+Kelantan,lfs_emp_state_q,Q,2018-Q2,677.3
+Kelantan,lfs_u_state_q,Q,2018-Q3,4.4
+Kelantan,lfs_p_state_q,Q,2018-Q3,59.8
+Kelantan,lfs_emp_state_q,Q,2018-Q3,675.1
+Kelantan,lfs_u_state_q,Q,2018-Q4,4.7
+Kelantan,lfs_p_state_q,Q,2018-Q4,61.1
+Kelantan,lfs_emp_state_q,Q,2018-Q4,693.2
+Kelantan,lfs_u_state_q,Q,2019-Q1,4.4
+Kelantan,lfs_p_state_q,Q,2019-Q1,60.0
+Kelantan,lfs_emp_state_q,Q,2019-Q1,685.7
+Kelantan,lfs_u_state_q,Q,2019-Q2,4.9
+Kelantan,lfs_p_state_q,Q,2019-Q2,57.7
+Kelantan,lfs_emp_state_q,Q,2019-Q2,661.9
+Kelantan,lfs_u_state_q,Q,2019-Q3,5.1
+Kelantan,lfs_p_state_q,Q,2019-Q3,59.0
+Kelantan,lfs_emp_state_q,Q,2019-Q3,680.6
+Kelantan,lfs_u_state_q,Q,2019-Q4,5.1
+Kelantan,lfs_p_state_q,Q,2019-Q4,60.2
+Kelantan,lfs_emp_state_q,Q,2019-Q4,701.2
+Kelantan,lfs_u_state_q,Q,2020-Q1,4.2
+Kelantan,lfs_p_state_q,Q,2020-Q1,59.7
+Kelantan,lfs_emp_state_q,Q,2020-Q1,702.0
+Kelantan,lfs_u_state_q,Q,2020-Q2,4.2
+Kelantan,lfs_p_state_q,Q,2020-Q2,58.7
+Kelantan,lfs_emp_state_q,Q,2020-Q2,692.9
+Kelantan,lfs_u_state_q,Q,2020-Q3,4.6
+Kelantan,lfs_p_state_q,Q,2020-Q3,57.7
+Kelantan,lfs_emp_state_q,Q,2020-Q3,683.2
+Kelantan,lfs_u_state_q,Q,2020-Q4,4.1
+Kelantan,lfs_p_state_q,Q,2020-Q4,56.4
+Kelantan,lfs_emp_state_q,Q,2020-Q4,675.3
+Kelantan,lfs_u_state_q,Q,2021-Q1,4.4
+Kelantan,lfs_p_state_q,Q,2021-Q1,55.4
+Kelantan,lfs_emp_state_q,Q,2021-Q1,667.8
+Kelantan,lfs_u_state_q,Q,2021-Q2,4.8
+Kelantan,lfs_p_state_q,Q,2021-Q2,57.1
+Kelantan,lfs_emp_state_q,Q,2021-Q2,687.4
+Kelantan,lfs_u_state_q,Q,2021-Q3,5.1
+Kelantan,lfs_p_state_q,Q,2021-Q3,58.9
+Kelantan,lfs_emp_state_q,Q,2021-Q3,709.7
+Kelantan,lfs_u_state_q,Q,2021-Q4,4.7
+Kelantan,lfs_p_state_q,Q,2021-Q4,60.7
+Kelantan,lfs_emp_state_q,Q,2021-Q4,737.2
+Kelantan,lfs_u_state_q,Q,2022-Q1,3.9
+Kelantan,lfs_p_state_q,Q,2022-Q1,61.5
+Kelantan,lfs_emp_state_q,Q,2022-Q1,757.3
+Kelantan,lfs_u_state_q,Q,2022-Q2,3.8
+Kelantan,lfs_p_state_q,Q,2022-Q2,61.3
+Kelantan,lfs_emp_state_q,Q,2022-Q2,760.8
+Kelantan,lfs_u_state_q,Q,2022-Q3,3.6
+Kelantan,lfs_p_state_q,Q,2022-Q3,61.1
+Kelantan,lfs_emp_state_q,Q,2022-Q3,763.1
+Kelantan,lfs_u_state_q,Q,2022-Q4,4.1
+Kelantan,lfs_p_state_q,Q,2022-Q4,61.3
+Kelantan,lfs_emp_state_q,Q,2022-Q4,768.0
+Kelantan,lfs_u_state_q,Q,2023-Q1,3.9
+Kelantan,lfs_p_state_q,Q,2023-Q1,61.4
+Kelantan,lfs_emp_state_q,Q,2023-Q1,773.8
+Kelantan,lfs_u_state_q,Q,2023-Q2,3.9
+Kelantan,lfs_p_state_q,Q,2023-Q2,61.3
+Kelantan,lfs_emp_state_q,Q,2023-Q2,776.4
+Kelantan,lfs_u_state_q,Q,2023-Q3,4.1
+Kelantan,lfs_p_state_q,Q,2023-Q3,61.7
+Kelantan,lfs_emp_state_q,Q,2023-Q3,784.7
+Kelantan,lfs_u_state_q,Q,2023-Q4,4.0
+Kelantan,lfs_p_state_q,Q,2023-Q4,62.1
+Kelantan,lfs_emp_state_q,Q,2023-Q4,796.6
+Kelantan,lfs_u_state_q,Q,2024-Q1,4.0
+Kelantan,lfs_p_state_q,Q,2024-Q1,58.4
+Kelantan,lfs_emp_state_q,Q,2024-Q1,681.8
+Kelantan,lfs_u_state_q,Q,2024-Q2,3.7
+Kelantan,lfs_p_state_q,Q,2024-Q2,58.5
+Kelantan,lfs_emp_state_q,Q,2024-Q2,690.9
+Kelantan,lfs_u_state_q,Q,2024-Q3,3.8
+Kelantan,lfs_p_state_q,Q,2024-Q3,59.1
+Kelantan,lfs_emp_state_q,Q,2024-Q3,700.1
+Kelantan,lfs_u_state_q,Q,2024-Q4,4.1
+Kelantan,lfs_p_state_q,Q,2024-Q4,59.2
+Kelantan,lfs_emp_state_q,Q,2024-Q4,699.3
+Kelantan,lfs_u_state_q,Q,2025-Q1,4.1
+Kelantan,lfs_p_state_q,Q,2025-Q1,59.2
+Kelantan,lfs_emp_state_q,Q,2025-Q1,701.8
+Kelantan,lfs_u_state_q,Q,2025-Q2,4.0
+Kelantan,lfs_p_state_q,Q,2025-Q2,59.3
+Kelantan,lfs_emp_state_q,Q,2025-Q2,708.0
+Kelantan,lfs_u_state_q,Q,2025-Q3,4.1
+Kelantan,lfs_p_state_q,Q,2025-Q3,59.4
+Kelantan,lfs_emp_state_q,Q,2025-Q3,713.2
+Kelantan,lfs_u_state_q,Q,2025-Q4,4.1
+Kelantan,lfs_p_state_q,Q,2025-Q4,59.1
+Kelantan,lfs_emp_state_q,Q,2025-Q4,708.1
+Kelantan,lfs_u_state_q,Q,2026-Q1,4.1
+Kelantan,lfs_p_state_q,Q,2026-Q1,59.0
+Kelantan,lfs_emp_state_q,Q,2026-Q1,710.5
+Kelantan,lfs_u_state_q,Q,2026-Q2,4.1
+Kelantan,lfs_p_state_q,Q,2026-Q2,59.1
+Kelantan,lfs_emp_state_q,Q,2026-Q2,713.0
+Kelantan,lfs_u_state_q,Q,2026-Q3,4.0
+Kelantan,lfs_p_state_q,Q,2026-Q3,59.4
+Kelantan,lfs_emp_state_q,Q,2026-Q3,720.8
+Melaka,lfs_u_state_q,Q,2017-Q1,1.4
+Melaka,lfs_p_state_q,Q,2017-Q1,65.9
+Melaka,lfs_emp_state_q,Q,2017-Q1,406.4
+Melaka,lfs_u_state_q,Q,2017-Q2,0.8
+Melaka,lfs_p_state_q,Q,2017-Q2,64.3
+Melaka,lfs_emp_state_q,Q,2017-Q2,403.4
+Melaka,lfs_u_state_q,Q,2017-Q3,0.6
+Melaka,lfs_p_state_q,Q,2017-Q3,65.5
+Melaka,lfs_emp_state_q,Q,2017-Q3,409.9
+Melaka,lfs_u_state_q,Q,2017-Q4,1.2
+Melaka,lfs_p_state_q,Q,2017-Q4,66.0
+Melaka,lfs_emp_state_q,Q,2017-Q4,411.2
+Melaka,lfs_u_state_q,Q,2018-Q1,0.9
+Melaka,lfs_p_state_q,Q,2018-Q1,66.9
+Melaka,lfs_emp_state_q,Q,2018-Q1,418.3
+Melaka,lfs_u_state_q,Q,2018-Q2,1.2
+Melaka,lfs_p_state_q,Q,2018-Q2,67.2
+Melaka,lfs_emp_state_q,Q,2018-Q2,419.2
+Melaka,lfs_u_state_q,Q,2018-Q3,1.5
+Melaka,lfs_p_state_q,Q,2018-Q3,66.8
+Melaka,lfs_emp_state_q,Q,2018-Q3,418.3
+Melaka,lfs_u_state_q,Q,2018-Q4,1.7
+Melaka,lfs_p_state_q,Q,2018-Q4,66.7
+Melaka,lfs_emp_state_q,Q,2018-Q4,418.9
+Melaka,lfs_u_state_q,Q,2019-Q1,1.7
+Melaka,lfs_p_state_q,Q,2019-Q1,66.7
+Melaka,lfs_emp_state_q,Q,2019-Q1,418.6
+Melaka,lfs_u_state_q,Q,2019-Q2,1.3
+Melaka,lfs_p_state_q,Q,2019-Q2,70.4
+Melaka,lfs_emp_state_q,Q,2019-Q2,446.9
+Melaka,lfs_u_state_q,Q,2019-Q3,1.6
+Melaka,lfs_p_state_q,Q,2019-Q3,67.2
+Melaka,lfs_emp_state_q,Q,2019-Q3,426.2
+Melaka,lfs_u_state_q,Q,2019-Q4,1.6
+Melaka,lfs_p_state_q,Q,2019-Q4,67.6
+Melaka,lfs_emp_state_q,Q,2019-Q4,428.7
+Melaka,lfs_u_state_q,Q,2020-Q1,1.2
+Melaka,lfs_p_state_q,Q,2020-Q1,68.7
+Melaka,lfs_emp_state_q,Q,2020-Q1,438.9
+Melaka,lfs_u_state_q,Q,2020-Q2,2.2
+Melaka,lfs_p_state_q,Q,2020-Q2,67.6
+Melaka,lfs_emp_state_q,Q,2020-Q2,430.0
+Melaka,lfs_u_state_q,Q,2020-Q3,2.5
+Melaka,lfs_p_state_q,Q,2020-Q3,65.9
+Melaka,lfs_emp_state_q,Q,2020-Q3,415.5
+Melaka,lfs_u_state_q,Q,2020-Q4,3.7
+Melaka,lfs_p_state_q,Q,2020-Q4,65.8
+Melaka,lfs_emp_state_q,Q,2020-Q4,416.5
+Melaka,lfs_u_state_q,Q,2021-Q1,3.6
+Melaka,lfs_p_state_q,Q,2021-Q1,66.7
+Melaka,lfs_emp_state_q,Q,2021-Q1,420.8
+Melaka,lfs_u_state_q,Q,2021-Q2,3.6
+Melaka,lfs_p_state_q,Q,2021-Q2,66.3
+Melaka,lfs_emp_state_q,Q,2021-Q2,417.6
+Melaka,lfs_u_state_q,Q,2021-Q3,3.0
+Melaka,lfs_p_state_q,Q,2021-Q3,68.2
+Melaka,lfs_emp_state_q,Q,2021-Q3,440.5
+Melaka,lfs_u_state_q,Q,2021-Q4,3.1
+Melaka,lfs_p_state_q,Q,2021-Q4,69.4
+Melaka,lfs_emp_state_q,Q,2021-Q4,447.0
+Melaka,lfs_u_state_q,Q,2022-Q1,3.0
+Melaka,lfs_p_state_q,Q,2022-Q1,68.3
+Melaka,lfs_emp_state_q,Q,2022-Q1,439.5
+Melaka,lfs_u_state_q,Q,2022-Q2,3.2
+Melaka,lfs_p_state_q,Q,2022-Q2,68.7
+Melaka,lfs_emp_state_q,Q,2022-Q2,448.0
+Melaka,lfs_u_state_q,Q,2022-Q3,2.6
+Melaka,lfs_p_state_q,Q,2022-Q3,69.1
+Melaka,lfs_emp_state_q,Q,2022-Q3,451.1
+Melaka,lfs_u_state_q,Q,2022-Q4,2.7
+Melaka,lfs_p_state_q,Q,2022-Q4,67.1
+Melaka,lfs_emp_state_q,Q,2022-Q4,441.9
+Melaka,lfs_u_state_q,Q,2023-Q1,2.9
+Melaka,lfs_p_state_q,Q,2023-Q1,66.7
+Melaka,lfs_emp_state_q,Q,2023-Q1,440.5
+Melaka,lfs_u_state_q,Q,2023-Q2,2.7
+Melaka,lfs_p_state_q,Q,2023-Q2,66.5
+Melaka,lfs_emp_state_q,Q,2023-Q2,440.0
+Melaka,lfs_u_state_q,Q,2023-Q3,2.8
+Melaka,lfs_p_state_q,Q,2023-Q3,67.1
+Melaka,lfs_emp_state_q,Q,2023-Q3,445.4
+Melaka,lfs_u_state_q,Q,2023-Q4,2.6
+Melaka,lfs_p_state_q,Q,2023-Q4,67.5
+Melaka,lfs_emp_state_q,Q,2023-Q4,450.1
+Melaka,lfs_u_state_q,Q,2024-Q1,1.9
+Melaka,lfs_p_state_q,Q,2024-Q1,69.7
+Melaka,lfs_emp_state_q,Q,2024-Q1,505.6
+Melaka,lfs_u_state_q,Q,2024-Q2,1.7
+Melaka,lfs_p_state_q,Q,2024-Q2,70.1
+Melaka,lfs_emp_state_q,Q,2024-Q2,513.3
+Melaka,lfs_u_state_q,Q,2024-Q3,1.8
+Melaka,lfs_p_state_q,Q,2024-Q3,70.0
+Melaka,lfs_emp_state_q,Q,2024-Q3,514.8
+Melaka,lfs_u_state_q,Q,2024-Q4,2.0
+Melaka,lfs_p_state_q,Q,2024-Q4,70.0
+Melaka,lfs_emp_state_q,Q,2024-Q4,512.5
+Melaka,lfs_u_state_q,Q,2025-Q1,1.8
+Melaka,lfs_p_state_q,Q,2025-Q1,70.3
+Melaka,lfs_emp_state_q,Q,2025-Q1,516.9
+Melaka,lfs_u_state_q,Q,2025-Q2,1.7
+Melaka,lfs_p_state_q,Q,2025-Q2,69.9
+Melaka,lfs_emp_state_q,Q,2025-Q2,515.9
+Melaka,lfs_u_state_q,Q,2025-Q3,2.0
+Melaka,lfs_p_state_q,Q,2025-Q3,70.1
+Melaka,lfs_emp_state_q,Q,2025-Q3,522.1
+Melaka,lfs_u_state_q,Q,2025-Q4,2.1
+Melaka,lfs_p_state_q,Q,2025-Q4,69.9
+Melaka,lfs_emp_state_q,Q,2025-Q4,514.7
+Melaka,lfs_u_state_q,Q,2026-Q1,2.0
+Melaka,lfs_p_state_q,Q,2026-Q1,69.8
+Melaka,lfs_emp_state_q,Q,2026-Q1,514.7
+Melaka,lfs_u_state_q,Q,2026-Q2,2.0
+Melaka,lfs_p_state_q,Q,2026-Q2,69.7
+Melaka,lfs_emp_state_q,Q,2026-Q2,512.0
+Melaka,lfs_u_state_q,Q,2026-Q3,2.0
+Melaka,lfs_p_state_q,Q,2026-Q3,69.6
+Melaka,lfs_emp_state_q,Q,2026-Q3,514.8
+Negeri Sembilan,lfs_u_state_q,Q,2017-Q1,3.4
+Negeri Sembilan,lfs_p_state_q,Q,2017-Q1,62.7
+Negeri Sembilan,lfs_emp_state_q,Q,2017-Q1,459.7
+Negeri Sembilan,lfs_u_state_q,Q,2017-Q2,2.3
+Negeri Sembilan,lfs_p_state_q,Q,2017-Q2,65.7
+Negeri Sembilan,lfs_emp_state_q,Q,2017-Q2,486.6
+Negeri Sembilan,lfs_u_state_q,Q,2017-Q3,2.6
+Negeri Sembilan,lfs_p_state_q,Q,2017-Q3,67.0
+Negeri Sembilan,lfs_emp_state_q,Q,2017-Q3,495.1
+Negeri Sembilan,lfs_u_state_q,Q,2017-Q4,3.0
+Negeri Sembilan,lfs_p_state_q,Q,2017-Q4,66.1
+Negeri Sembilan,lfs_emp_state_q,Q,2017-Q4,488.3
+Negeri Sembilan,lfs_u_state_q,Q,2018-Q1,3.2
+Negeri Sembilan,lfs_p_state_q,Q,2018-Q1,67.3
+Negeri Sembilan,lfs_emp_state_q,Q,2018-Q1,499.2
+Negeri Sembilan,lfs_u_state_q,Q,2018-Q2,3.5
+Negeri Sembilan,lfs_p_state_q,Q,2018-Q2,65.2
+Negeri Sembilan,lfs_emp_state_q,Q,2018-Q2,480.5
+Negeri Sembilan,lfs_u_state_q,Q,2018-Q3,3.4
+Negeri Sembilan,lfs_p_state_q,Q,2018-Q3,65.4
+Negeri Sembilan,lfs_emp_state_q,Q,2018-Q3,485.3
+Negeri Sembilan,lfs_u_state_q,Q,2018-Q4,2.9
+Negeri Sembilan,lfs_p_state_q,Q,2018-Q4,65.8
+Negeri Sembilan,lfs_emp_state_q,Q,2018-Q4,489.7
+Negeri Sembilan,lfs_u_state_q,Q,2019-Q1,3.0
+Negeri Sembilan,lfs_p_state_q,Q,2019-Q1,65.5
+Negeri Sembilan,lfs_emp_state_q,Q,2019-Q1,488.0
+Negeri Sembilan,lfs_u_state_q,Q,2019-Q2,2.5
+Negeri Sembilan,lfs_p_state_q,Q,2019-Q2,65.8
+Negeri Sembilan,lfs_emp_state_q,Q,2019-Q2,495.8
+Negeri Sembilan,lfs_u_state_q,Q,2019-Q3,2.1
+Negeri Sembilan,lfs_p_state_q,Q,2019-Q3,64.3
+Negeri Sembilan,lfs_emp_state_q,Q,2019-Q3,487.7
+Negeri Sembilan,lfs_u_state_q,Q,2019-Q4,2.6
+Negeri Sembilan,lfs_p_state_q,Q,2019-Q4,66.1
+Negeri Sembilan,lfs_emp_state_q,Q,2019-Q4,500.5
+Negeri Sembilan,lfs_u_state_q,Q,2020-Q1,3.3
+Negeri Sembilan,lfs_p_state_q,Q,2020-Q1,65.3
+Negeri Sembilan,lfs_emp_state_q,Q,2020-Q1,491.0
+Negeri Sembilan,lfs_u_state_q,Q,2020-Q2,3.6
+Negeri Sembilan,lfs_p_state_q,Q,2020-Q2,64.8
+Negeri Sembilan,lfs_emp_state_q,Q,2020-Q2,484.3
+Negeri Sembilan,lfs_u_state_q,Q,2020-Q3,3.7
+Negeri Sembilan,lfs_p_state_q,Q,2020-Q3,64.1
+Negeri Sembilan,lfs_emp_state_q,Q,2020-Q3,481.5
+Negeri Sembilan,lfs_u_state_q,Q,2020-Q4,4.2
+Negeri Sembilan,lfs_p_state_q,Q,2020-Q4,63.1
+Negeri Sembilan,lfs_emp_state_q,Q,2020-Q4,470.4
+Negeri Sembilan,lfs_u_state_q,Q,2021-Q1,3.7
+Negeri Sembilan,lfs_p_state_q,Q,2021-Q1,63.8
+Negeri Sembilan,lfs_emp_state_q,Q,2021-Q1,479.5
+Negeri Sembilan,lfs_u_state_q,Q,2021-Q2,3.5
+Negeri Sembilan,lfs_p_state_q,Q,2021-Q2,65.3
+Negeri Sembilan,lfs_emp_state_q,Q,2021-Q2,488.1
+Negeri Sembilan,lfs_u_state_q,Q,2021-Q3,3.7
+Negeri Sembilan,lfs_p_state_q,Q,2021-Q3,64.9
+Negeri Sembilan,lfs_emp_state_q,Q,2021-Q3,493.2
+Negeri Sembilan,lfs_u_state_q,Q,2021-Q4,3.1
+Negeri Sembilan,lfs_p_state_q,Q,2021-Q4,65.0
+Negeri Sembilan,lfs_emp_state_q,Q,2021-Q4,494.0
+Negeri Sembilan,lfs_u_state_q,Q,2022-Q1,3.3
+Negeri Sembilan,lfs_p_state_q,Q,2022-Q1,65.1
+Negeri Sembilan,lfs_emp_state_q,Q,2022-Q1,493.3
+Negeri Sembilan,lfs_u_state_q,Q,2022-Q2,3.3
+Negeri Sembilan,lfs_p_state_q,Q,2022-Q2,65.3
+Negeri Sembilan,lfs_emp_state_q,Q,2022-Q2,494.7
+Negeri Sembilan,lfs_u_state_q,Q,2022-Q3,3.0
+Negeri Sembilan,lfs_p_state_q,Q,2022-Q3,66.3
+Negeri Sembilan,lfs_emp_state_q,Q,2022-Q3,509.2
+Negeri Sembilan,lfs_u_state_q,Q,2022-Q4,2.6
+Negeri Sembilan,lfs_p_state_q,Q,2022-Q4,67.2
+Negeri Sembilan,lfs_emp_state_q,Q,2022-Q4,518.0
+Negeri Sembilan,lfs_u_state_q,Q,2023-Q1,2.5
+Negeri Sembilan,lfs_p_state_q,Q,2023-Q1,67.3
+Negeri Sembilan,lfs_emp_state_q,Q,2023-Q1,517.2
+Negeri Sembilan,lfs_u_state_q,Q,2023-Q2,2.3
+Negeri Sembilan,lfs_p_state_q,Q,2023-Q2,67.0
+Negeri Sembilan,lfs_emp_state_q,Q,2023-Q2,518.5
+Negeri Sembilan,lfs_u_state_q,Q,2023-Q3,2.4
+Negeri Sembilan,lfs_p_state_q,Q,2023-Q3,67.7
+Negeri Sembilan,lfs_emp_state_q,Q,2023-Q3,522.7
+Negeri Sembilan,lfs_u_state_q,Q,2023-Q4,2.4
+Negeri Sembilan,lfs_p_state_q,Q,2023-Q4,66.9
+Negeri Sembilan,lfs_emp_state_q,Q,2023-Q4,517.1
+Negeri Sembilan,lfs_u_state_q,Q,2024-Q1,2.8
+Negeri Sembilan,lfs_p_state_q,Q,2024-Q1,67.7
+Negeri Sembilan,lfs_emp_state_q,Q,2024-Q1,556.2
+Negeri Sembilan,lfs_u_state_q,Q,2024-Q2,2.8
+Negeri Sembilan,lfs_p_state_q,Q,2024-Q2,67.3
+Negeri Sembilan,lfs_emp_state_q,Q,2024-Q2,555.7
+Negeri Sembilan,lfs_u_state_q,Q,2024-Q3,3.0
+Negeri Sembilan,lfs_p_state_q,Q,2024-Q3,67.3
+Negeri Sembilan,lfs_emp_state_q,Q,2024-Q3,556.7
+Negeri Sembilan,lfs_u_state_q,Q,2024-Q4,2.9
+Negeri Sembilan,lfs_p_state_q,Q,2024-Q4,67.1
+Negeri Sembilan,lfs_emp_state_q,Q,2024-Q4,558.3
+Negeri Sembilan,lfs_u_state_q,Q,2025-Q1,2.8
+Negeri Sembilan,lfs_p_state_q,Q,2025-Q1,67.7
+Negeri Sembilan,lfs_emp_state_q,Q,2025-Q1,563.3
+Negeri Sembilan,lfs_u_state_q,Q,2025-Q2,2.7
+Negeri Sembilan,lfs_p_state_q,Q,2025-Q2,67.7
+Negeri Sembilan,lfs_emp_state_q,Q,2025-Q2,565.3
+Negeri Sembilan,lfs_u_state_q,Q,2025-Q3,2.9
+Negeri Sembilan,lfs_p_state_q,Q,2025-Q3,67.3
+Negeri Sembilan,lfs_emp_state_q,Q,2025-Q3,564.2
+Negeri Sembilan,lfs_u_state_q,Q,2025-Q4,2.5
+Negeri Sembilan,lfs_p_state_q,Q,2025-Q4,67.1
+Negeri Sembilan,lfs_emp_state_q,Q,2025-Q4,565.1
+Negeri Sembilan,lfs_u_state_q,Q,2026-Q1,2.4
+Negeri Sembilan,lfs_p_state_q,Q,2026-Q1,67.1
+Negeri Sembilan,lfs_emp_state_q,Q,2026-Q1,564.1
+Negeri Sembilan,lfs_u_state_q,Q,2026-Q2,2.4
+Negeri Sembilan,lfs_p_state_q,Q,2026-Q2,67.1
+Negeri Sembilan,lfs_emp_state_q,Q,2026-Q2,566.9
+Negeri Sembilan,lfs_u_state_q,Q,2026-Q3,2.4
+Negeri Sembilan,lfs_p_state_q,Q,2026-Q3,67.3
+Negeri Sembilan,lfs_emp_state_q,Q,2026-Q3,567.9
+Pahang,lfs_u_state_q,Q,2017-Q1,2.6
+Pahang,lfs_p_state_q,Q,2017-Q1,65.9
+Pahang,lfs_emp_state_q,Q,2017-Q1,697.2
+Pahang,lfs_u_state_q,Q,2017-Q2,3.0
+Pahang,lfs_p_state_q,Q,2017-Q2,65.6
+Pahang,lfs_emp_state_q,Q,2017-Q2,695.4
+Pahang,lfs_u_state_q,Q,2017-Q3,3.4
+Pahang,lfs_p_state_q,Q,2017-Q3,65.6
+Pahang,lfs_emp_state_q,Q,2017-Q3,690.6
+Pahang,lfs_u_state_q,Q,2017-Q4,2.7
+Pahang,lfs_p_state_q,Q,2017-Q4,64.9
+Pahang,lfs_emp_state_q,Q,2017-Q4,689.7
+Pahang,lfs_u_state_q,Q,2018-Q1,2.7
+Pahang,lfs_p_state_q,Q,2018-Q1,66.6
+Pahang,lfs_emp_state_q,Q,2018-Q1,715.2
+Pahang,lfs_u_state_q,Q,2018-Q2,2.3
+Pahang,lfs_p_state_q,Q,2018-Q2,67.3
+Pahang,lfs_emp_state_q,Q,2018-Q2,726.5
+Pahang,lfs_u_state_q,Q,2018-Q3,2.1
+Pahang,lfs_p_state_q,Q,2018-Q3,66.3
+Pahang,lfs_emp_state_q,Q,2018-Q3,720.0
+Pahang,lfs_u_state_q,Q,2018-Q4,3.1
+Pahang,lfs_p_state_q,Q,2018-Q4,66.7
+Pahang,lfs_emp_state_q,Q,2018-Q4,717.3
+Pahang,lfs_u_state_q,Q,2019-Q1,3.0
+Pahang,lfs_p_state_q,Q,2019-Q1,66.5
+Pahang,lfs_emp_state_q,Q,2019-Q1,717.5
+Pahang,lfs_u_state_q,Q,2019-Q2,3.5
+Pahang,lfs_p_state_q,Q,2019-Q2,65.8
+Pahang,lfs_emp_state_q,Q,2019-Q2,712.8
+Pahang,lfs_u_state_q,Q,2019-Q3,2.5
+Pahang,lfs_p_state_q,Q,2019-Q3,66.4
+Pahang,lfs_emp_state_q,Q,2019-Q3,724.5
+Pahang,lfs_u_state_q,Q,2019-Q4,2.2
+Pahang,lfs_p_state_q,Q,2019-Q4,67.8
+Pahang,lfs_emp_state_q,Q,2019-Q4,742.8
+Pahang,lfs_u_state_q,Q,2020-Q1,3.0
+Pahang,lfs_p_state_q,Q,2020-Q1,67.1
+Pahang,lfs_emp_state_q,Q,2020-Q1,733.7
+Pahang,lfs_u_state_q,Q,2020-Q2,3.1
+Pahang,lfs_p_state_q,Q,2020-Q2,66.4
+Pahang,lfs_emp_state_q,Q,2020-Q2,727.2
+Pahang,lfs_u_state_q,Q,2020-Q3,2.8
+Pahang,lfs_p_state_q,Q,2020-Q3,67.2
+Pahang,lfs_emp_state_q,Q,2020-Q3,739.4
+Pahang,lfs_u_state_q,Q,2020-Q4,3.3
+Pahang,lfs_p_state_q,Q,2020-Q4,63.2
+Pahang,lfs_emp_state_q,Q,2020-Q4,694.9
+Pahang,lfs_u_state_q,Q,2021-Q1,3.6
+Pahang,lfs_p_state_q,Q,2021-Q1,64.3
+Pahang,lfs_emp_state_q,Q,2021-Q1,706.9
+Pahang,lfs_u_state_q,Q,2021-Q2,3.6
+Pahang,lfs_p_state_q,Q,2021-Q2,64.9
+Pahang,lfs_emp_state_q,Q,2021-Q2,707.3
+Pahang,lfs_u_state_q,Q,2021-Q3,3.8
+Pahang,lfs_p_state_q,Q,2021-Q3,65.5
+Pahang,lfs_emp_state_q,Q,2021-Q3,723.6
+Pahang,lfs_u_state_q,Q,2021-Q4,3.3
+Pahang,lfs_p_state_q,Q,2021-Q4,64.1
+Pahang,lfs_emp_state_q,Q,2021-Q4,711.6
+Pahang,lfs_u_state_q,Q,2022-Q1,2.4
+Pahang,lfs_p_state_q,Q,2022-Q1,65.4
+Pahang,lfs_emp_state_q,Q,2022-Q1,732.4
+Pahang,lfs_u_state_q,Q,2022-Q2,2.7
+Pahang,lfs_p_state_q,Q,2022-Q2,64.8
+Pahang,lfs_emp_state_q,Q,2022-Q2,725.6
+Pahang,lfs_u_state_q,Q,2022-Q3,2.9
+Pahang,lfs_p_state_q,Q,2022-Q3,64.7
+Pahang,lfs_emp_state_q,Q,2022-Q3,722.9
+Pahang,lfs_u_state_q,Q,2022-Q4,2.7
+Pahang,lfs_p_state_q,Q,2022-Q4,65.6
+Pahang,lfs_emp_state_q,Q,2022-Q4,736.5
+Pahang,lfs_u_state_q,Q,2023-Q1,2.6
+Pahang,lfs_p_state_q,Q,2023-Q1,65.8
+Pahang,lfs_emp_state_q,Q,2023-Q1,741.1
+Pahang,lfs_u_state_q,Q,2023-Q2,2.8
+Pahang,lfs_p_state_q,Q,2023-Q2,66.0
+Pahang,lfs_emp_state_q,Q,2023-Q2,745.3
+Pahang,lfs_u_state_q,Q,2023-Q3,2.7
+Pahang,lfs_p_state_q,Q,2023-Q3,65.5
+Pahang,lfs_emp_state_q,Q,2023-Q3,743.4
+Pahang,lfs_u_state_q,Q,2023-Q4,2.5
+Pahang,lfs_p_state_q,Q,2023-Q4,65.2
+Pahang,lfs_emp_state_q,Q,2023-Q4,742.6
+Pahang,lfs_u_state_q,Q,2024-Q1,2.2
+Pahang,lfs_p_state_q,Q,2024-Q1,64.3
+Pahang,lfs_emp_state_q,Q,2024-Q1,724.9
+Pahang,lfs_u_state_q,Q,2024-Q2,2.3
+Pahang,lfs_p_state_q,Q,2024-Q2,64.5
+Pahang,lfs_emp_state_q,Q,2024-Q2,730.2
+Pahang,lfs_u_state_q,Q,2024-Q3,2.3
+Pahang,lfs_p_state_q,Q,2024-Q3,64.9
+Pahang,lfs_emp_state_q,Q,2024-Q3,740.7
+Pahang,lfs_u_state_q,Q,2024-Q4,2.2
+Pahang,lfs_p_state_q,Q,2024-Q4,65.3
+Pahang,lfs_emp_state_q,Q,2024-Q4,746.8
+Pahang,lfs_u_state_q,Q,2025-Q1,1.8
+Pahang,lfs_p_state_q,Q,2025-Q1,65.7
+Pahang,lfs_emp_state_q,Q,2025-Q1,753.1
+Pahang,lfs_u_state_q,Q,2025-Q2,1.8
+Pahang,lfs_p_state_q,Q,2025-Q2,66.0
+Pahang,lfs_emp_state_q,Q,2025-Q2,758.1
+Pahang,lfs_u_state_q,Q,2025-Q3,1.8
+Pahang,lfs_p_state_q,Q,2025-Q3,65.7
+Pahang,lfs_emp_state_q,Q,2025-Q3,762.4
+Pahang,lfs_u_state_q,Q,2025-Q4,1.9
+Pahang,lfs_p_state_q,Q,2025-Q4,65.6
+Pahang,lfs_emp_state_q,Q,2025-Q4,757.5
+Pahang,lfs_u_state_q,Q,2026-Q1,1.9
+Pahang,lfs_p_state_q,Q,2026-Q1,65.3
+Pahang,lfs_emp_state_q,Q,2026-Q1,757.4
+Pahang,lfs_u_state_q,Q,2026-Q2,2.0
+Pahang,lfs_p_state_q,Q,2026-Q2,65.5
+Pahang,lfs_emp_state_q,Q,2026-Q2,759.3
+Pahang,lfs_u_state_q,Q,2026-Q3,2.1
+Pahang,lfs_p_state_q,Q,2026-Q3,65.7
+Pahang,lfs_emp_state_q,Q,2026-Q3,764.1
+Perak,lfs_u_state_q,Q,2017-Q1,4.3
+Perak,lfs_p_state_q,Q,2017-Q1,63.1
+Perak,lfs_emp_state_q,Q,2017-Q1,1006.6
+Perak,lfs_u_state_q,Q,2017-Q2,4.1
+Perak,lfs_p_state_q,Q,2017-Q2,63.7
+Perak,lfs_emp_state_q,Q,2017-Q2,1018.9
+Perak,lfs_u_state_q,Q,2017-Q3,3.0
+Perak,lfs_p_state_q,Q,2017-Q3,62.9
+Perak,lfs_emp_state_q,Q,2017-Q3,1013.8
+Perak,lfs_u_state_q,Q,2017-Q4,4.2
+Perak,lfs_p_state_q,Q,2017-Q4,62.6
+Perak,lfs_emp_state_q,Q,2017-Q4,999.0
+Perak,lfs_u_state_q,Q,2018-Q1,4.4
+Perak,lfs_p_state_q,Q,2018-Q1,62.4
+Perak,lfs_emp_state_q,Q,2018-Q1,1010.0
+Perak,lfs_u_state_q,Q,2018-Q2,3.5
+Perak,lfs_p_state_q,Q,2018-Q2,63.3
+Perak,lfs_emp_state_q,Q,2018-Q2,1028.7
+Perak,lfs_u_state_q,Q,2018-Q3,2.5
+Perak,lfs_p_state_q,Q,2018-Q3,65.8
+Perak,lfs_emp_state_q,Q,2018-Q3,1086.9
+Perak,lfs_u_state_q,Q,2018-Q4,2.8
+Perak,lfs_p_state_q,Q,2018-Q4,62.6
+Perak,lfs_emp_state_q,Q,2018-Q4,1030.4
+Perak,lfs_u_state_q,Q,2019-Q1,4.1
+Perak,lfs_p_state_q,Q,2019-Q1,64.3
+Perak,lfs_emp_state_q,Q,2019-Q1,1044.7
+Perak,lfs_u_state_q,Q,2019-Q2,4.7
+Perak,lfs_p_state_q,Q,2019-Q2,62.8
+Perak,lfs_emp_state_q,Q,2019-Q2,1016.2
+Perak,lfs_u_state_q,Q,2019-Q3,4.0
+Perak,lfs_p_state_q,Q,2019-Q3,64.5
+Perak,lfs_emp_state_q,Q,2019-Q3,1051.8
+Perak,lfs_u_state_q,Q,2019-Q4,4.6
+Perak,lfs_p_state_q,Q,2019-Q4,65.0
+Perak,lfs_emp_state_q,Q,2019-Q4,1052.1
+Perak,lfs_u_state_q,Q,2020-Q1,4.2
+Perak,lfs_p_state_q,Q,2020-Q1,64.6
+Perak,lfs_emp_state_q,Q,2020-Q1,1063.7
+Perak,lfs_u_state_q,Q,2020-Q2,5.4
+Perak,lfs_p_state_q,Q,2020-Q2,64.2
+Perak,lfs_emp_state_q,Q,2020-Q2,1034.8
+Perak,lfs_u_state_q,Q,2020-Q3,4.8
+Perak,lfs_p_state_q,Q,2020-Q3,65.1
+Perak,lfs_emp_state_q,Q,2020-Q3,1062.3
+Perak,lfs_u_state_q,Q,2020-Q4,4.9
+Perak,lfs_p_state_q,Q,2020-Q4,63.6
+Perak,lfs_emp_state_q,Q,2020-Q4,1035.8
+Perak,lfs_u_state_q,Q,2021-Q1,4.6
+Perak,lfs_p_state_q,Q,2021-Q1,63.5
+Perak,lfs_emp_state_q,Q,2021-Q1,1038.9
+Perak,lfs_u_state_q,Q,2021-Q2,4.4
+Perak,lfs_p_state_q,Q,2021-Q2,65.8
+Perak,lfs_emp_state_q,Q,2021-Q2,1075.2
+Perak,lfs_u_state_q,Q,2021-Q3,4.8
+Perak,lfs_p_state_q,Q,2021-Q3,65.1
+Perak,lfs_emp_state_q,Q,2021-Q3,1060.7
+Perak,lfs_u_state_q,Q,2021-Q4,4.3
+Perak,lfs_p_state_q,Q,2021-Q4,64.5
+Perak,lfs_emp_state_q,Q,2021-Q4,1062.8
+Perak,lfs_u_state_q,Q,2022-Q1,3.8
+Perak,lfs_p_state_q,Q,2022-Q1,65.6
+Perak,lfs_emp_state_q,Q,2022-Q1,1085.6
+Perak,lfs_u_state_q,Q,2022-Q2,3.6
+Perak,lfs_p_state_q,Q,2022-Q2,66.1
+Perak,lfs_emp_state_q,Q,2022-Q2,1103.0
+Perak,lfs_u_state_q,Q,2022-Q3,3.1
+Perak,lfs_p_state_q,Q,2022-Q3,66.5
+Perak,lfs_emp_state_q,Q,2022-Q3,1114.2
+Perak,lfs_u_state_q,Q,2022-Q4,2.8
+Perak,lfs_p_state_q,Q,2022-Q4,65.2
+Perak,lfs_emp_state_q,Q,2022-Q4,1090.8
+Perak,lfs_u_state_q,Q,2023-Q1,3.2
+Perak,lfs_p_state_q,Q,2023-Q1,65.0
+Perak,lfs_emp_state_q,Q,2023-Q1,1085.7
+Perak,lfs_u_state_q,Q,2023-Q2,3.2
+Perak,lfs_p_state_q,Q,2023-Q2,64.9
+Perak,lfs_emp_state_q,Q,2023-Q2,1084.3
+Perak,lfs_u_state_q,Q,2023-Q3,3.3
+Perak,lfs_p_state_q,Q,2023-Q3,64.8
+Perak,lfs_emp_state_q,Q,2023-Q3,1085.2
+Perak,lfs_u_state_q,Q,2023-Q4,3.3
+Perak,lfs_p_state_q,Q,2023-Q4,65.2
+Perak,lfs_emp_state_q,Q,2023-Q4,1092.5
+Perak,lfs_u_state_q,Q,2024-Q1,3.4
+Perak,lfs_p_state_q,Q,2024-Q1,68.6
+Perak,lfs_emp_state_q,Q,2024-Q1,1168.0
+Perak,lfs_u_state_q,Q,2024-Q2,3.2
+Perak,lfs_p_state_q,Q,2024-Q2,68.5
+Perak,lfs_emp_state_q,Q,2024-Q2,1175.1
+Perak,lfs_u_state_q,Q,2024-Q3,3.2
+Perak,lfs_p_state_q,Q,2024-Q3,68.5
+Perak,lfs_emp_state_q,Q,2024-Q3,1176.8
+Perak,lfs_u_state_q,Q,2024-Q4,3.2
+Perak,lfs_p_state_q,Q,2024-Q4,68.3
+Perak,lfs_emp_state_q,Q,2024-Q4,1176.8
+Perak,lfs_u_state_q,Q,2025-Q1,3.3
+Perak,lfs_p_state_q,Q,2025-Q1,68.7
+Perak,lfs_emp_state_q,Q,2025-Q1,1182.5
+Perak,lfs_u_state_q,Q,2025-Q2,3.2
+Perak,lfs_p_state_q,Q,2025-Q2,68.9
+Perak,lfs_emp_state_q,Q,2025-Q2,1184.8
+Perak,lfs_u_state_q,Q,2025-Q3,3.4
+Perak,lfs_p_state_q,Q,2025-Q3,69.2
+Perak,lfs_emp_state_q,Q,2025-Q3,1194.8
+Perak,lfs_u_state_q,Q,2025-Q4,3.5
+Perak,lfs_p_state_q,Q,2025-Q4,68.8
+Perak,lfs_emp_state_q,Q,2025-Q4,1189.5
+Perak,lfs_u_state_q,Q,2026-Q1,3.4
+Perak,lfs_p_state_q,Q,2026-Q1,68.7
+Perak,lfs_emp_state_q,Q,2026-Q1,1190.6
+Perak,lfs_u_state_q,Q,2026-Q2,3.3
+Perak,lfs_p_state_q,Q,2026-Q2,68.8
+Perak,lfs_emp_state_q,Q,2026-Q2,1197.4
+Perak,lfs_u_state_q,Q,2026-Q3,3.5
+Perak,lfs_p_state_q,Q,2026-Q3,68.8
+Perak,lfs_emp_state_q,Q,2026-Q3,1195.4
+Perlis,lfs_u_state_q,Q,2017-Q1,2.6
+Perlis,lfs_p_state_q,Q,2017-Q1,59.7
+Perlis,lfs_emp_state_q,Q,2017-Q1,98.6
+Perlis,lfs_u_state_q,Q,2017-Q2,3.8
+Perlis,lfs_p_state_q,Q,2017-Q2,58.3
+Perlis,lfs_emp_state_q,Q,2017-Q2,95.2
+Perlis,lfs_u_state_q,Q,2017-Q3,4.1
+Perlis,lfs_p_state_q,Q,2017-Q3,61.4
+Perlis,lfs_emp_state_q,Q,2017-Q3,100.2
+Perlis,lfs_u_state_q,Q,2017-Q4,3.1
+Perlis,lfs_p_state_q,Q,2017-Q4,60.3
+Perlis,lfs_emp_state_q,Q,2017-Q4,100.3
+Perlis,lfs_u_state_q,Q,2018-Q1,2.4
+Perlis,lfs_p_state_q,Q,2018-Q1,63.7
+Perlis,lfs_emp_state_q,Q,2018-Q1,104.6
+Perlis,lfs_u_state_q,Q,2018-Q2,3.5
+Perlis,lfs_p_state_q,Q,2018-Q2,66.6
+Perlis,lfs_emp_state_q,Q,2018-Q2,110.4
+Perlis,lfs_u_state_q,Q,2018-Q3,4.4
+Perlis,lfs_p_state_q,Q,2018-Q3,64.3
+Perlis,lfs_emp_state_q,Q,2018-Q3,105.4
+Perlis,lfs_u_state_q,Q,2018-Q4,4.6
+Perlis,lfs_p_state_q,Q,2018-Q4,63.1
+Perlis,lfs_emp_state_q,Q,2018-Q4,104.3
+Perlis,lfs_u_state_q,Q,2019-Q1,5.0
+Perlis,lfs_p_state_q,Q,2019-Q1,65.6
+Perlis,lfs_emp_state_q,Q,2019-Q1,108.1
+Perlis,lfs_u_state_q,Q,2019-Q2,3.8
+Perlis,lfs_p_state_q,Q,2019-Q2,66.1
+Perlis,lfs_emp_state_q,Q,2019-Q2,110.5
+Perlis,lfs_u_state_q,Q,2019-Q3,3.7
+Perlis,lfs_p_state_q,Q,2019-Q3,63.6
+Perlis,lfs_emp_state_q,Q,2019-Q3,106.9
+Perlis,lfs_u_state_q,Q,2019-Q4,2.0
+Perlis,lfs_p_state_q,Q,2019-Q4,65.5
+Perlis,lfs_emp_state_q,Q,2019-Q4,112.4
+Perlis,lfs_u_state_q,Q,2020-Q1,3.6
+Perlis,lfs_p_state_q,Q,2020-Q1,67.0
+Perlis,lfs_emp_state_q,Q,2020-Q1,112.0
+Perlis,lfs_u_state_q,Q,2020-Q2,4.2
+Perlis,lfs_p_state_q,Q,2020-Q2,65.9
+Perlis,lfs_emp_state_q,Q,2020-Q2,110.0
+Perlis,lfs_u_state_q,Q,2020-Q3,4.7
+Perlis,lfs_p_state_q,Q,2020-Q3,59.3
+Perlis,lfs_emp_state_q,Q,2020-Q3,99.3
+Perlis,lfs_u_state_q,Q,2020-Q4,5.1
+Perlis,lfs_p_state_q,Q,2020-Q4,63.0
+Perlis,lfs_emp_state_q,Q,2020-Q4,106.0
+Perlis,lfs_u_state_q,Q,2021-Q1,5.3
+Perlis,lfs_p_state_q,Q,2021-Q1,62.6
+Perlis,lfs_emp_state_q,Q,2021-Q1,105.0
+Perlis,lfs_u_state_q,Q,2021-Q2,5.3
+Perlis,lfs_p_state_q,Q,2021-Q2,65.3
+Perlis,lfs_emp_state_q,Q,2021-Q2,111.2
+Perlis,lfs_u_state_q,Q,2021-Q3,4.9
+Perlis,lfs_p_state_q,Q,2021-Q3,63.8
+Perlis,lfs_emp_state_q,Q,2021-Q3,107.5
+Perlis,lfs_u_state_q,Q,2021-Q4,4.2
+Perlis,lfs_p_state_q,Q,2021-Q4,64.5
+Perlis,lfs_emp_state_q,Q,2021-Q4,111.2
+Perlis,lfs_u_state_q,Q,2022-Q1,3.4
+Perlis,lfs_p_state_q,Q,2022-Q1,64.7
+Perlis,lfs_emp_state_q,Q,2022-Q1,111.4
+Perlis,lfs_u_state_q,Q,2022-Q2,3.3
+Perlis,lfs_p_state_q,Q,2022-Q2,64.9
+Perlis,lfs_emp_state_q,Q,2022-Q2,112.3
+Perlis,lfs_u_state_q,Q,2022-Q3,2.5
+Perlis,lfs_p_state_q,Q,2022-Q3,66.3
+Perlis,lfs_emp_state_q,Q,2022-Q3,116.0
+Perlis,lfs_u_state_q,Q,2022-Q4,2.2
+Perlis,lfs_p_state_q,Q,2022-Q4,65.4
+Perlis,lfs_emp_state_q,Q,2022-Q4,115.6
+Perlis,lfs_u_state_q,Q,2023-Q1,2.1
+Perlis,lfs_p_state_q,Q,2023-Q1,65.8
+Perlis,lfs_emp_state_q,Q,2023-Q1,115.8
+Perlis,lfs_u_state_q,Q,2023-Q2,2.2
+Perlis,lfs_p_state_q,Q,2023-Q2,65.8
+Perlis,lfs_emp_state_q,Q,2023-Q2,117.0
+Perlis,lfs_u_state_q,Q,2023-Q3,2.4
+Perlis,lfs_p_state_q,Q,2023-Q3,66.4
+Perlis,lfs_emp_state_q,Q,2023-Q3,118.4
+Perlis,lfs_u_state_q,Q,2023-Q4,2.0
+Perlis,lfs_p_state_q,Q,2023-Q4,66.0
+Perlis,lfs_emp_state_q,Q,2023-Q4,117.6
+Perlis,lfs_u_state_q,Q,2024-Q1,3.9
+Perlis,lfs_p_state_q,Q,2024-Q1,62.7
+Perlis,lfs_emp_state_q,Q,2024-Q1,128.7
+Perlis,lfs_u_state_q,Q,2024-Q2,3.9
+Perlis,lfs_p_state_q,Q,2024-Q2,62.9
+Perlis,lfs_emp_state_q,Q,2024-Q2,129.5
+Perlis,lfs_u_state_q,Q,2024-Q3,3.8
+Perlis,lfs_p_state_q,Q,2024-Q3,63.1
+Perlis,lfs_emp_state_q,Q,2024-Q3,130.6
+Perlis,lfs_u_state_q,Q,2024-Q4,3.6
+Perlis,lfs_p_state_q,Q,2024-Q4,63.1
+Perlis,lfs_emp_state_q,Q,2024-Q4,130.8
+Perlis,lfs_u_state_q,Q,2025-Q1,3.3
+Perlis,lfs_p_state_q,Q,2025-Q1,63.3
+Perlis,lfs_emp_state_q,Q,2025-Q1,132.5
+Perlis,lfs_u_state_q,Q,2025-Q2,3.5
+Perlis,lfs_p_state_q,Q,2025-Q2,63.3
+Perlis,lfs_emp_state_q,Q,2025-Q2,132.0
+Perlis,lfs_u_state_q,Q,2025-Q3,3.4
+Perlis,lfs_p_state_q,Q,2025-Q3,63.5
+Perlis,lfs_emp_state_q,Q,2025-Q3,132.7
+Perlis,lfs_u_state_q,Q,2025-Q4,3.2
+Perlis,lfs_p_state_q,Q,2025-Q4,63.1
+Perlis,lfs_emp_state_q,Q,2025-Q4,132.2
+Perlis,lfs_u_state_q,Q,2026-Q1,3.0
+Perlis,lfs_p_state_q,Q,2026-Q1,63.1
+Perlis,lfs_emp_state_q,Q,2026-Q1,132.8
+Perlis,lfs_u_state_q,Q,2026-Q2,3.2
+Perlis,lfs_p_state_q,Q,2026-Q2,62.9
+Perlis,lfs_emp_state_q,Q,2026-Q2,131.8
+Perlis,lfs_u_state_q,Q,2026-Q3,2.8
+Perlis,lfs_p_state_q,Q,2026-Q3,63.3
+Perlis,lfs_emp_state_q,Q,2026-Q3,133.3
+Pulau Pinang,lfs_u_state_q,Q,2017-Q1,1.6
+Pulau Pinang,lfs_p_state_q,Q,2017-Q1,68.4
+Pulau Pinang,lfs_emp_state_q,Q,2017-Q1,835.3
+Pulau Pinang,lfs_u_state_q,Q,2017-Q2,1.9
+Pulau Pinang,lfs_p_state_q,Q,2017-Q2,66.6
+Pulau Pinang,lfs_emp_state_q,Q,2017-Q2,813.2
+Pulau Pinang,lfs_u_state_q,Q,2017-Q3,2.3
+Pulau Pinang,lfs_p_state_q,Q,2017-Q3,66.9
+Pulau Pinang,lfs_emp_state_q,Q,2017-Q3,814.6
+Pulau Pinang,lfs_u_state_q,Q,2017-Q4,2.3
+Pulau Pinang,lfs_p_state_q,Q,2017-Q4,68.6
+Pulau Pinang,lfs_emp_state_q,Q,2017-Q4,837.3
+Pulau Pinang,lfs_u_state_q,Q,2018-Q1,1.9
+Pulau Pinang,lfs_p_state_q,Q,2018-Q1,67.5
+Pulau Pinang,lfs_emp_state_q,Q,2018-Q1,830.9
+Pulau Pinang,lfs_u_state_q,Q,2018-Q2,2.2
+Pulau Pinang,lfs_p_state_q,Q,2018-Q2,68.3
+Pulau Pinang,lfs_emp_state_q,Q,2018-Q2,840.7
+Pulau Pinang,lfs_u_state_q,Q,2018-Q3,2.3
+Pulau Pinang,lfs_p_state_q,Q,2018-Q3,68.0
+Pulau Pinang,lfs_emp_state_q,Q,2018-Q3,839.7
+Pulau Pinang,lfs_u_state_q,Q,2018-Q4,2.4
+Pulau Pinang,lfs_p_state_q,Q,2018-Q4,66.8
+Pulau Pinang,lfs_emp_state_q,Q,2018-Q4,821.8
+Pulau Pinang,lfs_u_state_q,Q,2019-Q1,1.9
+Pulau Pinang,lfs_p_state_q,Q,2019-Q1,66.8
+Pulau Pinang,lfs_emp_state_q,Q,2019-Q1,829.4
+Pulau Pinang,lfs_u_state_q,Q,2019-Q2,1.9
+Pulau Pinang,lfs_p_state_q,Q,2019-Q2,68.5
+Pulau Pinang,lfs_emp_state_q,Q,2019-Q2,851.3
+Pulau Pinang,lfs_u_state_q,Q,2019-Q3,1.9
+Pulau Pinang,lfs_p_state_q,Q,2019-Q3,67.5
+Pulau Pinang,lfs_emp_state_q,Q,2019-Q3,841.7
+Pulau Pinang,lfs_u_state_q,Q,2019-Q4,2.2
+Pulau Pinang,lfs_p_state_q,Q,2019-Q4,67.1
+Pulau Pinang,lfs_emp_state_q,Q,2019-Q4,835.0
+Pulau Pinang,lfs_u_state_q,Q,2020-Q1,2.1
+Pulau Pinang,lfs_p_state_q,Q,2020-Q1,68.0
+Pulau Pinang,lfs_emp_state_q,Q,2020-Q1,850.7
+Pulau Pinang,lfs_u_state_q,Q,2020-Q2,4.3
+Pulau Pinang,lfs_p_state_q,Q,2020-Q2,67.2
+Pulau Pinang,lfs_emp_state_q,Q,2020-Q2,822.7
+Pulau Pinang,lfs_u_state_q,Q,2020-Q3,4.0
+Pulau Pinang,lfs_p_state_q,Q,2020-Q3,66.7
+Pulau Pinang,lfs_emp_state_q,Q,2020-Q3,826.0
+Pulau Pinang,lfs_u_state_q,Q,2020-Q4,3.7
+Pulau Pinang,lfs_p_state_q,Q,2020-Q4,71.1
+Pulau Pinang,lfs_emp_state_q,Q,2020-Q4,881.9
+Pulau Pinang,lfs_u_state_q,Q,2021-Q1,3.5
+Pulau Pinang,lfs_p_state_q,Q,2021-Q1,70.7
+Pulau Pinang,lfs_emp_state_q,Q,2021-Q1,876.4
+Pulau Pinang,lfs_u_state_q,Q,2021-Q2,3.9
+Pulau Pinang,lfs_p_state_q,Q,2021-Q2,73.5
+Pulau Pinang,lfs_emp_state_q,Q,2021-Q2,913.9
+Pulau Pinang,lfs_u_state_q,Q,2021-Q3,3.7
+Pulau Pinang,lfs_p_state_q,Q,2021-Q3,70.7
+Pulau Pinang,lfs_emp_state_q,Q,2021-Q3,881.5
+Pulau Pinang,lfs_u_state_q,Q,2021-Q4,3.2
+Pulau Pinang,lfs_p_state_q,Q,2021-Q4,72.1
+Pulau Pinang,lfs_emp_state_q,Q,2021-Q4,908.1
+Pulau Pinang,lfs_u_state_q,Q,2022-Q1,3.3
+Pulau Pinang,lfs_p_state_q,Q,2022-Q1,71.1
+Pulau Pinang,lfs_emp_state_q,Q,2022-Q1,894.6
+Pulau Pinang,lfs_u_state_q,Q,2022-Q2,2.9
+Pulau Pinang,lfs_p_state_q,Q,2022-Q2,71.2
+Pulau Pinang,lfs_emp_state_q,Q,2022-Q2,900.1
+Pulau Pinang,lfs_u_state_q,Q,2022-Q3,2.6
+Pulau Pinang,lfs_p_state_q,Q,2022-Q3,70.9
+Pulau Pinang,lfs_emp_state_q,Q,2022-Q3,902.3
+Pulau Pinang,lfs_u_state_q,Q,2022-Q4,2.3
+Pulau Pinang,lfs_p_state_q,Q,2022-Q4,71.8
+Pulau Pinang,lfs_emp_state_q,Q,2022-Q4,924.4
+Pulau Pinang,lfs_u_state_q,Q,2023-Q1,2.3
+Pulau Pinang,lfs_p_state_q,Q,2023-Q1,71.4
+Pulau Pinang,lfs_emp_state_q,Q,2023-Q1,916.0
+Pulau Pinang,lfs_u_state_q,Q,2023-Q2,2.1
+Pulau Pinang,lfs_p_state_q,Q,2023-Q2,71.7
+Pulau Pinang,lfs_emp_state_q,Q,2023-Q2,923.5
+Pulau Pinang,lfs_u_state_q,Q,2023-Q3,2.1
+Pulau Pinang,lfs_p_state_q,Q,2023-Q3,72.5
+Pulau Pinang,lfs_emp_state_q,Q,2023-Q3,939.4
+Pulau Pinang,lfs_u_state_q,Q,2023-Q4,2.0
+Pulau Pinang,lfs_p_state_q,Q,2023-Q4,73.3
+Pulau Pinang,lfs_emp_state_q,Q,2023-Q4,946.0
+Pulau Pinang,lfs_u_state_q,Q,2024-Q1,2.1
+Pulau Pinang,lfs_p_state_q,Q,2024-Q1,72.3
+Pulau Pinang,lfs_emp_state_q,Q,2024-Q1,938.4
+Pulau Pinang,lfs_u_state_q,Q,2024-Q2,1.9
+Pulau Pinang,lfs_p_state_q,Q,2024-Q2,72.3
+Pulau Pinang,lfs_emp_state_q,Q,2024-Q2,937.4
+Pulau Pinang,lfs_u_state_q,Q,2024-Q3,2.0
+Pulau Pinang,lfs_p_state_q,Q,2024-Q3,71.7
+Pulau Pinang,lfs_emp_state_q,Q,2024-Q3,927.1
+Pulau Pinang,lfs_u_state_q,Q,2024-Q4,2.3
+Pulau Pinang,lfs_p_state_q,Q,2024-Q4,71.8
+Pulau Pinang,lfs_emp_state_q,Q,2024-Q4,924.5
+Pulau Pinang,lfs_u_state_q,Q,2025-Q1,2.6
+Pulau Pinang,lfs_p_state_q,Q,2025-Q1,71.7
+Pulau Pinang,lfs_emp_state_q,Q,2025-Q1,923.3
+Pulau Pinang,lfs_u_state_q,Q,2025-Q2,2.3
+Pulau Pinang,lfs_p_state_q,Q,2025-Q2,71.5
+Pulau Pinang,lfs_emp_state_q,Q,2025-Q2,921.3
+Pulau Pinang,lfs_u_state_q,Q,2025-Q3,2.4
+Pulau Pinang,lfs_p_state_q,Q,2025-Q3,71.8
+Pulau Pinang,lfs_emp_state_q,Q,2025-Q3,926.8
+Pulau Pinang,lfs_u_state_q,Q,2025-Q4,2.3
+Pulau Pinang,lfs_p_state_q,Q,2025-Q4,71.6
+Pulau Pinang,lfs_emp_state_q,Q,2025-Q4,930.9
+Pulau Pinang,lfs_u_state_q,Q,2026-Q1,2.7
+Pulau Pinang,lfs_p_state_q,Q,2026-Q1,71.8
+Pulau Pinang,lfs_emp_state_q,Q,2026-Q1,922.3
+Pulau Pinang,lfs_u_state_q,Q,2026-Q2,2.6
+Pulau Pinang,lfs_p_state_q,Q,2026-Q2,72.0
+Pulau Pinang,lfs_emp_state_q,Q,2026-Q2,925.6
+Pulau Pinang,lfs_u_state_q,Q,2026-Q3,2.7
+Pulau Pinang,lfs_p_state_q,Q,2026-Q3,71.7
+Pulau Pinang,lfs_emp_state_q,Q,2026-Q3,920.7
+Sabah,lfs_u_state_q,Q,2017-Q1,5.5
+Sabah,lfs_p_state_q,Q,2017-Q1,68.6
+Sabah,lfs_emp_state_q,Q,2017-Q1,1794.8
+Sabah,lfs_u_state_q,Q,2017-Q2,5.9
+Sabah,lfs_p_state_q,Q,2017-Q2,67.8
+Sabah,lfs_emp_state_q,Q,2017-Q2,1774.5
+Sabah,lfs_u_state_q,Q,2017-Q3,6.3
+Sabah,lfs_p_state_q,Q,2017-Q3,68.5
+Sabah,lfs_emp_state_q,Q,2017-Q3,1790.2
+Sabah,lfs_u_state_q,Q,2017-Q4,6.1
+Sabah,lfs_p_state_q,Q,2017-Q4,67.1
+Sabah,lfs_emp_state_q,Q,2017-Q4,1766.7
+Sabah,lfs_u_state_q,Q,2018-Q1,6.6
+Sabah,lfs_p_state_q,Q,2018-Q1,69.4
+Sabah,lfs_emp_state_q,Q,2018-Q1,1830.1
+Sabah,lfs_u_state_q,Q,2018-Q2,5.3
+Sabah,lfs_p_state_q,Q,2018-Q2,68.6
+Sabah,lfs_emp_state_q,Q,2018-Q2,1841.3
+Sabah,lfs_u_state_q,Q,2018-Q3,6.6
+Sabah,lfs_p_state_q,Q,2018-Q3,66.5
+Sabah,lfs_emp_state_q,Q,2018-Q3,1771.2
+Sabah,lfs_u_state_q,Q,2018-Q4,5.3
+Sabah,lfs_p_state_q,Q,2018-Q4,71.0
+Sabah,lfs_emp_state_q,Q,2018-Q4,1922.7
+Sabah,lfs_u_state_q,Q,2019-Q1,5.3
+Sabah,lfs_p_state_q,Q,2019-Q1,70.7
+Sabah,lfs_emp_state_q,Q,2019-Q1,1926.2
+Sabah,lfs_u_state_q,Q,2019-Q2,6.1
+Sabah,lfs_p_state_q,Q,2019-Q2,69.3
+Sabah,lfs_emp_state_q,Q,2019-Q2,1882.4
+Sabah,lfs_u_state_q,Q,2019-Q3,6.7
+Sabah,lfs_p_state_q,Q,2019-Q3,70.5
+Sabah,lfs_emp_state_q,Q,2019-Q3,1910.2
+Sabah,lfs_u_state_q,Q,2019-Q4,5.4
+Sabah,lfs_p_state_q,Q,2019-Q4,72.4
+Sabah,lfs_emp_state_q,Q,2019-Q4,1999.8
+Sabah,lfs_u_state_q,Q,2020-Q1,6.7
+Sabah,lfs_p_state_q,Q,2020-Q1,72.7
+Sabah,lfs_emp_state_q,Q,2020-Q1,1990.9
+Sabah,lfs_u_state_q,Q,2020-Q2,9.1
+Sabah,lfs_p_state_q,Q,2020-Q2,72.3
+Sabah,lfs_emp_state_q,Q,2020-Q2,1938.1
+Sabah,lfs_u_state_q,Q,2020-Q3,8.6
+Sabah,lfs_p_state_q,Q,2020-Q3,69.2
+Sabah,lfs_emp_state_q,Q,2020-Q3,1876.9
+Sabah,lfs_u_state_q,Q,2020-Q4,8.4
+Sabah,lfs_p_state_q,Q,2020-Q4,66.6
+Sabah,lfs_emp_state_q,Q,2020-Q4,1817.8
+Sabah,lfs_u_state_q,Q,2021-Q1,8.9
+Sabah,lfs_p_state_q,Q,2021-Q1,67.5
+Sabah,lfs_emp_state_q,Q,2021-Q1,1839.4
+Sabah,lfs_u_state_q,Q,2021-Q2,8.7
+Sabah,lfs_p_state_q,Q,2021-Q2,66.7
+Sabah,lfs_emp_state_q,Q,2021-Q2,1829.3
+Sabah,lfs_u_state_q,Q,2021-Q3,9.0
+Sabah,lfs_p_state_q,Q,2021-Q3,65.9
+Sabah,lfs_emp_state_q,Q,2021-Q3,1803.5
+Sabah,lfs_u_state_q,Q,2021-Q4,9.0
+Sabah,lfs_p_state_q,Q,2021-Q4,67.5
+Sabah,lfs_emp_state_q,Q,2021-Q4,1861.7
+Sabah,lfs_u_state_q,Q,2022-Q1,9.1
+Sabah,lfs_p_state_q,Q,2022-Q1,67.7
+Sabah,lfs_emp_state_q,Q,2022-Q1,1871.1
+Sabah,lfs_u_state_q,Q,2022-Q2,8.6
+Sabah,lfs_p_state_q,Q,2022-Q2,67.5
+Sabah,lfs_emp_state_q,Q,2022-Q2,1885.9
+Sabah,lfs_u_state_q,Q,2022-Q3,8.2
+Sabah,lfs_p_state_q,Q,2022-Q3,69.0
+Sabah,lfs_emp_state_q,Q,2022-Q3,1948.2
+Sabah,lfs_u_state_q,Q,2022-Q4,8.1
+Sabah,lfs_p_state_q,Q,2022-Q4,70.6
+Sabah,lfs_emp_state_q,Q,2022-Q4,1999.8
+Sabah,lfs_u_state_q,Q,2023-Q1,7.7
+Sabah,lfs_p_state_q,Q,2023-Q1,70.6
+Sabah,lfs_emp_state_q,Q,2023-Q1,2028.2
+Sabah,lfs_u_state_q,Q,2023-Q2,7.5
+Sabah,lfs_p_state_q,Q,2023-Q2,70.8
+Sabah,lfs_emp_state_q,Q,2023-Q2,2038.1
+Sabah,lfs_u_state_q,Q,2023-Q3,7.5
+Sabah,lfs_p_state_q,Q,2023-Q3,70.6
+Sabah,lfs_emp_state_q,Q,2023-Q3,2045.2
+Sabah,lfs_u_state_q,Q,2023-Q4,7.4
+Sabah,lfs_p_state_q,Q,2023-Q4,70.7
+Sabah,lfs_emp_state_q,Q,2023-Q4,2061.2
+Sabah,lfs_u_state_q,Q,2024-Q1,7.8
+Sabah,lfs_p_state_q,Q,2024-Q1,70.4
+Sabah,lfs_emp_state_q,Q,2024-Q1,1685.2
+Sabah,lfs_u_state_q,Q,2024-Q2,7.5
+Sabah,lfs_p_state_q,Q,2024-Q2,70.6
+Sabah,lfs_emp_state_q,Q,2024-Q2,1711.7
+Sabah,lfs_u_state_q,Q,2024-Q3,7.5
+Sabah,lfs_p_state_q,Q,2024-Q3,70.5
+Sabah,lfs_emp_state_q,Q,2024-Q3,1718.7
+Sabah,lfs_u_state_q,Q,2024-Q4,7.1
+Sabah,lfs_p_state_q,Q,2024-Q4,70.7
+Sabah,lfs_emp_state_q,Q,2024-Q4,1734.9
+Sabah,lfs_u_state_q,Q,2025-Q1,6.0
+Sabah,lfs_p_state_q,Q,2025-Q1,70.5
+Sabah,lfs_emp_state_q,Q,2025-Q1,1758.3
+Sabah,lfs_u_state_q,Q,2025-Q2,6.7
+Sabah,lfs_p_state_q,Q,2025-Q2,70.6
+Sabah,lfs_emp_state_q,Q,2025-Q2,1748.6
+Sabah,lfs_u_state_q,Q,2025-Q3,6.6
+Sabah,lfs_p_state_q,Q,2025-Q3,70.2
+Sabah,lfs_emp_state_q,Q,2025-Q3,1737.1
+Sabah,lfs_u_state_q,Q,2025-Q4,6.0
+Sabah,lfs_p_state_q,Q,2025-Q4,70.4
+Sabah,lfs_emp_state_q,Q,2025-Q4,1764.1
+Sabah,lfs_u_state_q,Q,2026-Q1,5.5
+Sabah,lfs_p_state_q,Q,2026-Q1,70.3
+Sabah,lfs_emp_state_q,Q,2026-Q1,1782.2
+Sabah,lfs_u_state_q,Q,2026-Q2,5.6
+Sabah,lfs_p_state_q,Q,2026-Q2,70.6
+Sabah,lfs_emp_state_q,Q,2026-Q2,1791.9
+Sabah,lfs_u_state_q,Q,2026-Q3,5.8
+Sabah,lfs_p_state_q,Q,2026-Q3,70.8
+Sabah,lfs_emp_state_q,Q,2026-Q3,1798.1
+Sarawak,lfs_u_state_q,Q,2017-Q1,3.2
+Sarawak,lfs_p_state_q,Q,2017-Q1,69.7
+Sarawak,lfs_emp_state_q,Q,2017-Q1,1279.6
+Sarawak,lfs_u_state_q,Q,2017-Q2,3.4
+Sarawak,lfs_p_state_q,Q,2017-Q2,67.9
+Sarawak,lfs_emp_state_q,Q,2017-Q2,1252.2
+Sarawak,lfs_u_state_q,Q,2017-Q3,3.0
+Sarawak,lfs_p_state_q,Q,2017-Q3,66.3
+Sarawak,lfs_emp_state_q,Q,2017-Q3,1227.5
+Sarawak,lfs_u_state_q,Q,2017-Q4,2.6
+Sarawak,lfs_p_state_q,Q,2017-Q4,67.9
+Sarawak,lfs_emp_state_q,Q,2017-Q4,1270.7
+Sarawak,lfs_u_state_q,Q,2018-Q1,3.3
+Sarawak,lfs_p_state_q,Q,2018-Q1,67.1
+Sarawak,lfs_emp_state_q,Q,2018-Q1,1245.7
+Sarawak,lfs_u_state_q,Q,2018-Q2,3.4
+Sarawak,lfs_p_state_q,Q,2018-Q2,67.6
+Sarawak,lfs_emp_state_q,Q,2018-Q2,1263.1
+Sarawak,lfs_u_state_q,Q,2018-Q3,2.9
+Sarawak,lfs_p_state_q,Q,2018-Q3,68.7
+Sarawak,lfs_emp_state_q,Q,2018-Q3,1294.0
+Sarawak,lfs_u_state_q,Q,2018-Q4,3.1
+Sarawak,lfs_p_state_q,Q,2018-Q4,69.7
+Sarawak,lfs_emp_state_q,Q,2018-Q4,1328.0
+Sarawak,lfs_u_state_q,Q,2019-Q1,3.3
+Sarawak,lfs_p_state_q,Q,2019-Q1,70.2
+Sarawak,lfs_emp_state_q,Q,2019-Q1,1334.1
+Sarawak,lfs_u_state_q,Q,2019-Q2,2.6
+Sarawak,lfs_p_state_q,Q,2019-Q2,67.4
+Sarawak,lfs_emp_state_q,Q,2019-Q2,1292.7
+Sarawak,lfs_u_state_q,Q,2019-Q3,3.4
+Sarawak,lfs_p_state_q,Q,2019-Q3,66.6
+Sarawak,lfs_emp_state_q,Q,2019-Q3,1273.1
+Sarawak,lfs_u_state_q,Q,2019-Q4,3.6
+Sarawak,lfs_p_state_q,Q,2019-Q4,68.1
+Sarawak,lfs_emp_state_q,Q,2019-Q4,1303.1
+Sarawak,lfs_u_state_q,Q,2020-Q1,3.3
+Sarawak,lfs_p_state_q,Q,2020-Q1,68.1
+Sarawak,lfs_emp_state_q,Q,2020-Q1,1309.1
+Sarawak,lfs_u_state_q,Q,2020-Q2,5.7
+Sarawak,lfs_p_state_q,Q,2020-Q2,66.8
+Sarawak,lfs_emp_state_q,Q,2020-Q2,1266.2
+Sarawak,lfs_u_state_q,Q,2020-Q3,3.9
+Sarawak,lfs_p_state_q,Q,2020-Q3,67.4
+Sarawak,lfs_emp_state_q,Q,2020-Q3,1305.6
+Sarawak,lfs_u_state_q,Q,2020-Q4,4.5
+Sarawak,lfs_p_state_q,Q,2020-Q4,67.1
+Sarawak,lfs_emp_state_q,Q,2020-Q4,1293.4
+Sarawak,lfs_u_state_q,Q,2021-Q1,4.7
+Sarawak,lfs_p_state_q,Q,2021-Q1,67.5
+Sarawak,lfs_emp_state_q,Q,2021-Q1,1301.5
+Sarawak,lfs_u_state_q,Q,2021-Q2,4.4
+Sarawak,lfs_p_state_q,Q,2021-Q2,69.4
+Sarawak,lfs_emp_state_q,Q,2021-Q2,1356.1
+Sarawak,lfs_u_state_q,Q,2021-Q3,4.6
+Sarawak,lfs_p_state_q,Q,2021-Q3,69.7
+Sarawak,lfs_emp_state_q,Q,2021-Q3,1354.3
+Sarawak,lfs_u_state_q,Q,2021-Q4,4.0
+Sarawak,lfs_p_state_q,Q,2021-Q4,70.5
+Sarawak,lfs_emp_state_q,Q,2021-Q4,1384.1
+Sarawak,lfs_u_state_q,Q,2022-Q1,3.2
+Sarawak,lfs_p_state_q,Q,2022-Q1,70.5
+Sarawak,lfs_emp_state_q,Q,2022-Q1,1395.0
+Sarawak,lfs_u_state_q,Q,2022-Q2,3.3
+Sarawak,lfs_p_state_q,Q,2022-Q2,70.8
+Sarawak,lfs_emp_state_q,Q,2022-Q2,1404.9
+Sarawak,lfs_u_state_q,Q,2022-Q3,3.0
+Sarawak,lfs_p_state_q,Q,2022-Q3,69.8
+Sarawak,lfs_emp_state_q,Q,2022-Q3,1400.1
+Sarawak,lfs_u_state_q,Q,2022-Q4,3.1
+Sarawak,lfs_p_state_q,Q,2022-Q4,69.8
+Sarawak,lfs_emp_state_q,Q,2022-Q4,1405.3
+Sarawak,lfs_u_state_q,Q,2023-Q1,3.4
+Sarawak,lfs_p_state_q,Q,2023-Q1,69.4
+Sarawak,lfs_emp_state_q,Q,2023-Q1,1393.5
+Sarawak,lfs_u_state_q,Q,2023-Q2,3.6
+Sarawak,lfs_p_state_q,Q,2023-Q2,69.8
+Sarawak,lfs_emp_state_q,Q,2023-Q2,1403.1
+Sarawak,lfs_u_state_q,Q,2023-Q3,3.4
+Sarawak,lfs_p_state_q,Q,2023-Q3,69.9
+Sarawak,lfs_emp_state_q,Q,2023-Q3,1414.9
+Sarawak,lfs_u_state_q,Q,2023-Q4,3.4
+Sarawak,lfs_p_state_q,Q,2023-Q4,70.5
+Sarawak,lfs_emp_state_q,Q,2023-Q4,1428.2
+Sarawak,lfs_u_state_q,Q,2024-Q1,3.4
+Sarawak,lfs_p_state_q,Q,2024-Q1,69.3
+Sarawak,lfs_emp_state_q,Q,2024-Q1,1197.7
+Sarawak,lfs_u_state_q,Q,2024-Q2,3.3
+Sarawak,lfs_p_state_q,Q,2024-Q2,69.6
+Sarawak,lfs_emp_state_q,Q,2024-Q2,1211.1
+Sarawak,lfs_u_state_q,Q,2024-Q3,3.0
+Sarawak,lfs_p_state_q,Q,2024-Q3,69.7
+Sarawak,lfs_emp_state_q,Q,2024-Q3,1216.8
+Sarawak,lfs_u_state_q,Q,2024-Q4,3.3
+Sarawak,lfs_p_state_q,Q,2024-Q4,70.0
+Sarawak,lfs_emp_state_q,Q,2024-Q4,1218.0
+Sarawak,lfs_u_state_q,Q,2025-Q1,3.3
+Sarawak,lfs_p_state_q,Q,2025-Q1,69.8
+Sarawak,lfs_emp_state_q,Q,2025-Q1,1215.3
+Sarawak,lfs_u_state_q,Q,2025-Q2,3.2
+Sarawak,lfs_p_state_q,Q,2025-Q2,70.0
+Sarawak,lfs_emp_state_q,Q,2025-Q2,1222.6
+Sarawak,lfs_u_state_q,Q,2025-Q3,3.0
+Sarawak,lfs_p_state_q,Q,2025-Q3,69.6
+Sarawak,lfs_emp_state_q,Q,2025-Q3,1224.8
+Sarawak,lfs_u_state_q,Q,2025-Q4,3.1
+Sarawak,lfs_p_state_q,Q,2025-Q4,69.8
+Sarawak,lfs_emp_state_q,Q,2025-Q4,1222.1
+Sarawak,lfs_u_state_q,Q,2026-Q1,3.4
+Sarawak,lfs_p_state_q,Q,2026-Q1,69.7
+Sarawak,lfs_emp_state_q,Q,2026-Q1,1219.8
+Sarawak,lfs_u_state_q,Q,2026-Q2,3.3
+Sarawak,lfs_p_state_q,Q,2026-Q2,69.9
+Sarawak,lfs_emp_state_q,Q,2026-Q2,1225.8
+Sarawak,lfs_u_state_q,Q,2026-Q3,3.0
+Sarawak,lfs_p_state_q,Q,2026-Q3,70.1
+Sarawak,lfs_emp_state_q,Q,2026-Q3,1235.2
+Selangor,lfs_u_state_q,Q,2017-Q1,3.4
+Selangor,lfs_p_state_q,Q,2017-Q1,73.6
+Selangor,lfs_emp_state_q,Q,2017-Q1,3223.1
+Selangor,lfs_u_state_q,Q,2017-Q2,2.6
+Selangor,lfs_p_state_q,Q,2017-Q2,73.9
+Selangor,lfs_emp_state_q,Q,2017-Q2,3284.2
+Selangor,lfs_u_state_q,Q,2017-Q3,2.7
+Selangor,lfs_p_state_q,Q,2017-Q3,76.1
+Selangor,lfs_emp_state_q,Q,2017-Q3,3397.8
+Selangor,lfs_u_state_q,Q,2017-Q4,2.6
+Selangor,lfs_p_state_q,Q,2017-Q4,76.1
+Selangor,lfs_emp_state_q,Q,2017-Q4,3411.4
+Selangor,lfs_u_state_q,Q,2018-Q1,2.3
+Selangor,lfs_p_state_q,Q,2018-Q1,74.5
+Selangor,lfs_emp_state_q,Q,2018-Q1,3363.1
+Selangor,lfs_u_state_q,Q,2018-Q2,3.0
+Selangor,lfs_p_state_q,Q,2018-Q2,76.1
+Selangor,lfs_emp_state_q,Q,2018-Q2,3429.4
+Selangor,lfs_u_state_q,Q,2018-Q3,2.9
+Selangor,lfs_p_state_q,Q,2018-Q3,77.4
+Selangor,lfs_emp_state_q,Q,2018-Q3,3507.3
+Selangor,lfs_u_state_q,Q,2018-Q4,3.2
+Selangor,lfs_p_state_q,Q,2018-Q4,75.1
+Selangor,lfs_emp_state_q,Q,2018-Q4,3399.8
+Selangor,lfs_u_state_q,Q,2019-Q1,2.9
+Selangor,lfs_p_state_q,Q,2019-Q1,74.8
+Selangor,lfs_emp_state_q,Q,2019-Q1,3412.1
+Selangor,lfs_u_state_q,Q,2019-Q2,2.5
+Selangor,lfs_p_state_q,Q,2019-Q2,74.0
+Selangor,lfs_emp_state_q,Q,2019-Q2,3407.6
+Selangor,lfs_u_state_q,Q,2019-Q3,2.1
+Selangor,lfs_p_state_q,Q,2019-Q3,78.6
+Selangor,lfs_emp_state_q,Q,2019-Q3,3651.4
+Selangor,lfs_u_state_q,Q,2019-Q4,2.4
+Selangor,lfs_p_state_q,Q,2019-Q4,76.5
+Selangor,lfs_emp_state_q,Q,2019-Q4,3559.9
+Selangor,lfs_u_state_q,Q,2020-Q1,2.3
+Selangor,lfs_p_state_q,Q,2020-Q1,73.6
+Selangor,lfs_emp_state_q,Q,2020-Q1,3443.8
+Selangor,lfs_u_state_q,Q,2020-Q2,4.6
+Selangor,lfs_p_state_q,Q,2020-Q2,73.4
+Selangor,lfs_emp_state_q,Q,2020-Q2,3367.7
+Selangor,lfs_u_state_q,Q,2020-Q3,4.8
+Selangor,lfs_p_state_q,Q,2020-Q3,76.2
+Selangor,lfs_emp_state_q,Q,2020-Q3,3511.9
+Selangor,lfs_u_state_q,Q,2020-Q4,4.5
+Selangor,lfs_p_state_q,Q,2020-Q4,79.8
+Selangor,lfs_emp_state_q,Q,2020-Q4,3707.0
+Selangor,lfs_u_state_q,Q,2021-Q1,4.5
+Selangor,lfs_p_state_q,Q,2021-Q1,78.8
+Selangor,lfs_emp_state_q,Q,2021-Q1,3708.5
+Selangor,lfs_u_state_q,Q,2021-Q2,4.4
+Selangor,lfs_p_state_q,Q,2021-Q2,74.9
+Selangor,lfs_emp_state_q,Q,2021-Q2,3550.5
+Selangor,lfs_u_state_q,Q,2021-Q3,3.6
+Selangor,lfs_p_state_q,Q,2021-Q3,74.7
+Selangor,lfs_emp_state_q,Q,2021-Q3,3583.9
+Selangor,lfs_u_state_q,Q,2021-Q4,2.9
+Selangor,lfs_p_state_q,Q,2021-Q4,74.1
+Selangor,lfs_emp_state_q,Q,2021-Q4,3553.3
+Selangor,lfs_u_state_q,Q,2022-Q1,3.2
+Selangor,lfs_p_state_q,Q,2022-Q1,75.1
+Selangor,lfs_emp_state_q,Q,2022-Q1,3597.5
+Selangor,lfs_u_state_q,Q,2022-Q2,2.9
+Selangor,lfs_p_state_q,Q,2022-Q2,75.7
+Selangor,lfs_emp_state_q,Q,2022-Q2,3649.7
+Selangor,lfs_u_state_q,Q,2022-Q3,3.2
+Selangor,lfs_p_state_q,Q,2022-Q3,75.5
+Selangor,lfs_emp_state_q,Q,2022-Q3,3647.1
+Selangor,lfs_u_state_q,Q,2022-Q4,2.9
+Selangor,lfs_p_state_q,Q,2022-Q4,75.9
+Selangor,lfs_emp_state_q,Q,2022-Q4,3697.4
+Selangor,lfs_u_state_q,Q,2023-Q1,2.6
+Selangor,lfs_p_state_q,Q,2023-Q1,76.5
+Selangor,lfs_emp_state_q,Q,2023-Q1,3750.9
+Selangor,lfs_u_state_q,Q,2023-Q2,2.5
+Selangor,lfs_p_state_q,Q,2023-Q2,77.1
+Selangor,lfs_emp_state_q,Q,2023-Q2,3791.3
+Selangor,lfs_u_state_q,Q,2023-Q3,2.3
+Selangor,lfs_p_state_q,Q,2023-Q3,77.0
+Selangor,lfs_emp_state_q,Q,2023-Q3,3814.4
+Selangor,lfs_u_state_q,Q,2023-Q4,2.3
+Selangor,lfs_p_state_q,Q,2023-Q4,76.2
+Selangor,lfs_emp_state_q,Q,2023-Q4,3813.2
+Selangor,lfs_u_state_q,Q,2024-Q1,2.4
+Selangor,lfs_p_state_q,Q,2024-Q1,77.0
+Selangor,lfs_emp_state_q,Q,2024-Q1,3927.6
+Selangor,lfs_u_state_q,Q,2024-Q2,2.6
+Selangor,lfs_p_state_q,Q,2024-Q2,76.9
+Selangor,lfs_emp_state_q,Q,2024-Q2,3965.1
+Selangor,lfs_u_state_q,Q,2024-Q3,2.6
+Selangor,lfs_p_state_q,Q,2024-Q3,76.8
+Selangor,lfs_emp_state_q,Q,2024-Q3,4020.7
+Selangor,lfs_u_state_q,Q,2024-Q4,2.3
+Selangor,lfs_p_state_q,Q,2024-Q4,77.2
+Selangor,lfs_emp_state_q,Q,2024-Q4,4004.6
+Selangor,lfs_u_state_q,Q,2025-Q1,2.3
+Selangor,lfs_p_state_q,Q,2025-Q1,77.4
+Selangor,lfs_emp_state_q,Q,2025-Q1,3986.8
+Selangor,lfs_u_state_q,Q,2025-Q2,2.3
+Selangor,lfs_p_state_q,Q,2025-Q2,77.1
+Selangor,lfs_emp_state_q,Q,2025-Q2,3976.7
+Selangor,lfs_u_state_q,Q,2025-Q3,2.1
+Selangor,lfs_p_state_q,Q,2025-Q3,77.3
+Selangor,lfs_emp_state_q,Q,2025-Q3,3937.7
+Selangor,lfs_u_state_q,Q,2025-Q4,2.1
+Selangor,lfs_p_state_q,Q,2025-Q4,77.8
+Selangor,lfs_emp_state_q,Q,2025-Q4,4026.9
+Selangor,lfs_u_state_q,Q,2026-Q1,2.0
+Selangor,lfs_p_state_q,Q,2026-Q1,78.0
+Selangor,lfs_emp_state_q,Q,2026-Q1,4053.9
+Selangor,lfs_u_state_q,Q,2026-Q2,2.1
+Selangor,lfs_p_state_q,Q,2026-Q2,77.9
+Selangor,lfs_emp_state_q,Q,2026-Q2,4047.7
+Selangor,lfs_u_state_q,Q,2026-Q3,2.0
+Selangor,lfs_p_state_q,Q,2026-Q3,78.2
+Selangor,lfs_emp_state_q,Q,2026-Q3,4077.7
+Terengganu,lfs_u_state_q,Q,2017-Q1,4.2
+Terengganu,lfs_p_state_q,Q,2017-Q1,61.6
+Terengganu,lfs_emp_state_q,Q,2017-Q1,447.2
+Terengganu,lfs_u_state_q,Q,2017-Q2,5.2
+Terengganu,lfs_p_state_q,Q,2017-Q2,60.1
+Terengganu,lfs_emp_state_q,Q,2017-Q2,432.1
+Terengganu,lfs_u_state_q,Q,2017-Q3,5.3
+Terengganu,lfs_p_state_q,Q,2017-Q3,59.5
+Terengganu,lfs_emp_state_q,Q,2017-Q3,430.1
+Terengganu,lfs_u_state_q,Q,2017-Q4,5.2
+Terengganu,lfs_p_state_q,Q,2017-Q4,60.7
+Terengganu,lfs_emp_state_q,Q,2017-Q4,442.9
+Terengganu,lfs_u_state_q,Q,2018-Q1,4.8
+Terengganu,lfs_p_state_q,Q,2018-Q1,60.4
+Terengganu,lfs_emp_state_q,Q,2018-Q1,446.1
+Terengganu,lfs_u_state_q,Q,2018-Q2,5.6
+Terengganu,lfs_p_state_q,Q,2018-Q2,60.2
+Terengganu,lfs_emp_state_q,Q,2018-Q2,442.4
+Terengganu,lfs_u_state_q,Q,2018-Q3,4.9
+Terengganu,lfs_p_state_q,Q,2018-Q3,60.4
+Terengganu,lfs_emp_state_q,Q,2018-Q3,451.4
+Terengganu,lfs_u_state_q,Q,2018-Q4,4.1
+Terengganu,lfs_p_state_q,Q,2018-Q4,60.6
+Terengganu,lfs_emp_state_q,Q,2018-Q4,458.7
+Terengganu,lfs_u_state_q,Q,2019-Q1,4.0
+Terengganu,lfs_p_state_q,Q,2019-Q1,60.8
+Terengganu,lfs_emp_state_q,Q,2019-Q1,463.7
+Terengganu,lfs_u_state_q,Q,2019-Q2,4.0
+Terengganu,lfs_p_state_q,Q,2019-Q2,60.9
+Terengganu,lfs_emp_state_q,Q,2019-Q2,465.9
+Terengganu,lfs_u_state_q,Q,2019-Q3,3.2
+Terengganu,lfs_p_state_q,Q,2019-Q3,61.9
+Terengganu,lfs_emp_state_q,Q,2019-Q3,481.0
+Terengganu,lfs_u_state_q,Q,2019-Q4,3.3
+Terengganu,lfs_p_state_q,Q,2019-Q4,61.3
+Terengganu,lfs_emp_state_q,Q,2019-Q4,478.7
+Terengganu,lfs_u_state_q,Q,2020-Q1,3.3
+Terengganu,lfs_p_state_q,Q,2020-Q1,62.0
+Terengganu,lfs_emp_state_q,Q,2020-Q1,487.1
+Terengganu,lfs_u_state_q,Q,2020-Q2,3.8
+Terengganu,lfs_p_state_q,Q,2020-Q2,59.8
+Terengganu,lfs_emp_state_q,Q,2020-Q2,469.8
+Terengganu,lfs_u_state_q,Q,2020-Q3,3.9
+Terengganu,lfs_p_state_q,Q,2020-Q3,55.9
+Terengganu,lfs_emp_state_q,Q,2020-Q3,440.7
+Terengganu,lfs_u_state_q,Q,2020-Q4,4.0
+Terengganu,lfs_p_state_q,Q,2020-Q4,59.0
+Terengganu,lfs_emp_state_q,Q,2020-Q4,466.2
+Terengganu,lfs_u_state_q,Q,2021-Q1,3.7
+Terengganu,lfs_p_state_q,Q,2021-Q1,59.5
+Terengganu,lfs_emp_state_q,Q,2021-Q1,474.2
+Terengganu,lfs_u_state_q,Q,2021-Q2,4.2
+Terengganu,lfs_p_state_q,Q,2021-Q2,57.2
+Terengganu,lfs_emp_state_q,Q,2021-Q2,460.5
+Terengganu,lfs_u_state_q,Q,2021-Q3,4.4
+Terengganu,lfs_p_state_q,Q,2021-Q3,56.6
+Terengganu,lfs_emp_state_q,Q,2021-Q3,451.8
+Terengganu,lfs_u_state_q,Q,2021-Q4,4.1
+Terengganu,lfs_p_state_q,Q,2021-Q4,57.5
+Terengganu,lfs_emp_state_q,Q,2021-Q4,464.7
+Terengganu,lfs_u_state_q,Q,2022-Q1,4.5
+Terengganu,lfs_p_state_q,Q,2022-Q1,58.9
+Terengganu,lfs_emp_state_q,Q,2022-Q1,476.3
+Terengganu,lfs_u_state_q,Q,2022-Q2,4.4
+Terengganu,lfs_p_state_q,Q,2022-Q2,59.0
+Terengganu,lfs_emp_state_q,Q,2022-Q2,479.4
+Terengganu,lfs_u_state_q,Q,2022-Q3,4.3
+Terengganu,lfs_p_state_q,Q,2022-Q3,58.8
+Terengganu,lfs_emp_state_q,Q,2022-Q3,482.1
+Terengganu,lfs_u_state_q,Q,2022-Q4,4.3
+Terengganu,lfs_p_state_q,Q,2022-Q4,59.8
+Terengganu,lfs_emp_state_q,Q,2022-Q4,492.0
+Terengganu,lfs_u_state_q,Q,2023-Q1,4.2
+Terengganu,lfs_p_state_q,Q,2023-Q1,60.3
+Terengganu,lfs_emp_state_q,Q,2023-Q1,499.4
+Terengganu,lfs_u_state_q,Q,2023-Q2,4.5
+Terengganu,lfs_p_state_q,Q,2023-Q2,60.5
+Terengganu,lfs_emp_state_q,Q,2023-Q2,502.3
+Terengganu,lfs_u_state_q,Q,2023-Q3,4.4
+Terengganu,lfs_p_state_q,Q,2023-Q3,60.1
+Terengganu,lfs_emp_state_q,Q,2023-Q3,500.1
+Terengganu,lfs_u_state_q,Q,2023-Q4,4.6
+Terengganu,lfs_p_state_q,Q,2023-Q4,60.0
+Terengganu,lfs_emp_state_q,Q,2023-Q4,500.1
+Terengganu,lfs_u_state_q,Q,2024-Q1,3.9
+Terengganu,lfs_p_state_q,Q,2024-Q1,60.8
+Terengganu,lfs_emp_state_q,Q,2024-Q1,475.1
+Terengganu,lfs_u_state_q,Q,2024-Q2,3.5
+Terengganu,lfs_p_state_q,Q,2024-Q2,61.1
+Terengganu,lfs_emp_state_q,Q,2024-Q2,479.8
+Terengganu,lfs_u_state_q,Q,2024-Q3,3.1
+Terengganu,lfs_p_state_q,Q,2024-Q3,60.9
+Terengganu,lfs_emp_state_q,Q,2024-Q3,482.1
+Terengganu,lfs_u_state_q,Q,2024-Q4,3.2
+Terengganu,lfs_p_state_q,Q,2024-Q4,61.4
+Terengganu,lfs_emp_state_q,Q,2024-Q4,487.0
+Terengganu,lfs_u_state_q,Q,2025-Q1,2.9
+Terengganu,lfs_p_state_q,Q,2025-Q1,61.2
+Terengganu,lfs_emp_state_q,Q,2025-Q1,489.5
+Terengganu,lfs_u_state_q,Q,2025-Q2,2.8
+Terengganu,lfs_p_state_q,Q,2025-Q2,61.6
+Terengganu,lfs_emp_state_q,Q,2025-Q2,493.6
+Terengganu,lfs_u_state_q,Q,2025-Q3,2.9
+Terengganu,lfs_p_state_q,Q,2025-Q3,61.6
+Terengganu,lfs_emp_state_q,Q,2025-Q3,499.2
+Terengganu,lfs_u_state_q,Q,2025-Q4,3.0
+Terengganu,lfs_p_state_q,Q,2025-Q4,61.5
+Terengganu,lfs_emp_state_q,Q,2025-Q4,494.9
+Terengganu,lfs_u_state_q,Q,2026-Q1,3.2
+Terengganu,lfs_p_state_q,Q,2026-Q1,61.3
+Terengganu,lfs_emp_state_q,Q,2026-Q1,493.1
+Terengganu,lfs_u_state_q,Q,2026-Q2,2.9
+Terengganu,lfs_p_state_q,Q,2026-Q2,61.3
+Terengganu,lfs_emp_state_q,Q,2026-Q2,497.6
+Terengganu,lfs_u_state_q,Q,2026-Q3,2.8
+Terengganu,lfs_p_state_q,Q,2026-Q3,60.9
+Terengganu,lfs_emp_state_q,Q,2026-Q3,496.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2017-Q1,3.4
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2017-Q1,66.8
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2017-Q1,817.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2017-Q2,3.6
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2017-Q2,69.6
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2017-Q2,852.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2017-Q3,2.6
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2017-Q3,70.2
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2017-Q3,866.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2017-Q4,2.7
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2017-Q4,68.9
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2017-Q4,852.8
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2018-Q1,2.8
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2018-Q1,69.5
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2018-Q1,837.5
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2018-Q2,2.2
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2018-Q2,66.6
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2018-Q2,805.4
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2018-Q3,2.2
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2018-Q3,67.3
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2018-Q3,820.8
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2018-Q4,2.4
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2018-Q4,66.5
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2018-Q4,801.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2019-Q1,2.3
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2019-Q1,68.7
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2019-Q1,833.1
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2019-Q2,3.2
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2019-Q2,70.9
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2019-Q2,848.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2019-Q3,2.5
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2019-Q3,72.3
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2019-Q3,871.4
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2019-Q4,2.5
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2019-Q4,68.1
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2019-Q4,813.6
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2020-Q1,2.6
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2020-Q1,72.5
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2020-Q1,877.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2020-Q2,3.8
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2020-Q2,71.9
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2020-Q2,850.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2020-Q3,3.7
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2020-Q3,72.6
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2020-Q3,859.5
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2020-Q4,4.9
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2020-Q4,73.4
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2020-Q4,848.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2021-Q1,4.9
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2021-Q1,74.8
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2021-Q1,874.1
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2021-Q2,4.7
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2021-Q2,73.4
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2021-Q2,875.0
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2021-Q3,4.8
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2021-Q3,73.6
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2021-Q3,857.5
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2021-Q4,5.0
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2021-Q4,74.7
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2021-Q4,872.6
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2022-Q1,4.8
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2022-Q1,74.5
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2022-Q1,859.5
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2022-Q2,4.3
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2022-Q2,74.4
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2022-Q2,859.9
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2022-Q3,3.5
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2022-Q3,73.8
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2022-Q3,857.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2022-Q4,3.2
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2022-Q4,71.8
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2022-Q4,831.6
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2023-Q1,3.2
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2023-Q1,73.1
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2023-Q1,857.3
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2023-Q2,3.4
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2023-Q2,73.1
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2023-Q2,844.4
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2023-Q3,3.4
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2023-Q3,73.4
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2023-Q3,846.0
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2023-Q4,3.3
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2023-Q4,73.7
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2023-Q4,845.8
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2024-Q1,3.0
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2024-Q1,75.1
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2024-Q1,1134.4
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2024-Q2,2.9
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2024-Q2,75.5
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2024-Q2,1155.8
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2024-Q3,2.7
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2024-Q3,75.2
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2024-Q3,1154.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2024-Q4,2.8
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2024-Q4,75.1
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2024-Q4,1159.3
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2025-Q1,3.0
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2025-Q1,75.5
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2025-Q1,1158.5
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2025-Q2,2.9
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2025-Q2,75.6
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2025-Q2,1155.8
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2025-Q3,3.0
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2025-Q3,75.9
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2025-Q3,1174.2
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2025-Q4,3.2
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2025-Q4,75.7
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2025-Q4,1163.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2026-Q1,3.4
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2026-Q1,76.0
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2026-Q1,1169.6
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2026-Q2,3.5
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2026-Q2,76.0
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2026-Q2,1168.7
+W.P. Kuala Lumpur,lfs_u_state_q,Q,2026-Q3,3.4
+W.P. Kuala Lumpur,lfs_p_state_q,Q,2026-Q3,76.3
+W.P. Kuala Lumpur,lfs_emp_state_q,Q,2026-Q3,1174.2
+W.P. Labuan,lfs_u_state_q,Q,2017-Q1,7.5
+W.P. Labuan,lfs_p_state_q,Q,2017-Q1,65.2
+W.P. Labuan,lfs_emp_state_q,Q,2017-Q1,39.4
+W.P. Labuan,lfs_u_state_q,Q,2017-Q2,9.4
+W.P. Labuan,lfs_p_state_q,Q,2017-Q2,60.9
+W.P. Labuan,lfs_emp_state_q,Q,2017-Q2,36.5
+W.P. Labuan,lfs_u_state_q,Q,2017-Q3,8.7
+W.P. Labuan,lfs_p_state_q,Q,2017-Q3,63.3
+W.P. Labuan,lfs_emp_state_q,Q,2017-Q3,38.5
+W.P. Labuan,lfs_u_state_q,Q,2017-Q4,7.6
+W.P. Labuan,lfs_p_state_q,Q,2017-Q4,63.7
+W.P. Labuan,lfs_emp_state_q,Q,2017-Q4,39.4
+W.P. Labuan,lfs_u_state_q,Q,2018-Q1,6.7
+W.P. Labuan,lfs_p_state_q,Q,2018-Q1,67.2
+W.P. Labuan,lfs_emp_state_q,Q,2018-Q1,42.0
+W.P. Labuan,lfs_u_state_q,Q,2018-Q2,5.1
+W.P. Labuan,lfs_p_state_q,Q,2018-Q2,68.4
+W.P. Labuan,lfs_emp_state_q,Q,2018-Q2,44.8
+W.P. Labuan,lfs_u_state_q,Q,2018-Q3,3.5
+W.P. Labuan,lfs_p_state_q,Q,2018-Q3,59.3
+W.P. Labuan,lfs_emp_state_q,Q,2018-Q3,39.4
+W.P. Labuan,lfs_u_state_q,Q,2018-Q4,3.6
+W.P. Labuan,lfs_p_state_q,Q,2018-Q4,60.6
+W.P. Labuan,lfs_emp_state_q,Q,2018-Q4,40.4
+W.P. Labuan,lfs_u_state_q,Q,2019-Q1,4.8
+W.P. Labuan,lfs_p_state_q,Q,2019-Q1,62.3
+W.P. Labuan,lfs_emp_state_q,Q,2019-Q1,40.7
+W.P. Labuan,lfs_u_state_q,Q,2019-Q2,4.6
+W.P. Labuan,lfs_p_state_q,Q,2019-Q2,65.6
+W.P. Labuan,lfs_emp_state_q,Q,2019-Q2,43.4
+W.P. Labuan,lfs_u_state_q,Q,2019-Q3,2.6
+W.P. Labuan,lfs_p_state_q,Q,2019-Q3,60.4
+W.P. Labuan,lfs_emp_state_q,Q,2019-Q3,41.2
+W.P. Labuan,lfs_u_state_q,Q,2019-Q4,4.2
+W.P. Labuan,lfs_p_state_q,Q,2019-Q4,59.4
+W.P. Labuan,lfs_emp_state_q,Q,2019-Q4,39.4
+W.P. Labuan,lfs_u_state_q,Q,2020-Q1,2.5
+W.P. Labuan,lfs_p_state_q,Q,2020-Q1,63.6
+W.P. Labuan,lfs_emp_state_q,Q,2020-Q1,44.4
+W.P. Labuan,lfs_u_state_q,Q,2020-Q2,6.4
+W.P. Labuan,lfs_p_state_q,Q,2020-Q2,63.1
+W.P. Labuan,lfs_emp_state_q,Q,2020-Q2,42.7
+W.P. Labuan,lfs_u_state_q,Q,2020-Q3,5.7
+W.P. Labuan,lfs_p_state_q,Q,2020-Q3,64.6
+W.P. Labuan,lfs_emp_state_q,Q,2020-Q3,45.1
+W.P. Labuan,lfs_u_state_q,Q,2020-Q4,8.2
+W.P. Labuan,lfs_p_state_q,Q,2020-Q4,65.9
+W.P. Labuan,lfs_emp_state_q,Q,2020-Q4,43.2
+W.P. Labuan,lfs_u_state_q,Q,2021-Q1,9.0
+W.P. Labuan,lfs_p_state_q,Q,2021-Q1,67.0
+W.P. Labuan,lfs_emp_state_q,Q,2021-Q1,45.5
+W.P. Labuan,lfs_u_state_q,Q,2021-Q2,8.8
+W.P. Labuan,lfs_p_state_q,Q,2021-Q2,65.9
+W.P. Labuan,lfs_emp_state_q,Q,2021-Q2,44.4
+W.P. Labuan,lfs_u_state_q,Q,2021-Q3,8.2
+W.P. Labuan,lfs_p_state_q,Q,2021-Q3,67.1
+W.P. Labuan,lfs_emp_state_q,Q,2021-Q3,47.0
+W.P. Labuan,lfs_u_state_q,Q,2021-Q4,7.6
+W.P. Labuan,lfs_p_state_q,Q,2021-Q4,68.1
+W.P. Labuan,lfs_emp_state_q,Q,2021-Q4,47.2
+W.P. Labuan,lfs_u_state_q,Q,2022-Q1,6.9
+W.P. Labuan,lfs_p_state_q,Q,2022-Q1,67.8
+W.P. Labuan,lfs_emp_state_q,Q,2022-Q1,47.0
+W.P. Labuan,lfs_u_state_q,Q,2022-Q2,7.2
+W.P. Labuan,lfs_p_state_q,Q,2022-Q2,67.9
+W.P. Labuan,lfs_emp_state_q,Q,2022-Q2,46.2
+W.P. Labuan,lfs_u_state_q,Q,2022-Q3,6.9
+W.P. Labuan,lfs_p_state_q,Q,2022-Q3,66.3
+W.P. Labuan,lfs_emp_state_q,Q,2022-Q3,45.9
+W.P. Labuan,lfs_u_state_q,Q,2022-Q4,4.5
+W.P. Labuan,lfs_p_state_q,Q,2022-Q4,66.4
+W.P. Labuan,lfs_emp_state_q,Q,2022-Q4,47.0
+W.P. Labuan,lfs_u_state_q,Q,2023-Q1,5.4
+W.P. Labuan,lfs_p_state_q,Q,2023-Q1,66.1
+W.P. Labuan,lfs_emp_state_q,Q,2023-Q1,46.7
+W.P. Labuan,lfs_u_state_q,Q,2023-Q2,7.3
+W.P. Labuan,lfs_p_state_q,Q,2023-Q2,66.3
+W.P. Labuan,lfs_emp_state_q,Q,2023-Q2,48.0
+W.P. Labuan,lfs_u_state_q,Q,2023-Q3,7.3
+W.P. Labuan,lfs_p_state_q,Q,2023-Q3,66.8
+W.P. Labuan,lfs_emp_state_q,Q,2023-Q3,45.8
+W.P. Labuan,lfs_u_state_q,Q,2023-Q4,7.0
+W.P. Labuan,lfs_p_state_q,Q,2023-Q4,66.9
+W.P. Labuan,lfs_emp_state_q,Q,2023-Q4,45.9
+W.P. Labuan,lfs_u_state_q,Q,2024-Q1,6.7
+W.P. Labuan,lfs_p_state_q,Q,2024-Q1,67.2
+W.P. Labuan,lfs_emp_state_q,Q,2024-Q1,44.3
+W.P. Labuan,lfs_u_state_q,Q,2024-Q2,6.7
+W.P. Labuan,lfs_p_state_q,Q,2024-Q2,67.8
+W.P. Labuan,lfs_emp_state_q,Q,2024-Q2,44.3
+W.P. Labuan,lfs_u_state_q,Q,2024-Q3,6.5
+W.P. Labuan,lfs_p_state_q,Q,2024-Q3,67.1
+W.P. Labuan,lfs_emp_state_q,Q,2024-Q3,43.6
+W.P. Labuan,lfs_u_state_q,Q,2024-Q4,6.0
+W.P. Labuan,lfs_p_state_q,Q,2024-Q4,67.0
+W.P. Labuan,lfs_emp_state_q,Q,2024-Q4,44.2
+W.P. Labuan,lfs_u_state_q,Q,2025-Q1,5.6
+W.P. Labuan,lfs_p_state_q,Q,2025-Q1,67.0
+W.P. Labuan,lfs_emp_state_q,Q,2025-Q1,44.2
+W.P. Labuan,lfs_u_state_q,Q,2025-Q2,5.7
+W.P. Labuan,lfs_p_state_q,Q,2025-Q2,67.0
+W.P. Labuan,lfs_emp_state_q,Q,2025-Q2,44.5
+W.P. Labuan,lfs_u_state_q,Q,2025-Q3,5.4
+W.P. Labuan,lfs_p_state_q,Q,2025-Q3,66.7
+W.P. Labuan,lfs_emp_state_q,Q,2025-Q3,43.1
+W.P. Labuan,lfs_u_state_q,Q,2025-Q4,4.9
+W.P. Labuan,lfs_p_state_q,Q,2025-Q4,67.2
+W.P. Labuan,lfs_emp_state_q,Q,2025-Q4,45.0
+W.P. Labuan,lfs_u_state_q,Q,2026-Q1,5.1
+W.P. Labuan,lfs_p_state_q,Q,2026-Q1,67.1
+W.P. Labuan,lfs_emp_state_q,Q,2026-Q1,44.8
+W.P. Labuan,lfs_u_state_q,Q,2026-Q2,4.8
+W.P. Labuan,lfs_p_state_q,Q,2026-Q2,67.4
+W.P. Labuan,lfs_emp_state_q,Q,2026-Q2,45.0
+W.P. Labuan,lfs_u_state_q,Q,2026-Q3,4.6
+W.P. Labuan,lfs_p_state_q,Q,2026-Q3,67.6
+W.P. Labuan,lfs_emp_state_q,Q,2026-Q3,46.2
+W.P. Putrajaya,lfs_u_state_q,Q,2017-Q1,1.3
+W.P. Putrajaya,lfs_p_state_q,Q,2017-Q1,73.1
+W.P. Putrajaya,lfs_emp_state_q,Q,2017-Q1,35.5
+W.P. Putrajaya,lfs_u_state_q,Q,2017-Q2,0.8
+W.P. Putrajaya,lfs_p_state_q,Q,2017-Q2,76.9
+W.P. Putrajaya,lfs_emp_state_q,Q,2017-Q2,38.0
+W.P. Putrajaya,lfs_u_state_q,Q,2017-Q3,1.9
+W.P. Putrajaya,lfs_p_state_q,Q,2017-Q3,76.2
+W.P. Putrajaya,lfs_emp_state_q,Q,2017-Q3,37.6
+W.P. Putrajaya,lfs_u_state_q,Q,2017-Q4,1.9
+W.P. Putrajaya,lfs_p_state_q,Q,2017-Q4,75.6
+W.P. Putrajaya,lfs_emp_state_q,Q,2017-Q4,36.8
+W.P. Putrajaya,lfs_u_state_q,Q,2018-Q1,1.1
+W.P. Putrajaya,lfs_p_state_q,Q,2018-Q1,74.8
+W.P. Putrajaya,lfs_emp_state_q,Q,2018-Q1,37.9
+W.P. Putrajaya,lfs_u_state_q,Q,2018-Q2,1.6
+W.P. Putrajaya,lfs_p_state_q,Q,2018-Q2,75.2
+W.P. Putrajaya,lfs_emp_state_q,Q,2018-Q2,37.9
+W.P. Putrajaya,lfs_u_state_q,Q,2018-Q3,1.2
+W.P. Putrajaya,lfs_p_state_q,Q,2018-Q3,70.3
+W.P. Putrajaya,lfs_emp_state_q,Q,2018-Q3,35.6
+W.P. Putrajaya,lfs_u_state_q,Q,2018-Q4,1.3
+W.P. Putrajaya,lfs_p_state_q,Q,2018-Q4,74.3
+W.P. Putrajaya,lfs_emp_state_q,Q,2018-Q4,37.7
+W.P. Putrajaya,lfs_u_state_q,Q,2019-Q1,1.5
+W.P. Putrajaya,lfs_p_state_q,Q,2019-Q1,73.2
+W.P. Putrajaya,lfs_emp_state_q,Q,2019-Q1,36.6
+W.P. Putrajaya,lfs_u_state_q,Q,2019-Q2,0.9
+W.P. Putrajaya,lfs_p_state_q,Q,2019-Q2,73.6
+W.P. Putrajaya,lfs_emp_state_q,Q,2019-Q2,37.4
+W.P. Putrajaya,lfs_u_state_q,Q,2019-Q3,1.1
+W.P. Putrajaya,lfs_p_state_q,Q,2019-Q3,71.4
+W.P. Putrajaya,lfs_emp_state_q,Q,2019-Q3,36.4
+W.P. Putrajaya,lfs_u_state_q,Q,2019-Q4,0.4
+W.P. Putrajaya,lfs_p_state_q,Q,2019-Q4,72.1
+W.P. Putrajaya,lfs_emp_state_q,Q,2019-Q4,37.0
+W.P. Putrajaya,lfs_u_state_q,Q,2020-Q1,0.2
+W.P. Putrajaya,lfs_p_state_q,Q,2020-Q1,75.3
+W.P. Putrajaya,lfs_emp_state_q,Q,2020-Q1,38.5
+W.P. Putrajaya,lfs_u_state_q,Q,2020-Q2,2.1
+W.P. Putrajaya,lfs_p_state_q,Q,2020-Q2,72.1
+W.P. Putrajaya,lfs_emp_state_q,Q,2020-Q2,35.9
+W.P. Putrajaya,lfs_u_state_q,Q,2020-Q3,1.2
+W.P. Putrajaya,lfs_p_state_q,Q,2020-Q3,73.7
+W.P. Putrajaya,lfs_emp_state_q,Q,2020-Q3,37.1
+W.P. Putrajaya,lfs_u_state_q,Q,2020-Q4,2.1
+W.P. Putrajaya,lfs_p_state_q,Q,2020-Q4,67.9
+W.P. Putrajaya,lfs_emp_state_q,Q,2020-Q4,33.6
+W.P. Putrajaya,lfs_u_state_q,Q,2021-Q1,2.4
+W.P. Putrajaya,lfs_p_state_q,Q,2021-Q1,70.0
+W.P. Putrajaya,lfs_emp_state_q,Q,2021-Q1,35.4
+W.P. Putrajaya,lfs_u_state_q,Q,2021-Q2,1.7
+W.P. Putrajaya,lfs_p_state_q,Q,2021-Q2,68.8
+W.P. Putrajaya,lfs_emp_state_q,Q,2021-Q2,33.2
+W.P. Putrajaya,lfs_u_state_q,Q,2021-Q3,1.0
+W.P. Putrajaya,lfs_p_state_q,Q,2021-Q3,70.2
+W.P. Putrajaya,lfs_emp_state_q,Q,2021-Q3,34.8
+W.P. Putrajaya,lfs_u_state_q,Q,2021-Q4,1.6
+W.P. Putrajaya,lfs_p_state_q,Q,2021-Q4,70.9
+W.P. Putrajaya,lfs_emp_state_q,Q,2021-Q4,35.6
+W.P. Putrajaya,lfs_u_state_q,Q,2022-Q1,1.0
+W.P. Putrajaya,lfs_p_state_q,Q,2022-Q1,70.3
+W.P. Putrajaya,lfs_emp_state_q,Q,2022-Q1,36.2
+W.P. Putrajaya,lfs_u_state_q,Q,2022-Q2,0.9
+W.P. Putrajaya,lfs_p_state_q,Q,2022-Q2,70.7
+W.P. Putrajaya,lfs_emp_state_q,Q,2022-Q2,36.0
+W.P. Putrajaya,lfs_u_state_q,Q,2022-Q3,1.0
+W.P. Putrajaya,lfs_p_state_q,Q,2022-Q3,71.7
+W.P. Putrajaya,lfs_emp_state_q,Q,2022-Q3,36.1
+W.P. Putrajaya,lfs_u_state_q,Q,2022-Q4,1.6
+W.P. Putrajaya,lfs_p_state_q,Q,2022-Q4,77.6
+W.P. Putrajaya,lfs_emp_state_q,Q,2022-Q4,38.6
+W.P. Putrajaya,lfs_u_state_q,Q,2023-Q1,0.8
+W.P. Putrajaya,lfs_p_state_q,Q,2023-Q1,76.5
+W.P. Putrajaya,lfs_emp_state_q,Q,2023-Q1,38.6
+W.P. Putrajaya,lfs_u_state_q,Q,2023-Q2,0.5
+W.P. Putrajaya,lfs_p_state_q,Q,2023-Q2,76.8
+W.P. Putrajaya,lfs_emp_state_q,Q,2023-Q2,38.5
+W.P. Putrajaya,lfs_u_state_q,Q,2023-Q3,0.5
+W.P. Putrajaya,lfs_p_state_q,Q,2023-Q3,75.6
+W.P. Putrajaya,lfs_emp_state_q,Q,2023-Q3,38.3
+W.P. Putrajaya,lfs_u_state_q,Q,2023-Q4,1.5
+W.P. Putrajaya,lfs_p_state_q,Q,2023-Q4,74.4
+W.P. Putrajaya,lfs_emp_state_q,Q,2023-Q4,37.8
+W.P. Putrajaya,lfs_u_state_q,Q,2024-Q1,1.8
+W.P. Putrajaya,lfs_p_state_q,Q,2024-Q1,79.1
+W.P. Putrajaya,lfs_emp_state_q,Q,2024-Q1,59.1
+W.P. Putrajaya,lfs_u_state_q,Q,2024-Q2,1.9
+W.P. Putrajaya,lfs_p_state_q,Q,2024-Q2,79.6
+W.P. Putrajaya,lfs_emp_state_q,Q,2024-Q2,60.4
+W.P. Putrajaya,lfs_u_state_q,Q,2024-Q3,1.6
+W.P. Putrajaya,lfs_p_state_q,Q,2024-Q3,79.0
+W.P. Putrajaya,lfs_emp_state_q,Q,2024-Q3,60.3
+W.P. Putrajaya,lfs_u_state_q,Q,2024-Q4,2.0
+W.P. Putrajaya,lfs_p_state_q,Q,2024-Q4,78.7
+W.P. Putrajaya,lfs_emp_state_q,Q,2024-Q4,60.0
+W.P. Putrajaya,lfs_u_state_q,Q,2025-Q1,1.3
+W.P. Putrajaya,lfs_p_state_q,Q,2025-Q1,79.3
+W.P. Putrajaya,lfs_emp_state_q,Q,2025-Q1,61.3
+W.P. Putrajaya,lfs_u_state_q,Q,2025-Q2,1.4
+W.P. Putrajaya,lfs_p_state_q,Q,2025-Q2,79.6
+W.P. Putrajaya,lfs_emp_state_q,Q,2025-Q2,62.1
+W.P. Putrajaya,lfs_u_state_q,Q,2025-Q3,1.7
+W.P. Putrajaya,lfs_p_state_q,Q,2025-Q3,79.5
+W.P. Putrajaya,lfs_emp_state_q,Q,2025-Q3,62.0
+W.P. Putrajaya,lfs_u_state_q,Q,2025-Q4,1.7
+W.P. Putrajaya,lfs_p_state_q,Q,2025-Q4,79.4
+W.P. Putrajaya,lfs_emp_state_q,Q,2025-Q4,62.1
+W.P. Putrajaya,lfs_u_state_q,Q,2026-Q1,1.3
+W.P. Putrajaya,lfs_p_state_q,Q,2026-Q1,79.2
+W.P. Putrajaya,lfs_emp_state_q,Q,2026-Q1,62.0
+W.P. Putrajaya,lfs_u_state_q,Q,2026-Q2,1.3
+W.P. Putrajaya,lfs_p_state_q,Q,2026-Q2,79.4
+W.P. Putrajaya,lfs_emp_state_q,Q,2026-Q2,63.9
+W.P. Putrajaya,lfs_u_state_q,Q,2026-Q3,1.3
+W.P. Putrajaya,lfs_p_state_q,Q,2026-Q3,79.5
+W.P. Putrajaya,lfs_emp_state_q,Q,2026-Q3,64.1
+MYS,lfs_u_dispersion_q,Q,2017-Q1,1.511
+MYS,lfs_u_range_q,Q,2017-Q1,6.2
+MYS,lfs_u_dispersion_q,Q,2017-Q2,2.001
+MYS,lfs_u_range_q,Q,2017-Q2,8.6
+MYS,lfs_u_dispersion_q,Q,2017-Q3,1.846
+MYS,lfs_u_range_q,Q,2017-Q3,8.1
+MYS,lfs_u_dispersion_q,Q,2017-Q4,1.588
+MYS,lfs_u_range_q,Q,2017-Q4,6.4
+MYS,lfs_u_dispersion_q,Q,2018-Q1,1.615
+MYS,lfs_u_range_q,Q,2018-Q1,5.8
+MYS,lfs_u_dispersion_q,Q,2018-Q2,1.286
+MYS,lfs_u_range_q,Q,2018-Q2,4.4
+MYS,lfs_u_dispersion_q,Q,2018-Q3,1.324
+MYS,lfs_u_range_q,Q,2018-Q3,5.4
+MYS,lfs_u_dispersion_q,Q,2018-Q4,1.039
+MYS,lfs_u_range_q,Q,2018-Q4,4.0
+MYS,lfs_u_dispersion_q,Q,2019-Q1,1.143
+MYS,lfs_u_range_q,Q,2019-Q1,3.8
+MYS,lfs_u_dispersion_q,Q,2019-Q2,1.344
+MYS,lfs_u_range_q,Q,2019-Q2,5.2
+MYS,lfs_u_dispersion_q,Q,2019-Q3,1.344
+MYS,lfs_u_range_q,Q,2019-Q3,5.6
+MYS,lfs_u_dispersion_q,Q,2019-Q4,1.287
+MYS,lfs_u_range_q,Q,2019-Q4,5.0
+MYS,lfs_u_dispersion_q,Q,2020-Q1,1.378
+MYS,lfs_u_range_q,Q,2020-Q1,6.5
+MYS,lfs_u_dispersion_q,Q,2020-Q2,1.624
+MYS,lfs_u_range_q,Q,2020-Q2,7.0
+MYS,lfs_u_dispersion_q,Q,2020-Q3,1.535
+MYS,lfs_u_range_q,Q,2020-Q3,7.4
+MYS,lfs_u_dispersion_q,Q,2020-Q4,1.562
+MYS,lfs_u_range_q,Q,2020-Q4,6.3
+MYS,lfs_u_dispersion_q,Q,2021-Q1,1.761
+MYS,lfs_u_range_q,Q,2021-Q1,6.6
+MYS,lfs_u_dispersion_q,Q,2021-Q2,1.741
+MYS,lfs_u_range_q,Q,2021-Q2,7.1
+MYS,lfs_u_dispersion_q,Q,2021-Q3,1.811
+MYS,lfs_u_range_q,Q,2021-Q3,8.0
+MYS,lfs_u_dispersion_q,Q,2021-Q4,1.745
+MYS,lfs_u_range_q,Q,2021-Q4,7.4
+MYS,lfs_u_dispersion_q,Q,2022-Q1,1.792
+MYS,lfs_u_range_q,Q,2022-Q1,8.1
+MYS,lfs_u_dispersion_q,Q,2022-Q2,1.744
+MYS,lfs_u_range_q,Q,2022-Q2,7.7
+MYS,lfs_u_dispersion_q,Q,2022-Q3,1.687
+MYS,lfs_u_range_q,Q,2022-Q3,7.2
+MYS,lfs_u_dispersion_q,Q,2022-Q4,1.451
+MYS,lfs_u_range_q,Q,2022-Q4,6.5
+MYS,lfs_u_dispersion_q,Q,2023-Q1,1.503
+MYS,lfs_u_range_q,Q,2023-Q1,6.9
+MYS,lfs_u_dispersion_q,Q,2023-Q2,1.76
+MYS,lfs_u_range_q,Q,2023-Q2,7.0
+MYS,lfs_u_dispersion_q,Q,2023-Q3,1.761
+MYS,lfs_u_range_q,Q,2023-Q3,7.0
+MYS,lfs_u_dispersion_q,Q,2023-Q4,1.671
+MYS,lfs_u_range_q,Q,2023-Q4,5.9
+MYS,lfs_u_dispersion_q,Q,2024-Q1,1.63
+MYS,lfs_u_range_q,Q,2024-Q1,6.0
+MYS,lfs_u_dispersion_q,Q,2024-Q2,1.574
+MYS,lfs_u_range_q,Q,2024-Q2,5.8
+MYS,lfs_u_dispersion_q,Q,2024-Q3,1.558
+MYS,lfs_u_range_q,Q,2024-Q3,5.9
+MYS,lfs_u_dispersion_q,Q,2024-Q4,1.401
+MYS,lfs_u_range_q,Q,2024-Q4,5.1
+MYS,lfs_u_dispersion_q,Q,2025-Q1,1.229
+MYS,lfs_u_range_q,Q,2025-Q1,4.7
+MYS,lfs_u_dispersion_q,Q,2025-Q2,1.371
+MYS,lfs_u_range_q,Q,2025-Q2,5.3
+MYS,lfs_u_dispersion_q,Q,2025-Q3,1.291
+MYS,lfs_u_range_q,Q,2025-Q3,4.9
+MYS,lfs_u_dispersion_q,Q,2025-Q4,1.122
+MYS,lfs_u_range_q,Q,2025-Q4,4.3
+MYS,lfs_u_dispersion_q,Q,2026-Q1,1.108
+MYS,lfs_u_range_q,Q,2026-Q1,4.2
+MYS,lfs_u_dispersion_q,Q,2026-Q2,1.08
+MYS,lfs_u_range_q,Q,2026-Q2,4.3
+MYS,lfs_u_dispersion_q,Q,2026-Q3,1.075
+MYS,lfs_u_range_q,Q,2026-Q3,4.5

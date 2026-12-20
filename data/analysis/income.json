@@ -1,0 +1,7419 @@
+{
+ "national": {
+  "2019": {
+   "b40_mean": 3152,
+   "m40_mean": 7348,
+   "t20_mean": 18510,
+   "b40_share": 15.96,
+   "m40_share": 37.2,
+   "t20_share": 46.85,
+   "t10_share": 30.75,
+   "palma": 1.927,
+   "s80s20": 7.96,
+   "b40_max": 4849,
+   "m40_max": 10959
+  },
+  "2022": {
+   "b40_mean": 3401,
+   "m40_mean": 7971,
+   "t20_mean": 19054,
+   "b40_share": 16.27,
+   "m40_share": 38.14,
+   "t20_share": 45.59,
+   "t10_share": 29.33,
+   "palma": 1.803,
+   "s80s20": 7.68,
+   "b40_max": 5251,
+   "m40_max": 11819
+  },
+  "2024": {
+   "b40_mean": 3814,
+   "m40_mean": 8744,
+   "t20_mean": 20668,
+   "b40_share": 16.66,
+   "m40_share": 38.2,
+   "t20_share": 45.14,
+   "t10_share": 29.55,
+   "palma": 1.773,
+   "s80s20": 7.41,
+   "b40_max": 5858,
+   "m40_max": 12681
+  }
+ },
+ "gic": {
+  "2019-2024": [
+   [
+    1,
+    6.87
+   ],
+   [
+    2,
+    5.56
+   ],
+   [
+    3,
+    4.14
+   ],
+   [
+    4,
+    3.95
+   ],
+   [
+    5,
+    3.72
+   ],
+   [
+    6,
+    3.52
+   ],
+   [
+    7,
+    3.42
+   ],
+   [
+    8,
+    3.25
+   ],
+   [
+    9,
+    3.06
+   ],
+   [
+    10,
+    2.98
+   ],
+   [
+    11,
+    3.09
+   ],
+   [
+    12,
+    3.35
+   ],
+   [
+    13,
+    3.51
+   ],
+   [
+    14,
+    3.67
+   ],
+   [
+    15,
+    3.78
+   ],
+   [
+    16,
+    3.78
+   ],
+   [
+    17,
+    3.77
+   ],
+   [
+    18,
+    3.77
+   ],
+   [
+    19,
+    3.8
+   ],
+   [
+    20,
+    3.79
+   ],
+   [
+    21,
+    3.81
+   ],
+   [
+    22,
+    3.85
+   ],
+   [
+    23,
+    3.93
+   ],
+   [
+    24,
+    3.95
+   ],
+   [
+    25,
+    3.97
+   ],
+   [
+    26,
+    4.0
+   ],
+   [
+    27,
+    4.01
+   ],
+   [
+    28,
+    4.02
+   ],
+   [
+    29,
+    4.03
+   ],
+   [
+    30,
+    4.04
+   ],
+   [
+    31,
+    4.04
+   ],
+   [
+    32,
+    4.08
+   ],
+   [
+    33,
+    4.08
+   ],
+   [
+    34,
+    4.05
+   ],
+   [
+    35,
+    4.05
+   ],
+   [
+    36,
+    4.04
+   ],
+   [
+    37,
+    4.02
+   ],
+   [
+    38,
+    3.98
+   ],
+   [
+    39,
+    3.94
+   ],
+   [
+    40,
+    3.91
+   ],
+   [
+    41,
+    3.83
+   ],
+   [
+    42,
+    3.89
+   ],
+   [
+    43,
+    4.03
+   ],
+   [
+    44,
+    4.1
+   ],
+   [
+    45,
+    4.06
+   ],
+   [
+    46,
+    4.02
+   ],
+   [
+    47,
+    3.94
+   ],
+   [
+    48,
+    3.88
+   ],
+   [
+    49,
+    3.77
+   ],
+   [
+    50,
+    3.66
+   ],
+   [
+    51,
+    3.65
+   ],
+   [
+    52,
+    3.79
+   ],
+   [
+    53,
+    3.86
+   ],
+   [
+    54,
+    3.89
+   ],
+   [
+    55,
+    3.87
+   ],
+   [
+    56,
+    3.83
+   ],
+   [
+    57,
+    3.79
+   ],
+   [
+    58,
+    3.87
+   ],
+   [
+    59,
+    3.98
+   ],
+   [
+    60,
+    3.94
+   ],
+   [
+    61,
+    3.9
+   ],
+   [
+    62,
+    3.85
+   ],
+   [
+    63,
+    3.77
+   ],
+   [
+    64,
+    3.73
+   ],
+   [
+    65,
+    3.64
+   ],
+   [
+    66,
+    3.58
+   ],
+   [
+    67,
+    3.53
+   ],
+   [
+    68,
+    3.49
+   ],
+   [
+    69,
+    3.52
+   ],
+   [
+    70,
+    3.51
+   ],
+   [
+    71,
+    3.43
+   ],
+   [
+    72,
+    3.33
+   ],
+   [
+    73,
+    3.22
+   ],
+   [
+    74,
+    3.07
+   ],
+   [
+    75,
+    2.93
+   ],
+   [
+    76,
+    2.81
+   ],
+   [
+    77,
+    2.71
+   ],
+   [
+    78,
+    2.86
+   ],
+   [
+    79,
+    3.01
+   ],
+   [
+    80,
+    3.04
+   ],
+   [
+    81,
+    2.88
+   ],
+   [
+    82,
+    2.78
+   ],
+   [
+    83,
+    2.66
+   ],
+   [
+    84,
+    2.56
+   ],
+   [
+    85,
+    2.4
+   ],
+   [
+    86,
+    2.24
+   ],
+   [
+    87,
+    2.14
+   ],
+   [
+    88,
+    2.11
+   ],
+   [
+    89,
+    2.0
+   ],
+   [
+    90,
+    1.92
+   ],
+   [
+    91,
+    1.87
+   ],
+   [
+    92,
+    1.84
+   ],
+   [
+    93,
+    1.76
+   ],
+   [
+    94,
+    1.7
+   ],
+   [
+    95,
+    1.64
+   ],
+   [
+    96,
+    1.6
+   ],
+   [
+    97,
+    1.76
+   ],
+   [
+    98,
+    1.52
+   ],
+   [
+    99,
+    1.86
+   ],
+   [
+    100,
+    3.59
+   ]
+  ],
+  "2022-2024": [
+   [
+    1,
+    9.53
+   ],
+   [
+    2,
+    8.45
+   ],
+   [
+    3,
+    7.84
+   ],
+   [
+    4,
+    7.63
+   ],
+   [
+    5,
+    7.05
+   ],
+   [
+    6,
+    6.8
+   ],
+   [
+    7,
+    6.83
+   ],
+   [
+    8,
+    6.51
+   ],
+   [
+    9,
+    6.34
+   ],
+   [
+    10,
+    6.23
+   ],
+   [
+    11,
+    6.08
+   ],
+   [
+    12,
+    5.95
+   ],
+   [
+    13,
+    5.65
+   ],
+   [
+    14,
+    5.32
+   ],
+   [
+    15,
+    5.17
+   ],
+   [
+    16,
+    5.17
+   ],
+   [
+    17,
+    5.11
+   ],
+   [
+    18,
+    5.21
+   ],
+   [
+    19,
+    5.26
+   ],
+   [
+    20,
+    5.3
+   ],
+   [
+    21,
+    5.33
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    23,
+    5.65
+   ],
+   [
+    24,
+    5.66
+   ],
+   [
+    25,
+    5.67
+   ],
+   [
+    26,
+    5.66
+   ],
+   [
+    27,
+    5.69
+   ],
+   [
+    28,
+    5.72
+   ],
+   [
+    29,
+    5.84
+   ],
+   [
+    30,
+    5.94
+   ],
+   [
+    31,
+    5.95
+   ],
+   [
+    32,
+    6.07
+   ],
+   [
+    33,
+    6.03
+   ],
+   [
+    34,
+    5.96
+   ],
+   [
+    35,
+    5.96
+   ],
+   [
+    36,
+    5.91
+   ],
+   [
+    37,
+    5.89
+   ],
+   [
+    38,
+    5.89
+   ],
+   [
+    39,
+    5.8
+   ],
+   [
+    40,
+    5.69
+   ],
+   [
+    41,
+    5.54
+   ],
+   [
+    42,
+    5.69
+   ],
+   [
+    43,
+    6.0
+   ],
+   [
+    44,
+    6.22
+   ],
+   [
+    45,
+    6.21
+   ],
+   [
+    46,
+    6.14
+   ],
+   [
+    47,
+    6.0
+   ],
+   [
+    48,
+    5.78
+   ],
+   [
+    49,
+    5.52
+   ],
+   [
+    50,
+    5.3
+   ],
+   [
+    51,
+    5.32
+   ],
+   [
+    52,
+    5.71
+   ],
+   [
+    53,
+    5.91
+   ],
+   [
+    54,
+    5.98
+   ],
+   [
+    55,
+    5.94
+   ],
+   [
+    56,
+    5.77
+   ],
+   [
+    57,
+    5.64
+   ],
+   [
+    58,
+    5.84
+   ],
+   [
+    59,
+    6.04
+   ],
+   [
+    60,
+    5.79
+   ],
+   [
+    61,
+    5.64
+   ],
+   [
+    62,
+    5.41
+   ],
+   [
+    63,
+    5.18
+   ],
+   [
+    64,
+    5.02
+   ],
+   [
+    65,
+    4.82
+   ],
+   [
+    66,
+    4.64
+   ],
+   [
+    67,
+    4.48
+   ],
+   [
+    68,
+    4.38
+   ],
+   [
+    69,
+    4.42
+   ],
+   [
+    70,
+    4.4
+   ],
+   [
+    71,
+    4.17
+   ],
+   [
+    72,
+    3.87
+   ],
+   [
+    73,
+    3.61
+   ],
+   [
+    74,
+    3.28
+   ],
+   [
+    75,
+    2.99
+   ],
+   [
+    76,
+    2.83
+   ],
+   [
+    77,
+    2.62
+   ],
+   [
+    78,
+    3.04
+   ],
+   [
+    79,
+    3.53
+   ],
+   [
+    80,
+    3.68
+   ],
+   [
+    81,
+    3.39
+   ],
+   [
+    82,
+    3.24
+   ],
+   [
+    83,
+    3.14
+   ],
+   [
+    84,
+    2.76
+   ],
+   [
+    85,
+    2.4
+   ],
+   [
+    86,
+    2.23
+   ],
+   [
+    87,
+    2.15
+   ],
+   [
+    88,
+    2.25
+   ],
+   [
+    89,
+    2.13
+   ],
+   [
+    90,
+    1.97
+   ],
+   [
+    91,
+    1.99
+   ],
+   [
+    92,
+    1.81
+   ],
+   [
+    93,
+    1.67
+   ],
+   [
+    94,
+    1.4
+   ],
+   [
+    95,
+    1.48
+   ],
+   [
+    96,
+    1.65
+   ],
+   [
+    97,
+    2.26
+   ],
+   [
+    98,
+    2.23
+   ],
+   [
+    99,
+    3.33
+   ],
+   [
+    100,
+    15.68
+   ]
+  ]
+ },
+ "gic_summary": {
+  "period": "2019-2024",
+  "b40": 3.91,
+  "m40": 3.61,
+  "t20": 2.14
+ },
+ "states": {
+  "Johor": {
+   "2019": {
+    "b40_mean": 3592,
+    "m40_mean": 7725,
+    "t20_mean": 17442,
+    "b40_share": 17.93,
+    "m40_share": 38.55,
+    "t20_share": 43.52,
+    "t10_share": 27.88,
+    "palma": 1.555,
+    "s80s20": 6.57,
+    "b40_max": 5399,
+    "m40_max": 10879
+   },
+   "2022": {
+    "b40_mean": 3753,
+    "m40_mean": 8377,
+    "t20_mean": 18340,
+    "b40_share": 17.62,
+    "m40_share": 39.33,
+    "t20_share": 43.05,
+    "t10_share": 27.25,
+    "palma": 1.547,
+    "s80s20": 6.75,
+    "b40_max": 5735,
+    "m40_max": 11923
+   },
+   "2024": {
+    "b40_mean": 4466,
+    "m40_mean": 9336,
+    "t20_mean": 19852,
+    "b40_share": 18.82,
+    "m40_share": 39.35,
+    "t20_share": 41.83,
+    "t10_share": 26.25,
+    "palma": 1.395,
+    "s80s20": 5.87,
+    "b40_max": 6567,
+    "m40_max": 13563
+   }
+  },
+  "Kedah": {
+   "2019": {
+    "b40_mean": 2603,
+    "m40_mean": 5268,
+    "t20_mean": 11887,
+    "b40_share": 18.84,
+    "m40_share": 38.13,
+    "t20_share": 43.02,
+    "t10_share": 27.21,
+    "palma": 1.444,
+    "s80s20": 5.9,
+    "b40_max": 3709,
+    "m40_max": 7549
+   },
+   "2022": {
+    "b40_mean": 2579,
+    "m40_mean": 5279,
+    "t20_mean": 12048,
+    "b40_share": 18.58,
+    "m40_share": 38.03,
+    "t20_share": 43.39,
+    "t10_share": 27.96,
+    "palma": 1.505,
+    "s80s20": 6.08,
+    "b40_max": 3754,
+    "m40_max": 7429
+   },
+   "2024": {
+    "b40_mean": 2776,
+    "m40_mean": 5776,
+    "t20_mean": 11879,
+    "b40_share": 19.16,
+    "m40_share": 39.86,
+    "t20_share": 40.99,
+    "t10_share": 25.18,
+    "palma": 1.314,
+    "s80s20": 5.54,
+    "b40_max": 3936,
+    "m40_max": 7816
+   }
+  },
+  "Kelantan": {
+   "2019": {
+    "b40_mean": 2195,
+    "m40_mean": 4429,
+    "t20_mean": 11145,
+    "b40_share": 17.99,
+    "m40_share": 36.31,
+    "t20_share": 45.69,
+    "t10_share": 29.55,
+    "palma": 1.642,
+    "s80s20": 6.45,
+    "b40_max": 3029,
+    "m40_max": 6619
+   },
+   "2022": {
+    "b40_mean": 2149,
+    "m40_mean": 4421,
+    "t20_mean": 11297,
+    "b40_share": 17.59,
+    "m40_share": 36.19,
+    "t20_share": 46.23,
+    "t10_share": 30.23,
+    "palma": 1.719,
+    "s80s20": 6.74,
+    "b40_max": 3062,
+    "m40_max": 6469
+   },
+   "2024": {
+    "b40_mean": 2493,
+    "m40_mean": 4908,
+    "t20_mean": 11543,
+    "b40_share": 18.93,
+    "m40_share": 37.26,
+    "t20_share": 43.81,
+    "t10_share": 27.96,
+    "palma": 1.478,
+    "s80s20": 5.87,
+    "b40_max": 3522,
+    "m40_max": 7002
+   }
+  },
+  "Melaka": {
+   "2019": {
+    "b40_mean": 3328,
+    "m40_mean": 7325,
+    "t20_mean": 17451,
+    "b40_share": 17.18,
+    "m40_share": 37.8,
+    "t20_share": 45.02,
+    "t10_share": 29.05,
+    "palma": 1.691,
+    "s80s20": 7.07,
+    "b40_max": 5109,
+    "m40_max": 10729
+   },
+   "2022": {
+    "b40_mean": 3608,
+    "m40_mean": 7657,
+    "t20_mean": 17789,
+    "b40_share": 17.9,
+    "m40_share": 37.98,
+    "t20_share": 44.12,
+    "t10_share": 28.15,
+    "palma": 1.573,
+    "s80s20": 6.37,
+    "b40_max": 5216,
+    "m40_max": 11153
+   },
+   "2024": {
+    "b40_mean": 4307,
+    "m40_mean": 8315,
+    "t20_mean": 18229,
+    "b40_share": 19.81,
+    "m40_share": 38.25,
+    "t20_share": 41.93,
+    "t10_share": 26.49,
+    "palma": 1.337,
+    "s80s20": 5.25,
+    "b40_max": 5916,
+    "m40_max": 11562
+   }
+  },
+  "Negeri Sembilan": {
+   "2019": {
+    "b40_mean": 2844,
+    "m40_mean": 6164,
+    "t20_mean": 15560,
+    "b40_share": 16.94,
+    "m40_share": 36.72,
+    "t20_share": 46.34,
+    "t10_share": 29.93,
+    "palma": 1.767,
+    "s80s20": 6.97,
+    "b40_max": 4209,
+    "m40_max": 9299
+   },
+   "2022": {
+    "b40_mean": 3022,
+    "m40_mean": 6480,
+    "t20_mean": 14976,
+    "b40_share": 17.79,
+    "m40_share": 38.14,
+    "t20_share": 44.07,
+    "t10_share": 27.68,
+    "palma": 1.556,
+    "s80s20": 6.36,
+    "b40_max": 4335,
+    "m40_max": 9512
+   },
+   "2024": {
+    "b40_mean": 3279,
+    "m40_mean": 6827,
+    "t20_mean": 16384,
+    "b40_share": 17.92,
+    "m40_share": 37.31,
+    "t20_share": 44.77,
+    "t10_share": 28.75,
+    "palma": 1.604,
+    "s80s20": 6.41,
+    "b40_max": 4692,
+    "m40_max": 9978
+   }
+  },
+  "Pahang": {
+   "2019": {
+    "b40_mean": 2911,
+    "m40_mean": 5329,
+    "t20_mean": 11870,
+    "b40_share": 20.54,
+    "m40_share": 37.59,
+    "t20_share": 41.87,
+    "t10_share": 26.35,
+    "palma": 1.283,
+    "s80s20": 5.0,
+    "b40_max": 3899,
+    "m40_max": 7599
+   },
+   "2022": {
+    "b40_mean": 3083,
+    "m40_mean": 5636,
+    "t20_mean": 11462,
+    "b40_share": 21.34,
+    "m40_share": 39.0,
+    "t20_share": 39.66,
+    "t10_share": 24.42,
+    "palma": 1.144,
+    "s80s20": 4.58,
+    "b40_max": 4163,
+    "m40_max": 7805
+   },
+   "2024": {
+    "b40_mean": 3206,
+    "m40_mean": 5684,
+    "t20_mean": 12574,
+    "b40_share": 21.12,
+    "m40_share": 37.45,
+    "t20_share": 41.43,
+    "t10_share": 26.19,
+    "palma": 1.24,
+    "s80s20": 4.78,
+    "b40_max": 4329,
+    "m40_max": 8094
+   }
+  },
+  "Perak": {
+   "2019": {
+    "b40_mean": 2528,
+    "m40_mean": 5233,
+    "t20_mean": 12724,
+    "b40_share": 17.9,
+    "m40_share": 37.05,
+    "t20_share": 45.05,
+    "t10_share": 29.44,
+    "palma": 1.645,
+    "s80s20": 6.48,
+    "b40_max": 3659,
+    "m40_max": 7639
+   },
+   "2022": {
+    "b40_mean": 2604,
+    "m40_mean": 5502,
+    "t20_mean": 12697,
+    "b40_share": 18.01,
+    "m40_share": 38.07,
+    "t20_share": 43.92,
+    "t10_share": 28.02,
+    "palma": 1.556,
+    "s80s20": 6.47,
+    "b40_max": 3789,
+    "m40_max": 7920
+   },
+   "2024": {
+    "b40_mean": 2833,
+    "m40_mean": 5716,
+    "t20_mean": 13791,
+    "b40_share": 18.34,
+    "m40_share": 37.01,
+    "t20_share": 44.65,
+    "t10_share": 28.99,
+    "palma": 1.58,
+    "s80s20": 6.1,
+    "b40_max": 3966,
+    "m40_max": 8212
+   }
+  },
+  "Perlis": {
+   "2019": {
+    "b40_mean": 2619,
+    "m40_mean": 5538,
+    "t20_mean": 11096,
+    "b40_share": 19.11,
+    "m40_share": 40.41,
+    "t20_share": 40.48,
+    "t10_share": 24.44,
+    "palma": 1.279,
+    "s80s20": 5.54,
+    "b40_max": 3869,
+    "m40_max": 7929
+   },
+   "2022": {
+    "b40_mean": 2746,
+    "m40_mean": 5589,
+    "t20_mean": 11678,
+    "b40_share": 19.38,
+    "m40_share": 39.43,
+    "t20_share": 41.19,
+    "t10_share": 25.57,
+    "palma": 1.32,
+    "s80s20": 5.62,
+    "b40_max": 4092,
+    "m40_max": 7780
+   },
+   "2024": {
+    "b40_mean": 2959,
+    "m40_mean": 5846,
+    "t20_mean": 12438,
+    "b40_share": 19.7,
+    "m40_share": 38.91,
+    "t20_share": 41.39,
+    "t10_share": 26.21,
+    "palma": 1.331,
+    "s80s20": 5.41,
+    "b40_max": 4273,
+    "m40_max": 8007
+   }
+  },
+  "Pulau Pinang": {
+   "2019": {
+    "b40_mean": 3589,
+    "m40_mean": 7472,
+    "t20_mean": 16773,
+    "b40_share": 18.46,
+    "m40_share": 38.42,
+    "t20_share": 43.12,
+    "t10_share": 27.58,
+    "palma": 1.494,
+    "s80s20": 6.2,
+    "b40_max": 5309,
+    "m40_max": 10679
+   },
+   "2022": {
+    "b40_mean": 3663,
+    "m40_mean": 7917,
+    "t20_mean": 18194,
+    "b40_share": 17.72,
+    "m40_share": 38.29,
+    "t20_share": 43.99,
+    "t10_share": 27.95,
+    "palma": 1.578,
+    "s80s20": 6.76,
+    "b40_max": 5582,
+    "m40_max": 11492
+   },
+   "2024": {
+    "b40_mean": 4151,
+    "m40_mean": 8914,
+    "t20_mean": 19660,
+    "b40_share": 18.13,
+    "m40_share": 38.93,
+    "t20_share": 42.94,
+    "t10_share": 27.43,
+    "palma": 1.513,
+    "s80s20": 6.43,
+    "b40_max": 6367,
+    "m40_max": 12676
+   }
+  },
+  "Sabah": {
+   "2019": {
+    "b40_mean": 2343,
+    "m40_mean": 5378,
+    "t20_mean": 13291,
+    "b40_share": 16.31,
+    "m40_share": 37.43,
+    "t20_share": 46.26,
+    "t10_share": 29.48,
+    "palma": 1.807,
+    "s80s20": 7.45,
+    "b40_max": 3489,
+    "m40_max": 8199
+   },
+   "2022": {
+    "b40_mean": 2584,
+    "m40_mean": 5711,
+    "t20_mean": 14275,
+    "b40_share": 16.74,
+    "m40_share": 37.01,
+    "t20_share": 46.25,
+    "t10_share": 30.03,
+    "palma": 1.794,
+    "s80s20": 7.29,
+    "b40_max": 3837,
+    "m40_max": 8533
+   },
+   "2024": {
+    "b40_mean": 2770,
+    "m40_mean": 6018,
+    "t20_mean": 14934,
+    "b40_share": 17.04,
+    "m40_share": 37.02,
+    "t20_share": 45.94,
+    "t10_share": 29.39,
+    "palma": 1.725,
+    "s80s20": 7.09,
+    "b40_max": 4123,
+    "m40_max": 9162
+   }
+  },
+  "Sarawak": {
+   "2019": {
+    "b40_mean": 2468,
+    "m40_mean": 5707,
+    "t20_mean": 13451,
+    "b40_share": 16.56,
+    "m40_share": 38.3,
+    "t20_share": 45.13,
+    "t10_share": 28.2,
+    "palma": 1.702,
+    "s80s20": 7.17,
+    "b40_max": 3719,
+    "m40_max": 8649
+   },
+   "2022": {
+    "b40_mean": 2726,
+    "m40_mean": 6206,
+    "t20_mean": 14431,
+    "b40_share": 16.88,
+    "m40_share": 38.43,
+    "t20_share": 44.68,
+    "t10_share": 28.09,
+    "palma": 1.664,
+    "s80s20": 7.16,
+    "b40_max": 4155,
+    "m40_max": 9207
+   },
+   "2024": {
+    "b40_mean": 3142,
+    "m40_mean": 6720,
+    "t20_mean": 15029,
+    "b40_share": 18.08,
+    "m40_share": 38.67,
+    "t20_share": 43.24,
+    "t10_share": 27.07,
+    "palma": 1.497,
+    "s80s20": 6.3,
+    "b40_max": 4668,
+    "m40_max": 9709
+   }
+  },
+  "Selangor": {
+   "2019": {
+    "b40_mean": 4603,
+    "m40_mean": 10013,
+    "t20_mean": 24943,
+    "b40_share": 16.99,
+    "m40_share": 36.97,
+    "t20_share": 46.04,
+    "t10_share": 30.45,
+    "palma": 1.792,
+    "s80s20": 7.4,
+    "b40_max": 6959,
+    "m40_max": 14439
+   },
+   "2022": {
+    "b40_mean": 5673,
+    "m40_mean": 11607,
+    "t20_mean": 26633,
+    "b40_share": 18.54,
+    "m40_share": 37.94,
+    "t20_share": 43.52,
+    "t10_share": 28.73,
+    "palma": 1.549,
+    "s80s20": 6.19,
+    "b40_max": 8388,
+    "m40_max": 15720
+   },
+   "2024": {
+    "b40_mean": 7012,
+    "m40_mean": 12209,
+    "t20_mean": 28091,
+    "b40_share": 21.08,
+    "m40_share": 36.7,
+    "t20_share": 42.22,
+    "t10_share": 28.42,
+    "palma": 1.348,
+    "s80s20": 5.16,
+    "b40_max": 9572,
+    "m40_max": 16033
+   }
+  },
+  "Terengganu": {
+   "2019": {
+    "b40_mean": 3344,
+    "m40_mean": 6656,
+    "t20_mean": 14095,
+    "b40_share": 19.61,
+    "m40_share": 39.04,
+    "t20_share": 41.34,
+    "t10_share": 25.95,
+    "palma": 1.323,
+    "s80s20": 5.26,
+    "b40_max": 4719,
+    "m40_max": 9259
+   },
+   "2022": {
+    "b40_mean": 3773,
+    "m40_mean": 6822,
+    "t20_mean": 15090,
+    "b40_share": 20.8,
+    "m40_share": 37.61,
+    "t20_share": 41.6,
+    "t10_share": 26.89,
+    "palma": 1.293,
+    "s80s20": 4.98,
+    "b40_max": 5153,
+    "m40_max": 9230
+   },
+   "2024": {
+    "b40_mean": 4119,
+    "m40_mean": 7534,
+    "t20_mean": 14875,
+    "b40_share": 21.58,
+    "m40_share": 39.46,
+    "t20_share": 38.96,
+    "t10_share": 24.25,
+    "palma": 1.124,
+    "s80s20": 4.54,
+    "b40_max": 5884,
+    "m40_max": 9789
+   }
+  },
+  "W.P. Kuala Lumpur": {
+   "2019": {
+    "b40_mean": 6481,
+    "m40_mean": 12357,
+    "t20_mean": 28683,
+    "b40_share": 19.53,
+    "m40_share": 37.24,
+    "t20_share": 43.22,
+    "t10_share": 28.7,
+    "palma": 1.469,
+    "s80s20": 5.7,
+    "b40_max": 9149,
+    "m40_max": 16639
+   },
+   "2022": {
+    "b40_mean": 6069,
+    "m40_mean": 12180,
+    "t20_mean": 30195,
+    "b40_share": 18.2,
+    "m40_share": 36.52,
+    "t20_share": 45.27,
+    "t10_share": 30.9,
+    "palma": 1.698,
+    "s80s20": 6.62,
+    "b40_max": 8882,
+    "m40_max": 16753
+   },
+   "2024": {
+    "b40_mean": 6529,
+    "m40_mean": 12653,
+    "t20_mean": 31721,
+    "b40_share": 18.63,
+    "m40_share": 36.11,
+    "t20_share": 45.26,
+    "t10_share": 31.13,
+    "palma": 1.671,
+    "s80s20": 6.46,
+    "b40_max": 9632,
+    "m40_max": 17028
+   }
+  },
+  "W.P. Labuan": {
+   "2019": {
+    "b40_mean": 4086,
+    "m40_mean": 8150,
+    "t20_mean": 17272,
+    "b40_share": 19.58,
+    "m40_share": 39.05,
+    "t20_share": 41.38,
+    "t10_share": 25.4,
+    "palma": 1.297,
+    "s80s20": 5.51,
+    "b40_max": 5909,
+    "m40_max": 11389
+   },
+   "2022": {
+    "b40_mean": 4526,
+    "m40_mean": 8009,
+    "t20_mean": 16257,
+    "b40_share": 21.91,
+    "m40_share": 38.76,
+    "t20_share": 39.34,
+    "t10_share": 24.46,
+    "palma": 1.117,
+    "s80s20": 4.43,
+    "b40_max": 6022,
+    "m40_max": 10764
+   },
+   "2024": {
+    "b40_mean": 4227,
+    "m40_mean": 8636,
+    "t20_mean": 17430,
+    "b40_share": 19.59,
+    "m40_share": 40.02,
+    "t20_share": 40.39,
+    "t10_share": 25.2,
+    "palma": 1.287,
+    "s80s20": 5.55,
+    "b40_max": 6313,
+    "m40_max": 11628
+   }
+  },
+  "W.P. Putrajaya": {
+   "2019": {
+    "b40_mean": 6083,
+    "m40_mean": 11888,
+    "t20_mean": 28573,
+    "b40_share": 18.86,
+    "m40_share": 36.85,
+    "t20_share": 44.29,
+    "t10_share": 29.52,
+    "palma": 1.565,
+    "s80s20": 6.06,
+    "b40_max": 8649,
+    "m40_max": 16329
+   },
+   "2022": {
+    "b40_mean": 6347,
+    "m40_mean": 12094,
+    "t20_mean": 30701,
+    "b40_share": 18.78,
+    "m40_share": 35.79,
+    "t20_share": 45.43,
+    "t10_share": 29.31,
+    "palma": 1.56,
+    "s80s20": 6.21,
+    "b40_max": 8956,
+    "m40_max": 18108
+   },
+   "2024": {
+    "b40_mean": 6869,
+    "m40_mean": 14055,
+    "t20_mean": 27605,
+    "b40_share": 19.78,
+    "m40_share": 40.47,
+    "t20_share": 39.74,
+    "t10_share": 24.02,
+    "palma": 1.214,
+    "s80s20": 5.16,
+    "b40_max": 9624,
+    "m40_max": 19021
+   }
+  }
+ },
+ "parlimen": {
+  "year": 2024,
+  "base_year": 2019,
+  "n": 222,
+  "p10": 3797,
+  "p50": 5350,
+  "p90": 9969,
+  "ratio_max_min": 5.57,
+  "seats": [
+   {
+    "seat": "P.168 Kota Marudu",
+    "state": "Sabah",
+    "median": 2851,
+    "mean": 4663,
+    "growth": 3.3
+   },
+   {
+    "seat": "P.031 Kuala Krai",
+    "state": "Kelantan",
+    "median": 2994,
+    "mean": 3872,
+    "growth": 0.67
+   },
+   {
+    "seat": "P.167 Kudat",
+    "state": "Sabah",
+    "median": 3100,
+    "mean": 4387,
+    "growth": 5.73
+   },
+   {
+    "seat": "P.201 Batang Lupar",
+    "state": "Sarawak",
+    "median": 3151,
+    "mean": 3860,
+    "growth": 4.09
+   },
+   {
+    "seat": "P.030 Jeli",
+    "state": "Kelantan",
+    "median": 3157,
+    "mean": 4092,
+    "growth": 2.53
+   },
+   {
+    "seat": "P.215 Kapit",
+    "state": "Sarawak",
+    "median": 3219,
+    "mean": 4246,
+    "growth": 1.58
+   },
+   {
+    "seat": "P.176 Kimanis",
+    "state": "Sabah",
+    "median": 3268,
+    "mean": 5117,
+    "growth": -4.2
+   },
+   {
+    "seat": "P.202 Sri Aman",
+    "state": "Sarawak",
+    "median": 3350,
+    "mean": 4629,
+    "growth": -0.2
+   },
+   {
+    "seat": "P.016 Baling",
+    "state": "Kedah",
+    "median": 3367,
+    "mean": 4345,
+    "growth": -1.24
+   },
+   {
+    "seat": "P.205 Saratok",
+    "state": "Sarawak",
+    "median": 3435,
+    "mean": 4571,
+    "growth": 2.72
+   },
+   {
+    "seat": "P.055 Lenggong",
+    "state": "Perak",
+    "median": 3436,
+    "mean": 4899,
+    "growth": 2.72
+   },
+   {
+    "seat": "P.061 Padang Rengas",
+    "state": "Perak",
+    "median": 3456,
+    "mean": 6181,
+    "growth": -4.34
+   },
+   {
+    "seat": "P.179 Ranau",
+    "state": "Sabah",
+    "median": 3470,
+    "mean": 5330,
+    "growth": -0.28
+   },
+   {
+    "seat": "P.023 Rantau Panjang",
+    "state": "Kelantan",
+    "median": 3476,
+    "mean": 4537,
+    "growth": 2.98
+   },
+   {
+    "seat": "P.210 Kanowit",
+    "state": "Sarawak",
+    "median": 3511,
+    "mean": 4549,
+    "growth": 5.63
+   },
+   {
+    "seat": "P.169 Kota Belud",
+    "state": "Sabah",
+    "median": 3512,
+    "mean": 5007,
+    "growth": 3.03
+   },
+   {
+    "seat": "P.209 Julau",
+    "state": "Sarawak",
+    "median": 3513,
+    "mean": 4333,
+    "growth": 6.0
+   },
+   {
+    "seat": "P.199 Serian",
+    "state": "Sarawak",
+    "median": 3532,
+    "mean": 4562,
+    "growth": 1.53
+   },
+   {
+    "seat": "P.027 Tanah Merah",
+    "state": "Kelantan",
+    "median": 3665,
+    "mean": 4959,
+    "growth": 2.05
+   },
+   {
+    "seat": "P.126 Jelebu",
+    "state": "Negeri Sembilan",
+    "median": 3736,
+    "mean": 4676,
+    "growth": -1.51
+   },
+   {
+    "seat": "P.056 Larut",
+    "state": "Perak",
+    "median": 3762,
+    "mean": 4621,
+    "growth": -1.78
+   },
+   {
+    "seat": "P.032 Gua Musang",
+    "state": "Kelantan",
+    "median": 3774,
+    "mean": 4570,
+    "growth": 5.08
+   },
+   {
+    "seat": "P.200 Batang Sadong",
+    "state": "Sarawak",
+    "median": 3789,
+    "mean": 5020,
+    "growth": 5.24
+   },
+   {
+    "seat": "P.207 Igan",
+    "state": "Sarawak",
+    "median": 3873,
+    "mean": 4617,
+    "growth": 5.38
+   },
+   {
+    "seat": "P.019 Tumpat",
+    "state": "Kelantan",
+    "median": 3904,
+    "mean": 4991,
+    "growth": 2.21
+   },
+   {
+    "seat": "P.222 Lawas",
+    "state": "Sarawak",
+    "median": 3929,
+    "mean": 5050,
+    "growth": -0.39
+   },
+   {
+    "seat": "P.007 Padang Terap",
+    "state": "Kedah",
+    "median": 3954,
+    "mean": 5062,
+    "growth": 1.22
+   },
+   {
+    "seat": "P.062 Sungai Siput",
+    "state": "Perak",
+    "median": 3981,
+    "mean": 5169,
+    "growth": 3.35
+   },
+   {
+    "seat": "P.129 Kuala Pilah",
+    "state": "Negeri Sembilan",
+    "median": 3996,
+    "mean": 4888,
+    "growth": 2.18
+   },
+   {
+    "seat": "P.192 Mas Gading",
+    "state": "Sarawak",
+    "median": 4000,
+    "mean": 5003,
+    "growth": 0.8
+   },
+   {
+    "seat": "P.054 Gerik",
+    "state": "Perak",
+    "median": 4004,
+    "mean": 5044,
+    "growth": -0.52
+   },
+   {
+    "seat": "P.022 Pasir Mas",
+    "state": "Kelantan",
+    "median": 4016,
+    "mean": 5445,
+    "growth": 0.33
+   },
+   {
+    "seat": "P.206 Tanjong Manis",
+    "state": "Sarawak",
+    "median": 4030,
+    "mean": 4719,
+    "growth": 6.14
+   },
+   {
+    "seat": "P.189 Semporna",
+    "state": "Sabah",
+    "median": 4059,
+    "mean": 5604,
+    "growth": 2.76
+   },
+   {
+    "seat": "P.221 Limbang",
+    "state": "Sarawak",
+    "median": 4060,
+    "mean": 5202,
+    "growth": -2.58
+   },
+   {
+    "seat": "P.177 Beaufort",
+    "state": "Sabah",
+    "median": 4070,
+    "mean": 5338,
+    "growth": 4.54
+   },
+   {
+    "seat": "P.204 Betong",
+    "state": "Sarawak",
+    "median": 4070,
+    "mean": 4574,
+    "growth": 8.05
+   },
+   {
+    "seat": "P.216 Hulu Rajang",
+    "state": "Sarawak",
+    "median": 4078,
+    "mean": 4803,
+    "growth": 2.67
+   },
+   {
+    "seat": "P.086 Maran",
+    "state": "Pahang",
+    "median": 4109,
+    "mean": 4790,
+    "growth": 2.78
+   },
+   {
+    "seat": "P.070 Kampar",
+    "state": "Perak",
+    "median": 4110,
+    "mean": 5151,
+    "growth": 2.39
+   },
+   {
+    "seat": "P.075 Bagan Datuk",
+    "state": "Perak",
+    "median": 4134,
+    "mean": 5347,
+    "growth": -1.45
+   },
+   {
+    "seat": "P.170 Tuaran",
+    "state": "Sabah",
+    "median": 4149,
+    "mean": 5355,
+    "growth": 2.06
+   },
+   {
+    "seat": "P.187 Kinabatangan",
+    "state": "Sabah",
+    "median": 4151,
+    "mean": 4855,
+    "growth": 6.9
+   },
+   {
+    "seat": "P.029 Machang",
+    "state": "Kelantan",
+    "median": 4156,
+    "mean": 5237,
+    "growth": 2.31
+   },
+   {
+    "seat": "P.181 Tenom",
+    "state": "Sabah",
+    "median": 4161,
+    "mean": 5410,
+    "growth": 3.37
+   },
+   {
+    "seat": "P.203 Lubok Antu",
+    "state": "Sarawak",
+    "median": 4169,
+    "mean": 4820,
+    "growth": 8.13
+   },
+   {
+    "seat": "P.067 Kuala Kangsar",
+    "state": "Perak",
+    "median": 4180,
+    "mean": 5436,
+    "growth": 1.39
+   },
+   {
+    "seat": "P.025 Bachok",
+    "state": "Kelantan",
+    "median": 4187,
+    "mean": 5149,
+    "growth": 2.95
+   },
+   {
+    "seat": "P.178 Sipitang",
+    "state": "Sabah",
+    "median": 4202,
+    "mean": 4980,
+    "growth": 1.28
+   },
+   {
+    "seat": "P.073 Pasir Salak",
+    "state": "Perak",
+    "median": 4203,
+    "mean": 5126,
+    "growth": 5.7
+   },
+   {
+    "seat": "P.081 Jerantut",
+    "state": "Pahang",
+    "median": 4231,
+    "mean": 5200,
+    "growth": 2.67
+   },
+   {
+    "seat": "P.208 Sarikei",
+    "state": "Sarawak",
+    "median": 4240,
+    "mean": 5621,
+    "growth": 3.92
+   },
+   {
+    "seat": "P.090 Bera",
+    "state": "Pahang",
+    "median": 4269,
+    "mean": 4997,
+    "growth": 3.08
+   },
+   {
+    "seat": "P.214 Selangau",
+    "state": "Sarawak",
+    "median": 4283,
+    "mean": 5321,
+    "growth": 4.45
+   },
+   {
+    "seat": "P.072 Tapah",
+    "state": "Perak",
+    "median": 4328,
+    "mean": 5316,
+    "growth": 2.18
+   },
+   {
+    "seat": "P.133 Tampin",
+    "state": "Negeri Sembilan",
+    "median": 4367,
+    "mean": 5715,
+    "growth": 0.19
+   },
+   {
+    "seat": "P.182 Pensiangan",
+    "state": "Sabah",
+    "median": 4377,
+    "mean": 5508,
+    "growth": 3.78
+   },
+   {
+    "seat": "P.220 Baram",
+    "state": "Sarawak",
+    "median": 4384,
+    "mean": 5070,
+    "growth": 6.06
+   },
+   {
+    "seat": "P.080 Raub",
+    "state": "Pahang",
+    "median": 4427,
+    "mean": 5940,
+    "growth": 3.04
+   },
+   {
+    "seat": "P.013 Sik",
+    "state": "Kedah",
+    "median": 4438,
+    "mean": 5107,
+    "growth": 1.62
+   },
+   {
+    "seat": "P.059 Bukit Gantang",
+    "state": "Perak",
+    "median": 4459,
+    "mean": 5663,
+    "growth": 3.26
+   },
+   {
+    "seat": "P.018 Kulim-Bandar Baharu",
+    "state": "Kedah",
+    "median": 4465,
+    "mean": 5372,
+    "growth": -0.41
+   },
+   {
+    "seat": "P.127 Jempol",
+    "state": "Negeri Sembilan",
+    "median": 4484,
+    "mean": 5961,
+    "growth": 4.78
+   },
+   {
+    "seat": "P.183 Beluran",
+    "state": "Sabah",
+    "median": 4489,
+    "mean": 4959,
+    "growth": 9.53
+   },
+   {
+    "seat": "P.058 Bagan Serai",
+    "state": "Perak",
+    "median": 4502,
+    "mean": 5338,
+    "growth": -0.18
+   },
+   {
+    "seat": "P.066 Batu Gajah",
+    "state": "Perak",
+    "median": 4504,
+    "mean": 6106,
+    "growth": 3.08
+   },
+   {
+    "seat": "P.026 Ketereh",
+    "state": "Kelantan",
+    "median": 4516,
+    "mean": 5776,
+    "growth": 2.31
+   },
+   {
+    "seat": "P.076 Teluk Intan",
+    "state": "Perak",
+    "median": 4541,
+    "mean": 6069,
+    "growth": 4.52
+   },
+   {
+    "seat": "P.011 Pendang",
+    "state": "Kedah",
+    "median": 4592,
+    "mean": 5464,
+    "growth": 4.05
+   },
+   {
+    "seat": "P.064 Ipoh Timor",
+    "state": "Perak",
+    "median": 4609,
+    "mean": 6802,
+    "growth": 0.85
+   },
+   {
+    "seat": "P.087 Kuala Krau",
+    "state": "Pahang",
+    "median": 4640,
+    "mean": 5180,
+    "growth": 3.9
+   },
+   {
+    "seat": "P.191 Kalabakan",
+    "state": "Sabah",
+    "median": 4650,
+    "mean": 6306,
+    "growth": 1.74
+   },
+   {
+    "seat": "P.088 Temerloh",
+    "state": "Pahang",
+    "median": 4659,
+    "mean": 5679,
+    "growth": 1.79
+   },
+   {
+    "seat": "P.077 Tanjong Malim",
+    "state": "Perak",
+    "median": 4664,
+    "mean": 6037,
+    "growth": 2.83
+   },
+   {
+    "seat": "P.009 Alor Setar",
+    "state": "Kedah",
+    "median": 4681,
+    "mean": 5588,
+    "growth": 0.6
+   },
+   {
+    "seat": "P.079 Lipis",
+    "state": "Pahang",
+    "median": 4703,
+    "mean": 5418,
+    "growth": 5.33
+   },
+   {
+    "seat": "P.057 Parit Buntar",
+    "state": "Perak",
+    "median": 4712,
+    "mean": 5940,
+    "growth": 0.92
+   },
+   {
+    "seat": "P.065 Ipoh Barat",
+    "state": "Perak",
+    "median": 4715,
+    "mean": 5587,
+    "growth": 0.51
+   },
+   {
+    "seat": "P.005 Jerlun",
+    "state": "Kedah",
+    "median": 4721,
+    "mean": 5534,
+    "growth": 2.83
+   },
+   {
+    "seat": "P.024 Kubang Kerian",
+    "state": "Kelantan",
+    "median": 4750,
+    "mean": 6231,
+    "growth": 1.47
+   },
+   {
+    "seat": "P.091 Rompin",
+    "state": "Pahang",
+    "median": 4760,
+    "mean": 5429,
+    "growth": 5.87
+   },
+   {
+    "seat": "P.198 Puncak Borneo",
+    "state": "Sarawak",
+    "median": 4797,
+    "mean": 5889,
+    "growth": 4.88
+   },
+   {
+    "seat": "P.012 Jerai",
+    "state": "Kedah",
+    "median": 4802,
+    "mean": 5474,
+    "growth": 7.71
+   },
+   {
+    "seat": "P.001 Padang Besar",
+    "state": "Perlis",
+    "median": 4818,
+    "mean": 5792,
+    "growth": 3.41
+   },
+   {
+    "seat": "P.085 Pekan",
+    "state": "Pahang",
+    "median": 4824,
+    "mean": 5395,
+    "growth": 1.91
+   },
+   {
+    "seat": "P.069 Parit",
+    "state": "Perak",
+    "median": 4828,
+    "mean": 6245,
+    "growth": 0.85
+   },
+   {
+    "seat": "P.014 Merbok",
+    "state": "Kedah",
+    "median": 4843,
+    "mean": 5996,
+    "growth": 2.17
+   },
+   {
+    "seat": "P.028 Pasir Puteh",
+    "state": "Kelantan",
+    "median": 4853,
+    "mean": 5070,
+    "growth": 7.01
+   },
+   {
+    "seat": "P.021 Kota Bharu",
+    "state": "Kelantan",
+    "median": 4858,
+    "mean": 6363,
+    "growth": 3.34
+   },
+   {
+    "seat": "P.020 Pengkalan Chepa",
+    "state": "Kelantan",
+    "median": 4868,
+    "mean": 6260,
+    "growth": 3.08
+   },
+   {
+    "seat": "P.180 Keningau",
+    "state": "Sabah",
+    "median": 4888,
+    "mean": 5982,
+    "growth": 3.33
+   },
+   {
+    "seat": "P.003 Arau",
+    "state": "Perlis",
+    "median": 4910,
+    "mean": 5900,
+    "growth": 1.34
+   },
+   {
+    "seat": "P.078 Cameron Highlands",
+    "state": "Pahang",
+    "median": 4940,
+    "mean": 6161,
+    "growth": -1.32
+   },
+   {
+    "seat": "P.015 Sungai Petani",
+    "state": "Kedah",
+    "median": 4995,
+    "mean": 5544,
+    "growth": 2.7
+   },
+   {
+    "seat": "P.190 Tawau",
+    "state": "Sabah",
+    "median": 5002,
+    "mean": 6894,
+    "growth": 2.16
+   },
+   {
+    "seat": "P.211 Lanang",
+    "state": "Sarawak",
+    "median": 5004,
+    "mean": 5851,
+    "growth": 2.29
+   },
+   {
+    "seat": "P.068 Beruas",
+    "state": "Perak",
+    "median": 5006,
+    "mean": 5925,
+    "growth": 4.73
+   },
+   {
+    "seat": "P.089 Bentong",
+    "state": "Pahang",
+    "median": 5015,
+    "mean": 6278,
+    "growth": 3.49
+   },
+   {
+    "seat": "P.175 Papar",
+    "state": "Sabah",
+    "median": 5028,
+    "mean": 5916,
+    "growth": 1.51
+   },
+   {
+    "seat": "P.186 Sandakan",
+    "state": "Sabah",
+    "median": 5080,
+    "mean": 6577,
+    "growth": -0.43
+   },
+   {
+    "seat": "P.083 Kuantan",
+    "state": "Pahang",
+    "median": 5082,
+    "mean": 6216,
+    "growth": -2.51
+   },
+   {
+    "seat": "P.004 Langkawi",
+    "state": "Kedah",
+    "median": 5083,
+    "mean": 6278,
+    "growth": -2.95
+   },
+   {
+    "seat": "P.002 Kangar",
+    "state": "Perlis",
+    "median": 5093,
+    "mean": 6216,
+    "growth": 0.82
+   },
+   {
+    "seat": "P.213 Mukah",
+    "state": "Sarawak",
+    "median": 5169,
+    "mean": 6063,
+    "growth": 6.18
+   },
+   {
+    "seat": "P.156 Kota Tinggi",
+    "state": "Johor",
+    "median": 5222,
+    "mean": 6175,
+    "growth": 3.11
+   },
+   {
+    "seat": "P.060 Taiping",
+    "state": "Perak",
+    "median": 5225,
+    "mean": 6695,
+    "growth": 1.92
+   },
+   {
+    "seat": "P.008 Pokok Sena",
+    "state": "Kedah",
+    "median": 5271,
+    "mean": 6258,
+    "growth": 3.48
+   },
+   {
+    "seat": "P.010 Kuala Kedah",
+    "state": "Kedah",
+    "median": 5311,
+    "mean": 6074,
+    "growth": 3.81
+   },
+   {
+    "seat": "P.188 Lahad Datu",
+    "state": "Sabah",
+    "median": 5312,
+    "mean": 6565,
+    "growth": 5.45
+   },
+   {
+    "seat": "P.154 Mersing",
+    "state": "Johor",
+    "median": 5335,
+    "mean": 6014,
+    "growth": 6.49
+   },
+   {
+    "seat": "P.132 Port Dickson",
+    "state": "Negeri Sembilan",
+    "median": 5342,
+    "mean": 6280,
+    "growth": 1.5
+   },
+   {
+    "seat": "P.164 Pontian",
+    "state": "Johor",
+    "median": 5358,
+    "mean": 6342,
+    "growth": -1.2
+   },
+   {
+    "seat": "P.153 Sembrong",
+    "state": "Johor",
+    "median": 5388,
+    "mean": 5682,
+    "growth": 3.48
+   },
+   {
+    "seat": "P.017 Padang Serai",
+    "state": "Kedah",
+    "median": 5414,
+    "mean": 6638,
+    "growth": 4.15
+   },
+   {
+    "seat": "P.033 Besut",
+    "state": "Terengganu",
+    "median": 5422,
+    "mean": 6744,
+    "growth": 3.3
+   },
+   {
+    "seat": "P.006 Kubang Pasu",
+    "state": "Kedah",
+    "median": 5429,
+    "mean": 6656,
+    "growth": 1.42
+   },
+   {
+    "seat": "P.071 Gopeng",
+    "state": "Perak",
+    "median": 5506,
+    "mean": 6942,
+    "growth": 3.92
+   },
+   {
+    "seat": "P.184 Libaran",
+    "state": "Sabah",
+    "median": 5534,
+    "mean": 6715,
+    "growth": 3.3
+   },
+   {
+    "seat": "P.063 Tambun",
+    "state": "Perak",
+    "median": 5546,
+    "mean": 7715,
+    "growth": 2.24
+   },
+   {
+    "seat": "P.171 Sepanggar",
+    "state": "Sabah",
+    "median": 5569,
+    "mean": 7384,
+    "growth": 0.44
+   },
+   {
+    "seat": "P.084 Paya Besar",
+    "state": "Pahang",
+    "median": 5578,
+    "mean": 6815,
+    "growth": 2.64
+   },
+   {
+    "seat": "P.218 Sibuti",
+    "state": "Sarawak",
+    "median": 5590,
+    "mean": 6743,
+    "growth": 3.51
+   },
+   {
+    "seat": "P.049 Tanjong",
+    "state": "Pulau Pinang",
+    "median": 5650,
+    "mean": 7694,
+    "growth": -1.63
+   },
+   {
+    "seat": "P.185 Batu Sapi",
+    "state": "Sabah",
+    "median": 5652,
+    "mean": 7102,
+    "growth": 2.41
+   },
+   {
+    "seat": "P.074 Lumut",
+    "state": "Perak",
+    "median": 5786,
+    "mean": 7397,
+    "growth": 0.5
+   },
+   {
+    "seat": "P.082 Indera Mahkota",
+    "state": "Pahang",
+    "median": 5824,
+    "mean": 7835,
+    "growth": -0.76
+   },
+   {
+    "seat": "P.173 Putatan",
+    "state": "Sabah",
+    "median": 5916,
+    "mean": 7415,
+    "growth": 3.39
+   },
+   {
+    "seat": "P.128 Seremban",
+    "state": "Negeri Sembilan",
+    "median": 5934,
+    "mean": 7497,
+    "growth": 1.41
+   },
+   {
+    "seat": "P.193 Santubong",
+    "state": "Sarawak",
+    "median": 5957,
+    "mean": 7051,
+    "growth": 4.41
+   },
+   {
+    "seat": "P.131 Rembau",
+    "state": "Negeri Sembilan",
+    "median": 5960,
+    "mean": 7399,
+    "growth": 3.23
+   },
+   {
+    "seat": "P.142 Labis",
+    "state": "Johor",
+    "median": 6068,
+    "mean": 7124,
+    "growth": 1.49
+   },
+   {
+    "seat": "P.174 Penampang",
+    "state": "Sabah",
+    "median": 6093,
+    "mean": 7714,
+    "growth": 1.94
+   },
+   {
+    "seat": "P.038 Hulu Terengganu",
+    "state": "Terengganu",
+    "median": 6133,
+    "mean": 6401,
+    "growth": 6.32
+   },
+   {
+    "seat": "P.034 Setiu",
+    "state": "Terengganu",
+    "median": 6137,
+    "mean": 7002,
+    "growth": 7.31
+   },
+   {
+    "seat": "P.151 Simpang Renggam",
+    "state": "Johor",
+    "median": 6141,
+    "mean": 6951,
+    "growth": 7.83
+   },
+   {
+    "seat": "P.095 Tanjong Karang",
+    "state": "Selangor",
+    "median": 6142,
+    "mean": 7346,
+    "growth": 6.54
+   },
+   {
+    "seat": "P.042 Tasek Gelugor",
+    "state": "Pulau Pinang",
+    "median": 6153,
+    "mean": 7634,
+    "growth": 2.03
+   },
+   {
+    "seat": "P.141 Sekijang",
+    "state": "Johor",
+    "median": 6172,
+    "mean": 6836,
+    "growth": 2.56
+   },
+   {
+    "seat": "P.195 Bandar Kuching",
+    "state": "Sarawak",
+    "median": 6212,
+    "mean": 8058,
+    "growth": 2.57
+   },
+   {
+    "seat": "P.135 Alor Gajah",
+    "state": "Melaka",
+    "median": 6281,
+    "mean": 8042,
+    "growth": 0.96
+   },
+   {
+    "seat": "P.037 Marang",
+    "state": "Terengganu",
+    "median": 6338,
+    "mean": 6951,
+    "growth": 3.93
+   },
+   {
+    "seat": "P.144 Ledang",
+    "state": "Johor",
+    "median": 6355,
+    "mean": 7546,
+    "growth": 2.16
+   },
+   {
+    "seat": "P.212 Sibu",
+    "state": "Sarawak",
+    "median": 6376,
+    "mean": 7558,
+    "growth": 4.57
+   },
+   {
+    "seat": "P.152 Kluang",
+    "state": "Johor",
+    "median": 6384,
+    "mean": 6783,
+    "growth": 3.96
+   },
+   {
+    "seat": "P.143 Pagoh",
+    "state": "Johor",
+    "median": 6384,
+    "mean": 6820,
+    "growth": 5.94
+   },
+   {
+    "seat": "P.134 Masjid Tanah",
+    "state": "Melaka",
+    "median": 6391,
+    "mean": 7466,
+    "growth": 4.78
+   },
+   {
+    "seat": "P.139 Jasin",
+    "state": "Melaka",
+    "median": 6401,
+    "mean": 7814,
+    "growth": 2.41
+   },
+   {
+    "seat": "P.044 Permatang Pauh",
+    "state": "Pulau Pinang",
+    "median": 6415,
+    "mean": 7614,
+    "growth": 4.36
+   },
+   {
+    "seat": "P.155 Tenggara",
+    "state": "Johor",
+    "median": 6426,
+    "mean": 7656,
+    "growth": 2.96
+   },
+   {
+    "seat": "P.047 Nibong Tebal",
+    "state": "Pulau Pinang",
+    "median": 6470,
+    "mean": 7565,
+    "growth": 3.2
+   },
+   {
+    "seat": "P.041 Kepala Batas",
+    "state": "Pulau Pinang",
+    "median": 6537,
+    "mean": 7648,
+    "growth": 2.98
+   },
+   {
+    "seat": "P.165 Tanjung Piai",
+    "state": "Johor",
+    "median": 6609,
+    "mean": 7656,
+    "growth": 5.25
+   },
+   {
+    "seat": "P.197 Kota Samarahan",
+    "state": "Sarawak",
+    "median": 6614,
+    "mean": 7894,
+    "growth": 4.6
+   },
+   {
+    "seat": "P.140 Segamat",
+    "state": "Johor",
+    "median": 6631,
+    "mean": 7874,
+    "growth": 3.27
+   },
+   {
+    "seat": "P.138 Kota Melaka",
+    "state": "Melaka",
+    "median": 6736,
+    "mean": 8738,
+    "growth": 2.0
+   },
+   {
+    "seat": "P.036 Kuala Terengganu",
+    "state": "Terengganu",
+    "median": 6764,
+    "mean": 7683,
+    "growth": 3.55
+   },
+   {
+    "seat": "P.092 Sabak Bernam",
+    "state": "Selangor",
+    "median": 6767,
+    "mean": 7161,
+    "growth": 14.95
+   },
+   {
+    "seat": "P.148 Ayer Hitam",
+    "state": "Johor",
+    "median": 6902,
+    "mean": 7869,
+    "growth": 2.52
+   },
+   {
+    "seat": "P.157 Pengerang",
+    "state": "Johor",
+    "median": 6903,
+    "mean": 10480,
+    "growth": 4.24
+   },
+   {
+    "seat": "P.035 Kuala Nerus",
+    "state": "Terengganu",
+    "median": 6933,
+    "mean": 7593,
+    "growth": 0.61
+   },
+   {
+    "seat": "P.196 Stampin",
+    "state": "Sarawak",
+    "median": 6945,
+    "mean": 8231,
+    "growth": 2.67
+   },
+   {
+    "seat": "P.219 Miri",
+    "state": "Sarawak",
+    "median": 6947,
+    "mean": 8428,
+    "growth": 2.38
+   },
+   {
+    "seat": "P.046 Batu Kawan",
+    "state": "Pulau Pinang",
+    "median": 7038,
+    "mean": 9123,
+    "growth": 3.01
+   },
+   {
+    "seat": "P.145 Bakri",
+    "state": "Johor",
+    "median": 7094,
+    "mean": 8451,
+    "growth": 2.85
+   },
+   {
+    "seat": "P.039 Dungun",
+    "state": "Terengganu",
+    "median": 7156,
+    "mean": 8055,
+    "growth": 3.46
+   },
+   {
+    "seat": "P.194 Petra Jaya",
+    "state": "Sarawak",
+    "median": 7196,
+    "mean": 8759,
+    "growth": 2.58
+   },
+   {
+    "seat": "P.150 Batu Pahat",
+    "state": "Johor",
+    "median": 7217,
+    "mean": 8917,
+    "growth": 2.27
+   },
+   {
+    "seat": "P.043 Bagan",
+    "state": "Pulau Pinang",
+    "median": 7231,
+    "mean": 9100,
+    "growth": 5.07
+   },
+   {
+    "seat": "P.050 Jelutong",
+    "state": "Pulau Pinang",
+    "median": 7308,
+    "mean": 8344,
+    "growth": 0.37
+   },
+   {
+    "seat": "P.136 Tangga Batu",
+    "state": "Melaka",
+    "median": 7316,
+    "mean": 9141,
+    "growth": 3.7
+   },
+   {
+    "seat": "P.130 Rasah",
+    "state": "Negeri Sembilan",
+    "median": 7335,
+    "mean": 9535,
+    "growth": 4.96
+   },
+   {
+    "seat": "P.045 Bukit Mertajam",
+    "state": "Pulau Pinang",
+    "median": 7337,
+    "mean": 8818,
+    "growth": 3.52
+   },
+   {
+    "seat": "P.166 Labuan",
+    "state": "W.P. Labuan",
+    "median": 7383,
+    "mean": 8555,
+    "growth": 1.88
+   },
+   {
+    "seat": "P.217 Bintulu",
+    "state": "Sarawak",
+    "median": 7468,
+    "mean": 9661,
+    "growth": 3.24
+   },
+   {
+    "seat": "P.051 Bukit Gelugor",
+    "state": "Pulau Pinang",
+    "median": 7498,
+    "mean": 9378,
+    "growth": 3.81
+   },
+   {
+    "seat": "P.093 Sungai Besar",
+    "state": "Selangor",
+    "median": 7625,
+    "mean": 8768,
+    "growth": 8.26
+   },
+   {
+    "seat": "P.040 Kemaman",
+    "state": "Terengganu",
+    "median": 7709,
+    "mean": 8973,
+    "growth": 3.18
+   },
+   {
+    "seat": "P.096 Kuala Selangor",
+    "state": "Selangor",
+    "median": 7765,
+    "mean": 10396,
+    "growth": 5.98
+   },
+   {
+    "seat": "P.147 Parit Sulong",
+    "state": "Johor",
+    "median": 7920,
+    "mean": 9004,
+    "growth": 6.66
+   },
+   {
+    "seat": "P.149 Sri Gading",
+    "state": "Johor",
+    "median": 8083,
+    "mean": 9582,
+    "growth": 2.66
+   },
+   {
+    "seat": "P.163 Kulai",
+    "state": "Johor",
+    "median": 8145,
+    "mean": 10090,
+    "growth": 3.57
+   },
+   {
+    "seat": "P.137 Hang Tuah Jaya",
+    "state": "Melaka",
+    "median": 8240,
+    "mean": 9919,
+    "growth": 4.79
+   },
+   {
+    "seat": "P.159 Pasir Gudang",
+    "state": "Johor",
+    "median": 8263,
+    "mean": 10995,
+    "growth": 4.03
+   },
+   {
+    "seat": "P.094 Hulu Selangor",
+    "state": "Selangor",
+    "median": 8506,
+    "mean": 9550,
+    "growth": 6.36
+   },
+   {
+    "seat": "P.160 Johor Bahru",
+    "state": "Johor",
+    "median": 8544,
+    "mean": 10158,
+    "growth": 5.22
+   },
+   {
+    "seat": "P.110 Klang",
+    "state": "Selangor",
+    "median": 8655,
+    "mean": 10945,
+    "growth": 0.96
+   },
+   {
+    "seat": "P.048 Bukit Bendera",
+    "state": "Pulau Pinang",
+    "median": 8661,
+    "mean": 13033,
+    "growth": 3.42
+   },
+   {
+    "seat": "P.052 Bayan Baru",
+    "state": "Pulau Pinang",
+    "median": 8727,
+    "mean": 10080,
+    "growth": 4.57
+   },
+   {
+    "seat": "P.109 Kapar",
+    "state": "Selangor",
+    "median": 8819,
+    "mean": 10427,
+    "growth": 6.17
+   },
+   {
+    "seat": "P.103 Puchong",
+    "state": "Selangor",
+    "median": 8879,
+    "mean": 11491,
+    "growth": 3.31
+   },
+   {
+    "seat": "P.053 Balik Pulau",
+    "state": "Pulau Pinang",
+    "median": 8892,
+    "mean": 10126,
+    "growth": 6.52
+   },
+   {
+    "seat": "P.146 Muar",
+    "state": "Johor",
+    "median": 8895,
+    "mean": 9576,
+    "growth": 6.94
+   },
+   {
+    "seat": "P.111 Kota Raja",
+    "state": "Selangor",
+    "median": 8948,
+    "mean": 11490,
+    "growth": 0.83
+   },
+   {
+    "seat": "P.172 Kota Kinabalu",
+    "state": "Sabah",
+    "median": 9009,
+    "mean": 12472,
+    "growth": 4.53
+   },
+   {
+    "seat": "P.158 Tebrau",
+    "state": "Johor",
+    "median": 9118,
+    "mean": 10450,
+    "growth": 5.01
+   },
+   {
+    "seat": "P.162 Iskandar Puteri",
+    "state": "Johor",
+    "median": 9239,
+    "mean": 11007,
+    "growth": 3.4
+   },
+   {
+    "seat": "P.124 Bandar Tun Razak",
+    "state": "W.P. Kuala Lumpur",
+    "median": 9360,
+    "mean": 10565,
+    "growth": -0.15
+   },
+   {
+    "seat": "P.115 Batu",
+    "state": "W.P. Kuala Lumpur",
+    "median": 9929,
+    "mean": 11445,
+    "growth": 1.05
+   },
+   {
+    "seat": "P.097 Selayang",
+    "state": "Selangor",
+    "median": 9930,
+    "mean": 10998,
+    "growth": 4.98
+   },
+   {
+    "seat": "P.116 Wangsa Maju",
+    "state": "W.P. Kuala Lumpur",
+    "median": 9974,
+    "mean": 12276,
+    "growth": 0.53
+   },
+   {
+    "seat": "P.161 Pulai",
+    "state": "Johor",
+    "median": 10140,
+    "mean": 12330,
+    "growth": 4.12
+   },
+   {
+    "seat": "P.123 Cheras",
+    "state": "W.P. Kuala Lumpur",
+    "median": 10228,
+    "mean": 12119,
+    "growth": -0.07
+   },
+   {
+    "seat": "P.121 Lembah Pantai",
+    "state": "W.P. Kuala Lumpur",
+    "median": 10331,
+    "mean": 12817,
+    "growth": 1.06
+   },
+   {
+    "seat": "P.098 Gombak",
+    "state": "Selangor",
+    "median": 10570,
+    "mean": 13642,
+    "growth": 4.66
+   },
+   {
+    "seat": "P.114 Kepong",
+    "state": "W.P. Kuala Lumpur",
+    "median": 10570,
+    "mean": 14723,
+    "growth": -1.28
+   },
+   {
+    "seat": "P.106 Damansara",
+    "state": "Selangor",
+    "median": 10608,
+    "mean": 13448,
+    "growth": 2.26
+   },
+   {
+    "seat": "P.112 Kuala Langat",
+    "state": "Selangor",
+    "median": 10635,
+    "mean": 11884,
+    "growth": 8.43
+   },
+   {
+    "seat": "P.119 Titiwangsa",
+    "state": "W.P. Kuala Lumpur",
+    "median": 10669,
+    "mean": 12572,
+    "growth": 1.66
+   },
+   {
+    "seat": "P.125 Putrajaya",
+    "state": "W.P. Putrajaya",
+    "median": 10769,
+    "mean": 13846,
+    "growth": 1.53
+   },
+   {
+    "seat": "P.108 Shah Alam",
+    "state": "Selangor",
+    "median": 10831,
+    "mean": 14343,
+    "growth": 0.71
+   },
+   {
+    "seat": "P.100 Pandan",
+    "state": "Selangor",
+    "median": 10846,
+    "mean": 11917,
+    "growth": 5.54
+   },
+   {
+    "seat": "P.122 Seputeh",
+    "state": "W.P. Kuala Lumpur",
+    "median": 10932,
+    "mean": 12001,
+    "growth": -0.33
+   },
+   {
+    "seat": "P.120 Bukit Bintang",
+    "state": "W.P. Kuala Lumpur",
+    "median": 10966,
+    "mean": 15318,
+    "growth": -0.17
+   },
+   {
+    "seat": "P.105 Petaling Jaya",
+    "state": "Selangor",
+    "median": 10993,
+    "mean": 17381,
+    "growth": 4.22
+   },
+   {
+    "seat": "P.107 Sungai Buloh",
+    "state": "Selangor",
+    "median": 10998,
+    "mean": 15958,
+    "growth": 8.82
+   },
+   {
+    "seat": "P.113 Sepang",
+    "state": "Selangor",
+    "median": 11112,
+    "mean": 15082,
+    "growth": 5.76
+   },
+   {
+    "seat": "P.118 Setiawangsa",
+    "state": "W.P. Kuala Lumpur",
+    "median": 11180,
+    "mean": 18478,
+    "growth": 2.98
+   },
+   {
+    "seat": "P.099 Ampang",
+    "state": "Selangor",
+    "median": 11221,
+    "mean": 16404,
+    "growth": 3.95
+   },
+   {
+    "seat": "P.101 Hulu Langat",
+    "state": "Selangor",
+    "median": 11411,
+    "mean": 13951,
+    "growth": 4.76
+   },
+   {
+    "seat": "P.104 Subang",
+    "state": "Selangor",
+    "median": 12180,
+    "mean": 15156,
+    "growth": 4.14
+   },
+   {
+    "seat": "P.102 Bangi",
+    "state": "Selangor",
+    "median": 12653,
+    "mean": 14778,
+    "growth": 8.71
+   },
+   {
+    "seat": "P.117 Segambut",
+    "state": "W.P. Kuala Lumpur",
+    "median": 15867,
+    "mean": 22001,
+    "growth": 0.68
+   }
+  ]
+ },
+ "dun": {
+  "year": 2024,
+  "base_year": 2019,
+  "n": 600,
+  "p10": 3539,
+  "p50": 5182,
+  "p90": 8485,
+  "ratio_max_min": 7.84,
+  "seats": [
+   {
+    "seat": "N.31 Membakut",
+    "state": "Sabah",
+    "median": 1794,
+    "mean": 4401,
+    "growth": -15.96
+   },
+   {
+    "seat": "N.36 Kundasang",
+    "state": "Sabah",
+    "median": 2086,
+    "mean": 2585,
+    "growth": -6.65
+   },
+   {
+    "seat": "N.02 Bengkoka",
+    "state": "Sabah",
+    "median": 2281,
+    "mean": 2927,
+    "growth": 5.48
+   },
+   {
+    "seat": "N.05 Matunggong",
+    "state": "Sabah",
+    "median": 2512,
+    "mean": 4060,
+    "growth": 3.41
+   },
+   {
+    "seat": "N.01 Banggi",
+    "state": "Sabah",
+    "median": 2565,
+    "mean": 3162,
+    "growth": -8.35
+   },
+   {
+    "seat": "N.64 Baleh",
+    "state": "Sarawak",
+    "median": 2641,
+    "mean": 4009,
+    "growth": -5.98
+   },
+   {
+    "seat": "N.30 Balai Ringin",
+    "state": "Sarawak",
+    "median": 2655,
+    "mean": 3345,
+    "growth": 0.87
+   },
+   {
+    "seat": "N.28 Lingga",
+    "state": "Sarawak",
+    "median": 2799,
+    "mean": 3151,
+    "growth": -0.2
+   },
+   {
+    "seat": "N.41 Manek Urai",
+    "state": "Kelantan",
+    "median": 2806,
+    "mean": 3033,
+    "growth": 2.34
+   },
+   {
+    "seat": "N.37 Air Lanas",
+    "state": "Kelantan",
+    "median": 2824,
+    "mean": 3617,
+    "growth": -1.72
+   },
+   {
+    "seat": "N.31 Bukit Begunan",
+    "state": "Sarawak",
+    "median": 2833,
+    "mean": 3589,
+    "growth": 3.51
+   },
+   {
+    "seat": "N.56 Tanjong Papat",
+    "state": "Sabah",
+    "median": 2834,
+    "mean": 3241,
+    "growth": -1.26
+   },
+   {
+    "seat": "N.19 Johol",
+    "state": "Negeri Sembilan",
+    "median": 2858,
+    "mean": 3823,
+    "growth": -1.9
+   },
+   {
+    "seat": "N.06 Bandau",
+    "state": "Sabah",
+    "median": 2877,
+    "mean": 4696,
+    "growth": 4.33
+   },
+   {
+    "seat": "N.39 Mengkebang",
+    "state": "Kelantan",
+    "median": 2942,
+    "mean": 3758,
+    "growth": -1.64
+   },
+   {
+    "seat": "N.81 Ba'kelalan",
+    "state": "Sarawak",
+    "median": 2965,
+    "mean": 3695,
+    "growth": 0.94
+   },
+   {
+    "seat": "N.28 Kemahang",
+    "state": "Kelantan",
+    "median": 2996,
+    "mean": 3668,
+    "growth": -3.77
+   },
+   {
+    "seat": "N.27 Gual Ipoh",
+    "state": "Kelantan",
+    "median": 3014,
+    "mean": 3605,
+    "growth": 4.4
+   },
+   {
+    "seat": "N.62 Katibas",
+    "state": "Sarawak",
+    "median": 3080,
+    "mean": 4157,
+    "growth": 2.96
+   },
+   {
+    "seat": "N.42 Dabong",
+    "state": "Kelantan",
+    "median": 3080,
+    "mean": 3161,
+    "growth": 7.16
+   },
+   {
+    "seat": "N.64 Sulabayan",
+    "state": "Sabah",
+    "median": 3092,
+    "mean": 3522,
+    "growth": 8.03
+   },
+   {
+    "seat": "N.13 Meranti",
+    "state": "Kelantan",
+    "median": 3096,
+    "mean": 4649,
+    "growth": -2.76
+   },
+   {
+    "seat": "N.26 Gedong",
+    "state": "Sarawak",
+    "median": 3118,
+    "mean": 4712,
+    "growth": 4.13
+   },
+   {
+    "seat": "N.61 Pelagus",
+    "state": "Sarawak",
+    "median": 3131,
+    "mean": 3794,
+    "growth": -0.39
+   },
+   {
+    "seat": "N.38 Kuala Balah",
+    "state": "Kelantan",
+    "median": 3146,
+    "mean": 4012,
+    "growth": 2.65
+   },
+   {
+    "seat": "N.27 Sebuyau",
+    "state": "Sarawak",
+    "median": 3151,
+    "mean": 3926,
+    "growth": 2.13
+   },
+   {
+    "seat": "N.40 Kabong",
+    "state": "Sarawak",
+    "median": 3159,
+    "mean": 3989,
+    "growth": 3.43
+   },
+   {
+    "seat": "N.49 Ngemah",
+    "state": "Sarawak",
+    "median": 3161,
+    "mean": 2747,
+    "growth": 10.26
+   },
+   {
+    "seat": "N.27 Pasir Pinji",
+    "state": "Perak",
+    "median": 3165,
+    "mean": 4704,
+    "growth": -7.36
+   },
+   {
+    "seat": "N.09 Tempasuk",
+    "state": "Sabah",
+    "median": 3170,
+    "mean": 5170,
+    "growth": -0.9
+   },
+   {
+    "seat": "N.19 Chenderoh",
+    "state": "Perak",
+    "median": 3191,
+    "mean": 4098,
+    "growth": -4.85
+   },
+   {
+    "seat": "N.15 Gual Periok",
+    "state": "Kelantan",
+    "median": 3197,
+    "mean": 3928,
+    "growth": 1.83
+   },
+   {
+    "seat": "N.21 Tebedu",
+    "state": "Sarawak",
+    "median": 3207,
+    "mean": 4215,
+    "growth": 3.23
+   },
+   {
+    "seat": "N.48 Sugut",
+    "state": "Sabah",
+    "median": 3212,
+    "mean": 4272,
+    "growth": 4.82
+   },
+   {
+    "seat": "N.01 Pengkalan Kubor",
+    "state": "Kelantan",
+    "median": 3234,
+    "mean": 4516,
+    "growth": 2.81
+   },
+   {
+    "seat": "N.48 Meluan",
+    "state": "Sarawak",
+    "median": 3264,
+    "mean": 4363,
+    "growth": 6.46
+   },
+   {
+    "seat": "N.31 Kupang",
+    "state": "Kedah",
+    "median": 3264,
+    "mean": 4178,
+    "growth": -3.49
+   },
+   {
+    "seat": "N.33 Engkilili",
+    "state": "Sarawak",
+    "median": 3265,
+    "mean": 3773,
+    "growth": 4.39
+   },
+   {
+    "seat": "N.04 Kota Tampan",
+    "state": "Perak",
+    "median": 3266,
+    "mean": 5409,
+    "growth": -6.12
+   },
+   {
+    "seat": "N.80 Batu Danau",
+    "state": "Sarawak",
+    "median": 3304,
+    "mean": 4284,
+    "growth": -2.08
+   },
+   {
+    "seat": "N.43 Nenggiri",
+    "state": "Kelantan",
+    "median": 3308,
+    "mean": 3731,
+    "growth": 9.84
+   },
+   {
+    "seat": "N.63 Bukit Goram",
+    "state": "Sarawak",
+    "median": 3312,
+    "mean": 4514,
+    "growth": 0.15
+   },
+   {
+    "seat": "N.06 Kubu Gajah",
+    "state": "Perak",
+    "median": 3315,
+    "mean": 3884,
+    "growth": 0.1
+   },
+   {
+    "seat": "N.37 Bukit Saban",
+    "state": "Sarawak",
+    "median": 3329,
+    "mean": 3916,
+    "growth": 5.27
+   },
+   {
+    "seat": "N.43 Daro",
+    "state": "Sarawak",
+    "median": 3355,
+    "mean": 4546,
+    "growth": 0.74
+   },
+   {
+    "seat": "N.32 Kuala Ketil",
+    "state": "Kedah",
+    "median": 3372,
+    "mean": 4294,
+    "growth": -0.42
+   },
+   {
+    "seat": "N.34 Lumadan",
+    "state": "Sabah",
+    "median": 3389,
+    "mean": 4041,
+    "growth": -3.06
+   },
+   {
+    "seat": "N.39 Krian",
+    "state": "Sarawak",
+    "median": 3396,
+    "mean": 4799,
+    "growth": 5.27
+   },
+   {
+    "seat": "N.22 Kedup",
+    "state": "Sarawak",
+    "median": 3400,
+    "mean": 3685,
+    "growth": 3.42
+   },
+   {
+    "seat": "N.11 Kadamaian",
+    "state": "Sabah",
+    "median": 3419,
+    "mean": 4265,
+    "growth": 5.87
+   },
+   {
+    "seat": "N.14 Simpang Empat",
+    "state": "Perlis",
+    "median": 3438,
+    "mean": 4398,
+    "growth": -2.15
+   },
+   {
+    "seat": "N.22 Bebar",
+    "state": "Pahang",
+    "median": 3443,
+    "mean": 4484,
+    "growth": 0.43
+   },
+   {
+    "seat": "N.03 Pitas",
+    "state": "Sabah",
+    "median": 3445,
+    "mean": 5367,
+    "growth": 10.2
+   },
+   {
+    "seat": "N.57 Kuamut",
+    "state": "Sabah",
+    "median": 3463,
+    "mean": 4060,
+    "growth": 9.53
+   },
+   {
+    "seat": "N.03 Kenering",
+    "state": "Perak",
+    "median": 3467,
+    "mean": 4414,
+    "growth": -1.47
+   },
+   {
+    "seat": "N.15 Kiulu",
+    "state": "Sabah",
+    "median": 3475,
+    "mean": 4490,
+    "growth": 5.25
+   },
+   {
+    "seat": "N.36 Bukit Bunga",
+    "state": "Kelantan",
+    "median": 3484,
+    "mean": 4723,
+    "growth": 6.35
+   },
+   {
+    "seat": "N.27 Pengkalan Kota",
+    "state": "Pulau Pinang",
+    "median": 3498,
+    "mean": 4212,
+    "growth": -8.6
+   },
+   {
+    "seat": "N.73 Sebatik",
+    "state": "Sabah",
+    "median": 3506,
+    "mean": 4604,
+    "growth": 1.16
+   },
+   {
+    "seat": "N.14 Chetok",
+    "state": "Kelantan",
+    "median": 3535,
+    "mean": 4505,
+    "growth": 1.89
+   },
+   {
+    "seat": "N.46 Meradong",
+    "state": "Sarawak",
+    "median": 3540,
+    "mean": 4219,
+    "growth": 4.96
+   },
+   {
+    "seat": "N.20 Tarat",
+    "state": "Sarawak",
+    "median": 3544,
+    "mean": 4707,
+    "growth": 0.24
+   },
+   {
+    "seat": "N.01 Opar",
+    "state": "Sarawak",
+    "median": 3545,
+    "mean": 4666,
+    "growth": 0.95
+   },
+   {
+    "seat": "N.30 Bayu",
+    "state": "Kedah",
+    "median": 3549,
+    "mean": 4546,
+    "growth": 0.12
+   },
+   {
+    "seat": "N.71 Tanjung Batu",
+    "state": "Sabah",
+    "median": 3549,
+    "mean": 4545,
+    "growth": -3.43
+   },
+   {
+    "seat": "N.27 Jenderak",
+    "state": "Pahang",
+    "median": 3562,
+    "mean": 3942,
+    "growth": -1.57
+   },
+   {
+    "seat": "N.24 Luit",
+    "state": "Pahang",
+    "median": 3571,
+    "mean": 3812,
+    "growth": 1.32
+   },
+   {
+    "seat": "N.29 Beting Maro",
+    "state": "Sarawak",
+    "median": 3578,
+    "mean": 4292,
+    "growth": 8.85
+   },
+   {
+    "seat": "N.13 Kota Darul Aman",
+    "state": "Kedah",
+    "median": 3583,
+    "mean": 4279,
+    "growth": -9.1
+   },
+   {
+    "seat": "N.54 Karamunting",
+    "state": "Sabah",
+    "median": 3608,
+    "mean": 5534,
+    "growth": -1.19
+   },
+   {
+    "seat": "N.37 Karanaan",
+    "state": "Sabah",
+    "median": 3616,
+    "mean": 5998,
+    "growth": -4.21
+   },
+   {
+    "seat": "N.02 Pertang",
+    "state": "Negeri Sembilan",
+    "median": 3622,
+    "mean": 5041,
+    "growth": -2.12
+   },
+   {
+    "seat": "N.47 Pakan",
+    "state": "Sarawak",
+    "median": 3631,
+    "mean": 4303,
+    "growth": 6.28
+   },
+   {
+    "seat": "N.02 Jelai",
+    "state": "Pahang",
+    "median": 3650,
+    "mean": 4728,
+    "growth": -0.57
+   },
+   {
+    "seat": "N.06 Batu Talam",
+    "state": "Pahang",
+    "median": 3660,
+    "mean": 4207,
+    "growth": -0.38
+   },
+   {
+    "seat": "N.02 Kelaboran",
+    "state": "Kelantan",
+    "median": 3662,
+    "mean": 4533,
+    "growth": 3.34
+   },
+   {
+    "seat": "N.25 Simunjan",
+    "state": "Sarawak",
+    "median": 3663,
+    "mean": 4500,
+    "growth": 4.16
+   },
+   {
+    "seat": "N.43 Tualang Sekah",
+    "state": "Perak",
+    "median": 3664,
+    "mean": 4559,
+    "growth": 2.67
+   },
+   {
+    "seat": "N.65 Belaga",
+    "state": "Sarawak",
+    "median": 3667,
+    "mean": 4397,
+    "growth": -2.53
+   },
+   {
+    "seat": "N.38 Kalaka",
+    "state": "Sarawak",
+    "median": 3674,
+    "mean": 4680,
+    "growth": -0.33
+   },
+   {
+    "seat": "N.04 Tanjong Kapor",
+    "state": "Sabah",
+    "median": 3689,
+    "mean": 4742,
+    "growth": 4.42
+   },
+   {
+    "seat": "N.20 Lubok Merbau",
+    "state": "Perak",
+    "median": 3724,
+    "mean": 7935,
+    "growth": -6.58
+   },
+   {
+    "seat": "N.22 Jelawat",
+    "state": "Kelantan",
+    "median": 3725,
+    "mean": 5620,
+    "growth": 0.07
+   },
+   {
+    "seat": "N.33 Kuala Penyu",
+    "state": "Sabah",
+    "median": 3733,
+    "mean": 4750,
+    "growth": 4.83
+   },
+   {
+    "seat": "N.02 Temengor",
+    "state": "Perak",
+    "median": 3736,
+    "mean": 4987,
+    "growth": -3.56
+   },
+   {
+    "seat": "N.01 Chennah",
+    "state": "Negeri Sembilan",
+    "median": 3741,
+    "mean": 4051,
+    "growth": 3.79
+   },
+   {
+    "seat": "N.07 Batu Kurau",
+    "state": "Perak",
+    "median": 3741,
+    "mean": 4338,
+    "growth": -8.45
+   },
+   {
+    "seat": "N.35 Manong",
+    "state": "Perak",
+    "median": 3743,
+    "mean": 4531,
+    "growth": 0.95
+   },
+   {
+    "seat": "N.04 Klawang",
+    "state": "Negeri Sembilan",
+    "median": 3758,
+    "mean": 4867,
+    "growth": -5.51
+   },
+   {
+    "seat": "N.03 Sungai Lui",
+    "state": "Negeri Sembilan",
+    "median": 3768,
+    "mean": 4702,
+    "growth": -2.56
+   },
+   {
+    "seat": "N.19 Sungai Tiang",
+    "state": "Kedah",
+    "median": 3768,
+    "mean": 4819,
+    "growth": 3.1
+   },
+   {
+    "seat": "N.49 Sungai Manik",
+    "state": "Perak",
+    "median": 3769,
+    "mean": 4297,
+    "growth": 2.34
+   },
+   {
+    "seat": "N.21 Lintang",
+    "state": "Perak",
+    "median": 3769,
+    "mean": 4410,
+    "growth": 2.76
+   },
+   {
+    "seat": "N.50 Machan",
+    "state": "Sarawak",
+    "median": 3782,
+    "mean": 4756,
+    "growth": 4.01
+   },
+   {
+    "seat": "N.40 Guchil",
+    "state": "Kelantan",
+    "median": 3791,
+    "mean": 4893,
+    "growth": 1.66
+   },
+   {
+    "seat": "N.16 Apam Putra",
+    "state": "Kelantan",
+    "median": 3792,
+    "mean": 5160,
+    "growth": 4.53
+   },
+   {
+    "seat": "N.39 Belanja",
+    "state": "Perak",
+    "median": 3794,
+    "mean": 4445,
+    "growth": 3.5
+   },
+   {
+    "seat": "N.42 Semop",
+    "state": "Sarawak",
+    "median": 3800,
+    "mean": 4437,
+    "growth": 5.09
+   },
+   {
+    "seat": "N.15 Trong",
+    "state": "Perak",
+    "median": 3821,
+    "mean": 5141,
+    "growth": 0.69
+   },
+   {
+    "seat": "N.11 Gunong Semanggol",
+    "state": "Perak",
+    "median": 3826,
+    "mean": 4558,
+    "growth": -3.38
+   },
+   {
+    "seat": "N.43 Kemabong",
+    "state": "Sabah",
+    "median": 3828,
+    "mean": 4691,
+    "growth": 4.79
+   },
+   {
+    "seat": "N.15 Asajaya",
+    "state": "Sarawak",
+    "median": 3834,
+    "mean": 4893,
+    "growth": 3.98
+   },
+   {
+    "seat": "N.48 Ayer Kuning",
+    "state": "Perak",
+    "median": 3851,
+    "mean": 5011,
+    "growth": -0.83
+   },
+   {
+    "seat": "N.39 Kemayan",
+    "state": "Pahang",
+    "median": 3855,
+    "mean": 4452,
+    "growth": 1.57
+   },
+   {
+    "seat": "N.10 Damak",
+    "state": "Pahang",
+    "median": 3872,
+    "mean": 5063,
+    "growth": -0.33
+   },
+   {
+    "seat": "N.08 Pedu",
+    "state": "Kedah",
+    "median": 3881,
+    "mean": 4631,
+    "growth": 2.08
+   },
+   {
+    "seat": "N.53 Rungkup",
+    "state": "Perak",
+    "median": 3884,
+    "mean": 5161,
+    "growth": 5.3
+   },
+   {
+    "seat": "N.07 Tandek",
+    "state": "Sabah",
+    "median": 3891,
+    "mean": 5377,
+    "growth": 3.44
+   },
+   {
+    "seat": "N.23 Belantek",
+    "state": "Kedah",
+    "median": 3899,
+    "mean": 4653,
+    "growth": 1.15
+   },
+   {
+    "seat": "N.14 Changkat Jering",
+    "state": "Perak",
+    "median": 3903,
+    "mean": 5409,
+    "growth": 1.19
+   },
+   {
+    "seat": "N.25 Kok Lanas",
+    "state": "Kelantan",
+    "median": 3937,
+    "mean": 4788,
+    "growth": -1.86
+   },
+   {
+    "seat": "N.17 Senaling",
+    "state": "Negeri Sembilan",
+    "median": 3941,
+    "mean": 5072,
+    "growth": 5.62
+   },
+   {
+    "seat": "N.32 Menglembu",
+    "state": "Perak",
+    "median": 3943,
+    "mean": 5824,
+    "growth": 3.89
+   },
+   {
+    "seat": "N.58 Slim",
+    "state": "Perak",
+    "median": 3946,
+    "mean": 5605,
+    "growth": -0.15
+   },
+   {
+    "seat": "N.35 Saribas",
+    "state": "Sarawak",
+    "median": 3959,
+    "mean": 4167,
+    "growth": 8.46
+   },
+   {
+    "seat": "N.01 Kuala Besut",
+    "state": "Terengganu",
+    "median": 3959,
+    "mean": 4805,
+    "growth": -3.22
+   },
+   {
+    "seat": "N.37 Pantai Remis",
+    "state": "Perak",
+    "median": 3966,
+    "mean": 5033,
+    "growth": 1.52
+   },
+   {
+    "seat": "N.15 Juasseh",
+    "state": "Negeri Sembilan",
+    "median": 3996,
+    "mean": 5104,
+    "growth": 0.92
+   },
+   {
+    "seat": "N.05 Selama",
+    "state": "Perak",
+    "median": 4014,
+    "mean": 5384,
+    "growth": 0.27
+   },
+   {
+    "seat": "N.45 Galas",
+    "state": "Kelantan",
+    "median": 4028,
+    "mean": 4571,
+    "growth": 3.89
+   },
+   {
+    "seat": "N.10 Usukan",
+    "state": "Sabah",
+    "median": 4032,
+    "mean": 5498,
+    "growth": 1.3
+   },
+   {
+    "seat": "N.04 Wakaf Bharu",
+    "state": "Kelantan",
+    "median": 4035,
+    "mean": 4877,
+    "growth": -2.96
+   },
+   {
+    "seat": "N.25 Kuala Sentul",
+    "state": "Pahang",
+    "median": 4044,
+    "mean": 4933,
+    "growth": -0.04
+   },
+   {
+    "seat": "N.30 Bongawan",
+    "state": "Sabah",
+    "median": 4045,
+    "mean": 5418,
+    "growth": 1.56
+   },
+   {
+    "seat": "N.34 Temangan",
+    "state": "Kelantan",
+    "median": 4045,
+    "mean": 4993,
+    "growth": 5.62
+   },
+   {
+    "seat": "N.36 Pengkalan Baharu",
+    "state": "Perak",
+    "median": 4059,
+    "mean": 4726,
+    "growth": 7.89
+   },
+   {
+    "seat": "N.32 Linggi",
+    "state": "Negeri Sembilan",
+    "median": 4074,
+    "mean": 5057,
+    "growth": -2.28
+   },
+   {
+    "seat": "N.33 Pulai Chondong",
+    "state": "Kelantan",
+    "median": 4088,
+    "mean": 4903,
+    "growth": 3.06
+   },
+   {
+    "seat": "N.16 Seri Menanti",
+    "state": "Negeri Sembilan",
+    "median": 4110,
+    "mean": 4914,
+    "growth": 5.26
+   },
+   {
+    "seat": "N.05 Serting",
+    "state": "Negeri Sembilan",
+    "median": 4116,
+    "mean": 6199,
+    "growth": 1.21
+   },
+   {
+    "seat": "N.07 Kuala Nerang",
+    "state": "Kedah",
+    "median": 4126,
+    "mean": 5389,
+    "growth": 0.54
+   },
+   {
+    "seat": "N.09 Tahan",
+    "state": "Pahang",
+    "median": 4146,
+    "mean": 4602,
+    "growth": 2.77
+   },
+   {
+    "seat": "N.20 Tawang",
+    "state": "Kelantan",
+    "median": 4150,
+    "mean": 4864,
+    "growth": 1.05
+   },
+   {
+    "seat": "N.32 Simanggang",
+    "state": "Sarawak",
+    "median": 4162,
+    "mean": 5798,
+    "growth": -0.61
+   },
+   {
+    "seat": "N.31 Semerak",
+    "state": "Kelantan",
+    "median": 4169,
+    "mean": 4684,
+    "growth": 9.21
+   },
+   {
+    "seat": "N.44 Paloh",
+    "state": "Kelantan",
+    "median": 4169,
+    "mean": 5175,
+    "growth": 7.78
+   },
+   {
+    "seat": "N.59 Tamin",
+    "state": "Sarawak",
+    "median": 4171,
+    "mean": 4863,
+    "growth": 9.21
+   },
+   {
+    "seat": "N.07 Jeram Padang",
+    "state": "Negeri Sembilan",
+    "median": 4173,
+    "mean": 4619,
+    "growth": 3.07
+   },
+   {
+    "seat": "N.27 Pantai Merdeka",
+    "state": "Kedah",
+    "median": 4187,
+    "mean": 4619,
+    "growth": 1.99
+   },
+   {
+    "seat": "N.15 Sanglang",
+    "state": "Perlis",
+    "median": 4188,
+    "mean": 4810,
+    "growth": -0.03
+   },
+   {
+    "seat": "N.17 Salor",
+    "state": "Kelantan",
+    "median": 4202,
+    "mean": 5754,
+    "growth": 0.56
+   },
+   {
+    "seat": "N.05 Kijang",
+    "state": "Kelantan",
+    "median": 4224,
+    "mean": 5128,
+    "growth": 3.28
+   },
+   {
+    "seat": "N.46 Nabawan",
+    "state": "Sabah",
+    "median": 4224,
+    "mean": 4942,
+    "growth": 2.73
+   },
+   {
+    "seat": "N.26 Tanjong Dawai",
+    "state": "Kedah",
+    "median": 4232,
+    "mean": 4864,
+    "growth": 3.87
+   },
+   {
+    "seat": "N.55 Pasir Bedamar",
+    "state": "Perak",
+    "median": 4238,
+    "mean": 5702,
+    "growth": 6.05
+   },
+   {
+    "seat": "N.29 Chuah",
+    "state": "Negeri Sembilan",
+    "median": 4240,
+    "mean": 6699,
+    "growth": -4.86
+   },
+   {
+    "seat": "N.38 Triang",
+    "state": "Pahang",
+    "median": 4242,
+    "mean": 5047,
+    "growth": 3.46
+   },
+   {
+    "seat": "N.11 Lobak",
+    "state": "Negeri Sembilan",
+    "median": 4245,
+    "mean": 6435,
+    "growth": -0.35
+   },
+   {
+    "seat": "N.35 Gemencheh",
+    "state": "Negeri Sembilan",
+    "median": 4247,
+    "mean": 6361,
+    "growth": 2.75
+   },
+   {
+    "seat": "N.08 Pintasan",
+    "state": "Sabah",
+    "median": 4249,
+    "mean": 5281,
+    "growth": 16.58
+   },
+   {
+    "seat": "N.53 Bawang Assan",
+    "state": "Sarawak",
+    "median": 4254,
+    "mean": 5010,
+    "growth": 10.44
+   },
+   {
+    "seat": "N.28 Kota",
+    "state": "Negeri Sembilan",
+    "median": 4255,
+    "mean": 5174,
+    "growth": 2.73
+   },
+   {
+    "seat": "N.36 Repah",
+    "state": "Negeri Sembilan",
+    "median": 4276,
+    "mean": 4984,
+    "growth": -2.59
+   },
+   {
+    "seat": "N.54 Hutan Melintang",
+    "state": "Perak",
+    "median": 4280,
+    "mean": 5448,
+    "growth": -1.75
+   },
+   {
+    "seat": "N.77 Telang Usan",
+    "state": "Sarawak",
+    "median": 4281,
+    "mean": 4795,
+    "growth": 6.03
+   },
+   {
+    "seat": "N.41 Kuala Rajang",
+    "state": "Sarawak",
+    "median": 4282,
+    "mean": 4959,
+    "growth": 7.41
+   },
+   {
+    "seat": "N.56 Dalat",
+    "state": "Sarawak",
+    "median": 4289,
+    "mean": 4938,
+    "growth": 2.19
+   },
+   {
+    "seat": "N.21 Pantai Irama",
+    "state": "Kelantan",
+    "median": 4294,
+    "mean": 4989,
+    "growth": 4.68
+   },
+   {
+    "seat": "N.41 Malim Nawar",
+    "state": "Perak",
+    "median": 4294,
+    "mean": 5274,
+    "growth": 6.49
+   },
+   {
+    "seat": "N.32 Klias",
+    "state": "Sabah",
+    "median": 4297,
+    "mean": 5743,
+    "growth": 5.21
+   },
+   {
+    "seat": "N.13 Pantai Dalit",
+    "state": "Sabah",
+    "median": 4306,
+    "mean": 5232,
+    "growth": 0.81
+   },
+   {
+    "seat": "N.36 Bandar Baharu",
+    "state": "Kedah",
+    "median": 4310,
+    "mean": 4835,
+    "growth": 1.39
+   },
+   {
+    "seat": "N.05 Benta",
+    "state": "Pahang",
+    "median": 4314,
+    "mean": 4607,
+    "growth": 6.46
+   },
+   {
+    "seat": "N.44 Jemoreng",
+    "state": "Sarawak",
+    "median": 4317,
+    "mean": 4676,
+    "growth": 9.77
+   },
+   {
+    "seat": "N.42 Tioman",
+    "state": "Pahang",
+    "median": 4322,
+    "mean": 4979,
+    "growth": 3.97
+   },
+   {
+    "seat": "N.35 Kemuning",
+    "state": "Kelantan",
+    "median": 4323,
+    "mean": 5659,
+    "growth": 1.37
+   },
+   {
+    "seat": "N.14 Tamparuli",
+    "state": "Sabah",
+    "median": 4326,
+    "mean": 5263,
+    "growth": 2.98
+   },
+   {
+    "seat": "N.04 Mata Ayer",
+    "state": "Perlis",
+    "median": 4342,
+    "mean": 6356,
+    "growth": -1.24
+   },
+   {
+    "seat": "N.12 Selinsing",
+    "state": "Perak",
+    "median": 4352,
+    "mean": 5274,
+    "growth": -0.17
+   },
+   {
+    "seat": "N.36 Pelangai",
+    "state": "Pahang",
+    "median": 4352,
+    "mean": 4531,
+    "growth": 0.67
+   },
+   {
+    "seat": "N.59 Sukau",
+    "state": "Sabah",
+    "median": 4357,
+    "mean": 5318,
+    "growth": 1.09
+   },
+   {
+    "seat": "N.11 Tendong",
+    "state": "Kelantan",
+    "median": 4358,
+    "mean": 5746,
+    "growth": 2.87
+   },
+   {
+    "seat": "N.68 Apas",
+    "state": "Sabah",
+    "median": 4360,
+    "mean": 5400,
+    "growth": 6.32
+   },
+   {
+    "seat": "N.65 Senallang",
+    "state": "Sabah",
+    "median": 4366,
+    "mean": 6431,
+    "growth": 3.48
+   },
+   {
+    "seat": "N.78 Mulu",
+    "state": "Sarawak",
+    "median": 4369,
+    "mean": 5066,
+    "growth": 8.78
+   },
+   {
+    "seat": "N.26 Bukit Panau",
+    "state": "Kelantan",
+    "median": 4380,
+    "mean": 6156,
+    "growth": 3.21
+   },
+   {
+    "seat": "N.79 Bukit Kota",
+    "state": "Sarawak",
+    "median": 4380,
+    "mean": 5519,
+    "growth": -2.06
+   },
+   {
+    "seat": "N.26 Chenor",
+    "state": "Pahang",
+    "median": 4381,
+    "mean": 5317,
+    "growth": 3.91
+   },
+   {
+    "seat": "N.02 Tasik Biru",
+    "state": "Sarawak",
+    "median": 4383,
+    "mean": 5462,
+    "growth": 0.02
+   },
+   {
+    "seat": "N.42 Keranji",
+    "state": "Perak",
+    "median": 4388,
+    "mean": 5853,
+    "growth": 2.17
+   },
+   {
+    "seat": "N.50 Gum-Gum",
+    "state": "Sabah",
+    "median": 4412,
+    "mean": 5895,
+    "growth": 3.29
+   },
+   {
+    "seat": "N.52 Pangkor",
+    "state": "Perak",
+    "median": 4416,
+    "mean": 4670,
+    "growth": 2.68
+   },
+   {
+    "seat": "N.28 Bercham",
+    "state": "Perak",
+    "median": 4417,
+    "mean": 5103,
+    "growth": -1.89
+   },
+   {
+    "seat": "N.21 Telemung",
+    "state": "Terengganu",
+    "median": 4418,
+    "mean": 4605,
+    "growth": 0.79
+   },
+   {
+    "seat": "N.29 Selising",
+    "state": "Kelantan",
+    "median": 4433,
+    "mean": 4514,
+    "growth": 4.66
+   },
+   {
+    "seat": "N.26 Tebing Tinggi",
+    "state": "Perak",
+    "median": 4434,
+    "mean": 5432,
+    "growth": -1.5
+   },
+   {
+    "seat": "N.09 Kota Lama",
+    "state": "Kelantan",
+    "median": 4439,
+    "mean": 5356,
+    "growth": 0.87
+   },
+   {
+    "seat": "N.03 Tanjong Datu",
+    "state": "Sarawak",
+    "median": 4444,
+    "mean": 5623,
+    "growth": 3.52
+   },
+   {
+    "seat": "N.07 Tras",
+    "state": "Pahang",
+    "median": 4452,
+    "mean": 6425,
+    "growth": 2.43
+   },
+   {
+    "seat": "N.69 Kemena",
+    "state": "Sarawak",
+    "median": 4470,
+    "mean": 5423,
+    "growth": 3.83
+   },
+   {
+    "seat": "N.33 Bilut",
+    "state": "Pahang",
+    "median": 4473,
+    "mean": 6243,
+    "growth": 0.63
+   },
+   {
+    "seat": "N.22 Jalong",
+    "state": "Perak",
+    "median": 4477,
+    "mean": 5539,
+    "growth": 4.45
+   },
+   {
+    "seat": "N.76 Marudi",
+    "state": "Sarawak",
+    "median": 4478,
+    "mean": 5186,
+    "growth": 5.82
+   },
+   {
+    "seat": "N.24 Jeneri",
+    "state": "Kedah",
+    "median": 4479,
+    "mean": 5506,
+    "growth": 0.81
+   },
+   {
+    "seat": "N.01 Pengkalan Hulu",
+    "state": "Perak",
+    "median": 4487,
+    "mean": 5112,
+    "growth": 3.75
+   },
+   {
+    "seat": "N.06 Palong",
+    "state": "Negeri Sembilan",
+    "median": 4488,
+    "mean": 4416,
+    "growth": 6.33
+   },
+   {
+    "seat": "N.57 Sungkai",
+    "state": "Perak",
+    "median": 4495,
+    "mean": 5656,
+    "growth": -0.46
+   },
+   {
+    "seat": "N.66 Bugaya",
+    "state": "Sabah",
+    "median": 4495,
+    "mean": 5912,
+    "growth": 1.83
+   },
+   {
+    "seat": "N.09 Lenggeng",
+    "state": "Negeri Sembilan",
+    "median": 4497,
+    "mean": 5504,
+    "growth": -6.27
+   },
+   {
+    "seat": "N.82 Bukit Sari",
+    "state": "Sarawak",
+    "median": 4500,
+    "mean": 5610,
+    "growth": 1.12
+   },
+   {
+    "seat": "N.34 Bukit Chandan",
+    "state": "Perak",
+    "median": 4523,
+    "mean": 6205,
+    "growth": -0.84
+   },
+   {
+    "seat": "N.63 Kunak",
+    "state": "Sabah",
+    "median": 4539,
+    "mean": 6608,
+    "growth": 3.46
+   },
+   {
+    "seat": "N.50 Kampong Gajah",
+    "state": "Perak",
+    "median": 4554,
+    "mean": 5739,
+    "growth": 8.38
+   },
+   {
+    "seat": "N.67 Balung",
+    "state": "Sabah",
+    "median": 4560,
+    "mean": 5599,
+    "growth": -0.35
+   },
+   {
+    "seat": "N.09 Kuala Perlis",
+    "state": "Perlis",
+    "median": 4564,
+    "mean": 5149,
+    "growth": 2.36
+   },
+   {
+    "seat": "N.44 Tulid",
+    "state": "Sabah",
+    "median": 4566,
+    "mean": 6052,
+    "growth": 4.66
+   },
+   {
+    "seat": "N.60 Kakus",
+    "state": "Sarawak",
+    "median": 4588,
+    "mean": 5618,
+    "growth": 2.65
+   },
+   {
+    "seat": "N.18 Pilah",
+    "state": "Negeri Sembilan",
+    "median": 4602,
+    "mean": 5331,
+    "growth": -1.65
+   },
+   {
+    "seat": "N.03 Padang Tengku",
+    "state": "Pahang",
+    "median": 4603,
+    "mean": 5341,
+    "growth": 4.88
+   },
+   {
+    "seat": "N.20 Kota Laksamana",
+    "state": "Melaka",
+    "median": 4604,
+    "mean": 6398,
+    "growth": -5.3
+   },
+   {
+    "seat": "N.35 Sindumin",
+    "state": "Sabah",
+    "median": 4606,
+    "mean": 5548,
+    "growth": 3.15
+   },
+   {
+    "seat": "N.30 Buntong",
+    "state": "Perak",
+    "median": 4619,
+    "mean": 5184,
+    "growth": 5.24
+   },
+   {
+    "seat": "N.31 Jelapang",
+    "state": "Perak",
+    "median": 4623,
+    "mean": 5646,
+    "growth": 2.46
+   },
+   {
+    "seat": "N.34 Batang Ai",
+    "state": "Sarawak",
+    "median": 4638,
+    "mean": 5578,
+    "growth": 8.95
+   },
+   {
+    "seat": "N.27 Limbahau",
+    "state": "Sabah",
+    "median": 4647,
+    "mean": 5248,
+    "growth": -0.17
+   },
+   {
+    "seat": "N.30 Mentakab",
+    "state": "Pahang",
+    "median": 4657,
+    "mean": 5749,
+    "growth": 2.48
+   },
+   {
+    "seat": "N.08 Titi Serong",
+    "state": "Perak",
+    "median": 4657,
+    "mean": 6231,
+    "growth": -0.17
+   },
+   {
+    "seat": "N.31 Lanchang",
+    "state": "Pahang",
+    "median": 4659,
+    "mean": 5103,
+    "growth": 1.72
+   },
+   {
+    "seat": "N.30 Paloh",
+    "state": "Johor",
+    "median": 4664,
+    "mean": 4789,
+    "growth": 2.33
+   },
+   {
+    "seat": "N.21 Guar Chempedak",
+    "state": "Kedah",
+    "median": 4666,
+    "mean": 5612,
+    "growth": 5.91
+   },
+   {
+    "seat": "N.47 Chenderiang",
+    "state": "Perak",
+    "median": 4668,
+    "mean": 5735,
+    "growth": 4.87
+   },
+   {
+    "seat": "N.66 Murum",
+    "state": "Sarawak",
+    "median": 4670,
+    "mean": 5504,
+    "growth": 6.7
+   },
+   {
+    "seat": "N.23 Bukit Semuja",
+    "state": "Sarawak",
+    "median": 4674,
+    "mean": 5685,
+    "growth": -0.69
+   },
+   {
+    "seat": "N.23 Chini",
+    "state": "Pahang",
+    "median": 4681,
+    "mean": 5191,
+    "growth": 0.53
+   },
+   {
+    "seat": "N.12 Sulaman",
+    "state": "Sabah",
+    "median": 4689,
+    "mean": 6113,
+    "growth": -0.13
+   },
+   {
+    "seat": "N.53 Benut",
+    "state": "Johor",
+    "median": 4689,
+    "mean": 5740,
+    "growth": -0.03
+   },
+   {
+    "seat": "N.35 Kulim",
+    "state": "Kedah",
+    "median": 4692,
+    "mean": 5663,
+    "growth": -1.26
+   },
+   {
+    "seat": "N.10 Pending",
+    "state": "Sarawak",
+    "median": 4695,
+    "mean": 6573,
+    "growth": 2.18
+   },
+   {
+    "seat": "N.20 Sungai Limau",
+    "state": "Kedah",
+    "median": 4695,
+    "mean": 4870,
+    "growth": 5.66
+   },
+   {
+    "seat": "N.47 Telupid",
+    "state": "Sabah",
+    "median": 4696,
+    "mean": 5162,
+    "growth": 8.26
+   },
+   {
+    "seat": "N.04 Ayer Hitam",
+    "state": "Kedah",
+    "median": 4704,
+    "mean": 5294,
+    "growth": 1.93
+   },
+   {
+    "seat": "N.32 Kuala Semantan",
+    "state": "Pahang",
+    "median": 4704,
+    "mean": 6122,
+    "growth": 1.65
+   },
+   {
+    "seat": "N.45 Sook",
+    "state": "Sabah",
+    "median": 4716,
+    "mean": 5693,
+    "growth": 4.79
+   },
+   {
+    "seat": "N.03 Chuping",
+    "state": "Perlis",
+    "median": 4725,
+    "mean": 5269,
+    "growth": 3.31
+   },
+   {
+    "seat": "N.08 Tanjong Mas",
+    "state": "Kelantan",
+    "median": 4729,
+    "mean": 6713,
+    "growth": 3.67
+   },
+   {
+    "seat": "N.49 Labuk",
+    "state": "Sabah",
+    "median": 4735,
+    "mean": 5285,
+    "growth": 9.1
+   },
+   {
+    "seat": "N.36 Layar",
+    "state": "Sarawak",
+    "median": 4741,
+    "mean": 5471,
+    "growth": 4.73
+   },
+   {
+    "seat": "N.41 Muadzam Shah",
+    "state": "Pahang",
+    "median": 4752,
+    "mean": 5861,
+    "growth": 6.09
+   },
+   {
+    "seat": "N.28 Kawang",
+    "state": "Sabah",
+    "median": 4754,
+    "mean": 5846,
+    "growth": 0.38
+   },
+   {
+    "seat": "N.18 Pasir Tumboh",
+    "state": "Kelantan",
+    "median": 4758,
+    "mean": 6749,
+    "growth": 1.48
+   },
+   {
+    "seat": "N.08 Bahau",
+    "state": "Negeri Sembilan",
+    "median": 4759,
+    "mean": 6995,
+    "growth": 5.17
+   },
+   {
+    "seat": "N.09 Kuala Kurau",
+    "state": "Perak",
+    "median": 4771,
+    "mean": 5625,
+    "growth": 1.58
+   },
+   {
+    "seat": "N.05 Bukit Kayu Hitam",
+    "state": "Kedah",
+    "median": 4771,
+    "mean": 6117,
+    "growth": 1.13
+   },
+   {
+    "seat": "N.42 Melalap",
+    "state": "Sabah",
+    "median": 4772,
+    "mean": 5991,
+    "growth": 2.18
+   },
+   {
+    "seat": "N.11 Pulau Tawar",
+    "state": "Pahang",
+    "median": 4790,
+    "mean": 5870,
+    "growth": 6.37
+   },
+   {
+    "seat": "N.18 Serembu",
+    "state": "Sarawak",
+    "median": 4797,
+    "mean": 6114,
+    "growth": 7.15
+   },
+   {
+    "seat": "N.58 Lamag",
+    "state": "Sabah",
+    "median": 4798,
+    "mean": 5392,
+    "growth": 6.3
+   },
+   {
+    "seat": "N.23 Melor",
+    "state": "Kelantan",
+    "median": 4801,
+    "mean": 6158,
+    "growth": 5.86
+   },
+   {
+    "seat": "N.05 Santan",
+    "state": "Perlis",
+    "median": 4801,
+    "mean": 6424,
+    "growth": 3.5
+   },
+   {
+    "seat": "N.19 Demit",
+    "state": "Kelantan",
+    "median": 4803,
+    "mean": 5949,
+    "growth": 1.68
+   },
+   {
+    "seat": "N.16 Kubang Rotan",
+    "state": "Kedah",
+    "median": 4807,
+    "mean": 5648,
+    "growth": 3.25
+   },
+   {
+    "seat": "N.51 Bukit Assek",
+    "state": "Sarawak",
+    "median": 4808,
+    "mean": 5259,
+    "growth": 3.68
+   },
+   {
+    "seat": "N.13 Guar Sanji",
+    "state": "Perlis",
+    "median": 4809,
+    "mean": 5494,
+    "growth": 3.33
+   },
+   {
+    "seat": "N.12 Pengkalan Pasir",
+    "state": "Kelantan",
+    "median": 4822,
+    "mean": 6386,
+    "growth": 2.72
+   },
+   {
+    "seat": "N.56 Changkat Jong",
+    "state": "Perak",
+    "median": 4840,
+    "mean": 6360,
+    "growth": 4.11
+   },
+   {
+    "seat": "N.39 Tambunan",
+    "state": "Sabah",
+    "median": 4854,
+    "mean": 5361,
+    "growth": 6.27
+   },
+   {
+    "seat": "N.18 Aulong",
+    "state": "Perak",
+    "median": 4860,
+    "mean": 5883,
+    "growth": -0.25
+   },
+   {
+    "seat": "N.32 Gaal",
+    "state": "Kelantan",
+    "median": 4873,
+    "mean": 5328,
+    "growth": 7.82
+   },
+   {
+    "seat": "N.29 Jengka",
+    "state": "Pahang",
+    "median": 4895,
+    "mean": 5465,
+    "growth": 5.01
+   },
+   {
+    "seat": "N.08 Dong",
+    "state": "Pahang",
+    "median": 4897,
+    "mean": 6610,
+    "growth": 5.99
+   },
+   {
+    "seat": "N.40 Bingkor",
+    "state": "Sabah",
+    "median": 4904,
+    "mean": 5574,
+    "growth": 1.6
+   },
+   {
+    "seat": "N.06 Bintong",
+    "state": "Perlis",
+    "median": 4926,
+    "mean": 5567,
+    "growth": 1.61
+   },
+   {
+    "seat": "N.72 Merotai",
+    "state": "Sabah",
+    "median": 4934,
+    "mean": 7166,
+    "growth": 2.97
+   },
+   {
+    "seat": "N.18 Tokai",
+    "state": "Kedah",
+    "median": 4935,
+    "mean": 6023,
+    "growth": 2.9
+   },
+   {
+    "seat": "N.28 Kerdau",
+    "state": "Pahang",
+    "median": 4938,
+    "mean": 5582,
+    "growth": 6.45
+   },
+   {
+    "seat": "N.36 Sedili",
+    "state": "Johor",
+    "median": 4938,
+    "mean": 5518,
+    "growth": 6.95
+   },
+   {
+    "seat": "N.22 Gurun",
+    "state": "Kedah",
+    "median": 4953,
+    "mean": 5673,
+    "growth": 10.71
+   },
+   {
+    "seat": "N.34 Gemas",
+    "state": "Negeri Sembilan",
+    "median": 4954,
+    "mean": 5907,
+    "growth": 5.74
+   },
+   {
+    "seat": "N.26 Chembong",
+    "state": "Negeri Sembilan",
+    "median": 4956,
+    "mean": 6116,
+    "growth": 3.31
+   },
+   {
+    "seat": "N.41 Liawan",
+    "state": "Sabah",
+    "median": 4978,
+    "mean": 6838,
+    "growth": 3.54
+   },
+   {
+    "seat": "N.28 Bakar Arang",
+    "state": "Kedah",
+    "median": 4982,
+    "mean": 5504,
+    "growth": -0.44
+   },
+   {
+    "seat": "N.01 Titi Tinggi",
+    "state": "Perlis",
+    "median": 4983,
+    "mean": 5404,
+    "growth": 2.44
+   },
+   {
+    "seat": "N.16 Inderapura",
+    "state": "Pahang",
+    "median": 4986,
+    "mean": 6482,
+    "growth": 1.61
+   },
+   {
+    "seat": "N.44 Sungai Rapat",
+    "state": "Perak",
+    "median": 4988,
+    "mean": 6239,
+    "growth": 4.19
+   },
+   {
+    "seat": "N.12 Suka Menanti",
+    "state": "Kedah",
+    "median": 4988,
+    "mean": 5799,
+    "growth": 2.11
+   },
+   {
+    "seat": "N.14 Alor Mengkudu",
+    "state": "Kedah",
+    "median": 5010,
+    "mean": 5801,
+    "growth": 0.45
+   },
+   {
+    "seat": "N.59 Behrang",
+    "state": "Perak",
+    "median": 5014,
+    "mean": 6360,
+    "growth": 5.07
+   },
+   {
+    "seat": "N.58 Balingian",
+    "state": "Sarawak",
+    "median": 5015,
+    "mean": 6013,
+    "growth": 9.94
+   },
+   {
+    "seat": "N.01 Ayer Hangat",
+    "state": "Kedah",
+    "median": 5016,
+    "mean": 5899,
+    "growth": -2.67
+   },
+   {
+    "seat": "N.03 Kota Siputeh",
+    "state": "Kedah",
+    "median": 5025,
+    "mean": 5813,
+    "growth": 4.87
+   },
+   {
+    "seat": "N.24 Sadong Jaya",
+    "state": "Sarawak",
+    "median": 5030,
+    "mean": 5681,
+    "growth": 8.14
+   },
+   {
+    "seat": "N.32 Endau",
+    "state": "Johor",
+    "median": 5039,
+    "mean": 5845,
+    "growth": 10.23
+   },
+   {
+    "seat": "N.11 Derga",
+    "state": "Kedah",
+    "median": 5049,
+    "mean": 5976,
+    "growth": 2.7
+   },
+   {
+    "seat": "N.07 Panchor",
+    "state": "Kelantan",
+    "median": 5049,
+    "mean": 6499,
+    "growth": 1.57
+   },
+   {
+    "seat": "N.37 Guai",
+    "state": "Pahang",
+    "median": 5052,
+    "mean": 5381,
+    "growth": 4.55
+   },
+   {
+    "seat": "N.34 Lunas",
+    "state": "Kedah",
+    "median": 5091,
+    "mean": 6160,
+    "growth": 2.82
+   },
+   {
+    "seat": "N.21 Peramu Jaya",
+    "state": "Pahang",
+    "median": 5093,
+    "mean": 5481,
+    "growth": 3.15
+   },
+   {
+    "seat": "N.06 Bekok",
+    "state": "Johor",
+    "median": 5095,
+    "mean": 6502,
+    "growth": -3.16
+   },
+   {
+    "seat": "N.14 Teruntum",
+    "state": "Pahang",
+    "median": 5097,
+    "mean": 5652,
+    "growth": -3.61
+   },
+   {
+    "seat": "N.15 Tanjung Lumpur",
+    "state": "Pahang",
+    "median": 5099,
+    "mean": 6358,
+    "growth": -3.9
+   },
+   {
+    "seat": "N.14 Kelebang",
+    "state": "Melaka",
+    "median": 5101,
+    "mean": 7586,
+    "growth": -2.2
+   },
+   {
+    "seat": "N.16 Karambunai",
+    "state": "Sabah",
+    "median": 5118,
+    "mean": 7246,
+    "growth": -0.87
+   },
+   {
+    "seat": "N.30 Limbongan",
+    "state": "Kelantan",
+    "median": 5120,
+    "mean": 5475,
+    "growth": 6.25
+   },
+   {
+    "seat": "N.03 Pasir Pekan",
+    "state": "Kelantan",
+    "median": 5122,
+    "mean": 5939,
+    "growth": 6.21
+   },
+   {
+    "seat": "N.22 Tanjung Aru",
+    "state": "Sabah",
+    "median": 5142,
+    "mean": 7481,
+    "growth": -1.59
+   },
+   {
+    "seat": "N.12 Penanti",
+    "state": "Pulau Pinang",
+    "median": 5144,
+    "mean": 6113,
+    "growth": 0.25
+   },
+   {
+    "seat": "N.46 Teja",
+    "state": "Perak",
+    "median": 5145,
+    "mean": 5473,
+    "growth": 4.82
+   },
+   {
+    "seat": "N.06 Chempaka",
+    "state": "Kelantan",
+    "median": 5149,
+    "mean": 6732,
+    "growth": 3.46
+   },
+   {
+    "seat": "N.45 Repok",
+    "state": "Sarawak",
+    "median": 5162,
+    "mean": 6441,
+    "growth": 6.64
+   },
+   {
+    "seat": "N.02 Kuah",
+    "state": "Kedah",
+    "median": 5169,
+    "mean": 6600,
+    "growth": -4.78
+   },
+   {
+    "seat": "N.17 Pokok Assam",
+    "state": "Perak",
+    "median": 5196,
+    "mean": 7237,
+    "growth": 2.92
+   },
+   {
+    "seat": "N.10 Alor Pongsu",
+    "state": "Perak",
+    "median": 5200,
+    "mean": 6007,
+    "growth": 0.97
+   },
+   {
+    "seat": "N.60 Tungku",
+    "state": "Sabah",
+    "median": 5208,
+    "mean": 5996,
+    "growth": 4.82
+   },
+   {
+    "seat": "N.19 Yong Peng",
+    "state": "Johor",
+    "median": 5208,
+    "mean": 6439,
+    "growth": -3.47
+   },
+   {
+    "seat": "N.09 Bukit Lada",
+    "state": "Kedah",
+    "median": 5209,
+    "mean": 5780,
+    "growth": 4.22
+   },
+   {
+    "seat": "N.20 Pulau Manis",
+    "state": "Pahang",
+    "median": 5211,
+    "mean": 5911,
+    "growth": 0.45
+   },
+   {
+    "seat": "N.19 Mambong",
+    "state": "Sarawak",
+    "median": 5217,
+    "mean": 6736,
+    "growth": 3.59
+   },
+   {
+    "seat": "N.23 Petagas",
+    "state": "Sabah",
+    "median": 5218,
+    "mean": 6328,
+    "growth": 5.42
+   },
+   {
+    "seat": "N.17 Pengkalan Kundor",
+    "state": "Kedah",
+    "median": 5221,
+    "mean": 5972,
+    "growth": 1.67
+   },
+   {
+    "seat": "N.33 Sri Tanjung",
+    "state": "Negeri Sembilan",
+    "median": 5232,
+    "mean": 6170,
+    "growth": 0.5
+   },
+   {
+    "seat": "N.17 Sungai Lembing",
+    "state": "Pahang",
+    "median": 5234,
+    "mean": 5968,
+    "growth": 7.84
+   },
+   {
+    "seat": "N.29 Sidam",
+    "state": "Kedah",
+    "median": 5246,
+    "mean": 5903,
+    "growth": 4.03
+   },
+   {
+    "seat": "N.25 Bukit Selambau",
+    "state": "Kedah",
+    "median": 5253,
+    "mean": 6702,
+    "growth": 0.4
+   },
+   {
+    "seat": "N.40 Bota",
+    "state": "Perak",
+    "median": 5255,
+    "mean": 6942,
+    "growth": 0.94
+   },
+   {
+    "seat": "N.12 Bukit Tunggal",
+    "state": "Terengganu",
+    "median": 5260,
+    "mean": 5966,
+    "growth": -4.25
+   },
+   {
+    "seat": "N.05 Taboh Naning",
+    "state": "Melaka",
+    "median": 5290,
+    "mean": 6236,
+    "growth": -2.33
+   },
+   {
+    "seat": "N.09 Gambir",
+    "state": "Johor",
+    "median": 5302,
+    "mean": 6624,
+    "growth": -0.69
+   },
+   {
+    "seat": "N.40 Bukit Ibam",
+    "state": "Pahang",
+    "median": 5304,
+    "mean": 5640,
+    "growth": 6.35
+   },
+   {
+    "seat": "N.02 Tanjung Bidara",
+    "state": "Melaka",
+    "median": 5334,
+    "mean": 6328,
+    "growth": 2.89
+   },
+   {
+    "seat": "N.08 Indera Kayangan",
+    "state": "Perlis",
+    "median": 5342,
+    "mean": 6856,
+    "growth": 1.25
+   },
+   {
+    "seat": "N.08 Machap Jaya",
+    "state": "Melaka",
+    "median": 5349,
+    "mean": 6333,
+    "growth": -6.22
+   },
+   {
+    "seat": "N.10 Kayang",
+    "state": "Perlis",
+    "median": 5363,
+    "mean": 6369,
+    "growth": -3.21
+   },
+   {
+    "seat": "N.12 Temiang",
+    "state": "Negeri Sembilan",
+    "median": 5388,
+    "mean": 6314,
+    "growth": -0.53
+   },
+   {
+    "seat": "N.70 Kukusan",
+    "state": "Sabah",
+    "median": 5393,
+    "mean": 7545,
+    "growth": -6.62
+   },
+   {
+    "seat": "N.56 Kukup",
+    "state": "Johor",
+    "median": 5404,
+    "mean": 6626,
+    "growth": 3.34
+   },
+   {
+    "seat": "N.11 Pauh",
+    "state": "Perlis",
+    "median": 5424,
+    "mean": 6518,
+    "growth": 2.25
+   },
+   {
+    "seat": "N.30 Lukut",
+    "state": "Negeri Sembilan",
+    "median": 5430,
+    "mean": 6447,
+    "growth": 1.58
+   },
+   {
+    "seat": "N.21 Sungai Acheh",
+    "state": "Pulau Pinang",
+    "median": 5439,
+    "mean": 6344,
+    "growth": -4.09
+   },
+   {
+    "seat": "N.02 Kota Putera",
+    "state": "Terengganu",
+    "median": 5441,
+    "mean": 7600,
+    "growth": 3.37
+   },
+   {
+    "seat": "N.05 Demak Laut",
+    "state": "Sarawak",
+    "median": 5441,
+    "mean": 6976,
+    "growth": 4.56
+   },
+   {
+    "seat": "N.52 Dudong",
+    "state": "Sarawak",
+    "median": 5454,
+    "mean": 6479,
+    "growth": 2.25
+   },
+   {
+    "seat": "N.01 Buloh Kasap",
+    "state": "Johor",
+    "median": 5457,
+    "mean": 6575,
+    "growth": -0.68
+   },
+   {
+    "seat": "N.55 Elopura",
+    "state": "Sabah",
+    "median": 5460,
+    "mean": 7096,
+    "growth": -0.72
+   },
+   {
+    "seat": "N.26 Moyog",
+    "state": "Sabah",
+    "median": 5461,
+    "mean": 6758,
+    "growth": 0.46
+   },
+   {
+    "seat": "N.10 Bunut Payong",
+    "state": "Kelantan",
+    "median": 5469,
+    "mean": 6762,
+    "growth": 5.06
+   },
+   {
+    "seat": "N.62 Silam",
+    "state": "Sabah",
+    "median": 5470,
+    "mean": 6123,
+    "growth": 10.93
+   },
+   {
+    "seat": "N.04 Cheka",
+    "state": "Pahang",
+    "median": 5474,
+    "mean": 6131,
+    "growth": 7.31
+   },
+   {
+    "seat": "N.24 Kadok",
+    "state": "Kelantan",
+    "median": 5475,
+    "mean": 7001,
+    "growth": 5.4
+   },
+   {
+    "seat": "N.15 Ladang",
+    "state": "Terengganu",
+    "median": 5493,
+    "mean": 6271,
+    "growth": -0.24
+   },
+   {
+    "seat": "N.35 Sabai",
+    "state": "Pahang",
+    "median": 5498,
+    "mean": 6288,
+    "growth": 6.08
+   },
+   {
+    "seat": "N.29 Pantai Manis",
+    "state": "Sabah",
+    "median": 5500,
+    "mean": 6555,
+    "growth": 3.49
+   },
+   {
+    "seat": "N.12 Beserah",
+    "state": "Pahang",
+    "median": 5505,
+    "mean": 6440,
+    "growth": 2.05
+   },
+   {
+    "seat": "N.54 Pulai Sebatang",
+    "state": "Johor",
+    "median": 5512,
+    "mean": 6605,
+    "growth": -2.78
+   },
+   {
+    "seat": "N.23 Manjoi",
+    "state": "Perak",
+    "median": 5528,
+    "mean": 7554,
+    "growth": 1.39
+   },
+   {
+    "seat": "N.72 Lambir",
+    "state": "Sarawak",
+    "median": 5531,
+    "mean": 6597,
+    "growth": 3.32
+   },
+   {
+    "seat": "N.38 Paginatan",
+    "state": "Sabah",
+    "median": 5537,
+    "mean": 7315,
+    "growth": 12.84
+   },
+   {
+    "seat": "N.15 Anak Bukit",
+    "state": "Kedah",
+    "median": 5537,
+    "mean": 6638,
+    "growth": 4.61
+   },
+   {
+    "seat": "N.18 Inanam",
+    "state": "Sabah",
+    "median": 5543,
+    "mean": 7333,
+    "growth": 0.49
+   },
+   {
+    "seat": "N.38 Astaka",
+    "state": "Perak",
+    "median": 5547,
+    "mean": 6932,
+    "growth": 2.19
+   },
+   {
+    "seat": "N.37 Johor Lama",
+    "state": "Johor",
+    "median": 5571,
+    "mean": 6779,
+    "growth": 0.21
+   },
+   {
+    "seat": "N.19 Panching",
+    "state": "Pahang",
+    "median": 5578,
+    "mean": 6657,
+    "growth": 0.86
+   },
+   {
+    "seat": "N.06 Rembia",
+    "state": "Melaka",
+    "median": 5602,
+    "mean": 6917,
+    "growth": -1.33
+   },
+   {
+    "seat": "N.33 Tenggaroh",
+    "state": "Johor",
+    "median": 5605,
+    "mean": 6261,
+    "growth": 5.5
+   },
+   {
+    "seat": "N.61 Segama",
+    "state": "Sabah",
+    "median": 5643,
+    "mean": 7074,
+    "growth": 3.16
+   },
+   {
+    "seat": "N.13 Kuala Sepetang",
+    "state": "Perak",
+    "median": 5648,
+    "mean": 6287,
+    "growth": 8.18
+   },
+   {
+    "seat": "N.01 Tanah Rata",
+    "state": "Pahang",
+    "median": 5655,
+    "mean": 6895,
+    "growth": -0.46
+   },
+   {
+    "seat": "N.12 Pantai Kundor",
+    "state": "Melaka",
+    "median": 5690,
+    "mean": 7005,
+    "growth": 1.94
+   },
+   {
+    "seat": "N.08 Bukit Pasir",
+    "state": "Johor",
+    "median": 5705,
+    "mean": 6524,
+    "growth": 1.35
+   },
+   {
+    "seat": "N.67 Jepak",
+    "state": "Sarawak",
+    "median": 5713,
+    "mean": 7698,
+    "growth": 4.07
+   },
+   {
+    "seat": "N.24 Hulu Kinta",
+    "state": "Perak",
+    "median": 5720,
+    "mean": 7929,
+    "growth": 3.39
+   },
+   {
+    "seat": "N.31 Kahang",
+    "state": "Johor",
+    "median": 5731,
+    "mean": 6342,
+    "growth": 4.22
+   },
+   {
+    "seat": "N.14 Ampangan",
+    "state": "Negeri Sembilan",
+    "median": 5756,
+    "mean": 6946,
+    "growth": 1.52
+   },
+   {
+    "seat": "N.23 Mambau",
+    "state": "Negeri Sembilan",
+    "median": 5764,
+    "mean": 9596,
+    "growth": -0.25
+   },
+   {
+    "seat": "N.08 Sungai Burong",
+    "state": "Selangor",
+    "median": 5786,
+    "mean": 6514,
+    "growth": 8.09
+   },
+   {
+    "seat": "N.51 Sungai Manila",
+    "state": "Sabah",
+    "median": 5815,
+    "mean": 5898,
+    "growth": 6.47
+   },
+   {
+    "seat": "N.10 Bukit Pinang",
+    "state": "Kedah",
+    "median": 5840,
+    "mean": 7151,
+    "growth": 3.64
+   },
+   {
+    "seat": "N.25 Canning",
+    "state": "Perak",
+    "median": 5843,
+    "mean": 9797,
+    "growth": 6.98
+   },
+   {
+    "seat": "N.23 Telok Mas",
+    "state": "Melaka",
+    "median": 5852,
+    "mean": 7301,
+    "growth": -0.96
+   },
+   {
+    "seat": "N.07 Sena",
+    "state": "Perlis",
+    "median": 5868,
+    "mean": 7232,
+    "growth": 3.59
+   },
+   {
+    "seat": "N.34 Ketari",
+    "state": "Pahang",
+    "median": 5883,
+    "mean": 7046,
+    "growth": 6.7
+   },
+   {
+    "seat": "N.27 Layang-Layang",
+    "state": "Johor",
+    "median": 5886,
+    "mean": 6274,
+    "growth": 9.97
+   },
+   {
+    "seat": "N.10 Asahan",
+    "state": "Melaka",
+    "median": 5886,
+    "mean": 7403,
+    "growth": 5.25
+   },
+   {
+    "seat": "N.25 Bukit Besi",
+    "state": "Terengganu",
+    "median": 5902,
+    "mean": 6058,
+    "growth": 6.26
+   },
+   {
+    "seat": "N.20 Pengkalan Berangan",
+    "state": "Terengganu",
+    "median": 5908,
+    "mean": 6426,
+    "growth": 5.01
+   },
+   {
+    "seat": "N.16 Kamunting",
+    "state": "Perak",
+    "median": 5926,
+    "mean": 7430,
+    "growth": 5.52
+   },
+   {
+    "seat": "N.33 Merbau Pulas",
+    "state": "Kedah",
+    "median": 5936,
+    "mean": 7290,
+    "growth": 6.9
+   },
+   {
+    "seat": "N.27 Merlimau",
+    "state": "Melaka",
+    "median": 5947,
+    "mean": 6615,
+    "growth": 0.85
+   },
+   {
+    "seat": "N.14 Bandar",
+    "state": "Terengganu",
+    "median": 5955,
+    "mean": 6227,
+    "growth": 2.76
+   },
+   {
+    "seat": "N.52 Sungai Sibuga",
+    "state": "Sabah",
+    "median": 5957,
+    "mean": 7407,
+    "growth": 3.15
+   },
+   {
+    "seat": "N.16 Muara Tuang",
+    "state": "Sarawak",
+    "median": 5975,
+    "mean": 7469,
+    "growth": 6.23
+   },
+   {
+    "seat": "N.05 Jabi",
+    "state": "Terengganu",
+    "median": 5980,
+    "mean": 6767,
+    "growth": 6.75
+   },
+   {
+    "seat": "N.45 Simpang Pulai",
+    "state": "Perak",
+    "median": 5992,
+    "mean": 7788,
+    "growth": 3.74
+   },
+   {
+    "seat": "N.53 Sekong",
+    "state": "Sabah",
+    "median": 6031,
+    "mean": 7623,
+    "growth": 0.77
+   },
+   {
+    "seat": "N.25 Paroi",
+    "state": "Negeri Sembilan",
+    "median": 6035,
+    "mean": 7961,
+    "growth": 1.44
+   },
+   {
+    "seat": "N.01 Penaga",
+    "state": "Pulau Pinang",
+    "median": 6048,
+    "mean": 6907,
+    "growth": 1.87
+   },
+   {
+    "seat": "N.34 Panti",
+    "state": "Johor",
+    "median": 6051,
+    "mean": 6878,
+    "growth": 2.43
+   },
+   {
+    "seat": "N.05 Sungai Dua",
+    "state": "Pulau Pinang",
+    "median": 6062,
+    "mean": 6908,
+    "growth": 1.44
+   },
+   {
+    "seat": "N.24 Bemban",
+    "state": "Melaka",
+    "median": 6062,
+    "mean": 7681,
+    "growth": -0.63
+   },
+   {
+    "seat": "N.06 Permaisuri",
+    "state": "Terengganu",
+    "median": 6062,
+    "mean": 6267,
+    "growth": 8.14
+   },
+   {
+    "seat": "N.06 Jitra",
+    "state": "Kedah",
+    "median": 6067,
+    "mean": 6958,
+    "growth": 2.1
+   },
+   {
+    "seat": "N.03 Pemanis",
+    "state": "Johor",
+    "median": 6073,
+    "mean": 6230,
+    "growth": 0.47
+   },
+   {
+    "seat": "N.29 Mahkota",
+    "state": "Johor",
+    "median": 6116,
+    "mean": 6504,
+    "growth": 3.27
+   },
+   {
+    "seat": "N.22 Manir",
+    "state": "Terengganu",
+    "median": 6127,
+    "mean": 6603,
+    "growth": 2.75
+   },
+   {
+    "seat": "N.24 Kebun Bunga",
+    "state": "Pulau Pinang",
+    "median": 6132,
+    "mean": 12731,
+    "growth": 5.16
+   },
+   {
+    "seat": "N.07 Langkap",
+    "state": "Terengganu",
+    "median": 6137,
+    "mean": 6507,
+    "growth": 6.87
+   },
+   {
+    "seat": "N.26 Rantau Abang",
+    "state": "Terengganu",
+    "median": 6138,
+    "mean": 6859,
+    "growth": 1.52
+   },
+   {
+    "seat": "N.25 Kapayan",
+    "state": "Sabah",
+    "median": 6142,
+    "mean": 8097,
+    "growth": 1.62
+   },
+   {
+    "seat": "N.71 Bekenu",
+    "state": "Sarawak",
+    "median": 6150,
+    "mean": 7204,
+    "growth": 3.87
+   },
+   {
+    "seat": "N.09 Padungan",
+    "state": "Sarawak",
+    "median": 6155,
+    "mean": 8556,
+    "growth": 4.24
+   },
+   {
+    "seat": "N.39 Tanjung Surat",
+    "state": "Johor",
+    "median": 6161,
+    "mean": 12846,
+    "growth": 2.46
+   },
+   {
+    "seat": "N.31 Bagan Pinang",
+    "state": "Negeri Sembilan",
+    "median": 6162,
+    "mean": 6655,
+    "growth": 5.03
+   },
+   {
+    "seat": "N.13 Sikamat",
+    "state": "Negeri Sembilan",
+    "median": 6168,
+    "mean": 7127,
+    "growth": -2.82
+   },
+   {
+    "seat": "N.04 Permatang Berangan",
+    "state": "Pulau Pinang",
+    "median": 6174,
+    "mean": 7331,
+    "growth": 0.31
+   },
+   {
+    "seat": "N.07 Gadek",
+    "state": "Melaka",
+    "median": 6181,
+    "mean": 7203,
+    "growth": 5.46
+   },
+   {
+    "seat": "N.06 Telok Ayer Tawar",
+    "state": "Pulau Pinang",
+    "median": 6188,
+    "mean": 8662,
+    "growth": 3.01
+   },
+   {
+    "seat": "N.21 Duyong",
+    "state": "Melaka",
+    "median": 6194,
+    "mean": 8175,
+    "growth": 0.8
+   },
+   {
+    "seat": "N.10 Bukit Melawati",
+    "state": "Selangor",
+    "median": 6201,
+    "mean": 7034,
+    "growth": 4.93
+   },
+   {
+    "seat": "N.04 Kemelah",
+    "state": "Johor",
+    "median": 6227,
+    "mean": 7077,
+    "growth": 5.22
+   },
+   {
+    "seat": "N.18 Lepar",
+    "state": "Pahang",
+    "median": 6228,
+    "mean": 7661,
+    "growth": 4.2
+   },
+   {
+    "seat": "N.02 Beseri",
+    "state": "Perlis",
+    "median": 6232,
+    "mean": 5818,
+    "growth": 8.92
+   },
+   {
+    "seat": "N.33 Tronoh",
+    "state": "Perak",
+    "median": 6310,
+    "mean": 7284,
+    "growth": 6.7
+   },
+   {
+    "seat": "N.19 Ru Rendang",
+    "state": "Terengganu",
+    "median": 6321,
+    "mean": 7132,
+    "growth": 3.94
+   },
+   {
+    "seat": "N.04 Hulu Besut",
+    "state": "Terengganu",
+    "median": 6373,
+    "mean": 6367,
+    "growth": 6.76
+   },
+   {
+    "seat": "N.10 Buluh Gading",
+    "state": "Terengganu",
+    "median": 6379,
+    "mean": 6567,
+    "growth": 4.98
+   },
+   {
+    "seat": "N.69 Sri Tanjong",
+    "state": "Sabah",
+    "median": 6386,
+    "mean": 9832,
+    "growth": 2.96
+   },
+   {
+    "seat": "N.25 Rim",
+    "state": "Melaka",
+    "median": 6415,
+    "mean": 7624,
+    "growth": 5.6
+   },
+   {
+    "seat": "N.11 Ijok",
+    "state": "Selangor",
+    "median": 6423,
+    "mean": 9870,
+    "growth": 5.78
+   },
+   {
+    "seat": "N.17 Bukit Tengah",
+    "state": "Pulau Pinang",
+    "median": 6427,
+    "mean": 7867,
+    "growth": 0.6
+   },
+   {
+    "seat": "N.27 Rantau",
+    "state": "Negeri Sembilan",
+    "median": 6449,
+    "mean": 7647,
+    "growth": 4.66
+   },
+   {
+    "seat": "N.74 Pujut",
+    "state": "Sarawak",
+    "median": 6457,
+    "mean": 8181,
+    "growth": 0.78
+   },
+   {
+    "seat": "N.06 Tupong",
+    "state": "Sarawak",
+    "median": 6459,
+    "mean": 7910,
+    "growth": 1.99
+   },
+   {
+    "seat": "N.26 Machap",
+    "state": "Johor",
+    "median": 6469,
+    "mean": 7188,
+    "growth": 7.38
+   },
+   {
+    "seat": "N.03 Ayer Limau",
+    "state": "Melaka",
+    "median": 6475,
+    "mean": 7765,
+    "growth": 1.78
+   },
+   {
+    "seat": "N.17 Darau",
+    "state": "Sabah",
+    "median": 6483,
+    "mean": 7882,
+    "growth": 2.22
+   },
+   {
+    "seat": "N.12 Tambun Tulang",
+    "state": "Perlis",
+    "median": 6483,
+    "mean": 7072,
+    "growth": 5.47
+   },
+   {
+    "seat": "N.57 Tellian",
+    "state": "Sarawak",
+    "median": 6513,
+    "mean": 7304,
+    "growth": 7.33
+   },
+   {
+    "seat": "N.11 Permatang Pasir",
+    "state": "Pulau Pinang",
+    "median": 6530,
+    "mean": 7821,
+    "growth": 12.32
+   },
+   {
+    "seat": "N.51 Pasir Panjang",
+    "state": "Perak",
+    "median": 6534,
+    "mean": 8086,
+    "growth": 2.38
+   },
+   {
+    "seat": "N.03 Pinang Tunggal",
+    "state": "Pulau Pinang",
+    "median": 6537,
+    "mean": 7713,
+    "growth": 3.05
+   },
+   {
+    "seat": "N.11 Sungai Udang",
+    "state": "Melaka",
+    "median": 6543,
+    "mean": 8132,
+    "growth": -1.32
+   },
+   {
+    "seat": "N.03 Jertih",
+    "state": "Terengganu",
+    "median": 6550,
+    "mean": 7388,
+    "growth": 7.67
+   },
+   {
+    "seat": "N.24 Ajil",
+    "state": "Terengganu",
+    "median": 6564,
+    "mean": 6787,
+    "growth": 4.0
+   },
+   {
+    "seat": "N.54 Pelawan",
+    "state": "Sarawak",
+    "median": 6580,
+    "mean": 8172,
+    "growth": 0.62
+   },
+   {
+    "seat": "N.13 Semambu",
+    "state": "Pahang",
+    "median": 6608,
+    "mean": 8827,
+    "growth": -0.48
+   },
+   {
+    "seat": "N.24 Seremban Jaya",
+    "state": "Negeri Sembilan",
+    "median": 6618,
+    "mean": 8663,
+    "growth": 4.61
+   },
+   {
+    "seat": "N.10 Seberang Jaya",
+    "state": "Pulau Pinang",
+    "median": 6630,
+    "mean": 8018,
+    "growth": 3.7
+   },
+   {
+    "seat": "N.01 Sungai Air Tawar",
+    "state": "Selangor",
+    "median": 6641,
+    "mean": 6701,
+    "growth": 16.42
+   },
+   {
+    "seat": "N.15 Padang Lalang",
+    "state": "Pulau Pinang",
+    "median": 6656,
+    "mean": 7710,
+    "growth": 0.85
+   },
+   {
+    "seat": "N.28 Mengkibol",
+    "state": "Johor",
+    "median": 6661,
+    "mean": 6985,
+    "growth": 4.52
+   },
+   {
+    "seat": "N.13 Simpang Jeram",
+    "state": "Johor",
+    "median": 6662,
+    "mean": 7768,
+    "growth": -0.06
+   },
+   {
+    "seat": "N.11 Serom",
+    "state": "Johor",
+    "median": 6681,
+    "mean": 7753,
+    "growth": 4.2
+   },
+   {
+    "seat": "N.17 Alur Limbat",
+    "state": "Terengganu",
+    "median": 6693,
+    "mean": 7081,
+    "growth": 0.97
+   },
+   {
+    "seat": "N.07 Bukit Kepong",
+    "state": "Johor",
+    "median": 6730,
+    "mean": 7210,
+    "growth": 8.81
+   },
+   {
+    "seat": "N.04 Pantai Damai",
+    "state": "Sarawak",
+    "median": 6734,
+    "mean": 7601,
+    "growth": 4.17
+   },
+   {
+    "seat": "N.13 Batu Kitang",
+    "state": "Sarawak",
+    "median": 6785,
+    "mean": 7647,
+    "growth": 4.24
+   },
+   {
+    "seat": "N.18 Bukit Payung",
+    "state": "Terengganu",
+    "median": 6825,
+    "mean": 7492,
+    "growth": 5.38
+   },
+   {
+    "seat": "N.02 Sabak",
+    "state": "Selangor",
+    "median": 6850,
+    "mean": 7390,
+    "growth": 14.22
+   },
+   {
+    "seat": "N.35 Kampung Tunku",
+    "state": "Selangor",
+    "median": 6854,
+    "mean": 12864,
+    "growth": -4.62
+   },
+   {
+    "seat": "N.19 Jawi",
+    "state": "Pulau Pinang",
+    "median": 6872,
+    "mean": 8341,
+    "growth": 4.61
+   },
+   {
+    "seat": "N.10 Nilai",
+    "state": "Negeri Sembilan",
+    "median": 6901,
+    "mean": 9069,
+    "growth": 2.7
+   },
+   {
+    "seat": "N.24 Tanjung Keramat",
+    "state": "Sabah",
+    "median": 6928,
+    "mean": 8055,
+    "growth": 2.1
+   },
+   {
+    "seat": "N.75 Senadin",
+    "state": "Sarawak",
+    "median": 6935,
+    "mean": 8134,
+    "growth": 2.44
+   },
+   {
+    "seat": "N.22 Bandar Hilir",
+    "state": "Melaka",
+    "median": 6958,
+    "mean": 8620,
+    "growth": 2.49
+   },
+   {
+    "seat": "N.30 Sungai Pinang",
+    "state": "Pulau Pinang",
+    "median": 6965,
+    "mean": 8168,
+    "growth": -0.83
+   },
+   {
+    "seat": "N.16 Batu Buruk",
+    "state": "Terengganu",
+    "median": 6969,
+    "mean": 7804,
+    "growth": 4.71
+   },
+   {
+    "seat": "N.38 Penawar",
+    "state": "Johor",
+    "median": 6990,
+    "mean": 9115,
+    "growth": 3.53
+   },
+   {
+    "seat": "N.34 Paya Terubong",
+    "state": "Pulau Pinang",
+    "median": 6993,
+    "mean": 8414,
+    "growth": 3.02
+   },
+   {
+    "seat": "N.18 Bukit Tambun",
+    "state": "Pulau Pinang",
+    "median": 7003,
+    "mean": 10027,
+    "growth": 2.62
+   },
+   {
+    "seat": "N.40 Telok Bahang",
+    "state": "Pulau Pinang",
+    "median": 7023,
+    "mean": 7826,
+    "growth": 5.47
+   },
+   {
+    "seat": "N.10 Tangkak",
+    "state": "Johor",
+    "median": 7023,
+    "mean": 7765,
+    "growth": 2.85
+   },
+   {
+    "seat": "N.20 Sungai Bakap",
+    "state": "Pulau Pinang",
+    "median": 7041,
+    "mean": 7316,
+    "growth": 5.39
+   },
+   {
+    "seat": "N.33 Air Itam",
+    "state": "Pulau Pinang",
+    "median": 7054,
+    "mean": 7613,
+    "growth": 4.98
+   },
+   {
+    "seat": "N.23 Kuala Berang",
+    "state": "Terengganu",
+    "median": 7054,
+    "mean": 7782,
+    "growth": 11.36
+   },
+   {
+    "seat": "N.20 Labu",
+    "state": "Negeri Sembilan",
+    "median": 7056,
+    "mean": 8220,
+    "growth": 3.75
+   },
+   {
+    "seat": "N.23 Penggaram",
+    "state": "Johor",
+    "median": 7068,
+    "mean": 9114,
+    "growth": 1.1
+   },
+   {
+    "seat": "N.14 Machang Bubuk",
+    "state": "Pulau Pinang",
+    "median": 7072,
+    "mean": 8901,
+    "growth": 4.39
+   },
+   {
+    "seat": "N.01 Kuala Linggi",
+    "state": "Melaka",
+    "median": 7075,
+    "mean": 7729,
+    "growth": 6.36
+   },
+   {
+    "seat": "N.11 Batu Lintang",
+    "state": "Sarawak",
+    "median": 7082,
+    "mean": 8720,
+    "growth": 2.32
+   },
+   {
+    "seat": "N.12 Kota Sentosa",
+    "state": "Sarawak",
+    "median": 7089,
+    "mean": 8490,
+    "growth": -0.73
+   },
+   {
+    "seat": "N.07 Sungai Puyu",
+    "state": "Pulau Pinang",
+    "median": 7091,
+    "mean": 8761,
+    "growth": 3.74
+   },
+   {
+    "seat": "N.14 Batu Kawah",
+    "state": "Sarawak",
+    "median": 7101,
+    "mean": 8428,
+    "growth": 4.43
+   },
+   {
+    "seat": "N.55 Nangka",
+    "state": "Sarawak",
+    "median": 7103,
+    "mean": 8083,
+    "growth": 6.24
+   },
+   {
+    "seat": "N.09 Bagan Dalam",
+    "state": "Pulau Pinang",
+    "median": 7138,
+    "mean": 9407,
+    "growth": 5.06
+   },
+   {
+    "seat": "N.55 Pekan Nanas",
+    "state": "Johor",
+    "median": 7202,
+    "mean": 8362,
+    "growth": 2.1
+   },
+   {
+    "seat": "N.28 Sungai Rambai",
+    "state": "Melaka",
+    "median": 7227,
+    "mean": 8094,
+    "growth": 11.94
+   },
+   {
+    "seat": "N.31 Batu Lancang",
+    "state": "Pulau Pinang",
+    "median": 7227,
+    "mean": 8377,
+    "growth": 0.65
+   },
+   {
+    "seat": "N.09 Durian Tunggal",
+    "state": "Melaka",
+    "median": 7231,
+    "mean": 10135,
+    "growth": 1.1
+   },
+   {
+    "seat": "N.04 Lendu",
+    "state": "Melaka",
+    "median": 7234,
+    "mean": 8600,
+    "growth": 0.67
+   },
+   {
+    "seat": "N.08 Satok",
+    "state": "Sarawak",
+    "median": 7277,
+    "mean": 7680,
+    "growth": 6.18
+   },
+   {
+    "seat": "N.70 Samalaju",
+    "state": "Sarawak",
+    "median": 7306,
+    "mean": 10228,
+    "growth": 2.73
+   },
+   {
+    "seat": "N.35 Pasir Raja",
+    "state": "Johor",
+    "median": 7331,
+    "mean": 8944,
+    "growth": 2.66
+   },
+   {
+    "seat": "N.29 Kepayang",
+    "state": "Perak",
+    "median": 7335,
+    "mean": 8843,
+    "growth": 10.43
+   },
+   {
+    "seat": "N.31 Cukai",
+    "state": "Terengganu",
+    "median": 7356,
+    "mean": 9008,
+    "growth": 2.22
+   },
+   {
+    "seat": "N.03 Sungai Panjang",
+    "state": "Selangor",
+    "median": 7387,
+    "mean": 8084,
+    "growth": 7.7
+   },
+   {
+    "seat": "N.02 Bertam",
+    "state": "Pulau Pinang",
+    "median": 7393,
+    "mean": 8051,
+    "growth": 5.32
+   },
+   {
+    "seat": "N.24 Senggarang",
+    "state": "Johor",
+    "median": 7395,
+    "mean": 8857,
+    "growth": 6.34
+   },
+   {
+    "seat": "N.13 Wakaf Mempelam",
+    "state": "Terengganu",
+    "median": 7408,
+    "mean": 8829,
+    "growth": 3.32
+   },
+   {
+    "seat": "N.09 Tepuh",
+    "state": "Terengganu",
+    "median": 7409,
+    "mean": 8127,
+    "growth": 0.2
+   },
+   {
+    "seat": "N.27 Sura",
+    "state": "Terengganu",
+    "median": 7456,
+    "mean": 9220,
+    "growth": -1.03
+   },
+   {
+    "seat": "N.11 Seberang Takir",
+    "state": "Terengganu",
+    "median": 7461,
+    "mean": 8937,
+    "growth": 1.53
+   },
+   {
+    "seat": "N.26 Padang Kota",
+    "state": "Pulau Pinang",
+    "median": 7487,
+    "mean": 13055,
+    "growth": 4.25
+   },
+   {
+    "seat": "N.39 Pulau Betong",
+    "state": "Pulau Pinang",
+    "median": 7494,
+    "mean": 7748,
+    "growth": 4.89
+   },
+   {
+    "seat": "N.14 Bukit Naning",
+    "state": "Johor",
+    "median": 7495,
+    "mean": 9131,
+    "growth": 7.59
+   },
+   {
+    "seat": "N.17 Stakan",
+    "state": "Sarawak",
+    "median": 7513,
+    "mean": 8879,
+    "growth": 4.34
+   },
+   {
+    "seat": "N.02 Jementah",
+    "state": "Johor",
+    "median": 7528,
+    "mean": 8672,
+    "growth": 6.68
+   },
+   {
+    "seat": "N.16 Sungai Balang",
+    "state": "Johor",
+    "median": 7534,
+    "mean": 8673,
+    "growth": 3.51
+   },
+   {
+    "seat": "N.29 Datok Keramat",
+    "state": "Pulau Pinang",
+    "median": 7560,
+    "mean": 8570,
+    "growth": 1.95
+   },
+   {
+    "seat": "N.22 Rahang",
+    "state": "Negeri Sembilan",
+    "median": 7569,
+    "mean": 8117,
+    "growth": 12.32
+   },
+   {
+    "seat": "N.09 Permatang",
+    "state": "Selangor",
+    "median": 7603,
+    "mean": 8895,
+    "growth": 10.89
+   },
+   {
+    "seat": "N.30 Kijal",
+    "state": "Terengganu",
+    "median": 7656,
+    "mean": 8180,
+    "growth": 1.82
+   },
+   {
+    "seat": "N.05 Hulu Bernam",
+    "state": "Selangor",
+    "median": 7659,
+    "mean": 9221,
+    "growth": 7.32
+   },
+   {
+    "seat": "N.51 Bukit Batu",
+    "state": "Johor",
+    "median": 7688,
+    "mean": 8607,
+    "growth": 5.62
+   },
+   {
+    "seat": "N.04 Sekinchan",
+    "state": "Selangor",
+    "median": 7695,
+    "mean": 9765,
+    "growth": 7.95
+   },
+   {
+    "seat": "N.21 Luyang",
+    "state": "Sabah",
+    "median": 7715,
+    "mean": 9637,
+    "growth": 0.73
+   },
+   {
+    "seat": "N.15 Pengkalan Batu",
+    "state": "Melaka",
+    "median": 7724,
+    "mean": 10391,
+    "growth": 6.36
+   },
+   {
+    "seat": "N.44 Larkin",
+    "state": "Johor",
+    "median": 7733,
+    "mean": 9118,
+    "growth": 2.35
+   },
+   {
+    "seat": "N.28 Komtar",
+    "state": "Pulau Pinang",
+    "median": 7741,
+    "mean": 8313,
+    "growth": 0.98
+   },
+   {
+    "seat": "N.32 Air Putih",
+    "state": "Terengganu",
+    "median": 7744,
+    "mean": 8414,
+    "growth": 4.36
+   },
+   {
+    "seat": "N.12 Bentayan",
+    "state": "Johor",
+    "median": 7792,
+    "mean": 9384,
+    "growth": 4.02
+   },
+   {
+    "seat": "N.17 Semerah",
+    "state": "Johor",
+    "median": 7815,
+    "mean": 8308,
+    "growth": 6.11
+   },
+   {
+    "seat": "N.18 Ayer Molek",
+    "state": "Melaka",
+    "median": 7872,
+    "mean": 9041,
+    "growth": 5.72
+   },
+   {
+    "seat": "N.05 Tenang",
+    "state": "Johor",
+    "median": 7882,
+    "mean": 8755,
+    "growth": 6.96
+   },
+   {
+    "seat": "N.19 Kesidang",
+    "state": "Melaka",
+    "median": 7888,
+    "mean": 10361,
+    "growth": 4.74
+   },
+   {
+    "seat": "N.13 Berapit",
+    "state": "Pulau Pinang",
+    "median": 7891,
+    "mean": 9582,
+    "growth": 2.43
+   },
+   {
+    "seat": "N.28 Paka",
+    "state": "Terengganu",
+    "median": 7896,
+    "mean": 8863,
+    "growth": 6.46
+   },
+   {
+    "seat": "N.22 Parit Raja",
+    "state": "Johor",
+    "median": 7910,
+    "mean": 9145,
+    "growth": 1.12
+   },
+   {
+    "seat": "N.25 Rengit",
+    "state": "Johor",
+    "median": 7925,
+    "mean": 8487,
+    "growth": 7.39
+   },
+   {
+    "seat": "N.40 Tiram",
+    "state": "Johor",
+    "median": 7926,
+    "mean": 9144,
+    "growth": 7.02
+   },
+   {
+    "seat": "N.21 Bukit Kepayang",
+    "state": "Negeri Sembilan",
+    "median": 7946,
+    "mean": 10797,
+    "growth": 1.73
+   },
+   {
+    "seat": "N.17 Bukit Katil",
+    "state": "Melaka",
+    "median": 7998,
+    "mean": 8881,
+    "growth": 2.0
+   },
+   {
+    "seat": "N.20 Semarang",
+    "state": "Johor",
+    "median": 8028,
+    "mean": 9224,
+    "growth": 5.76
+   },
+   {
+    "seat": "N.29 Kemasik",
+    "state": "Terengganu",
+    "median": 8029,
+    "mean": 10520,
+    "growth": 2.73
+   },
+   {
+    "seat": "N.06 Kuala Kubu Baharu",
+    "state": "Selangor",
+    "median": 8090,
+    "mean": 8098,
+    "growth": 8.04
+   },
+   {
+    "seat": "N.23 Air Putih",
+    "state": "Pulau Pinang",
+    "median": 8092,
+    "mean": 8717,
+    "growth": -0.22
+   },
+   {
+    "seat": "N.18 Sri Medan",
+    "state": "Johor",
+    "median": 8104,
+    "mean": 9690,
+    "growth": 8.67
+   },
+   {
+    "seat": "N.08 Bagan Jermal",
+    "state": "Pulau Pinang",
+    "median": 8111,
+    "mean": 9338,
+    "growth": 10.81
+   },
+   {
+    "seat": "N.52 Senai",
+    "state": "Johor",
+    "median": 8114,
+    "mean": 9871,
+    "growth": 2.79
+   },
+   {
+    "seat": "N.21 Parit Yaani",
+    "state": "Johor",
+    "median": 8115,
+    "mean": 9961,
+    "growth": 3.99
+   },
+   {
+    "seat": "N.26 Serkam",
+    "state": "Melaka",
+    "median": 8138,
+    "mean": 9540,
+    "growth": 9.19
+   },
+   {
+    "seat": "N.48 Skudai",
+    "state": "Johor",
+    "median": 8183,
+    "mean": 9959,
+    "growth": 4.08
+   },
+   {
+    "seat": "N.42 Johor Jaya",
+    "state": "Johor",
+    "median": 8188,
+    "mean": 11155,
+    "growth": 2.77
+   },
+   {
+    "seat": "N.36 Pantai Jerejak",
+    "state": "Pulau Pinang",
+    "median": 8250,
+    "mean": 9669,
+    "growth": 3.48
+   },
+   {
+    "seat": "N.07 Samariang",
+    "state": "Sarawak",
+    "median": 8257,
+    "mean": 10631,
+    "growth": 1.44
+   },
+   {
+    "seat": "N.16 Perai",
+    "state": "Pulau Pinang",
+    "median": 8318,
+    "mean": 9405,
+    "growth": 8.46
+   },
+   {
+    "seat": "N.73 Piasau",
+    "state": "Sarawak",
+    "median": 8329,
+    "mean": 9593,
+    "growth": 6.04
+   },
+   {
+    "seat": "N.08 Batu Rakit",
+    "state": "Terengganu",
+    "median": 8378,
+    "mean": 9426,
+    "growth": 11.13
+   },
+   {
+    "seat": "N.43 Permas",
+    "state": "Johor",
+    "median": 8430,
+    "mean": 10887,
+    "growth": 5.25
+   },
+   {
+    "seat": "N.47 Kempas",
+    "state": "Johor",
+    "median": 8431,
+    "mean": 9559,
+    "growth": 6.05
+   },
+   {
+    "seat": "N.35 Batu Uban",
+    "state": "Pulau Pinang",
+    "median": 8467,
+    "mean": 9675,
+    "growth": 1.97
+   },
+   {
+    "seat": "N.44 Selat Klang",
+    "state": "Selangor",
+    "median": 8482,
+    "mean": 9802,
+    "growth": 8.94
+   },
+   {
+    "seat": "N.41 Batu Tiga",
+    "state": "Selangor",
+    "median": 8512,
+    "mean": 11917,
+    "growth": 1.24
+   },
+   {
+    "seat": "N.12 Jeram",
+    "state": "Selangor",
+    "median": 8533,
+    "mean": 11563,
+    "growth": 5.36
+   },
+   {
+    "seat": "N.47 Pandamaran",
+    "state": "Selangor",
+    "median": 8568,
+    "mean": 11716,
+    "growth": -0.17
+   },
+   {
+    "seat": "N.45 Bandar Baru Klang",
+    "state": "Selangor",
+    "median": 8591,
+    "mean": 9809,
+    "growth": 1.18
+   },
+   {
+    "seat": "N.29 Seri Serdang",
+    "state": "Selangor",
+    "median": 8603,
+    "mean": 10553,
+    "growth": 4.5
+   },
+   {
+    "seat": "N.20 Api-Api",
+    "state": "Sabah",
+    "median": 8622,
+    "mean": 8743,
+    "growth": 7.79
+   },
+   {
+    "seat": "N.15 Taman Templer",
+    "state": "Selangor",
+    "median": 8626,
+    "mean": 9287,
+    "growth": 0.81
+   },
+   {
+    "seat": "N.43 Sementa",
+    "state": "Selangor",
+    "median": 8716,
+    "mean": 11132,
+    "growth": 5.25
+   },
+   {
+    "seat": "N.16 Sungai Tua",
+    "state": "Selangor",
+    "median": 8808,
+    "mean": 13941,
+    "growth": 1.92
+   },
+   {
+    "seat": "N.16 Ayer Keroh",
+    "state": "Melaka",
+    "median": 8811,
+    "mean": 11096,
+    "growth": 5.27
+   },
+   {
+    "seat": "N.07 Batang Kali",
+    "state": "Selangor",
+    "median": 8822,
+    "mean": 9972,
+    "growth": 5.49
+   },
+   {
+    "seat": "N.42 Meru",
+    "state": "Selangor",
+    "median": 8913,
+    "mean": 10096,
+    "growth": 3.68
+   },
+   {
+    "seat": "N.49 Sungai Kandis",
+    "state": "Selangor",
+    "median": 8913,
+    "mean": 11959,
+    "growth": -0.55
+   },
+   {
+    "seat": "N.48 Sentosa",
+    "state": "Selangor",
+    "median": 8917,
+    "mean": 10691,
+    "growth": 2.09
+   },
+   {
+    "seat": "N.33 Taman Medan",
+    "state": "Selangor",
+    "median": 9009,
+    "mean": 9994,
+    "growth": 4.01
+   },
+   {
+    "seat": "N.46 Pelabuhan Klang",
+    "state": "Selangor",
+    "median": 9022,
+    "mean": 11065,
+    "growth": 2.05
+   },
+   {
+    "seat": "N.39 Kota Damansara",
+    "state": "Selangor",
+    "median": 9128,
+    "mean": 15455,
+    "growth": 2.55
+   },
+   {
+    "seat": "N.50 Kota Kemuning",
+    "state": "Selangor",
+    "median": 9145,
+    "mean": 11776,
+    "growth": -0.04
+   },
+   {
+    "seat": "N.37 Batu Maung",
+    "state": "Pulau Pinang",
+    "median": 9313,
+    "mean": 10977,
+    "growth": 8.79
+   },
+   {
+    "seat": "N.50 Bukit Permai",
+    "state": "Johor",
+    "median": 9374,
+    "mean": 11693,
+    "growth": 5.27
+   },
+   {
+    "seat": "N.15 Maharani",
+    "state": "Johor",
+    "median": 9383,
+    "mean": 10086,
+    "growth": 7.97
+   },
+   {
+    "seat": "N.41 Puteri Wangsa",
+    "state": "Johor",
+    "median": 9409,
+    "mean": 11262,
+    "growth": 2.7
+   },
+   {
+    "seat": "N.18 Hulu Kelang",
+    "state": "Selangor",
+    "median": 9556,
+    "mean": 13149,
+    "growth": -2.55
+   },
+   {
+    "seat": "N.53 Morib",
+    "state": "Selangor",
+    "median": 9624,
+    "mean": 10511,
+    "growth": 6.28
+   },
+   {
+    "seat": "N.13 Paya Rumput",
+    "state": "Melaka",
+    "median": 9656,
+    "mean": 10681,
+    "growth": 7.65
+   },
+   {
+    "seat": "N.22 Tanjong Bunga",
+    "state": "Pulau Pinang",
+    "median": 9670,
+    "mean": 11971,
+    "growth": 5.99
+   },
+   {
+    "seat": "N.32 Seri Delima",
+    "state": "Pulau Pinang",
+    "median": 9841,
+    "mean": 13295,
+    "growth": 4.82
+   },
+   {
+    "seat": "N.45 Stulang",
+    "state": "Johor",
+    "median": 10014,
+    "mean": 11891,
+    "growth": 9.53
+   },
+   {
+    "seat": "N.14 Rawang",
+    "state": "Selangor",
+    "median": 10119,
+    "mean": 11092,
+    "growth": 7.59
+   },
+   {
+    "seat": "N.54 Tanjong Sepat",
+    "state": "Selangor",
+    "median": 10120,
+    "mean": 11033,
+    "growth": 10.07
+   },
+   {
+    "seat": "N.38 Bayan Lepas",
+    "state": "Pulau Pinang",
+    "median": 10159,
+    "mean": 11282,
+    "growth": 7.79
+   },
+   {
+    "seat": "N.68 Tanjong Batu",
+    "state": "Sarawak",
+    "median": 10211,
+    "mean": 11489,
+    "growth": 2.01
+   },
+   {
+    "seat": "N.49 Kota Iskandar",
+    "state": "Johor",
+    "median": 10421,
+    "mean": 11644,
+    "growth": 3.14
+   },
+   {
+    "seat": "N.25 Pulau Tikus",
+    "state": "Pulau Pinang",
+    "median": 10532,
+    "mean": 16963,
+    "growth": 1.91
+   },
+   {
+    "seat": "N.37 Bukit Lanjan",
+    "state": "Selangor",
+    "median": 10568,
+    "mean": 12803,
+    "growth": 5.27
+   },
+   {
+    "seat": "N.22 Teratai",
+    "state": "Selangor",
+    "median": 10584,
+    "mean": 11739,
+    "growth": 3.67
+   },
+   {
+    "seat": "N.52 Banting",
+    "state": "Selangor",
+    "median": 10761,
+    "mean": 11876,
+    "growth": 12.18
+   },
+   {
+    "seat": "N.46 Perling",
+    "state": "Johor",
+    "median": 10764,
+    "mean": 13643,
+    "growth": 2.81
+   },
+   {
+    "seat": "N.20 Lembah Jaya",
+    "state": "Selangor",
+    "median": 10823,
+    "mean": 12160,
+    "growth": 5.94
+   },
+   {
+    "seat": "N.28 Seri Kembangan",
+    "state": "Selangor",
+    "median": 10825,
+    "mean": 13479,
+    "growth": 3.51
+   },
+   {
+    "seat": "N.27 Balakong",
+    "state": "Selangor",
+    "median": 10945,
+    "mean": 13346,
+    "growth": 5.92
+   },
+   {
+    "seat": "N.23 Dusun Tua",
+    "state": "Selangor",
+    "median": 11089,
+    "mean": 12717,
+    "growth": 3.7
+   },
+   {
+    "seat": "N.55 Dengkil",
+    "state": "Selangor",
+    "median": 11123,
+    "mean": 16808,
+    "growth": 4.95
+   },
+   {
+    "seat": "N.21 Pandan Indah",
+    "state": "Selangor",
+    "median": 11181,
+    "mean": 12110,
+    "growth": 7.97
+   },
+   {
+    "seat": "N.56 Sungai Pelek",
+    "state": "Selangor",
+    "median": 11445,
+    "mean": 11307,
+    "growth": 5.58
+   },
+   {
+    "seat": "N.24 Semenyih",
+    "state": "Selangor",
+    "median": 11681,
+    "mean": 14914,
+    "growth": 5.43
+   },
+   {
+    "seat": "N.31 Subang Jaya",
+    "state": "Selangor",
+    "median": 12054,
+    "mean": 15934,
+    "growth": 3.85
+   },
+   {
+    "seat": "N.30 Kinrara",
+    "state": "Selangor",
+    "median": 12180,
+    "mean": 14505,
+    "growth": 4.3
+   },
+   {
+    "seat": "N.32 Seri Setia",
+    "state": "Selangor",
+    "median": 12219,
+    "mean": 20604,
+    "growth": 7.22
+   },
+   {
+    "seat": "N.40 Kota Anggerik",
+    "state": "Selangor",
+    "median": 12457,
+    "mean": 15834,
+    "growth": 0.43
+   },
+   {
+    "seat": "N.51 Sijangkang",
+    "state": "Selangor",
+    "median": 12602,
+    "mean": 12509,
+    "growth": 10.26
+   },
+   {
+    "seat": "N.19 Bukit Antarabangsa",
+    "state": "Selangor",
+    "median": 12635,
+    "mean": 19722,
+    "growth": 5.03
+   },
+   {
+    "seat": "N.26 Sungai Ramal",
+    "state": "Selangor",
+    "median": 12655,
+    "mean": 17280,
+    "growth": 7.83
+   },
+   {
+    "seat": "N.36 Bandar Utama",
+    "state": "Selangor",
+    "median": 12780,
+    "mean": 15492,
+    "growth": 0.39
+   },
+   {
+    "seat": "N.13 Kuang",
+    "state": "Selangor",
+    "median": 12863,
+    "mean": 13600,
+    "growth": 10.05
+   },
+   {
+    "seat": "N.25 Kajang",
+    "state": "Selangor",
+    "median": 12942,
+    "mean": 14062,
+    "growth": 9.75
+   },
+   {
+    "seat": "N.17 Gombak Setia",
+    "state": "Selangor",
+    "median": 13016,
+    "mean": 13735,
+    "growth": 11.6
+   },
+   {
+    "seat": "N.38 Paya Jaras",
+    "state": "Selangor",
+    "median": 13214,
+    "mean": 16524,
+    "growth": 15.06
+   },
+   {
+    "seat": "N.34 Bukit Gasing",
+    "state": "Selangor",
+    "median": 13630,
+    "mean": 16297,
+    "growth": 3.82
+   },
+   {
+    "seat": "N.19 Likas",
+    "state": "Sabah",
+    "median": 14057,
+    "mean": 18322,
+    "growth": 13.09
+   }
+  ]
+ },
+ "labour": {
+  "Johor": {
+   "u_2019": 2.75,
+   "u_last4": 2.35,
+   "p_2019": 70.17,
+   "p_last4": 71.65,
+   "emp_growth": 21.72,
+   "last": "2026-Q3"
+  },
+  "Kedah": {
+   "u_2019": 3.02,
+   "u_last4": 2.53,
+   "p_2019": 63.23,
+   "p_last4": 66.33,
+   "emp_growth": 5.69,
+   "last": "2026-Q3"
+  },
+  "Kelantan": {
+   "u_2019": 4.88,
+   "u_last4": 4.07,
+   "p_2019": 59.22,
+   "p_last4": 59.15,
+   "emp_growth": 4.51,
+   "last": "2026-Q3"
+  },
+  "Melaka": {
+   "u_2019": 1.55,
+   "u_last4": 2.02,
+   "p_2019": 67.97,
+   "p_last4": 69.75,
+   "emp_growth": 19.52,
+   "last": "2026-Q3"
+  },
+  "Negeri Sembilan": {
+   "u_2019": 2.55,
+   "u_last4": 2.43,
+   "p_2019": 65.43,
+   "p_last4": 67.15,
+   "emp_growth": 14.81,
+   "last": "2026-Q3"
+  },
+  "Pahang": {
+   "u_2019": 2.8,
+   "u_last4": 1.98,
+   "p_2019": 66.62,
+   "p_last4": 65.52,
+   "emp_growth": 4.86,
+   "last": "2026-Q3"
+  },
+  "Perak": {
+   "u_2019": 4.35,
+   "u_last4": 3.42,
+   "p_2019": 64.15,
+   "p_last4": 68.78,
+   "emp_growth": 14.6,
+   "last": "2026-Q3"
+  },
+  "Perlis": {
+   "u_2019": 3.62,
+   "u_last4": 3.05,
+   "p_2019": 65.2,
+   "p_last4": 63.1,
+   "emp_growth": 21.06,
+   "last": "2026-Q3"
+  },
+  "Pulau Pinang": {
+   "u_2019": 1.97,
+   "u_last4": 2.58,
+   "p_2019": 67.47,
+   "p_last4": 71.77,
+   "emp_growth": 10.19,
+   "last": "2026-Q3"
+  },
+  "Sabah": {
+   "u_2019": 5.88,
+   "u_last4": 5.73,
+   "p_2019": 70.72,
+   "p_last4": 70.52,
+   "emp_growth": -7.54,
+   "last": "2026-Q3"
+  },
+  "Sarawak": {
+   "u_2019": 3.23,
+   "u_last4": 3.2,
+   "p_2019": 68.08,
+   "p_last4": 69.88,
+   "emp_growth": -5.77,
+   "last": "2026-Q3"
+  },
+  "Selangor": {
+   "u_2019": 2.48,
+   "u_last4": 2.05,
+   "p_2019": 75.97,
+   "p_last4": 77.98,
+   "emp_growth": 15.5,
+   "last": "2026-Q3"
+  },
+  "Terengganu": {
+   "u_2019": 3.62,
+   "u_last4": 2.97,
+   "p_2019": 61.22,
+   "p_last4": 61.25,
+   "emp_growth": 4.9,
+   "last": "2026-Q3"
+  },
+  "W.P. Kuala Lumpur": {
+   "u_2019": 2.62,
+   "u_last4": 3.38,
+   "p_2019": 70.0,
+   "p_last4": 76.0,
+   "emp_growth": 38.91,
+   "last": "2026-Q3"
+  },
+  "W.P. Labuan": {
+   "u_2019": 4.05,
+   "u_last4": 4.85,
+   "p_2019": 61.92,
+   "p_last4": 67.33,
+   "emp_growth": 9.9,
+   "last": "2026-Q3"
+  },
+  "W.P. Putrajaya": {
+   "u_2019": 0.97,
+   "u_last4": 1.4,
+   "p_2019": 72.58,
+   "p_last4": 79.38,
+   "emp_growth": 71.03,
+   "last": "2026-Q3"
+  }
+ }
+}

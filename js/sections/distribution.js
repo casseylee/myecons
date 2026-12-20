@@ -5,15 +5,50 @@ export default {
     main.innerHTML = `<h2 class="h">Distribution</h2>
       <p class="lede">How the gains from growth are shared: household income, poverty and inequality across states and over time, from DOSM's Household Income Survey — and whether poorer states and districts are catching up.</p>
       <div class="grid" id="g"></div>
+      <h2 class="h">Who gains from growth? <small>income groups, MyEcons analysis</small></h2>
+      <div class="findings" id="gf"></div><div class="grid" id="ig"></div>
+      <h2 class="h">Parliament and state seats <small>median household income by constituency</small></h2><div class="grid" id="seat"></div>
       <h2 class="h">Are poorer states catching up? <small>MyEcons analysis</small></h2>
       <div class="findings" id="kf"></div><div class="grid" id="cv"></div>
       <h2 class="h">Districts <small>where inequality lies</small></h2><div class="grid" id="ds"></div>
-      <p class="soon">Coming next: income groups (B40, M40, T20), income by ethnic group and urban/rural strata.</p>`;
+      <p class="soon">DOSM's open catalogue does not yet publish household income by ethnic group or by urban/rural stratum; these will be added when released.</p>`;
     const g = main.querySelector("#g");
     ctx.line(g, { title: "Median household income, selected states", ids: ["hh_income_median_state"], geos: ["W.P. Kuala Lumpur", "Selangor", "Johor", "Kelantan"].filter(s => S.includes(s)), subtitle: "RM a month", zero: false });
     ctx.line(g, { title: "Absolute poverty, selected states", ids: ["poverty_abs_state"], geos: ["Sabah", "Kelantan", "Kedah", "Selangor"].filter(s => S.includes(s)) });
     ctx.bars(g, { title: "Gini coefficient by state", id: "gini_state", geos: S });
     ctx.line(g, { title: "Gini index: Malaysia and peers", ids: ["SI.POV.GINI"], geos: ["MYS", "THA", "IDN", "PHL"], zero: false, note: "World Bank estimates; survey years differ." });
+
+    const inc = await ctx.analysis("income.json");
+    if (inc) {
+      const ys = Object.keys(inc.national).sort(), n0 = inc.national[ys[0]], n1 = inc.national[ys[ys.length - 1]], gs = inc.gic_summary;
+      main.querySelector("#gf").innerHTML = [
+        ["Growth incidence", `Incomes at the bottom grew faster than at the top, ${gs.period}`, `Average annual growth of mean income: B40 ${gs.b40}%, M40 ${gs.m40}%, T20 ${gs.t20}% (nominal).`],
+        ["Shares", `The bottom 40% now receive ${n1.b40_share.toFixed(1)}% of household income`, `Up from ${n0.b40_share.toFixed(1)}% in ${ys[0]}; the top 20% receive ${n1.t20_share.toFixed(1)}% (${n0.t20_share.toFixed(1)}% in ${ys[0]}).`],
+        ["Thresholds", `A household is in the B40 below RM${n1.b40_max.toLocaleString("en-GB")} a month`, `and in the T20 above RM${n1.m40_max.toLocaleString("en-GB")} (${ys[ys.length - 1]}; RM${n0.b40_max.toLocaleString("en-GB")} and RM${n0.m40_max.toLocaleString("en-GB")} in ${ys[0]}).`],
+      ].map(([k, h, p]) => `<div class="card finding"><span class="kicker">${k}</span><h3>${h}</h3><p>${p}</p></div>`).join("");
+      const ig = main.querySelector("#ig");
+      const c1 = ctx.card(ig, { title: "Shares of household income", subtitle: "% of total gross household income", note: "B40 = bottom 40% of households, M40 = middle 40%, T20 = top 20%. Computed by MyEcons from DOSM percentile tables." });
+      ctx.stackedBars(c1, ys, [{ name: "B40", values: ys.map(y => inc.national[y].b40_share) }, { name: "M40", values: ys.map(y => inc.national[y].m40_share) }, { name: "T20", values: ys.map(y => inc.national[y].t20_share) }], { unit: "% of income", file: "income_group_shares" });
+      const gic = Object.entries(inc.gic);
+      const c2 = ctx.card(ig, { title: "Growth incidence curve", subtitle: "average annual growth of mean household income by percentile, %", note: "Each point is one percentile of households, poorest on the left. Nominal growth; a common deflator would shift the curve but not its slope. Computed by MyEcons." });
+      ctx.lineChart(c2, gic.map(([k, v]) => ({ name: k, points: v.map(([p, g]) => ({ x: p, label: "P" + p, value: g })) })), { unit: "% a year", zero: false, file: "growth_incidence" });
+      ctx.line(ig, { title: "Palma ratio", ids: ["inc_palma", "inc_s80s20"], names: ["Palma (top 10% / bottom 40%)", "Top 20% / bottom 20%"], subtitle: "ratio of income shares", zero: false });
+      ctx.bars(ig, { title: "Bottom 40% share of income by state", id: "inc_b40_share_state", geos: S, note: "Higher = income more evenly shared within the state." });
+      ctx.bars(ig, { title: "B40 threshold by state", id: "inc_b40_max_state", geos: S, subtitle: "household income at the 40th percentile, RM a month", note: "Each state's own B40 line." });
+      const seat = main.querySelector("#seat"), P = inc.parlimen;
+      if (P) {
+        const c3 = ctx.card(seat, { title: `Poorest and richest parliament seats, ${P.year}`, subtitle: `median household income, RM a month; ${P.n} seats`, note: `Across all seats the 90th-percentile seat earns ${(P.p90 / P.p10).toFixed(1)} times the 10th; the richest earns ${P.ratio_max_min} times the poorest. Growth: average annual change in the median since ${P.base_year}. Source: DOSM; computed by MyEcons.`, wide: true });
+        const row = r => `<tr><td>${r.seat}</td><td>${r.state}</td><td>${r.median.toLocaleString("en-GB")}</td><td>${r.growth ?? "–"}</td></tr>`;
+        const sel = `<div class="controls"><label>Find a seat <select id="seatsel"><option value="">— choose —</option>${P.seats.slice().sort((a, b) => a.seat.localeCompare(b.seat)).map(r => `<option>${r.seat}</option>`).join("")}</select></label><span id="seatout"></span></div>`;
+        c3.querySelector(".plot").innerHTML = `${sel}<div class="grid2"><div><h4>10 poorest</h4><table><thead><tr><th>Seat</th><th>State</th><th>RM</th><th>Growth %</th></tr></thead><tbody>${P.seats.slice(0, 10).map(row).join("")}</tbody></table></div><div><h4>10 richest</h4><table><thead><tr><th>Seat</th><th>State</th><th>RM</th><th>Growth %</th></tr></thead><tbody>${P.seats.slice(-10).reverse().map(row).join("")}</tbody></table></div></div>`;
+        c3.querySelector("#seatsel").onchange = e => { const r = P.seats.find(x => x.seat === e.target.value), rank = P.seats.indexOf(r) + 1; c3.querySelector("#seatout").innerHTML = r ? `<b>${r.seat}</b> (${r.state}): median RM${r.median.toLocaleString("en-GB")}, rank ${rank} of ${P.n} from the poorest; growth ${r.growth ?? "–"}% a year` : ""; };
+        c3.querySelector(".btn-csv").onclick = () => { const csv = ["seat,state,median,mean,growth", ...P.seats.map(r => [r.seat, r.state, r.median, r.mean, r.growth ?? ""].map(v => `"${v}"`).join(","))].join("\n"); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = "parliament_seats_income.csv"; a.click(); };
+        c3.querySelector(".btn-table").hidden = true;
+        const st = {}; P.seats.forEach(r => (st[r.state] = st[r.state] || []).push(r.median));
+        const c4 = ctx.card(seat, { title: "Spread of seat incomes within each state", subtitle: "richest to poorest parliament seat, ratio of median household income", note: "Computed by MyEcons from DOSM constituency data." });
+        ctx.barChart(c4, Object.entries(st).filter(([, v]) => v.length > 1).map(([k, v]) => ({ name: k, value: Math.max(...v) / Math.min(...v), extra: `<div class="tu">${v.length} seats</div>` })).sort((a, b) => b.value - a.value), { unit: "ratio", file: "seat_spread_by_state" });
+      }
+    }
 
     const a = await ctx.analysis("states.json");
     const cv = main.querySelector("#cv"), kf = main.querySelector("#kf");
