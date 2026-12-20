@@ -346,17 +346,17 @@ async function aiHardware(ctx, host) {
   const fx = [];
   if (mult("servers", "exports") != null) fx.push(["Scale", `Server exports ${ctx.fmt(mult("servers", "exports"))}× their 2021 level`, `Latest 12 months against 2021. Accelerator boards and computer parts: exports ${ctx.fmt(mult("boards", "exports"))}×, imports ${ctx.fmt(mult("boards", "imports"))}×. Processors: exports ${ctx.fmt(mult("logic", "exports"))}×.`]);
   const us = uvS.filter(u => u.base && u.latest).sort((a, b) => b.latest / b.base - a.latest / a.base)[0];
-  if (us) fx.push(["Unit values", `${us.name}: ${usd(us.latest)} a unit`, `Against ${usd(us.base)} on average in 2021, ${ctx.fmt(us.latest / us.base)}× as much. A rise of this size is what a shift towards AI servers, which cost far more per machine, would look like. ${uvS.filter(u => u !== us).map(u => `${u.name}: ${usd(u.base)} → ${usd(u.latest)}`).join("; ")}.`]);
+  if (us) fx.push(["Unit values", `${us.name}: ${usd(us.latest)} a unit`, `Latest 12 months, against ${usd(us.base)} in 2021: ${ctx.fmt(us.latest / us.base)}× as much. A rise of this size is what a shift towards AI servers, which cost far more per machine, would look like. ${uvS.filter(u => u !== us).map(u => `${u.name}: ${usd(u.base)} → ${usd(u.latest)}`).join("; ")}.`]);
   const rs = (D.retained || []).find(r => r.stage === "servers");
   const dc = ["network", "power", "cooling"].map(k => [k, mult(k, "imports")]).filter(([, v]) => v != null);
-  if (rs) fx.push(["Stays or passes through", rs.latest > rs.base + 20 ? `Server imports ${ctx.fmt(mult("servers", "imports"))}× 2021: far more servers now stay in Malaysia` : "Most servers still pass through", `Net server imports as a share of server imports: ${ctx.fmt(rs.base)}% in 2021 (Malaysia exported far more servers than it imported), ${ctx.fmt(rs.latest)}% in the latest 12 months. Consistent with the data-centre build-out: imports of data-centre equipment against 2021 are ${dc.map(([k, v]) => `${SN[k].toLowerCase()} ${ctx.fmt(v)}×`).join(", ")}.`]);
+  if (rs) fx.push(["Stays or passes through", rs.latest > rs.base + 20 ? `Server imports ${ctx.fmt(mult("servers", "imports"))}× 2021: far more servers now stay in Malaysia` : "Most servers still pass through", `Net server imports as a share of two-way server trade: ${ctx.fmt(rs.base)}% in 2021 (Malaysia was mainly an exporter), ${ctx.fmt(rs.latest)}% in the latest 12 months. Consistent with the data-centre build-out: imports of data-centre equipment against 2021 are ${dc.map(([k, v]) => `${SN[k].toLowerCase()} ${ctx.fmt(v)}×`).join(", ")}.`]);
   const sv = pt.find(r => r.stage === "servers");
   if (sv) fx.push(["July 2025 permit", `Server exports to China and Hong Kong ${sv.china_hk >= 0 ? "+" : ""}${ctx.fmt(sv.china_hk)}% after the permit rule`, `Compared with ${sv.others >= 0 ? "+" : ""}${ctx.fmt(sv.others)}% to all other destinations (${sv.pre[0]}–${sv.pre[1]} against ${sv.post[0]}–${sv.post[1]}): a gap of ${ctx.fmt(sv.diff_logpts)} log points.${sv.china_reported != null ? ` China's own records of server imports from Malaysia: ${sv.china_reported >= 0 ? "+" : ""}${ctx.fmt(sv.china_reported)}%.` : ""}`]);
   const M = D.mirror;
   if (M?.latest?.length) {
     const si = M.stages.indexOf("servers"); let w = null;
     M.latest.forEach((r, i) => { const v = r[si]; if (v != null && (!w || Math.abs(Math.log(v)) > Math.abs(Math.log(w.v)))) w = { v, p: M.partners[i] }; });
-    if (w) fx.push(["Mirror gap", `${w.p} records ${ctx.fmt(w.v)}× the servers Malaysia says it sent there`, `Ratio of partner-reported imports from Malaysia to Malaysia-reported exports, latest 12 months each partner has reported. Around 1.0–1.1 is normal (freight and insurance); large gaps point to rerouting, timing or, often for computer parts and servers, the two sides declaring the same goods under different codes.`]);
+    if (w) fx.push(["Mirror gap", `${w.p} records ${ctx.fmt(w.v)}× the servers Malaysia says it sent there`, `${M.coverage?.[w.p] ? `12 months to ${M.coverage[w.p][1]}, the latest ${w.p} has reported. ` : ""}Ratio of partner-reported imports from Malaysia to Malaysia-reported exports, latest 12 months each partner has reported. Around 1.0–1.1 is normal (freight and insurance); large gaps point to rerouting, timing or, often for computer parts and servers, the two sides declaring the same goods under different codes.`]);
   }
   const kf = document.createElement("div"); kf.className = "findings";
   kf.innerHTML = fx.map(([h, b, t]) => `<div class="card finding"><span class="kicker">${h}</span><h3>${b}</h3><p>${t}</p></div>`).join("");
@@ -375,16 +375,16 @@ async function aiHardware(ctx, host) {
   ctx.groupedBars(c2, D.stages.map(s => ({ name: s.name, values: [mult(s.id, "imports"), mult(s.id, "exports")] })), ["Imports", "Exports"], { unit: "× 2021", file: "ai_hardware_multiples" });
   // retained
   if (D.retained?.length) {
-    const c3 = ctx.card(g1, { title: "Passing through or staying?", subtitle: "net imports as % of imports, 12-month totals", note: `Near zero: goods come in and go out again (assembly or transit). Strongly positive: goods stay, for example servers and equipment for data centres being built in Malaysia. Negative: Malaysia exports more than it imports (it makes the product). ${src}` });
+    const c3 = ctx.card(g1, { title: "Passing through or staying?", subtitle: "net imports as % of two-way trade, 12-month totals (−100 to +100)", note: `(Imports − exports) ÷ (imports + exports). Near zero: goods come in and go out again (assembly or transit). Towards +100: goods stay, for example servers and equipment for data centres being built in Malaysia. Towards −100: Malaysia mainly exports the product (it makes it). ${src}` });
     ctx.lineChart(c3, D.retained.map(r => ({ name: SN[r.stage], points: r.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "% of imports", zero: false, file: "ai_hardware_retained" });
   }
   // unit values
   if (uvS.length) {
-    const c4 = ctx.card(g1, { title: "Value per server", subtitle: "US$ per unit, 3-month average, HS 847150", note: `Units as reported to Comtrade. AI servers cost many times more than ordinary servers, so a jump in value per unit signals a change in mix towards AI machines. ${src}` });
+    const c4 = ctx.card(g1, { title: "Value per server", subtitle: "US$ per unit, 12-month average, HS 847150", note: `Units as reported to Comtrade. AI servers cost many times more than ordinary servers, so a jump in value per unit signals a change in mix towards AI machines. ${src}` });
     ctx.lineChart(c4, uvS.map(u => ({ name: u.name.replace("Server ", ""), points: u.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "US$ per unit", file: "server_unit_values" });
   }
   if (uvP.length) {
-    const c5 = ctx.card(g1, { title: "Value per processor", subtitle: "US$ per unit, 3-month average, HS 854231", note: `Ordinary microcontrollers cost cents to a few dollars; AI accelerators thousands. Rising value per unit means a heavier mix of high-end chips. ${src}` });
+    const c5 = ctx.card(g1, { title: "Value per processor", subtitle: "US$ per unit, 12-month average, HS 854231", note: `Ordinary microcontrollers cost cents to a few dollars; AI accelerators thousands. Rising value per unit means a heavier mix of high-end chips. ${src}` });
     ctx.lineChart(c5, uvP.map(u => ({ name: u.name.replace("Processor ", ""), points: u.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "US$ per unit", file: "processor_unit_values" });
   }
   // partner shares
@@ -411,7 +411,7 @@ async function aiHardware(ctx, host) {
   }
   // mirror table
   if (M?.latest?.length) {
-    const c8 = ctx.card(g1, { title: "Mirror check: do the two sides agree?", subtitle: "partner-reported imports from Malaysia ÷ Malaysia-reported exports to that partner, latest 12 months", note: `About 1.0–1.1 is normal: importers value goods including freight and insurance. Well above 1: the partner records more from Malaysia than Malaysia records sending (goods routed via third places but declared as Malaysian origin, or under-reported exports). Well below 1: goods recorded as sent to that partner but declared elsewhere on arrival. ${src}` });
+    const c8 = ctx.card(g1, { title: "Mirror check: do the two sides agree?", subtitle: "partner-reported imports from Malaysia ÷ Malaysia-reported exports to that partner, latest 12 months", note: `About 1.0–1.1 is normal: importers value goods including freight and insurance. Well above 1: the partner records more from Malaysia than Malaysia records sending (goods routed via third places but declared as Malaysian origin, or under-reported exports). Well below 1: goods recorded as sent to that partner but declared elsewhere on arrival. The gap for accelerator boards and computer parts is large with every partner, which points to a systematic classification difference (Malaysia declaring under other codes) rather than rerouting. Each partner's window is the latest 12 months it has reported${M.coverage ? ` (${Object.entries(M.coverage).map(([p, c]) => `${p} to ${c[1]}`).join(", ")})` : ""}. ${src}` });
     const cell = v => { if (v == null) return `<td class="mx na">–</td>`; const d = Math.log(v), a = Math.min(1, Math.abs(d) / 1.2), col = d > 0 ? "var(--s2)" : "var(--s1)";
       return `<td class="mx" style="background:color-mix(in srgb, ${col} ${Math.abs(d) < 0.1 ? 0 : Math.round(a * 70)}%, transparent)">${ctx.fmt(v)}</td>`; };
     c8.querySelector(".plot").innerHTML = `<div class="scroll"><table class="matrix"><thead><tr><th>Partner</th>${M.stages.map(k => `<th>${SN[k]}</th>`).join("")}</tr></thead><tbody>${M.partners.map((p, i) => `<tr><td>${p}</td>${M.latest[i].map(cell).join("")}</tr>`).join("")}</tbody></table></div>`;

@@ -120,16 +120,17 @@ def main():
             shares.append({"stage": k, "flow": fn, "rows": top})
     out["shares"] = shares
 
-    # d. unit values (US$ per unit, 3-month)
+    # d. unit values (US$ per unit, 12-month)
     uv = []
     def unitv(name, flow, codes, partner):
         v, q = ser(flow, codes, partner), ser(flow, codes, partner, "qty")
         ok = v.notna() & q.notna() & (q > 0)
-        v3 = v.where(ok).rolling(3, min_periods=2).sum(); q3 = q.where(ok).rolling(3, min_periods=2).sum()
-        u = (v3 / q3).dropna()
+        vv, qq = v.where(ok), q.where(ok)
+        u = (vv.rolling(12, min_periods=9).sum() / qq.rolling(12, min_periods=9).sum()).dropna()
+        b = vv[vv.index.year == BASE].sum() / qq[qq.index.year == BASE].sum() if ok[ok.index.year == BASE].sum() >= 9 else np.nan
         if len(u) >= 24:
-            uv.append({"name": name, "points": [[str(p), r3(x, 0 if x > 100 else 2)] for p, x in u.items()],
-                       "base": r3(u[u.index.year == BASE].mean(), 0 if u.mean() > 100 else 2), "latest": r3(u.iloc[-1], 0 if u.mean() > 100 else 2)})
+            d = 0 if u.mean() > 100 else 2
+            uv.append({"name": name, "points": [[str(p), r3(x, d)] for p, x in u.items()], "base": r3(b, d), "latest": r3(u.iloc[-1], d)})
     for nm, fl, p in [("Server exports to the US", "X", 842), ("Server exports to China", "X", 156), ("Server exports to Singapore", "X", 702),
                       ("Server exports, all destinations", "X", 0), ("Server imports from Taiwan", "M", 490), ("Server imports, all sources", "M", 0)]:
         unitv(nm, fl, ["847150"], p)
@@ -141,12 +142,12 @@ def main():
     uv = keep
     out["unit_values"] = {"servers": uv, "processors": uv_chip}
 
-    # e. pass-through or stay: net imports as % of imports (12-month sums)
+    # e. pass-through or stay: net imports as % of two-way trade (12-month sums)
     stay = []
     for k in ("servers", "boards", "logic", "network", "power", "cooling"):
         codes = next(c for i, _, c, _ in STAGES if i == k)
         m12 = ser("M", codes).rolling(12, min_periods=10).sum(); x12 = ser("X", codes).rolling(12, min_periods=10).sum()
-        r = (100 * (m12 - x12) / m12).dropna()
+        r = (100 * (m12 - x12) / (m12 + x12)).dropna()
         r = r[r.index >= pd.Period(f"{BASE - 5}-12", "M")]
         if len(r):
             stay.append({"stage": k, "points": [[str(p), r3(v, 1)] for p, v in r.items()], "latest": r3(r.iloc[-1], 1),
