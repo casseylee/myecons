@@ -1087,5 +1087,93 @@
     }
    }
   }
+ },
+ "gdppc_beta": {
+  "from": 2020,
+  "to": 2023,
+  "n": 15,
+  "beta": 0.631,
+  "se": 0.889,
+  "t": 0.71,
+  "r2": 0.037,
+  "speed": -0.62,
+  "half_life": null,
+  "points": [
+   {
+    "state": "Johor",
+    "y0": 31941,
+    "growth": 4.23
+   },
+   {
+    "state": "Kedah",
+    "y0": 21602,
+    "growth": 3.124
+   },
+   {
+    "state": "Kelantan",
+    "y0": 14052,
+    "growth": 1.949
+   },
+   {
+    "state": "Melaka",
+    "y0": 41096,
+    "growth": 3.476
+   },
+   {
+    "state": "Negeri Sembilan",
+    "y0": 38613,
+    "growth": 3.129
+   },
+   {
+    "state": "Pahang",
+    "y0": 34491,
+    "growth": 4.576
+   },
+   {
+    "state": "Perak",
+    "y0": 29753,
+    "growth": 2.994
+   },
+   {
+    "state": "Perlis",
+    "y0": 20306,
+    "growth": 2.176
+   },
+   {
+    "state": "Pulau Pinang",
+    "y0": 53258,
+    "growth": 6.88
+   },
+   {
+    "state": "Sabah",
+    "y0": 22768,
+    "growth": 0.673
+   },
+   {
+    "state": "Sarawak",
+    "y0": 51985,
+    "growth": 3.004
+   },
+   {
+    "state": "Selangor",
+    "y0": 46724,
+    "growth": 6.307
+   },
+   {
+    "state": "Terengganu",
+    "y0": 29575,
+    "growth": 2.223
+   },
+   {
+    "state": "W.P. Kuala Lumpur",
+    "y0": 109705,
+    "growth": 2.62
+   },
+   {
+    "state": "W.P. Labuan",
+    "y0": 80056,
+    "growth": 0.66
+   }
+  ]
  }
 }

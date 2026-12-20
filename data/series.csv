@@ -757,8 +757,8 @@ THA,BX.KLT.DINV.WD.GD.ZS,A,2022,2.39157096115532
 THA,BX.KLT.DINV.WD.GD.ZS,A,2023,1.9975474592024
 THA,BX.KLT.DINV.WD.GD.ZS,A,2024,2.58141117637647
 THA,BX.KLT.DINV.WD.GD.ZS,A,2025,2.40858872776287
-VNM,BX.KLT.DINV.WD.GD.ZS,A,1985,-0.0005675897261254
-VNM,BX.KLT.DINV.WD.GD.ZS,A,1986,0.0001518797996661
+VNM,BX.KLT.DINV.WD.GD.ZS,A,1985,-0.000567589726125444
+VNM,BX.KLT.DINV.WD.GD.ZS,A,1986,0.00015187979966611
 VNM,BX.KLT.DINV.WD.GD.ZS,A,1987,0.0282712448214878
 VNM,BX.KLT.DINV.WD.GD.ZS,A,1988,0.030207899995773
 VNM,BX.KLT.DINV.WD.GD.ZS,A,1989,0.0646719015911437
@@ -7478,46 +7478,46 @@ PHL,NY.GDP.TOTL.RT.ZS,A,2018,0.943783444739612
 PHL,NY.GDP.TOTL.RT.ZS,A,2019,0.78530018741462
 PHL,NY.GDP.TOTL.RT.ZS,A,2020,0.764112790267085
 PHL,NY.GDP.TOTL.RT.ZS,A,2021,1.97263339590791
-SGP,NY.GDP.TOTL.RT.ZS,A,1970,0.00408314093355
-SGP,NY.GDP.TOTL.RT.ZS,A,1971,0.0024553016658981
-SGP,NY.GDP.TOTL.RT.ZS,A,1972,0.0031841008364052
+SGP,NY.GDP.TOTL.RT.ZS,A,1970,0.00408314093355003
+SGP,NY.GDP.TOTL.RT.ZS,A,1971,0.00245530166589818
+SGP,NY.GDP.TOTL.RT.ZS,A,1972,0.00318410083640528
 SGP,NY.GDP.TOTL.RT.ZS,A,1973,0.0075048800233091
-SGP,NY.GDP.TOTL.RT.ZS,A,1974,0.0055934251104017
-SGP,NY.GDP.TOTL.RT.ZS,A,1975,0.0039153149752891
-SGP,NY.GDP.TOTL.RT.ZS,A,1976,0.0032392723768835
-SGP,NY.GDP.TOTL.RT.ZS,A,1977,0.0014622273795274
-SGP,NY.GDP.TOTL.RT.ZS,A,1978,0.001967424457187
+SGP,NY.GDP.TOTL.RT.ZS,A,1974,0.00559342511040176
+SGP,NY.GDP.TOTL.RT.ZS,A,1975,0.00391531497528914
+SGP,NY.GDP.TOTL.RT.ZS,A,1976,0.00323927237688353
+SGP,NY.GDP.TOTL.RT.ZS,A,1977,0.00146222737952749
+SGP,NY.GDP.TOTL.RT.ZS,A,1978,0.00196742445718705
 SGP,NY.GDP.TOTL.RT.ZS,A,1979,0.0016007422852391
-SGP,NY.GDP.TOTL.RT.ZS,A,1980,0.0025792671800852
+SGP,NY.GDP.TOTL.RT.ZS,A,1980,0.00257926718008528
 SGP,NY.GDP.TOTL.RT.ZS,A,1981,0.0011263869616139
-SGP,NY.GDP.TOTL.RT.ZS,A,1982,0.0008351138113238
-SGP,NY.GDP.TOTL.RT.ZS,A,1983,0.0007638307597308
-SGP,NY.GDP.TOTL.RT.ZS,A,1984,0.0010009847566057
-SGP,NY.GDP.TOTL.RT.ZS,A,1985,0.0011613625646798
-SGP,NY.GDP.TOTL.RT.ZS,A,1986,0.001958440702228
-SGP,NY.GDP.TOTL.RT.ZS,A,1987,0.0016963026107421
-SGP,NY.GDP.TOTL.RT.ZS,A,1988,0.0013587880484276
-SGP,NY.GDP.TOTL.RT.ZS,A,1989,0.0011091408322173
-SGP,NY.GDP.TOTL.RT.ZS,A,1990,0.000920371570597
-SGP,NY.GDP.TOTL.RT.ZS,A,1991,0.0007278951871675
-SGP,NY.GDP.TOTL.RT.ZS,A,1992,0.0010210332148227
-SGP,NY.GDP.TOTL.RT.ZS,A,1993,0.0006719568256731
-SGP,NY.GDP.TOTL.RT.ZS,A,1994,0.00073597382998
-SGP,NY.GDP.TOTL.RT.ZS,A,1995,0.0009499879235439
-SGP,NY.GDP.TOTL.RT.ZS,A,1996,0.0008318184396729
-SGP,NY.GDP.TOTL.RT.ZS,A,1997,0.000727257745572
-SGP,NY.GDP.TOTL.RT.ZS,A,1998,0.0007099470795046
-SGP,NY.GDP.TOTL.RT.ZS,A,1999,0.0003717648167708
-SGP,NY.GDP.TOTL.RT.ZS,A,2000,0.0003260343722389
-SGP,NY.GDP.TOTL.RT.ZS,A,2001,0.0004023791592304
-SGP,NY.GDP.TOTL.RT.ZS,A,2002,0.0004339881908053
-SGP,NY.GDP.TOTL.RT.ZS,A,2003,0.00059371726127
-SGP,NY.GDP.TOTL.RT.ZS,A,2004,0.0005556449833884
-SGP,NY.GDP.TOTL.RT.ZS,A,2005,0.0005470614044295
-SGP,NY.GDP.TOTL.RT.ZS,A,2006,0.0036554545955403
-SGP,NY.GDP.TOTL.RT.ZS,A,2007,0.006855181288998
+SGP,NY.GDP.TOTL.RT.ZS,A,1982,0.000835113811323879
+SGP,NY.GDP.TOTL.RT.ZS,A,1983,0.000763830759730898
+SGP,NY.GDP.TOTL.RT.ZS,A,1984,0.00100098475660571
+SGP,NY.GDP.TOTL.RT.ZS,A,1985,0.00116136256467985
+SGP,NY.GDP.TOTL.RT.ZS,A,1986,0.00195844070222803
+SGP,NY.GDP.TOTL.RT.ZS,A,1987,0.00169630261074216
+SGP,NY.GDP.TOTL.RT.ZS,A,1988,0.00135878804842763
+SGP,NY.GDP.TOTL.RT.ZS,A,1989,0.00110914083221739
+SGP,NY.GDP.TOTL.RT.ZS,A,1990,0.000920371570597071
+SGP,NY.GDP.TOTL.RT.ZS,A,1991,0.000727895187167592
+SGP,NY.GDP.TOTL.RT.ZS,A,1992,0.00102103321482271
+SGP,NY.GDP.TOTL.RT.ZS,A,1993,0.000671956825673195
+SGP,NY.GDP.TOTL.RT.ZS,A,1994,0.000735973829980071
+SGP,NY.GDP.TOTL.RT.ZS,A,1995,0.000949987923543962
+SGP,NY.GDP.TOTL.RT.ZS,A,1996,0.000831818439672971
+SGP,NY.GDP.TOTL.RT.ZS,A,1997,0.000727257745572007
+SGP,NY.GDP.TOTL.RT.ZS,A,1998,0.00070994707950462
+SGP,NY.GDP.TOTL.RT.ZS,A,1999,0.000371764816770873
+SGP,NY.GDP.TOTL.RT.ZS,A,2000,0.000326034372238966
+SGP,NY.GDP.TOTL.RT.ZS,A,2001,0.000402379159230447
+SGP,NY.GDP.TOTL.RT.ZS,A,2002,0.000433988190805362
+SGP,NY.GDP.TOTL.RT.ZS,A,2003,0.00059371726127004
+SGP,NY.GDP.TOTL.RT.ZS,A,2004,0.000555644983388465
+SGP,NY.GDP.TOTL.RT.ZS,A,2005,0.000547061404429524
+SGP,NY.GDP.TOTL.RT.ZS,A,2006,0.00365545459554034
+SGP,NY.GDP.TOTL.RT.ZS,A,2007,0.00685518128899803
 SGP,NY.GDP.TOTL.RT.ZS,A,2008,0.0253865664259656
-SGP,NY.GDP.TOTL.RT.ZS,A,2009,0.0067856716847083
+SGP,NY.GDP.TOTL.RT.ZS,A,2009,0.00678567168470838
 SGP,NY.GDP.TOTL.RT.ZS,A,2010,0.038512160672046
 SGP,NY.GDP.TOTL.RT.ZS,A,2011,0.154301445478482
 SGP,NY.GDP.TOTL.RT.ZS,A,2012,0.143294198627007
@@ -7525,11 +7525,11 @@ SGP,NY.GDP.TOTL.RT.ZS,A,2013,0.119459449682427
 SGP,NY.GDP.TOTL.RT.ZS,A,2014,0.104879469325881
 SGP,NY.GDP.TOTL.RT.ZS,A,2015,0.0343911572935456
 SGP,NY.GDP.TOTL.RT.ZS,A,2016,0.029353972319112
-SGP,NY.GDP.TOTL.RT.ZS,A,2017,0.0004528888819046
-SGP,NY.GDP.TOTL.RT.ZS,A,2018,0.000188767152938
-SGP,NY.GDP.TOTL.RT.ZS,A,2019,0.000169266160429
-SGP,NY.GDP.TOTL.RT.ZS,A,2020,0.0002420722685562
-SGP,NY.GDP.TOTL.RT.ZS,A,2021,0.0001809891091995
+SGP,NY.GDP.TOTL.RT.ZS,A,2017,0.000452888881904618
+SGP,NY.GDP.TOTL.RT.ZS,A,2018,0.000188767152938037
+SGP,NY.GDP.TOTL.RT.ZS,A,2019,0.000169266160429021
+SGP,NY.GDP.TOTL.RT.ZS,A,2020,0.00024207226855629
+SGP,NY.GDP.TOTL.RT.ZS,A,2021,0.000180989109199595
 THA,NY.GDP.TOTL.RT.ZS,A,1970,1.11813278200826
 THA,NY.GDP.TOTL.RT.ZS,A,1971,1.03267591925657
 THA,NY.GDP.TOTL.RT.ZS,A,1972,1.49120591811501
@@ -18616,6 +18616,10 @@ Terengganu,conv_dist_cv_state,A,2024,0.0953
 MYS,conv_dist_theil,A,2019,0.0554
 MYS,conv_dist_theil,A,2022,0.0597
 MYS,conv_dist_theil,A,2024,0.0534
+MYS,conv_gdppc_sdlog,A,2020,0.5185
+MYS,conv_gdppc_sdlog,A,2021,0.522
+MYS,conv_gdppc_sdlog,A,2022,0.535
+MYS,conv_gdppc_sdlog,A,2023,0.5688
 MYS,conv_inc_maxmin_all,A,1974,3.361
 MYS,conv_inc_maxmin_all,A,1976,3.957
 MYS,conv_inc_maxmin_all,A,1979,2.901
@@ -21193,6 +21197,900 @@ W.P. Labuan,gdp_state_real,A,2025,8700.231
 W.P. Putrajaya,gdp_state_real,A,2023,13028.169
 W.P. Putrajaya,gdp_state_real,A,2024,13702.485
 W.P. Putrajaya,gdp_state_real,A,2025,14365.914
+Johor,gdp_state_real_agr,A,2015,15610.314
+Johor,gdp_state_real_agr,A,2016,15029.966
+Johor,gdp_state_real_agr,A,2017,16169.986
+Johor,gdp_state_real_agr,A,2018,16246.395
+Johor,gdp_state_real_agr,A,2019,16403.246
+Johor,gdp_state_real_agr,A,2020,16856.55
+Johor,gdp_state_real_agr,A,2021,16882.569
+Johor,gdp_state_real_agr,A,2022,17402.664
+Johor,gdp_state_real_agr,A,2023,17296.531
+Johor,gdp_state_real_agr,A,2024,18201.25
+Johor,gdp_state_real_agr,A,2025,18394.504
+Kedah,gdp_state_real_agr,A,2015,5423.368
+Kedah,gdp_state_real_agr,A,2016,5202.482
+Kedah,gdp_state_real_agr,A,2017,5465.003
+Kedah,gdp_state_real_agr,A,2018,5467.96
+Kedah,gdp_state_real_agr,A,2019,5645.724
+Kedah,gdp_state_real_agr,A,2020,5517.843
+Kedah,gdp_state_real_agr,A,2021,5668.731
+Kedah,gdp_state_real_agr,A,2022,5687.965
+Kedah,gdp_state_real_agr,A,2023,5506.617
+Kedah,gdp_state_real_agr,A,2024,5785.338
+Kedah,gdp_state_real_agr,A,2025,5909.083
+Kelantan,gdp_state_real_agr,A,2015,5101.864
+Kelantan,gdp_state_real_agr,A,2016,5287.474
+Kelantan,gdp_state_real_agr,A,2017,5476.893
+Kelantan,gdp_state_real_agr,A,2018,5430.623
+Kelantan,gdp_state_real_agr,A,2019,5813.752
+Kelantan,gdp_state_real_agr,A,2020,5817.503
+Kelantan,gdp_state_real_agr,A,2021,5869.39
+Kelantan,gdp_state_real_agr,A,2022,5640.233
+Kelantan,gdp_state_real_agr,A,2023,5609.804
+Kelantan,gdp_state_real_agr,A,2024,5695.467
+Kelantan,gdp_state_real_agr,A,2025,5902.16
+Melaka,gdp_state_real_agr,A,2015,4141.42
+Melaka,gdp_state_real_agr,A,2016,4312.324
+Melaka,gdp_state_real_agr,A,2017,4625.117
+Melaka,gdp_state_real_agr,A,2018,4567.438
+Melaka,gdp_state_real_agr,A,2019,4433.169
+Melaka,gdp_state_real_agr,A,2020,4583.532
+Melaka,gdp_state_real_agr,A,2021,4517.274
+Melaka,gdp_state_real_agr,A,2022,4544.829
+Melaka,gdp_state_real_agr,A,2023,4707.996
+Melaka,gdp_state_real_agr,A,2024,4601.379
+Melaka,gdp_state_real_agr,A,2025,4686.198
+Negeri Sembilan,gdp_state_real_agr,A,2015,3235.335
+Negeri Sembilan,gdp_state_real_agr,A,2016,3056.453
+Negeri Sembilan,gdp_state_real_agr,A,2017,3321.278
+Negeri Sembilan,gdp_state_real_agr,A,2018,3323.09
+Negeri Sembilan,gdp_state_real_agr,A,2019,3556.781
+Negeri Sembilan,gdp_state_real_agr,A,2020,3318.702
+Negeri Sembilan,gdp_state_real_agr,A,2021,3303.506
+Negeri Sembilan,gdp_state_real_agr,A,2022,3321.034
+Negeri Sembilan,gdp_state_real_agr,A,2023,3131.734
+Negeri Sembilan,gdp_state_real_agr,A,2024,3397.142
+Negeri Sembilan,gdp_state_real_agr,A,2025,3437.192
+Pahang,gdp_state_real_agr,A,2015,11665.23
+Pahang,gdp_state_real_agr,A,2016,11193.044
+Pahang,gdp_state_real_agr,A,2017,12253.554
+Pahang,gdp_state_real_agr,A,2018,12418.561
+Pahang,gdp_state_real_agr,A,2019,12849.208
+Pahang,gdp_state_real_agr,A,2020,13001.464
+Pahang,gdp_state_real_agr,A,2021,13005.688
+Pahang,gdp_state_real_agr,A,2022,13887.161
+Pahang,gdp_state_real_agr,A,2023,14138.775
+Pahang,gdp_state_real_agr,A,2024,15455.559
+Pahang,gdp_state_real_agr,A,2025,15878.151
+Perak,gdp_state_real_agr,A,2015,10351.594
+Perak,gdp_state_real_agr,A,2016,10151.488
+Perak,gdp_state_real_agr,A,2017,10941.99
+Perak,gdp_state_real_agr,A,2018,10993.834
+Perak,gdp_state_real_agr,A,2019,11312.41
+Perak,gdp_state_real_agr,A,2020,11430.364
+Perak,gdp_state_real_agr,A,2021,11768.73
+Perak,gdp_state_real_agr,A,2022,11466.447
+Perak,gdp_state_real_agr,A,2023,11706.022
+Perak,gdp_state_real_agr,A,2024,12303.26
+Perak,gdp_state_real_agr,A,2025,12451.216
+Perlis,gdp_state_real_agr,A,2015,1161.077
+Perlis,gdp_state_real_agr,A,2016,1200.073
+Perlis,gdp_state_real_agr,A,2017,1248.989
+Perlis,gdp_state_real_agr,A,2018,1260.332
+Perlis,gdp_state_real_agr,A,2019,1333.94
+Perlis,gdp_state_real_agr,A,2020,1087.742
+Perlis,gdp_state_real_agr,A,2021,1023.525
+Perlis,gdp_state_real_agr,A,2022,1058.373
+Perlis,gdp_state_real_agr,A,2023,1089.838
+Perlis,gdp_state_real_agr,A,2024,1119.931
+Perlis,gdp_state_real_agr,A,2025,1098.698
+Pulau Pinang,gdp_state_real_agr,A,2015,2083.789
+Pulau Pinang,gdp_state_real_agr,A,2016,1987.813
+Pulau Pinang,gdp_state_real_agr,A,2017,2034.414
+Pulau Pinang,gdp_state_real_agr,A,2018,1969.23
+Pulau Pinang,gdp_state_real_agr,A,2019,2067.787
+Pulau Pinang,gdp_state_real_agr,A,2020,2048.85
+Pulau Pinang,gdp_state_real_agr,A,2021,1999.831
+Pulau Pinang,gdp_state_real_agr,A,2022,2094.675
+Pulau Pinang,gdp_state_real_agr,A,2023,2212.746
+Pulau Pinang,gdp_state_real_agr,A,2024,2201.653
+Pulau Pinang,gdp_state_real_agr,A,2025,2240.856
+Sabah,gdp_state_real_agr,A,2015,14816.807
+Sabah,gdp_state_real_agr,A,2016,13255.092
+Sabah,gdp_state_real_agr,A,2017,13882.585
+Sabah,gdp_state_real_agr,A,2018,13836.318
+Sabah,gdp_state_real_agr,A,2019,13719.07
+Sabah,gdp_state_real_agr,A,2020,12798.329
+Sabah,gdp_state_real_agr,A,2021,12517.988
+Sabah,gdp_state_real_agr,A,2022,12543.031
+Sabah,gdp_state_real_agr,A,2023,12653.109
+Sabah,gdp_state_real_agr,A,2024,12254.173
+Sabah,gdp_state_real_agr,A,2025,12369.285
+Sarawak,gdp_state_real_agr,A,2015,16987.941
+Sarawak,gdp_state_real_agr,A,2016,16631.881
+Sarawak,gdp_state_real_agr,A,2017,16728.012
+Sarawak,gdp_state_real_agr,A,2018,16614.458
+Sarawak,gdp_state_real_agr,A,2019,16578.352
+Sarawak,gdp_state_real_agr,A,2020,14907.463
+Sarawak,gdp_state_real_agr,A,2021,14465.913
+Sarawak,gdp_state_real_agr,A,2022,14727.061
+Sarawak,gdp_state_real_agr,A,2023,14982.272
+Sarawak,gdp_state_real_agr,A,2024,15003.628
+Sarawak,gdp_state_real_agr,A,2025,15655.745
+Selangor,gdp_state_real_agr,A,2015,4075.799
+Selangor,gdp_state_real_agr,A,2016,3872.074
+Selangor,gdp_state_real_agr,A,2017,4319.285
+Selangor,gdp_state_real_agr,A,2018,4534.651
+Selangor,gdp_state_real_agr,A,2019,4708.902
+Selangor,gdp_state_real_agr,A,2020,4721.221
+Selangor,gdp_state_real_agr,A,2021,4950.204
+Selangor,gdp_state_real_agr,A,2022,4925.552
+Selangor,gdp_state_real_agr,A,2023,4581.149
+Selangor,gdp_state_real_agr,A,2024,4951.535
+Selangor,gdp_state_real_agr,A,2025,5148.001
+Supra,gdp_state_real_agr,A,2015,0.0
+Supra,gdp_state_real_agr,A,2016,0.0
+Supra,gdp_state_real_agr,A,2017,0.0
+Supra,gdp_state_real_agr,A,2018,0.0
+Supra,gdp_state_real_agr,A,2019,0.0
+Supra,gdp_state_real_agr,A,2020,0.0
+Supra,gdp_state_real_agr,A,2021,0.0
+Supra,gdp_state_real_agr,A,2022,0.0
+Supra,gdp_state_real_agr,A,2023,0.0
+Supra,gdp_state_real_agr,A,2024,0.0
+Supra,gdp_state_real_agr,A,2025,0.0
+Terengganu,gdp_state_real_agr,A,2015,2764.756
+Terengganu,gdp_state_real_agr,A,2016,2681.315
+Terengganu,gdp_state_real_agr,A,2017,2921.319
+Terengganu,gdp_state_real_agr,A,2018,2846.927
+Terengganu,gdp_state_real_agr,A,2019,3016.084
+Terengganu,gdp_state_real_agr,A,2020,2902.817
+Terengganu,gdp_state_real_agr,A,2021,2751.573
+Terengganu,gdp_state_real_agr,A,2022,2659.501
+Terengganu,gdp_state_real_agr,A,2023,2829.877
+Terengganu,gdp_state_real_agr,A,2024,2931.227
+Terengganu,gdp_state_real_agr,A,2025,3053.244
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2015,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2016,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2017,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2018,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2019,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2020,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2021,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2022,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2023,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2024,0.0
+W.P. Kuala Lumpur,gdp_state_real_agr,A,2025,0.0
+W.P. Labuan,gdp_state_real_agr,A,2015,118.109
+W.P. Labuan,gdp_state_real_agr,A,2016,114.448
+W.P. Labuan,gdp_state_real_agr,A,2017,118.722
+W.P. Labuan,gdp_state_real_agr,A,2018,125.608
+W.P. Labuan,gdp_state_real_agr,A,2019,133.251
+W.P. Labuan,gdp_state_real_agr,A,2020,115.129
+W.P. Labuan,gdp_state_real_agr,A,2021,116.628
+W.P. Labuan,gdp_state_real_agr,A,2022,122.137
+W.P. Labuan,gdp_state_real_agr,A,2023,125.683
+W.P. Labuan,gdp_state_real_agr,A,2024,128.61
+W.P. Labuan,gdp_state_real_agr,A,2025,128.132
+W.P. Putrajaya,gdp_state_real_agr,A,2023,0.0
+W.P. Putrajaya,gdp_state_real_agr,A,2024,0.0
+W.P. Putrajaya,gdp_state_real_agr,A,2025,0.0
+Johor,gdp_state_real_con,A,2015,7269.16
+Johor,gdp_state_real_con,A,2016,8978.486
+Johor,gdp_state_real_con,A,2017,8407.258
+Johor,gdp_state_real_con,A,2018,9217.347
+Johor,gdp_state_real_con,A,2019,6699.7
+Johor,gdp_state_real_con,A,2020,4175.525
+Johor,gdp_state_real_con,A,2021,3417.687
+Johor,gdp_state_real_con,A,2022,3962.15
+Johor,gdp_state_real_con,A,2023,4474.065
+Johor,gdp_state_real_con,A,2024,6371.025
+Johor,gdp_state_real_con,A,2025,8072.155
+Kedah,gdp_state_real_con,A,2015,862.638
+Kedah,gdp_state_real_con,A,2016,997.847
+Kedah,gdp_state_real_con,A,2017,928.052
+Kedah,gdp_state_real_con,A,2018,1008.855
+Kedah,gdp_state_real_con,A,2019,1090.383
+Kedah,gdp_state_real_con,A,2020,1112.621
+Kedah,gdp_state_real_con,A,2021,1018.949
+Kedah,gdp_state_real_con,A,2022,1205.493
+Kedah,gdp_state_real_con,A,2023,1599.896
+Kedah,gdp_state_real_con,A,2024,1413.127
+Kedah,gdp_state_real_con,A,2025,1404.786
+Kelantan,gdp_state_real_con,A,2015,444.65
+Kelantan,gdp_state_real_con,A,2016,575.397
+Kelantan,gdp_state_real_con,A,2017,520.898
+Kelantan,gdp_state_real_con,A,2018,324.425
+Kelantan,gdp_state_real_con,A,2019,383.135
+Kelantan,gdp_state_real_con,A,2020,396.456
+Kelantan,gdp_state_real_con,A,2021,400.86
+Kelantan,gdp_state_real_con,A,2022,479.777
+Kelantan,gdp_state_real_con,A,2023,465.42
+Kelantan,gdp_state_real_con,A,2024,551.634
+Kelantan,gdp_state_real_con,A,2025,597.379
+Melaka,gdp_state_real_con,A,2015,947.012
+Melaka,gdp_state_real_con,A,2016,997.69
+Melaka,gdp_state_real_con,A,2017,1720.331
+Melaka,gdp_state_real_con,A,2018,1495.597
+Melaka,gdp_state_real_con,A,2019,1357.797
+Melaka,gdp_state_real_con,A,2020,991.943
+Melaka,gdp_state_real_con,A,2021,896.499
+Melaka,gdp_state_real_con,A,2022,942.579
+Melaka,gdp_state_real_con,A,2023,1035.003
+Melaka,gdp_state_real_con,A,2024,1323.752
+Melaka,gdp_state_real_con,A,2025,1258.79
+Negeri Sembilan,gdp_state_real_con,A,2015,1339.339
+Negeri Sembilan,gdp_state_real_con,A,2016,1466.149
+Negeri Sembilan,gdp_state_real_con,A,2017,1715.817
+Negeri Sembilan,gdp_state_real_con,A,2018,1915.685
+Negeri Sembilan,gdp_state_real_con,A,2019,1842.634
+Negeri Sembilan,gdp_state_real_con,A,2020,1370.22
+Negeri Sembilan,gdp_state_real_con,A,2021,1365.234
+Negeri Sembilan,gdp_state_real_con,A,2022,1444.138
+Negeri Sembilan,gdp_state_real_con,A,2023,1367.175
+Negeri Sembilan,gdp_state_real_con,A,2024,1470.145
+Negeri Sembilan,gdp_state_real_con,A,2025,1487.993
+Pahang,gdp_state_real_con,A,2015,2105.062
+Pahang,gdp_state_real_con,A,2016,2726.442
+Pahang,gdp_state_real_con,A,2017,3230.848
+Pahang,gdp_state_real_con,A,2018,2399.236
+Pahang,gdp_state_real_con,A,2019,1726.92
+Pahang,gdp_state_real_con,A,2020,1351.98
+Pahang,gdp_state_real_con,A,2021,1600.807
+Pahang,gdp_state_real_con,A,2022,1584.062
+Pahang,gdp_state_real_con,A,2023,2270.957
+Pahang,gdp_state_real_con,A,2024,2465.595
+Pahang,gdp_state_real_con,A,2025,2335.082
+Perak,gdp_state_real_con,A,2015,2578.368
+Perak,gdp_state_real_con,A,2016,2785.886
+Perak,gdp_state_real_con,A,2017,2113.067
+Perak,gdp_state_real_con,A,2018,2336.763
+Perak,gdp_state_real_con,A,2019,2490.203
+Perak,gdp_state_real_con,A,2020,2057.417
+Perak,gdp_state_real_con,A,2021,1919.248
+Perak,gdp_state_real_con,A,2022,2036.458
+Perak,gdp_state_real_con,A,2023,2015.742
+Perak,gdp_state_real_con,A,2024,2247.957
+Perak,gdp_state_real_con,A,2025,2430.433
+Perlis,gdp_state_real_con,A,2015,193.228
+Perlis,gdp_state_real_con,A,2016,212.035
+Perlis,gdp_state_real_con,A,2017,121.183
+Perlis,gdp_state_real_con,A,2018,147.251
+Perlis,gdp_state_real_con,A,2019,166.658
+Perlis,gdp_state_real_con,A,2020,150.603
+Perlis,gdp_state_real_con,A,2021,150.799
+Perlis,gdp_state_real_con,A,2022,152.461
+Perlis,gdp_state_real_con,A,2023,154.567
+Perlis,gdp_state_real_con,A,2024,173.136
+Perlis,gdp_state_real_con,A,2025,159.005
+Pulau Pinang,gdp_state_real_con,A,2015,2711.965
+Pulau Pinang,gdp_state_real_con,A,2016,2984.449
+Pulau Pinang,gdp_state_real_con,A,2017,2688.806
+Pulau Pinang,gdp_state_real_con,A,2018,2619.567
+Pulau Pinang,gdp_state_real_con,A,2019,2644.079
+Pulau Pinang,gdp_state_real_con,A,2020,2234.118
+Pulau Pinang,gdp_state_real_con,A,2021,2521.324
+Pulau Pinang,gdp_state_real_con,A,2022,2721.224
+Pulau Pinang,gdp_state_real_con,A,2023,3376.828
+Pulau Pinang,gdp_state_real_con,A,2024,3799.2
+Pulau Pinang,gdp_state_real_con,A,2025,4308.556
+Sabah,gdp_state_real_con,A,2015,2446.413
+Sabah,gdp_state_real_con,A,2016,2357.442
+Sabah,gdp_state_real_con,A,2017,2322.385
+Sabah,gdp_state_real_con,A,2018,2918.088
+Sabah,gdp_state_real_con,A,2019,3098.682
+Sabah,gdp_state_real_con,A,2020,2196.533
+Sabah,gdp_state_real_con,A,2021,2368.222
+Sabah,gdp_state_real_con,A,2022,2514.425
+Sabah,gdp_state_real_con,A,2023,2494.337
+Sabah,gdp_state_real_con,A,2024,3029.546
+Sabah,gdp_state_real_con,A,2025,3886.388
+Sarawak,gdp_state_real_con,A,2015,3842.61
+Sarawak,gdp_state_real_con,A,2016,3633.388
+Sarawak,gdp_state_real_con,A,2017,4354.593
+Sarawak,gdp_state_real_con,A,2018,4402.37
+Sarawak,gdp_state_real_con,A,2019,4476.115
+Sarawak,gdp_state_real_con,A,2020,4081.745
+Sarawak,gdp_state_real_con,A,2021,4490.408
+Sarawak,gdp_state_real_con,A,2022,4671.277
+Sarawak,gdp_state_real_con,A,2023,5120.846
+Sarawak,gdp_state_real_con,A,2024,5871.244
+Sarawak,gdp_state_real_con,A,2025,6510.013
+Selangor,gdp_state_real_con,A,2015,16674.165
+Selangor,gdp_state_real_con,A,2016,16242.991
+Selangor,gdp_state_real_con,A,2017,17580.447
+Selangor,gdp_state_real_con,A,2018,18645.768
+Selangor,gdp_state_real_con,A,2019,20663.954
+Selangor,gdp_state_real_con,A,2020,18664.936
+Selangor,gdp_state_real_con,A,2021,17473.8
+Selangor,gdp_state_real_con,A,2022,18208.686
+Selangor,gdp_state_real_con,A,2023,19967.739
+Selangor,gdp_state_real_con,A,2024,23132.623
+Selangor,gdp_state_real_con,A,2025,26822.947
+Supra,gdp_state_real_con,A,2015,0.0
+Supra,gdp_state_real_con,A,2016,0.0
+Supra,gdp_state_real_con,A,2017,0.0
+Supra,gdp_state_real_con,A,2018,0.0
+Supra,gdp_state_real_con,A,2019,0.0
+Supra,gdp_state_real_con,A,2020,0.0
+Supra,gdp_state_real_con,A,2021,0.0
+Supra,gdp_state_real_con,A,2022,0.0
+Supra,gdp_state_real_con,A,2023,0.0
+Supra,gdp_state_real_con,A,2024,0.0
+Supra,gdp_state_real_con,A,2025,0.0
+Terengganu,gdp_state_real_con,A,2015,903.75
+Terengganu,gdp_state_real_con,A,2016,919.66
+Terengganu,gdp_state_real_con,A,2017,1275.923
+Terengganu,gdp_state_real_con,A,2018,1161.133
+Terengganu,gdp_state_real_con,A,2019,1165.429
+Terengganu,gdp_state_real_con,A,2020,1080.445
+Terengganu,gdp_state_real_con,A,2021,1105.7
+Terengganu,gdp_state_real_con,A,2022,1143.569
+Terengganu,gdp_state_real_con,A,2023,1165.791
+Terengganu,gdp_state_real_con,A,2024,1369.808
+Terengganu,gdp_state_real_con,A,2025,1290.491
+W.P. Kuala Lumpur,gdp_state_real_con,A,2015,12915.189
+W.P. Kuala Lumpur,gdp_state_real_con,A,2016,14509.479
+W.P. Kuala Lumpur,gdp_state_real_con,A,2017,16406.305
+W.P. Kuala Lumpur,gdp_state_real_con,A,2018,17446.124
+W.P. Kuala Lumpur,gdp_state_real_con,A,2019,18469.697
+W.P. Kuala Lumpur,gdp_state_real_con,A,2020,13589.06
+W.P. Kuala Lumpur,gdp_state_real_con,A,2021,11966.1
+W.P. Kuala Lumpur,gdp_state_real_con,A,2022,12212.196
+W.P. Kuala Lumpur,gdp_state_real_con,A,2023,10511.334
+W.P. Kuala Lumpur,gdp_state_real_con,A,2024,12731.58
+W.P. Kuala Lumpur,gdp_state_real_con,A,2025,13493.697
+W.P. Labuan,gdp_state_real_con,A,2015,148.418
+W.P. Labuan,gdp_state_real_con,A,2016,120.57
+W.P. Labuan,gdp_state_real_con,A,2017,135.768
+W.P. Labuan,gdp_state_real_con,A,2018,156.064
+W.P. Labuan,gdp_state_real_con,A,2019,177.184
+W.P. Labuan,gdp_state_real_con,A,2020,162.59
+W.P. Labuan,gdp_state_real_con,A,2021,143.3
+W.P. Labuan,gdp_state_real_con,A,2022,147.96
+W.P. Labuan,gdp_state_real_con,A,2023,147.236
+W.P. Labuan,gdp_state_real_con,A,2024,151.872
+W.P. Labuan,gdp_state_real_con,A,2025,155.213
+W.P. Putrajaya,gdp_state_real_con,A,2023,449.479
+W.P. Putrajaya,gdp_state_real_con,A,2024,491.467
+W.P. Putrajaya,gdp_state_real_con,A,2025,496.121
+Johor,gdp_state_real_mfg,A,2015,32358.659
+Johor,gdp_state_real_mfg,A,2016,34121.545
+Johor,gdp_state_real_mfg,A,2017,36465.306
+Johor,gdp_state_real_mfg,A,2018,38337.729
+Johor,gdp_state_real_mfg,A,2019,40124.896
+Johor,gdp_state_real_mfg,A,2020,38650.689
+Johor,gdp_state_real_mfg,A,2021,40726.902
+Johor,gdp_state_real_mfg,A,2022,42948.216
+Johor,gdp_state_real_mfg,A,2023,44165.268
+Johor,gdp_state_real_mfg,A,2024,45999.89
+Johor,gdp_state_real_mfg,A,2025,47859.332
+Kedah,gdp_state_real_mfg,A,2015,11427.051
+Kedah,gdp_state_real_mfg,A,2016,11933.93
+Kedah,gdp_state_real_mfg,A,2017,12449.393
+Kedah,gdp_state_real_mfg,A,2018,12827.215
+Kedah,gdp_state_real_mfg,A,2019,13429.618
+Kedah,gdp_state_real_mfg,A,2020,13618.773
+Kedah,gdp_state_real_mfg,A,2021,14465.165
+Kedah,gdp_state_real_mfg,A,2022,15633.475
+Kedah,gdp_state_real_mfg,A,2023,15137.514
+Kedah,gdp_state_real_mfg,A,2024,16134.586
+Kedah,gdp_state_real_mfg,A,2025,16945.395
+Kelantan,gdp_state_real_mfg,A,2015,1147.468
+Kelantan,gdp_state_real_mfg,A,2016,1171.974
+Kelantan,gdp_state_real_mfg,A,2017,1277.854
+Kelantan,gdp_state_real_mfg,A,2018,1281.173
+Kelantan,gdp_state_real_mfg,A,2019,1300.391
+Kelantan,gdp_state_real_mfg,A,2020,1234.011
+Kelantan,gdp_state_real_mfg,A,2021,1259.726
+Kelantan,gdp_state_real_mfg,A,2022,1298.632
+Kelantan,gdp_state_real_mfg,A,2023,1265.084
+Kelantan,gdp_state_real_mfg,A,2024,1292.543
+Kelantan,gdp_state_real_mfg,A,2025,1412.545
+Melaka,gdp_state_real_mfg,A,2015,14068.303
+Melaka,gdp_state_real_mfg,A,2016,14626.228
+Melaka,gdp_state_real_mfg,A,2017,15620.547
+Melaka,gdp_state_real_mfg,A,2018,16334.858
+Melaka,gdp_state_real_mfg,A,2019,16744.806
+Melaka,gdp_state_real_mfg,A,2020,15322.431
+Melaka,gdp_state_real_mfg,A,2021,15835.427
+Melaka,gdp_state_real_mfg,A,2022,16904.765
+Melaka,gdp_state_real_mfg,A,2023,16951.271
+Melaka,gdp_state_real_mfg,A,2024,17588.369
+Melaka,gdp_state_real_mfg,A,2025,17777.383
+Negeri Sembilan,gdp_state_real_mfg,A,2015,15678.075
+Negeri Sembilan,gdp_state_real_mfg,A,2016,16132.922
+Negeri Sembilan,gdp_state_real_mfg,A,2017,16653.928
+Negeri Sembilan,gdp_state_real_mfg,A,2018,17208.037
+Negeri Sembilan,gdp_state_real_mfg,A,2019,17630.391
+Negeri Sembilan,gdp_state_real_mfg,A,2020,16760.978
+Negeri Sembilan,gdp_state_real_mfg,A,2021,17962.246
+Negeri Sembilan,gdp_state_real_mfg,A,2022,19394.015
+Negeri Sembilan,gdp_state_real_mfg,A,2023,19627.523
+Negeri Sembilan,gdp_state_real_mfg,A,2024,20399.016
+Negeri Sembilan,gdp_state_real_mfg,A,2025,20779.517
+Pahang,gdp_state_real_mfg,A,2015,10416.952
+Pahang,gdp_state_real_mfg,A,2016,10820.351
+Pahang,gdp_state_real_mfg,A,2017,11531.092
+Pahang,gdp_state_real_mfg,A,2018,12194.343
+Pahang,gdp_state_real_mfg,A,2019,12766.618
+Pahang,gdp_state_real_mfg,A,2020,12246.086
+Pahang,gdp_state_real_mfg,A,2021,12990.245
+Pahang,gdp_state_real_mfg,A,2022,13745.04
+Pahang,gdp_state_real_mfg,A,2023,14038.951
+Pahang,gdp_state_real_mfg,A,2024,14530.891
+Pahang,gdp_state_real_mfg,A,2025,14727.174
+Perak,gdp_state_real_mfg,A,2015,11190.469
+Perak,gdp_state_real_mfg,A,2016,11752.31
+Perak,gdp_state_real_mfg,A,2017,12691.378
+Perak,gdp_state_real_mfg,A,2018,13221.631
+Perak,gdp_state_real_mfg,A,2019,13683.259
+Perak,gdp_state_real_mfg,A,2020,14155.88
+Perak,gdp_state_real_mfg,A,2021,15453.346
+Perak,gdp_state_real_mfg,A,2022,15606.298
+Perak,gdp_state_real_mfg,A,2023,15951.746
+Perak,gdp_state_real_mfg,A,2024,16768.684
+Perak,gdp_state_real_mfg,A,2025,19317.55
+Perlis,gdp_state_real_mfg,A,2015,458.197
+Perlis,gdp_state_real_mfg,A,2016,448.56
+Perlis,gdp_state_real_mfg,A,2017,458.684
+Perlis,gdp_state_real_mfg,A,2018,465.657
+Perlis,gdp_state_real_mfg,A,2019,470.377
+Perlis,gdp_state_real_mfg,A,2020,443.996
+Perlis,gdp_state_real_mfg,A,2021,467.888
+Perlis,gdp_state_real_mfg,A,2022,489.059
+Perlis,gdp_state_real_mfg,A,2023,484.303
+Perlis,gdp_state_real_mfg,A,2024,490.998
+Perlis,gdp_state_real_mfg,A,2025,511.746
+Pulau Pinang,gdp_state_real_mfg,A,2015,33596.784
+Pulau Pinang,gdp_state_real_mfg,A,2016,35410.767
+Pulau Pinang,gdp_state_real_mfg,A,2017,37425.53
+Pulau Pinang,gdp_state_real_mfg,A,2018,39458.422
+Pulau Pinang,gdp_state_real_mfg,A,2019,40510.378
+Pulau Pinang,gdp_state_real_mfg,A,2020,41626.57
+Pulau Pinang,gdp_state_real_mfg,A,2021,46768.162
+Pulau Pinang,gdp_state_real_mfg,A,2022,54187.835
+Pulau Pinang,gdp_state_real_mfg,A,2023,53893.41
+Pulau Pinang,gdp_state_real_mfg,A,2024,56062.844
+Pulau Pinang,gdp_state_real_mfg,A,2025,61658.978
+Sabah,gdp_state_real_mfg,A,2015,6265.78
+Sabah,gdp_state_real_mfg,A,2016,6036.734
+Sabah,gdp_state_real_mfg,A,2017,6362.349
+Sabah,gdp_state_real_mfg,A,2018,6513.729
+Sabah,gdp_state_real_mfg,A,2019,6471.818
+Sabah,gdp_state_real_mfg,A,2020,6042.344
+Sabah,gdp_state_real_mfg,A,2021,5931.064
+Sabah,gdp_state_real_mfg,A,2022,5780.032
+Sabah,gdp_state_real_mfg,A,2023,6056.663
+Sabah,gdp_state_real_mfg,A,2024,6127.957
+Sabah,gdp_state_real_mfg,A,2025,6434.19
+Sarawak,gdp_state_real_mfg,A,2015,32128.287
+Sarawak,gdp_state_real_mfg,A,2016,33566.582
+Sarawak,gdp_state_real_mfg,A,2017,34811.03
+Sarawak,gdp_state_real_mfg,A,2018,35579.068
+Sarawak,gdp_state_real_mfg,A,2019,36612.585
+Sarawak,gdp_state_real_mfg,A,2020,33427.691
+Sarawak,gdp_state_real_mfg,A,2021,37092.353
+Sarawak,gdp_state_real_mfg,A,2022,39229.048
+Sarawak,gdp_state_real_mfg,A,2023,37695.875
+Sarawak,gdp_state_real_mfg,A,2024,38189.748
+Sarawak,gdp_state_real_mfg,A,2025,38213.684
+Selangor,gdp_state_real_mfg,A,2015,75537.402
+Selangor,gdp_state_real_mfg,A,2016,78710.259
+Selangor,gdp_state_real_mfg,A,2017,84963.994
+Selangor,gdp_state_real_mfg,A,2018,91132.978
+Selangor,gdp_state_real_mfg,A,2019,95941.82
+Selangor,gdp_state_real_mfg,A,2020,95113.627
+Selangor,gdp_state_real_mfg,A,2021,107456.098
+Selangor,gdp_state_real_mfg,A,2022,117172.055
+Selangor,gdp_state_real_mfg,A,2023,119671.227
+Selangor,gdp_state_real_mfg,A,2024,125784.831
+Selangor,gdp_state_real_mfg,A,2025,131001.502
+Supra,gdp_state_real_mfg,A,2015,0.0
+Supra,gdp_state_real_mfg,A,2016,0.0
+Supra,gdp_state_real_mfg,A,2017,0.0
+Supra,gdp_state_real_mfg,A,2018,0.0
+Supra,gdp_state_real_mfg,A,2019,0.0
+Supra,gdp_state_real_mfg,A,2020,0.0
+Supra,gdp_state_real_mfg,A,2021,0.0
+Supra,gdp_state_real_mfg,A,2022,0.0
+Supra,gdp_state_real_mfg,A,2023,0.0
+Supra,gdp_state_real_mfg,A,2024,0.0
+Supra,gdp_state_real_mfg,A,2025,0.0
+Terengganu,gdp_state_real_mfg,A,2015,11296.446
+Terengganu,gdp_state_real_mfg,A,2016,12115.969
+Terengganu,gdp_state_real_mfg,A,2017,12586.427
+Terengganu,gdp_state_real_mfg,A,2018,13055.539
+Terengganu,gdp_state_real_mfg,A,2019,13093.274
+Terengganu,gdp_state_real_mfg,A,2020,11861.58
+Terengganu,gdp_state_real_mfg,A,2021,12984.114
+Terengganu,gdp_state_real_mfg,A,2022,14061.235
+Terengganu,gdp_state_real_mfg,A,2023,14083.591
+Terengganu,gdp_state_real_mfg,A,2024,14627.694
+Terengganu,gdp_state_real_mfg,A,2025,14456.821
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2015,5641.072
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2016,5794.6
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2017,5870.658
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2018,5867.619
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2019,6119.096
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2020,5733.447
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2021,5977.909
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2022,6297.152
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2023,6409.018
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2024,6684.863
+W.P. Kuala Lumpur,gdp_state_real_mfg,A,2025,6888.711
+W.P. Labuan,gdp_state_real_mfg,A,2015,1168.465
+W.P. Labuan,gdp_state_real_mfg,A,2016,1255.813
+W.P. Labuan,gdp_state_real_mfg,A,2017,1295.515
+W.P. Labuan,gdp_state_real_mfg,A,2018,1364.66
+W.P. Labuan,gdp_state_real_mfg,A,2019,1383.647
+W.P. Labuan,gdp_state_real_mfg,A,2020,1367.505
+W.P. Labuan,gdp_state_real_mfg,A,2021,1353.715
+W.P. Labuan,gdp_state_real_mfg,A,2022,1376.733
+W.P. Labuan,gdp_state_real_mfg,A,2023,1382.377
+W.P. Labuan,gdp_state_real_mfg,A,2024,1373.03
+W.P. Labuan,gdp_state_real_mfg,A,2025,1374.157
+W.P. Putrajaya,gdp_state_real_mfg,A,2024,0.0
+W.P. Putrajaya,gdp_state_real_mfg,A,2025,0.0
+Johor,gdp_state_real_min,A,2015,475.64
+Johor,gdp_state_real_min,A,2016,569.326
+Johor,gdp_state_real_min,A,2017,655.514
+Johor,gdp_state_real_min,A,2018,711.119
+Johor,gdp_state_real_min,A,2019,812.547
+Johor,gdp_state_real_min,A,2020,657.515
+Johor,gdp_state_real_min,A,2021,586.874
+Johor,gdp_state_real_min,A,2022,648.636
+Johor,gdp_state_real_min,A,2023,692.38
+Johor,gdp_state_real_min,A,2024,776.656
+Johor,gdp_state_real_min,A,2025,756.157
+Kedah,gdp_state_real_min,A,2015,83.056
+Kedah,gdp_state_real_min,A,2016,95.702
+Kedah,gdp_state_real_min,A,2017,109.592
+Kedah,gdp_state_real_min,A,2018,114.924
+Kedah,gdp_state_real_min,A,2019,125.34
+Kedah,gdp_state_real_min,A,2020,111.892
+Kedah,gdp_state_real_min,A,2021,103.154
+Kedah,gdp_state_real_min,A,2022,114.256
+Kedah,gdp_state_real_min,A,2023,122.028
+Kedah,gdp_state_real_min,A,2024,119.588
+Kedah,gdp_state_real_min,A,2025,117.277
+Kelantan,gdp_state_real_min,A,2015,229.021
+Kelantan,gdp_state_real_min,A,2016,257.197
+Kelantan,gdp_state_real_min,A,2017,300.233
+Kelantan,gdp_state_real_min,A,2018,359.496
+Kelantan,gdp_state_real_min,A,2019,416.804
+Kelantan,gdp_state_real_min,A,2020,341.892
+Kelantan,gdp_state_real_min,A,2021,352.629
+Kelantan,gdp_state_real_min,A,2022,392.951
+Kelantan,gdp_state_real_min,A,2023,427.947
+Kelantan,gdp_state_real_min,A,2024,468.006
+Kelantan,gdp_state_real_min,A,2025,459.514
+Melaka,gdp_state_real_min,A,2015,43.988
+Melaka,gdp_state_real_min,A,2016,52.608
+Melaka,gdp_state_real_min,A,2017,56.59
+Melaka,gdp_state_real_min,A,2018,61.964
+Melaka,gdp_state_real_min,A,2019,67.905
+Melaka,gdp_state_real_min,A,2020,59.283
+Melaka,gdp_state_real_min,A,2021,55.351
+Melaka,gdp_state_real_min,A,2022,61.137
+Melaka,gdp_state_real_min,A,2023,65.287
+Melaka,gdp_state_real_min,A,2024,70.305
+Melaka,gdp_state_real_min,A,2025,72.075
+Negeri Sembilan,gdp_state_real_min,A,2015,165.377
+Negeri Sembilan,gdp_state_real_min,A,2016,197.694
+Negeri Sembilan,gdp_state_real_min,A,2017,217.007
+Negeri Sembilan,gdp_state_real_min,A,2018,223.609
+Negeri Sembilan,gdp_state_real_min,A,2019,235.759
+Negeri Sembilan,gdp_state_real_min,A,2020,199.668
+Negeri Sembilan,gdp_state_real_min,A,2021,186.343
+Negeri Sembilan,gdp_state_real_min,A,2022,206.612
+Negeri Sembilan,gdp_state_real_min,A,2023,226.273
+Negeri Sembilan,gdp_state_real_min,A,2024,216.698
+Negeri Sembilan,gdp_state_real_min,A,2025,231.584
+Pahang,gdp_state_real_min,A,2015,1311.294
+Pahang,gdp_state_real_min,A,2016,878.802
+Pahang,gdp_state_real_min,A,2017,709.071
+Pahang,gdp_state_real_min,A,2018,705.115
+Pahang,gdp_state_real_min,A,2019,819.669
+Pahang,gdp_state_real_min,A,2020,613.576
+Pahang,gdp_state_real_min,A,2021,507.224
+Pahang,gdp_state_real_min,A,2022,571.949
+Pahang,gdp_state_real_min,A,2023,628.752
+Pahang,gdp_state_real_min,A,2024,611.729
+Pahang,gdp_state_real_min,A,2025,581.934
+Perak,gdp_state_real_min,A,2015,354.095
+Perak,gdp_state_real_min,A,2016,413.624
+Perak,gdp_state_real_min,A,2017,438.054
+Perak,gdp_state_real_min,A,2018,460.602
+Perak,gdp_state_real_min,A,2019,504.554
+Perak,gdp_state_real_min,A,2020,432.138
+Perak,gdp_state_real_min,A,2021,401.822
+Perak,gdp_state_real_min,A,2022,449.423
+Perak,gdp_state_real_min,A,2023,494.416
+Perak,gdp_state_real_min,A,2024,485.251
+Perak,gdp_state_real_min,A,2025,523.528
+Perlis,gdp_state_real_min,A,2015,31.698
+Perlis,gdp_state_real_min,A,2016,28.359
+Perlis,gdp_state_real_min,A,2017,30.706
+Perlis,gdp_state_real_min,A,2018,32.582
+Perlis,gdp_state_real_min,A,2019,33.318
+Perlis,gdp_state_real_min,A,2020,30.067
+Perlis,gdp_state_real_min,A,2021,28.553
+Perlis,gdp_state_real_min,A,2022,31.391
+Perlis,gdp_state_real_min,A,2023,33.162
+Perlis,gdp_state_real_min,A,2024,34.344
+Perlis,gdp_state_real_min,A,2025,35.266
+Pulau Pinang,gdp_state_real_min,A,2015,124.145
+Pulau Pinang,gdp_state_real_min,A,2016,135.366
+Pulau Pinang,gdp_state_real_min,A,2017,143.794
+Pulau Pinang,gdp_state_real_min,A,2018,156.363
+Pulau Pinang,gdp_state_real_min,A,2019,171.449
+Pulau Pinang,gdp_state_real_min,A,2020,139.141
+Pulau Pinang,gdp_state_real_min,A,2021,129.979
+Pulau Pinang,gdp_state_real_min,A,2022,143.903
+Pulau Pinang,gdp_state_real_min,A,2023,153.821
+Pulau Pinang,gdp_state_real_min,A,2024,163.988
+Pulau Pinang,gdp_state_real_min,A,2025,165.769
+Sabah,gdp_state_real_min,A,2015,18207.153
+Sabah,gdp_state_real_min,A,2016,21992.315
+Sabah,gdp_state_real_min,A,2017,25440.572
+Sabah,gdp_state_real_min,A,2018,23993.921
+Sabah,gdp_state_real_min,A,2019,22736.44
+Sabah,gdp_state_real_min,A,2020,19935.969
+Sabah,gdp_state_real_min,A,2021,20574.499
+Sabah,gdp_state_real_min,A,2022,20454.838
+Sabah,gdp_state_real_min,A,2023,19535.216
+Sabah,gdp_state_real_min,A,2024,18583.957
+Sabah,gdp_state_real_min,A,2025,19500.671
+Sarawak,gdp_state_real_min,A,2015,29852.444
+Sarawak,gdp_state_real_min,A,2016,29252.866
+Sarawak,gdp_state_real_min,A,2017,30213.547
+Sarawak,gdp_state_real_min,A,2018,29626.577
+Sarawak,gdp_state_real_min,A,2019,30012.841
+Sarawak,gdp_state_real_min,A,2020,28591.412
+Sarawak,gdp_state_real_min,A,2021,27875.384
+Sarawak,gdp_state_real_min,A,2022,29911.17
+Sarawak,gdp_state_real_min,A,2023,29867.685
+Sarawak,gdp_state_real_min,A,2024,31306.751
+Sarawak,gdp_state_real_min,A,2025,32157.247
+Selangor,gdp_state_real_min,A,2015,498.594
+Selangor,gdp_state_real_min,A,2016,642.954
+Selangor,gdp_state_real_min,A,2017,691.631
+Selangor,gdp_state_real_min,A,2018,737.317
+Selangor,gdp_state_real_min,A,2019,859.075
+Selangor,gdp_state_real_min,A,2020,755.167
+Selangor,gdp_state_real_min,A,2021,707.8
+Selangor,gdp_state_real_min,A,2022,796.664
+Selangor,gdp_state_real_min,A,2023,832.691
+Selangor,gdp_state_real_min,A,2024,939.588
+Selangor,gdp_state_real_min,A,2025,1003.378
+Supra,gdp_state_real_min,A,2015,51419.75
+Supra,gdp_state_real_min,A,2016,50562.395
+Supra,gdp_state_real_min,A,2017,46512.054
+Supra,gdp_state_real_min,A,2018,46044.467
+Supra,gdp_state_real_min,A,2019,45738.116
+Supra,gdp_state_real_min,A,2020,40697.536
+Supra,gdp_state_real_min,A,2021,41895.612
+Supra,gdp_state_real_min,A,2022,42872.705
+Supra,gdp_state_real_min,A,2023,44095.463
+Supra,gdp_state_real_min,A,2024,44509.846
+Supra,gdp_state_real_min,A,2025,43257.43
+Terengganu,gdp_state_real_min,A,2015,145.627
+Terengganu,gdp_state_real_min,A,2016,159.386
+Terengganu,gdp_state_real_min,A,2017,173.812
+Terengganu,gdp_state_real_min,A,2018,183.225
+Terengganu,gdp_state_real_min,A,2019,200.918
+Terengganu,gdp_state_real_min,A,2020,175.891
+Terengganu,gdp_state_real_min,A,2021,177.668
+Terengganu,gdp_state_real_min,A,2022,197.155
+Terengganu,gdp_state_real_min,A,2023,208.173
+Terengganu,gdp_state_real_min,A,2024,238.516
+Terengganu,gdp_state_real_min,A,2025,233.275
+W.P. Kuala Lumpur,gdp_state_real_min,A,2015,117.469
+W.P. Kuala Lumpur,gdp_state_real_min,A,2016,129.065
+W.P. Kuala Lumpur,gdp_state_real_min,A,2017,145.62
+W.P. Kuala Lumpur,gdp_state_real_min,A,2018,145.724
+W.P. Kuala Lumpur,gdp_state_real_min,A,2019,152.637
+W.P. Kuala Lumpur,gdp_state_real_min,A,2020,138.272
+W.P. Kuala Lumpur,gdp_state_real_min,A,2021,134.235
+W.P. Kuala Lumpur,gdp_state_real_min,A,2022,147.775
+W.P. Kuala Lumpur,gdp_state_real_min,A,2023,153.999
+W.P. Kuala Lumpur,gdp_state_real_min,A,2024,159.417
+W.P. Kuala Lumpur,gdp_state_real_min,A,2025,163.349
+W.P. Labuan,gdp_state_real_min,A,2015,0.0
+W.P. Labuan,gdp_state_real_min,A,2016,0.0
+W.P. Labuan,gdp_state_real_min,A,2017,0.0
+W.P. Labuan,gdp_state_real_min,A,2018,0.0
+W.P. Labuan,gdp_state_real_min,A,2019,0.0
+W.P. Labuan,gdp_state_real_min,A,2020,0.0
+W.P. Labuan,gdp_state_real_min,A,2021,0.0
+W.P. Labuan,gdp_state_real_min,A,2022,0.0
+W.P. Labuan,gdp_state_real_min,A,2023,0.0
+W.P. Labuan,gdp_state_real_min,A,2024,0.0
+W.P. Labuan,gdp_state_real_min,A,2025,0.0
+W.P. Putrajaya,gdp_state_real_min,A,2023,0.0
+W.P. Putrajaya,gdp_state_real_min,A,2024,0.0
+W.P. Putrajaya,gdp_state_real_min,A,2025,0.0
+Johor,gdp_state_real_srv,A,2015,53058.447
+Johor,gdp_state_real_srv,A,2016,56266.132
+Johor,gdp_state_real_srv,A,2017,59999.052
+Johor,gdp_state_real_srv,A,2018,64401.807
+Johor,gdp_state_real_srv,A,2019,68576.722
+Johor,gdp_state_real_srv,A,2020,66406.166
+Johor,gdp_state_real_srv,A,2021,68360.034
+Johor,gdp_state_real_srv,A,2022,75875.363
+Johor,gdp_state_real_srv,A,2023,80384.213
+Johor,gdp_state_real_srv,A,2024,85199.156
+Johor,gdp_state_real_srv,A,2025,93607.732
+Kedah,gdp_state_real_srv,A,2015,21465.109
+Kedah,gdp_state_real_srv,A,2016,22603.916
+Kedah,gdp_state_real_srv,A,2017,23808.188
+Kedah,gdp_state_real_srv,A,2018,25104.159
+Kedah,gdp_state_real_srv,A,2019,26326.519
+Kedah,gdp_state_real_srv,A,2020,25433.746
+Kedah,gdp_state_real_srv,A,2021,25925.347
+Kedah,gdp_state_real_srv,A,2022,27992.38
+Kedah,gdp_state_real_srv,A,2023,29228.51
+Kedah,gdp_state_real_srv,A,2024,30323.06
+Kedah,gdp_state_real_srv,A,2025,31508.788
+Kelantan,gdp_state_real_srv,A,2015,14454.747
+Kelantan,gdp_state_real_srv,A,2016,15158.95
+Kelantan,gdp_state_real_srv,A,2017,15899.029
+Kelantan,gdp_state_real_srv,A,2018,16721.126
+Kelantan,gdp_state_real_srv,A,2019,17535.366
+Kelantan,gdp_state_real_srv,A,2020,17374.192
+Kelantan,gdp_state_real_srv,A,2021,17866.211
+Kelantan,gdp_state_real_srv,A,2022,19077.743
+Kelantan,gdp_state_real_srv,A,2023,19868.996
+Kelantan,gdp_state_real_srv,A,2024,20556.027
+Kelantan,gdp_state_real_srv,A,2025,21373.362
+Melaka,gdp_state_real_srv,A,2015,16810.973
+Melaka,gdp_state_real_srv,A,2016,17655.431
+Melaka,gdp_state_real_srv,A,2017,18613.275
+Melaka,gdp_state_real_srv,A,2018,19730.706
+Melaka,gdp_state_real_srv,A,2019,20917.737
+Melaka,gdp_state_real_srv,A,2020,19969.693
+Melaka,gdp_state_real_srv,A,2021,20508.12
+Melaka,gdp_state_real_srv,A,2022,23058.978
+Melaka,gdp_state_real_srv,A,2023,24042.932
+Melaka,gdp_state_real_srv,A,2024,25167.447
+Melaka,gdp_state_real_srv,A,2025,26369.945
+Negeri Sembilan,gdp_state_real_srv,A,2015,18950.586
+Negeri Sembilan,gdp_state_real_srv,A,2016,19975.95
+Negeri Sembilan,gdp_state_real_srv,A,2017,20915.752
+Negeri Sembilan,gdp_state_real_srv,A,2018,22126.197
+Negeri Sembilan,gdp_state_real_srv,A,2019,24037.373
+Negeri Sembilan,gdp_state_real_srv,A,2020,23822.068
+Negeri Sembilan,gdp_state_real_srv,A,2021,24359.904
+Negeri Sembilan,gdp_state_real_srv,A,2022,26255.402
+Negeri Sembilan,gdp_state_real_srv,A,2023,27476.939
+Negeri Sembilan,gdp_state_real_srv,A,2024,28728.706
+Negeri Sembilan,gdp_state_real_srv,A,2025,29586.936
+Pahang,gdp_state_real_srv,A,2015,23884.728
+Pahang,gdp_state_real_srv,A,2016,25173.04
+Pahang,gdp_state_real_srv,A,2017,26719.548
+Pahang,gdp_state_real_srv,A,2018,28453.955
+Pahang,gdp_state_real_srv,A,2019,30217.041
+Pahang,gdp_state_real_srv,A,2020,27597.184
+Pahang,gdp_state_real_srv,A,2021,27285.399
+Pahang,gdp_state_real_srv,A,2022,31906.849
+Pahang,gdp_state_real_srv,A,2023,33880.169
+Pahang,gdp_state_real_srv,A,2024,35566.798
+Pahang,gdp_state_real_srv,A,2025,37340.421
+Perak,gdp_state_real_srv,A,2015,38627.926
+Perak,gdp_state_real_srv,A,2016,40762.08
+Perak,gdp_state_real_srv,A,2017,43027.708
+Perak,gdp_state_real_srv,A,2018,45910.8
+Perak,gdp_state_real_srv,A,2019,47970.594
+Perak,gdp_state_real_srv,A,2020,46136.819
+Perak,gdp_state_real_srv,A,2021,47322.899
+Perak,gdp_state_real_srv,A,2022,50816.522
+Perak,gdp_state_real_srv,A,2023,52461.332
+Perak,gdp_state_real_srv,A,2024,54745.018
+Perak,gdp_state_real_srv,A,2025,56599.933
+Perlis,gdp_state_real_srv,A,2015,3414.264
+Perlis,gdp_state_real_srv,A,2016,3578.896
+Perlis,gdp_state_real_srv,A,2017,3722.87
+Perlis,gdp_state_real_srv,A,2018,3881.139
+Perlis,gdp_state_real_srv,A,2019,4074.923
+Perlis,gdp_state_real_srv,A,2020,4032.247
+Perlis,gdp_state_real_srv,A,2021,4119.515
+Perlis,gdp_state_real_srv,A,2022,4350.08
+Perlis,gdp_state_real_srv,A,2023,4468.26
+Perlis,gdp_state_real_srv,A,2024,4610.469
+Perlis,gdp_state_real_srv,A,2025,4755.231
+Pulau Pinang,gdp_state_real_srv,A,2015,38917.261
+Pulau Pinang,gdp_state_real_srv,A,2016,41166.781
+Pulau Pinang,gdp_state_real_srv,A,2017,43458.075
+Pulau Pinang,gdp_state_real_srv,A,2018,46120.484
+Pulau Pinang,gdp_state_real_srv,A,2019,48645.481
+Pulau Pinang,gdp_state_real_srv,A,2020,45978.568
+Pulau Pinang,gdp_state_real_srv,A,2021,47079.905
+Pulau Pinang,gdp_state_real_srv,A,2022,52490.218
+Pulau Pinang,gdp_state_real_srv,A,2023,55688.533
+Pulau Pinang,gdp_state_real_srv,A,2024,58423.412
+Pulau Pinang,gdp_state_real_srv,A,2025,60840.275
+Sabah,gdp_state_real_srv,A,2015,31754.571
+Sabah,gdp_state_real_srv,A,2016,33574.808
+Sabah,gdp_state_real_srv,A,2017,35433.648
+Sabah,gdp_state_real_srv,A,2018,37423.047
+Sabah,gdp_state_real_srv,A,2019,39428.467
+Sabah,gdp_state_real_srv,A,2020,36597.415
+Sabah,gdp_state_real_srv,A,2021,37368.739
+Sabah,gdp_state_real_srv,A,2022,40544.43
+Sabah,gdp_state_real_srv,A,2023,42468.832
+Sabah,gdp_state_real_srv,A,2024,44232.155
+Sabah,gdp_state_real_srv,A,2025,46207.255
+Sarawak,gdp_state_real_srv,A,2015,38369.702
+Sarawak,gdp_state_real_srv,A,2016,40981.962
+Sarawak,gdp_state_real_srv,A,2017,43541.213
+Sarawak,gdp_state_real_srv,A,2018,46312.482
+Sarawak,gdp_state_real_srv,A,2019,48761.022
+Sarawak,gdp_state_real_srv,A,2020,46160.302
+Sarawak,gdp_state_real_srv,A,2021,47314.523
+Sarawak,gdp_state_real_srv,A,2022,51732.671
+Sarawak,gdp_state_real_srv,A,2023,54674.103
+Sarawak,gdp_state_real_srv,A,2024,57308.557
+Sarawak,gdp_state_real_srv,A,2025,60390.677
+Selangor,gdp_state_real_srv,A,2015,163967.04
+Selangor,gdp_state_real_srv,A,2016,173869.515
+Selangor,gdp_state_real_srv,A,2017,186017.921
+Selangor,gdp_state_real_srv,A,2018,200323.506
+Selangor,gdp_state_real_srv,A,2019,214347.881
+Selangor,gdp_state_real_srv,A,2020,200127.437
+Selangor,gdp_state_real_srv,A,2021,205429.698
+Selangor,gdp_state_real_srv,A,2022,233372.832
+Selangor,gdp_state_real_srv,A,2023,248370.902
+Selangor,gdp_state_real_srv,A,2024,263974.002
+Selangor,gdp_state_real_srv,A,2025,279882.946
+Supra,gdp_state_real_srv,A,2015,0.0
+Supra,gdp_state_real_srv,A,2016,0.0
+Supra,gdp_state_real_srv,A,2017,0.0
+Supra,gdp_state_real_srv,A,2018,0.0
+Supra,gdp_state_real_srv,A,2019,0.0
+Supra,gdp_state_real_srv,A,2020,0.0
+Supra,gdp_state_real_srv,A,2021,0.0
+Supra,gdp_state_real_srv,A,2022,0.0
+Supra,gdp_state_real_srv,A,2023,0.0
+Supra,gdp_state_real_srv,A,2024,0.0
+Supra,gdp_state_real_srv,A,2025,0.0
+Terengganu,gdp_state_real_srv,A,2015,15965.109
+Terengganu,gdp_state_real_srv,A,2016,16207.034
+Terengganu,gdp_state_real_srv,A,2017,16916.309
+Terengganu,gdp_state_real_srv,A,2018,17527.333
+Terengganu,gdp_state_real_srv,A,2019,18508.873
+Terengganu,gdp_state_real_srv,A,2020,17942.611
+Terengganu,gdp_state_real_srv,A,2021,18200.843
+Terengganu,gdp_state_real_srv,A,2022,19284.074
+Terengganu,gdp_state_real_srv,A,2023,19932.884
+Terengganu,gdp_state_real_srv,A,2024,20745.621
+Terengganu,gdp_state_real_srv,A,2025,21499.089
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2015,159751.802
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2016,168742.436
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2017,180195.571
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2018,193472.341
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2019,205330.858
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2020,194204.167
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2021,197978.504
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2022,219683.46
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2023,218900.741
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2024,231079.502
+W.P. Kuala Lumpur,gdp_state_real_srv,A,2025,243185.203
+W.P. Labuan,gdp_state_real_srv,A,2015,4490.305
+W.P. Labuan,gdp_state_real_srv,A,2016,4844.388
+W.P. Labuan,gdp_state_real_srv,A,2017,5092.569
+W.P. Labuan,gdp_state_real_srv,A,2018,5480.777
+W.P. Labuan,gdp_state_real_srv,A,2019,5897.621
+W.P. Labuan,gdp_state_real_srv,A,2020,5910.296
+W.P. Labuan,gdp_state_real_srv,A,2021,5996.655
+W.P. Labuan,gdp_state_real_srv,A,2022,6281.577
+W.P. Labuan,gdp_state_real_srv,A,2023,6430.376
+W.P. Labuan,gdp_state_real_srv,A,2024,6837.779
+W.P. Labuan,gdp_state_real_srv,A,2025,6980.851
+W.P. Putrajaya,gdp_state_real_srv,A,2023,12562.488
+W.P. Putrajaya,gdp_state_real_srv,A,2024,13193.504
+W.P. Putrajaya,gdp_state_real_srv,A,2025,13851.147
 Johor,gdp_state_real_yoy,A,2016,6.0726
 Johor,gdp_state_real_yoy,A,2017,5.8956
 Johor,gdp_state_real_yoy,A,2018,5.6851
@@ -21355,6 +22253,67 @@ W.P. Labuan,gdp_state_real_yoy,A,2024,5.2714
 W.P. Labuan,gdp_state_real_yoy,A,2025,1.7188
 W.P. Putrajaya,gdp_state_real_yoy,A,2024,5.1758
 W.P. Putrajaya,gdp_state_real_yoy,A,2025,4.8417
+Johor,gdppc_state_real,A,2020,31941.0
+Johor,gdppc_state_real,A,2021,32648.0
+Johor,gdppc_state_real,A,2022,35342.0
+Johor,gdppc_state_real,A,2023,36263.0
+Kedah,gdppc_state_real,A,2020,21602.0
+Kedah,gdppc_state_real,A,2021,22078.0
+Kedah,gdppc_state_real,A,2022,23569.0
+Kedah,gdppc_state_real,A,2023,23724.0
+Kelantan,gdppc_state_real,A,2020,14052.0
+Kelantan,gdppc_state_real,A,2021,14226.0
+Kelantan,gdppc_state_real,A,2022,14714.0
+Kelantan,gdppc_state_real,A,2023,14898.0
+Melaka,gdppc_state_real,A,2020,41096.0
+Melaka,gdppc_state_real,A,2021,41684.0
+Melaka,gdppc_state_real,A,2022,45190.0
+Melaka,gdppc_state_real,A,2023,45613.0
+Negeri Sembilan,gdppc_state_real,A,2020,38613.0
+Negeri Sembilan,gdppc_state_real,A,2021,39684.0
+Negeri Sembilan,gdppc_state_real,A,2022,42172.0
+Negeri Sembilan,gdppc_state_real,A,2023,42414.0
+Pahang,gdppc_state_real,A,2020,34491.0
+Pahang,gdppc_state_real,A,2021,34618.0
+Pahang,gdppc_state_real,A,2022,38250.0
+Pahang,gdppc_state_real,A,2023,39566.0
+Perak,gdppc_state_real,A,2020,29753.0
+Perak,gdppc_state_real,A,2021,30567.0
+Perak,gdppc_state_real,A,2022,31987.0
+Perak,gdppc_state_real,A,2023,32550.0
+Perlis,gdppc_state_real,A,2020,20306.0
+Perlis,gdppc_state_real,A,2021,20399.0
+Perlis,gdppc_state_real,A,2022,21428.0
+Perlis,gdppc_state_real,A,2023,21676.0
+Pulau Pinang,gdppc_state_real,A,2020,53258.0
+Pulau Pinang,gdppc_state_real,A,2021,56968.0
+Pulau Pinang,gdppc_state_real,A,2022,64496.0
+Pulau Pinang,gdppc_state_real,A,2023,65468.0
+Sabah,gdppc_state_real,A,2020,22768.0
+Sabah,gdppc_state_real,A,2021,23150.0
+Sabah,gdppc_state_real,A,2022,24044.0
+Sabah,gdppc_state_real,A,2023,23233.0
+Sarawak,gdppc_state_real,A,2020,51985.0
+Sarawak,gdppc_state_real,A,2021,53372.0
+Sarawak,gdppc_state_real,A,2022,56882.0
+Sarawak,gdppc_state_real,A,2023,56888.0
+Selangor,gdppc_state_real,A,2020,46724.0
+Selangor,gdppc_state_real,A,2021,49055.0
+Selangor,gdppc_state_real,A,2022,54630.0
+Selangor,gdppc_state_real,A,2023,56456.0
+Terengganu,gdppc_state_real,A,2020,29575.0
+Terengganu,gdppc_state_real,A,2021,30098.0
+Terengganu,gdppc_state_real,A,2022,31480.0
+Terengganu,gdppc_state_real,A,2023,31615.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2020,109705.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2021,111957.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2022,122638.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2023,118676.0
+W.P. Labuan,gdppc_state_real,A,2020,80056.0
+W.P. Labuan,gdppc_state_real,A,2021,79684.0
+W.P. Labuan,gdppc_state_real,A,2022,82172.0
+W.P. Labuan,gdppc_state_real,A,2023,81658.0
+W.P. Putrajaya,gdppc_state_real,A,2023,109297.0
 Johor|Batu Pahat,gini_district,A,2019,0.295
 Johor|Batu Pahat,gini_district,A,2022,0.338
 Johor|Batu Pahat,gini_district,A,2024,0.316
@@ -24486,6 +25445,70 @@ MYS,p_rate_m,M,2026-07,70.9
 MYS,p_rate_m,M,2026-08,71.0
 MYS,p_rate_m,M,2026-09,71.0
 MYS,p_rate_m,M,2026-10,71.0
+Johor,pop_state,A,2020,4009.7
+Johor,pop_state,A,2021,4020.0
+Johor,pop_state,A,2022,4028.3
+Johor,pop_state,A,2023,4100.9
+Kedah,pop_state,A,2020,2131.4
+Kedah,pop_state,A,2021,2151.7
+Kedah,pop_state,A,2022,2163.1
+Kedah,pop_state,A,2023,2187.5
+Kelantan,pop_state,A,2020,1792.5
+Kelantan,pop_state,A,2021,1812.3
+Kelantan,pop_state,A,2022,1830.6
+Kelantan,pop_state,A,2023,1857.6
+Melaka,pop_state,A,2020,998.4
+Melaka,pop_state,A,2021,1004.5
+Melaka,pop_state,A,2022,1008.6
+Melaka,pop_state,A,2023,1027.5
+Negeri Sembilan,pop_state,A,2020,1200.0
+Negeri Sembilan,pop_state,A,2021,1204.2
+Negeri Sembilan,pop_state,A,2022,1207.9
+Negeri Sembilan,pop_state,A,2023,1224.3
+Pahang,pop_state,A,2020,1591.3
+Pahang,pop_state,A,2021,1601.5
+Pahang,pop_state,A,2022,1614.3
+Pahang,pop_state,A,2023,1642.7
+Perak,pop_state,A,2020,2496.0
+Perak,pop_state,A,2021,2515.8
+Perak,pop_state,A,2022,2514.4
+Perak,pop_state,A,2023,2540.4
+Perlis,pop_state,A,2020,284.9
+Perlis,pop_state,A,2021,287.6
+Perlis,pop_state,A,2022,289.8
+Perlis,pop_state,A,2023,292.7
+Pulau Pinang,pop_state,A,2020,1740.4
+Pulau Pinang,pop_state,A,2021,1740.0
+Pulau Pinang,pop_state,A,2022,1740.9
+Pulau Pinang,pop_state,A,2023,1771.6
+Sabah,pop_state,A,2020,3418.8
+Sabah,pop_state,A,2021,3412.6
+Sabah,pop_state,A,2022,3414.9
+Sabah,pop_state,A,2023,3592.8
+Sarawak,pop_state,A,2020,2453.7
+Sarawak,pop_state,A,2021,2465.6
+Sarawak,pop_state,A,2022,2473.5
+Sarawak,pop_state,A,2023,2509.5
+Selangor,pop_state,A,2020,6994.4
+Selangor,pop_state,A,2021,7014.7
+Selangor,pop_state,A,2022,7050.3
+Selangor,pop_state,A,2023,7205.3
+Terengganu,pop_state,A,2020,1149.4
+Terengganu,pop_state,A,2021,1170.7
+Terengganu,pop_state,A,2022,1186.6
+Terengganu,pop_state,A,2023,1209.4
+W.P. Kuala Lumpur,pop_state,A,2020,1982.1
+W.P. Kuala Lumpur,pop_state,A,2021,1964.0
+W.P. Kuala Lumpur,pop_state,A,2022,1961.2
+W.P. Kuala Lumpur,pop_state,A,2023,1998.6
+W.P. Labuan,pop_state,A,2020,95.1
+W.P. Labuan,pop_state,A,2021,96.0
+W.P. Labuan,pop_state,A,2022,96.9
+W.P. Labuan,pop_state,A,2023,99.5
+W.P. Putrajaya,pop_state,A,2020,109.2
+W.P. Putrajaya,pop_state,A,2021,115.2
+W.P. Putrajaya,pop_state,A,2022,117.0
+W.P. Putrajaya,pop_state,A,2023,119.2
 Johor|Batu Pahat,poverty_abs_district,A,2019,2.9
 Johor|Batu Pahat,poverty_abs_district,A,2022,5.1
 Johor|Batu Pahat,poverty_abs_district,A,2024,2.4
@@ -25274,6 +26297,845 @@ W.P. Putrajaya,poverty_abs_state,A,2019,0.4
 W.P. Putrajaya,poverty_abs_state,A,2020,0.2
 W.P. Putrajaya,poverty_abs_state,A,2022,0.1
 W.P. Putrajaya,poverty_abs_state,A,2024,0.2
+Johor,share_state_agr,A,2015,14.19
+Johor,share_state_agr,A,2016,12.88
+Johor,share_state_agr,A,2017,13.09
+Johor,share_state_agr,A,2018,12.44
+Johor,share_state_agr,A,2019,12.22
+Johor,share_state_agr,A,2020,13.16
+Johor,share_state_agr,A,2021,12.86
+Johor,share_state_agr,A,2022,12.22
+Johor,share_state_agr,A,2023,11.63
+Johor,share_state_agr,A,2024,11.49
+Johor,share_state_agr,A,2025,10.76
+Kedah,share_state_agr,A,2015,13.71
+Kedah,share_state_agr,A,2016,12.64
+Kedah,share_state_agr,A,2017,12.69
+Kedah,share_state_agr,A,2018,12.2
+Kedah,share_state_agr,A,2019,12.05
+Kedah,share_state_agr,A,2020,11.98
+Kedah,share_state_agr,A,2021,11.93
+Kedah,share_state_agr,A,2022,11.16
+Kedah,share_state_agr,A,2023,10.61
+Kedah,share_state_agr,A,2024,10.69
+Kedah,share_state_agr,A,2025,10.5
+Kelantan,share_state_agr,A,2015,23.83
+Kelantan,share_state_agr,A,2016,23.53
+Kelantan,share_state_agr,A,2017,23.3
+Kelantan,share_state_agr,A,2018,22.49
+Kelantan,share_state_agr,A,2019,22.82
+Kelantan,share_state_agr,A,2020,23.1
+Kelantan,share_state_agr,A,2021,22.77
+Kelantan,share_state_agr,A,2022,20.94
+Kelantan,share_state_agr,A,2023,20.27
+Kelantan,share_state_agr,A,2024,19.91
+Kelantan,share_state_agr,A,2025,19.82
+Melaka,share_state_agr,A,2015,11.48
+Melaka,share_state_agr,A,2016,11.43
+Melaka,share_state_agr,A,2017,11.33
+Melaka,share_state_agr,A,2018,10.78
+Melaka,share_state_agr,A,2019,10.17
+Melaka,share_state_agr,A,2020,11.17
+Melaka,share_state_agr,A,2021,10.79
+Melaka,share_state_agr,A,2022,9.97
+Melaka,share_state_agr,A,2023,10.05
+Melaka,share_state_agr,A,2024,9.42
+Melaka,share_state_agr,A,2025,9.32
+Negeri Sembilan,share_state_agr,A,2015,8.05
+Negeri Sembilan,share_state_agr,A,2016,7.32
+Negeri Sembilan,share_state_agr,A,2017,7.58
+Negeri Sembilan,share_state_agr,A,2018,7.27
+Negeri Sembilan,share_state_agr,A,2019,7.4
+Negeri Sembilan,share_state_agr,A,2020,7.16
+Negeri Sembilan,share_state_agr,A,2021,6.91
+Negeri Sembilan,share_state_agr,A,2022,6.52
+Negeri Sembilan,share_state_agr,A,2023,6.03
+Negeri Sembilan,share_state_agr,A,2024,6.25
+Negeri Sembilan,share_state_agr,A,2025,6.16
+Pahang,share_state_agr,A,2015,23.59
+Pahang,share_state_agr,A,2016,22.0
+Pahang,share_state_agr,A,2017,22.45
+Pahang,share_state_agr,A,2018,22.06
+Pahang,share_state_agr,A,2019,21.99
+Pahang,share_state_agr,A,2020,23.69
+Pahang,share_state_agr,A,2021,23.46
+Pahang,share_state_agr,A,2022,22.49
+Pahang,share_state_agr,A,2023,21.75
+Pahang,share_state_agr,A,2024,22.48
+Pahang,share_state_agr,A,2025,22.38
+Perak,share_state_agr,A,2015,16.39
+Perak,share_state_agr,A,2016,15.39
+Perak,share_state_agr,A,2017,15.78
+Perak,share_state_agr,A,2018,15.05
+Perak,share_state_agr,A,2019,14.89
+Perak,share_state_agr,A,2020,15.39
+Perak,share_state_agr,A,2021,15.3
+Perak,share_state_agr,A,2022,14.26
+Perak,share_state_agr,A,2023,14.16
+Perak,share_state_agr,A,2024,14.2
+Perak,share_state_agr,A,2025,13.6
+Perlis,share_state_agr,A,2015,21.69
+Perlis,share_state_agr,A,2016,21.55
+Perlis,share_state_agr,A,2017,21.93
+Perlis,share_state_agr,A,2018,21.41
+Perlis,share_state_agr,A,2019,21.69
+Perlis,share_state_agr,A,2020,18.8
+Perlis,share_state_agr,A,2021,17.45
+Perlis,share_state_agr,A,2022,17.04
+Perlis,share_state_agr,A,2023,17.18
+Perlis,share_state_agr,A,2024,17.11
+Perlis,share_state_agr,A,2025,16.46
+Pulau Pinang,share_state_agr,A,2015,2.67
+Pulau Pinang,share_state_agr,A,2016,2.41
+Pulau Pinang,share_state_agr,A,2017,2.34
+Pulau Pinang,share_state_agr,A,2018,2.16
+Pulau Pinang,share_state_agr,A,2019,2.18
+Pulau Pinang,share_state_agr,A,2020,2.21
+Pulau Pinang,share_state_agr,A,2021,2.02
+Pulau Pinang,share_state_agr,A,2022,1.87
+Pulau Pinang,share_state_agr,A,2023,1.91
+Pulau Pinang,share_state_agr,A,2024,1.81
+Pulau Pinang,share_state_agr,A,2025,1.72
+Sabah,share_state_agr,A,2015,20.08
+Sabah,share_state_agr,A,2016,17.1
+Sabah,share_state_agr,A,2017,16.57
+Sabah,share_state_agr,A,2018,16.28
+Sabah,share_state_agr,A,2019,16.02
+Sabah,share_state_agr,A,2020,16.44
+Sabah,share_state_agr,A,2021,15.85
+Sabah,share_state_agr,A,2022,15.28
+Sabah,share_state_agr,A,2023,15.16
+Sabah,share_state_agr,A,2024,14.5
+Sabah,share_state_agr,A,2025,13.93
+Sarawak,share_state_agr,A,2015,13.97
+Sarawak,share_state_agr,A,2016,13.36
+Sarawak,share_state_agr,A,2017,12.85
+Sarawak,share_state_agr,A,2018,12.49
+Sarawak,share_state_agr,A,2019,12.12
+Sarawak,share_state_agr,A,2020,11.69
+Sarawak,share_state_agr,A,2021,10.99
+Sarawak,share_state_agr,A,2022,10.47
+Sarawak,share_state_agr,A,2023,10.49
+Sarawak,share_state_agr,A,2024,10.12
+Sarawak,share_state_agr,A,2025,10.2
+Selangor,share_state_agr,A,2015,1.52
+Selangor,share_state_agr,A,2016,1.37
+Selangor,share_state_agr,A,2017,1.43
+Selangor,share_state_agr,A,2018,1.4
+Selangor,share_state_agr,A,2019,1.36
+Selangor,share_state_agr,A,2020,1.44
+Selangor,share_state_agr,A,2021,1.44
+Selangor,share_state_agr,A,2022,1.28
+Selangor,share_state_agr,A,2023,1.13
+Selangor,share_state_agr,A,2024,1.14
+Selangor,share_state_agr,A,2025,1.12
+Terengganu,share_state_agr,A,2015,8.88
+Terengganu,share_state_agr,A,2016,8.34
+Terengganu,share_state_agr,A,2017,8.6
+Terengganu,share_state_agr,A,2018,8.17
+Terengganu,share_state_agr,A,2019,8.38
+Terengganu,share_state_agr,A,2020,8.54
+Terengganu,share_state_agr,A,2021,7.81
+Terengganu,share_state_agr,A,2022,7.12
+Terengganu,share_state_agr,A,2023,7.4
+Terengganu,share_state_agr,A,2024,7.34
+Terengganu,share_state_agr,A,2025,7.52
+W.P. Kuala Lumpur,share_state_agr,A,2015,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2016,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2017,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2018,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2019,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2020,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2021,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2022,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2023,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2024,0.0
+W.P. Kuala Lumpur,share_state_agr,A,2025,0.0
+W.P. Labuan,share_state_agr,A,2015,1.97
+W.P. Labuan,share_state_agr,A,2016,1.78
+W.P. Labuan,share_state_agr,A,2017,1.75
+W.P. Labuan,share_state_agr,A,2018,1.73
+W.P. Labuan,share_state_agr,A,2019,1.75
+W.P. Labuan,share_state_agr,A,2020,1.51
+W.P. Labuan,share_state_agr,A,2021,1.52
+W.P. Labuan,share_state_agr,A,2022,1.53
+W.P. Labuan,share_state_agr,A,2023,1.55
+W.P. Labuan,share_state_agr,A,2024,1.5
+W.P. Labuan,share_state_agr,A,2025,1.47
+W.P. Putrajaya,share_state_agr,A,2023,0.0
+W.P. Putrajaya,share_state_agr,A,2024,0.0
+W.P. Putrajaya,share_state_agr,A,2025,0.0
+Johor,share_state_con,A,2015,6.61
+Johor,share_state_con,A,2016,7.69
+Johor,share_state_con,A,2017,6.8
+Johor,share_state_con,A,2018,7.06
+Johor,share_state_con,A,2019,4.99
+Johor,share_state_con,A,2020,3.26
+Johor,share_state_con,A,2021,2.6
+Johor,share_state_con,A,2022,2.78
+Johor,share_state_con,A,2023,3.01
+Johor,share_state_con,A,2024,4.02
+Johor,share_state_con,A,2025,4.72
+Kedah,share_state_con,A,2015,2.18
+Kedah,share_state_con,A,2016,2.42
+Kedah,share_state_con,A,2017,2.15
+Kedah,share_state_con,A,2018,2.25
+Kedah,share_state_con,A,2019,2.33
+Kedah,share_state_con,A,2020,2.42
+Kedah,share_state_con,A,2021,2.14
+Kedah,share_state_con,A,2022,2.36
+Kedah,share_state_con,A,2023,3.08
+Kedah,share_state_con,A,2024,2.61
+Kedah,share_state_con,A,2025,2.5
+Kelantan,share_state_con,A,2015,2.08
+Kelantan,share_state_con,A,2016,2.56
+Kelantan,share_state_con,A,2017,2.22
+Kelantan,share_state_con,A,2018,1.34
+Kelantan,share_state_con,A,2019,1.5
+Kelantan,share_state_con,A,2020,1.57
+Kelantan,share_state_con,A,2021,1.55
+Kelantan,share_state_con,A,2022,1.78
+Kelantan,share_state_con,A,2023,1.68
+Kelantan,share_state_con,A,2024,1.93
+Kelantan,share_state_con,A,2025,2.01
+Melaka,share_state_con,A,2015,2.62
+Melaka,share_state_con,A,2016,2.65
+Melaka,share_state_con,A,2017,4.21
+Melaka,share_state_con,A,2018,3.53
+Melaka,share_state_con,A,2019,3.12
+Melaka,share_state_con,A,2020,2.42
+Melaka,share_state_con,A,2021,2.14
+Melaka,share_state_con,A,2022,2.07
+Melaka,share_state_con,A,2023,2.21
+Melaka,share_state_con,A,2024,2.71
+Melaka,share_state_con,A,2025,2.5
+Negeri Sembilan,share_state_con,A,2015,3.33
+Negeri Sembilan,share_state_con,A,2016,3.51
+Negeri Sembilan,share_state_con,A,2017,3.92
+Negeri Sembilan,share_state_con,A,2018,4.19
+Negeri Sembilan,share_state_con,A,2019,3.84
+Negeri Sembilan,share_state_con,A,2020,2.96
+Negeri Sembilan,share_state_con,A,2021,2.86
+Negeri Sembilan,share_state_con,A,2022,2.84
+Negeri Sembilan,share_state_con,A,2023,2.63
+Negeri Sembilan,share_state_con,A,2024,2.71
+Negeri Sembilan,share_state_con,A,2025,2.67
+Pahang,share_state_con,A,2015,4.26
+Pahang,share_state_con,A,2016,5.36
+Pahang,share_state_con,A,2017,5.92
+Pahang,share_state_con,A,2018,4.26
+Pahang,share_state_con,A,2019,2.96
+Pahang,share_state_con,A,2020,2.46
+Pahang,share_state_con,A,2021,2.89
+Pahang,share_state_con,A,2022,2.57
+Pahang,share_state_con,A,2023,3.49
+Pahang,share_state_con,A,2024,3.59
+Pahang,share_state_con,A,2025,3.29
+Perak,share_state_con,A,2015,4.08
+Perak,share_state_con,A,2016,4.22
+Perak,share_state_con,A,2017,3.05
+Perak,share_state_con,A,2018,3.2
+Perak,share_state_con,A,2019,3.28
+Perak,share_state_con,A,2020,2.77
+Perak,share_state_con,A,2021,2.5
+Perak,share_state_con,A,2022,2.53
+Perak,share_state_con,A,2023,2.44
+Perak,share_state_con,A,2024,2.6
+Perak,share_state_con,A,2025,2.66
+Perlis,share_state_con,A,2015,3.61
+Perlis,share_state_con,A,2016,3.81
+Perlis,share_state_con,A,2017,2.13
+Perlis,share_state_con,A,2018,2.5
+Perlis,share_state_con,A,2019,2.71
+Perlis,share_state_con,A,2020,2.6
+Perlis,share_state_con,A,2021,2.57
+Perlis,share_state_con,A,2022,2.46
+Perlis,share_state_con,A,2023,2.44
+Perlis,share_state_con,A,2024,2.65
+Perlis,share_state_con,A,2025,2.38
+Pulau Pinang,share_state_con,A,2015,3.47
+Pulau Pinang,share_state_con,A,2016,3.62
+Pulau Pinang,share_state_con,A,2017,3.1
+Pulau Pinang,share_state_con,A,2018,2.87
+Pulau Pinang,share_state_con,A,2019,2.79
+Pulau Pinang,share_state_con,A,2020,2.41
+Pulau Pinang,share_state_con,A,2021,2.54
+Pulau Pinang,share_state_con,A,2022,2.42
+Pulau Pinang,share_state_con,A,2023,2.91
+Pulau Pinang,share_state_con,A,2024,3.13
+Pulau Pinang,share_state_con,A,2025,3.31
+Sabah,share_state_con,A,2015,3.32
+Sabah,share_state_con,A,2016,3.04
+Sabah,share_state_con,A,2017,2.77
+Sabah,share_state_con,A,2018,3.43
+Sabah,share_state_con,A,2019,3.62
+Sabah,share_state_con,A,2020,2.82
+Sabah,share_state_con,A,2021,3.0
+Sabah,share_state_con,A,2022,3.06
+Sabah,share_state_con,A,2023,2.99
+Sabah,share_state_con,A,2024,3.59
+Sabah,share_state_con,A,2025,4.38
+Sarawak,share_state_con,A,2015,3.16
+Sarawak,share_state_con,A,2016,2.92
+Sarawak,share_state_con,A,2017,3.35
+Sarawak,share_state_con,A,2018,3.31
+Sarawak,share_state_con,A,2019,3.27
+Sarawak,share_state_con,A,2020,3.2
+Sarawak,share_state_con,A,2021,3.41
+Sarawak,share_state_con,A,2022,3.32
+Sarawak,share_state_con,A,2023,3.59
+Sarawak,share_state_con,A,2024,3.96
+Sarawak,share_state_con,A,2025,4.24
+Selangor,share_state_con,A,2015,6.2
+Selangor,share_state_con,A,2016,5.76
+Selangor,share_state_con,A,2017,5.82
+Selangor,share_state_con,A,2018,5.77
+Selangor,share_state_con,A,2019,5.99
+Selangor,share_state_con,A,2020,5.71
+Selangor,share_state_con,A,2021,5.08
+Selangor,share_state_con,A,2022,4.73
+Selangor,share_state_con,A,2023,4.91
+Selangor,share_state_con,A,2024,5.34
+Selangor,share_state_con,A,2025,5.83
+Terengganu,share_state_con,A,2015,2.9
+Terengganu,share_state_con,A,2016,2.86
+Terengganu,share_state_con,A,2017,3.76
+Terengganu,share_state_con,A,2018,3.33
+Terengganu,share_state_con,A,2019,3.24
+Terengganu,share_state_con,A,2020,3.18
+Terengganu,share_state_con,A,2021,3.14
+Terengganu,share_state_con,A,2022,3.06
+Terengganu,share_state_con,A,2023,3.05
+Terengganu,share_state_con,A,2024,3.43
+Terengganu,share_state_con,A,2025,3.18
+W.P. Kuala Lumpur,share_state_con,A,2015,7.14
+W.P. Kuala Lumpur,share_state_con,A,2016,7.57
+W.P. Kuala Lumpur,share_state_con,A,2017,7.96
+W.P. Kuala Lumpur,share_state_con,A,2018,7.92
+W.P. Kuala Lumpur,share_state_con,A,2019,7.9
+W.P. Kuala Lumpur,share_state_con,A,2020,6.25
+W.P. Kuala Lumpur,share_state_con,A,2021,5.44
+W.P. Kuala Lumpur,share_state_con,A,2022,5.08
+W.P. Kuala Lumpur,share_state_con,A,2023,4.43
+W.P. Kuala Lumpur,share_state_con,A,2024,5.05
+W.P. Kuala Lumpur,share_state_con,A,2025,5.09
+W.P. Labuan,share_state_con,A,2015,2.47
+W.P. Labuan,share_state_con,A,2016,1.88
+W.P. Labuan,share_state_con,A,2017,2.0
+W.P. Labuan,share_state_con,A,2018,2.15
+W.P. Labuan,share_state_con,A,2019,2.32
+W.P. Labuan,share_state_con,A,2020,2.14
+W.P. Labuan,share_state_con,A,2021,1.87
+W.P. Labuan,share_state_con,A,2022,1.86
+W.P. Labuan,share_state_con,A,2023,1.81
+W.P. Labuan,share_state_con,A,2024,1.78
+W.P. Labuan,share_state_con,A,2025,1.78
+W.P. Putrajaya,share_state_con,A,2023,3.45
+W.P. Putrajaya,share_state_con,A,2024,3.59
+W.P. Putrajaya,share_state_con,A,2025,3.45
+Johor,share_state_mfg,A,2015,29.42
+Johor,share_state_mfg,A,2016,29.24
+Johor,share_state_mfg,A,2017,29.51
+Johor,share_state_mfg,A,2018,29.36
+Johor,share_state_mfg,A,2019,29.89
+Johor,share_state_mfg,A,2020,30.18
+Johor,share_state_mfg,A,2021,31.03
+Johor,share_state_mfg,A,2022,30.17
+Johor,share_state_mfg,A,2023,29.7
+Johor,share_state_mfg,A,2024,29.05
+Johor,share_state_mfg,A,2025,28.0
+Kedah,share_state_mfg,A,2015,28.89
+Kedah,share_state_mfg,A,2016,29.0
+Kedah,share_state_mfg,A,2017,28.91
+Kedah,share_state_mfg,A,2018,28.63
+Kedah,share_state_mfg,A,2019,28.67
+Kedah,share_state_mfg,A,2020,29.58
+Kedah,share_state_mfg,A,2021,30.45
+Kedah,share_state_mfg,A,2022,30.66
+Kedah,share_state_mfg,A,2023,29.17
+Kedah,share_state_mfg,A,2024,29.82
+Kedah,share_state_mfg,A,2025,30.1
+Kelantan,share_state_mfg,A,2015,5.36
+Kelantan,share_state_mfg,A,2016,5.21
+Kelantan,share_state_mfg,A,2017,5.44
+Kelantan,share_state_mfg,A,2018,5.31
+Kelantan,share_state_mfg,A,2019,5.1
+Kelantan,share_state_mfg,A,2020,4.9
+Kelantan,share_state_mfg,A,2021,4.89
+Kelantan,share_state_mfg,A,2022,4.82
+Kelantan,share_state_mfg,A,2023,4.57
+Kelantan,share_state_mfg,A,2024,4.52
+Kelantan,share_state_mfg,A,2025,4.74
+Melaka,share_state_mfg,A,2015,38.99
+Melaka,share_state_mfg,A,2016,38.78
+Melaka,share_state_mfg,A,2017,38.26
+Melaka,share_state_mfg,A,2018,38.55
+Melaka,share_state_mfg,A,2019,38.42
+Melaka,share_state_mfg,A,2020,37.34
+Melaka,share_state_mfg,A,2021,37.82
+Melaka,share_state_mfg,A,2022,37.09
+Melaka,share_state_mfg,A,2023,36.17
+Melaka,share_state_mfg,A,2024,36.01
+Melaka,share_state_mfg,A,2025,35.35
+Negeri Sembilan,share_state_mfg,A,2015,39.01
+Negeri Sembilan,share_state_mfg,A,2016,38.62
+Negeri Sembilan,share_state_mfg,A,2017,38.01
+Negeri Sembilan,share_state_mfg,A,2018,37.66
+Negeri Sembilan,share_state_mfg,A,2019,36.7
+Negeri Sembilan,share_state_mfg,A,2020,36.17
+Negeri Sembilan,share_state_mfg,A,2021,37.59
+Negeri Sembilan,share_state_mfg,A,2022,38.07
+Negeri Sembilan,share_state_mfg,A,2023,37.8
+Negeri Sembilan,share_state_mfg,A,2024,37.54
+Negeri Sembilan,share_state_mfg,A,2025,37.26
+Pahang,share_state_mfg,A,2015,21.07
+Pahang,share_state_mfg,A,2016,21.27
+Pahang,share_state_mfg,A,2017,21.12
+Pahang,share_state_mfg,A,2018,21.66
+Pahang,share_state_mfg,A,2019,21.85
+Pahang,share_state_mfg,A,2020,22.31
+Pahang,share_state_mfg,A,2021,23.43
+Pahang,share_state_mfg,A,2022,22.26
+Pahang,share_state_mfg,A,2023,21.6
+Pahang,share_state_mfg,A,2024,21.13
+Pahang,share_state_mfg,A,2025,20.75
+Perak,share_state_mfg,A,2015,17.71
+Perak,share_state_mfg,A,2016,17.82
+Perak,share_state_mfg,A,2017,18.3
+Perak,share_state_mfg,A,2018,18.1
+Perak,share_state_mfg,A,2019,18.01
+Perak,share_state_mfg,A,2020,19.06
+Perak,share_state_mfg,A,2021,20.1
+Perak,share_state_mfg,A,2022,19.4
+Perak,share_state_mfg,A,2023,19.29
+Perak,share_state_mfg,A,2024,19.36
+Perak,share_state_mfg,A,2025,21.11
+Perlis,share_state_mfg,A,2015,8.56
+Perlis,share_state_mfg,A,2016,8.05
+Perlis,share_state_mfg,A,2017,8.05
+Perlis,share_state_mfg,A,2018,7.91
+Perlis,share_state_mfg,A,2019,7.65
+Perlis,share_state_mfg,A,2020,7.67
+Perlis,share_state_mfg,A,2021,7.98
+Perlis,share_state_mfg,A,2022,7.88
+Perlis,share_state_mfg,A,2023,7.63
+Perlis,share_state_mfg,A,2024,7.5
+Perlis,share_state_mfg,A,2025,7.67
+Pulau Pinang,share_state_mfg,A,2015,42.99
+Pulau Pinang,share_state_mfg,A,2016,42.93
+Pulau Pinang,share_state_mfg,A,2017,43.13
+Pulau Pinang,share_state_mfg,A,2018,43.25
+Pulau Pinang,share_state_mfg,A,2019,42.8
+Pulau Pinang,share_state_mfg,A,2020,44.91
+Pulau Pinang,share_state_mfg,A,2021,47.18
+Pulau Pinang,share_state_mfg,A,2022,48.26
+Pulau Pinang,share_state_mfg,A,2023,46.47
+Pulau Pinang,share_state_mfg,A,2024,46.17
+Pulau Pinang,share_state_mfg,A,2025,47.33
+Sabah,share_state_mfg,A,2015,8.49
+Sabah,share_state_mfg,A,2016,7.79
+Sabah,share_state_mfg,A,2017,7.59
+Sabah,share_state_mfg,A,2018,7.66
+Sabah,share_state_mfg,A,2019,7.56
+Sabah,share_state_mfg,A,2020,7.76
+Sabah,share_state_mfg,A,2021,7.51
+Sabah,share_state_mfg,A,2022,7.04
+Sabah,share_state_mfg,A,2023,7.26
+Sabah,share_state_mfg,A,2024,7.25
+Sabah,share_state_mfg,A,2025,7.25
+Sarawak,share_state_mfg,A,2015,26.42
+Sarawak,share_state_mfg,A,2016,26.96
+Sarawak,share_state_mfg,A,2017,26.74
+Sarawak,share_state_mfg,A,2018,26.75
+Sarawak,share_state_mfg,A,2019,26.77
+Sarawak,share_state_mfg,A,2020,26.21
+Sarawak,share_state_mfg,A,2021,28.19
+Sarawak,share_state_mfg,A,2022,27.88
+Sarawak,share_state_mfg,A,2023,26.41
+Sarawak,share_state_mfg,A,2024,25.77
+Sarawak,share_state_mfg,A,2025,24.89
+Selangor,share_state_mfg,A,2015,28.1
+Selangor,share_state_mfg,A,2016,27.93
+Selangor,share_state_mfg,A,2017,28.12
+Selangor,share_state_mfg,A,2018,28.2
+Selangor,share_state_mfg,A,2019,27.81
+Selangor,share_state_mfg,A,2020,29.1
+Selangor,share_state_mfg,A,2021,31.23
+Selangor,share_state_mfg,A,2022,30.42
+Selangor,share_state_mfg,A,2023,29.42
+Selangor,share_state_mfg,A,2024,29.05
+Selangor,share_state_mfg,A,2025,28.47
+Terengganu,share_state_mfg,A,2015,36.29
+Terengganu,share_state_mfg,A,2016,37.71
+Terengganu,share_state_mfg,A,2017,37.04
+Terengganu,share_state_mfg,A,2018,37.47
+Terengganu,share_state_mfg,A,2019,36.37
+Terengganu,share_state_mfg,A,2020,34.89
+Terengganu,share_state_mfg,A,2021,36.85
+Terengganu,share_state_mfg,A,2022,37.64
+Terengganu,share_state_mfg,A,2023,36.83
+Terengganu,share_state_mfg,A,2024,36.61
+Terengganu,share_state_mfg,A,2025,35.61
+W.P. Kuala Lumpur,share_state_mfg,A,2015,3.12
+W.P. Kuala Lumpur,share_state_mfg,A,2016,3.02
+W.P. Kuala Lumpur,share_state_mfg,A,2017,2.85
+W.P. Kuala Lumpur,share_state_mfg,A,2018,2.66
+W.P. Kuala Lumpur,share_state_mfg,A,2019,2.62
+W.P. Kuala Lumpur,share_state_mfg,A,2020,2.64
+W.P. Kuala Lumpur,share_state_mfg,A,2021,2.72
+W.P. Kuala Lumpur,share_state_mfg,A,2022,2.62
+W.P. Kuala Lumpur,share_state_mfg,A,2023,2.7
+W.P. Kuala Lumpur,share_state_mfg,A,2024,2.65
+W.P. Kuala Lumpur,share_state_mfg,A,2025,2.6
+W.P. Labuan,share_state_mfg,A,2015,19.48
+W.P. Labuan,share_state_mfg,A,2016,19.59
+W.P. Labuan,share_state_mfg,A,2017,19.08
+W.P. Labuan,share_state_mfg,A,2018,18.84
+W.P. Labuan,share_state_mfg,A,2019,18.15
+W.P. Labuan,share_state_mfg,A,2020,17.96
+W.P. Labuan,share_state_mfg,A,2021,17.7
+W.P. Labuan,share_state_mfg,A,2022,17.29
+W.P. Labuan,share_state_mfg,A,2023,17.01
+W.P. Labuan,share_state_mfg,A,2024,16.05
+W.P. Labuan,share_state_mfg,A,2025,15.79
+W.P. Putrajaya,share_state_mfg,A,2024,0.0
+W.P. Putrajaya,share_state_mfg,A,2025,0.0
+Johor,share_state_min,A,2015,0.43
+Johor,share_state_min,A,2016,0.49
+Johor,share_state_min,A,2017,0.53
+Johor,share_state_min,A,2018,0.54
+Johor,share_state_min,A,2019,0.61
+Johor,share_state_min,A,2020,0.51
+Johor,share_state_min,A,2021,0.45
+Johor,share_state_min,A,2022,0.46
+Johor,share_state_min,A,2023,0.47
+Johor,share_state_min,A,2024,0.49
+Johor,share_state_min,A,2025,0.44
+Kedah,share_state_min,A,2015,0.21
+Kedah,share_state_min,A,2016,0.23
+Kedah,share_state_min,A,2017,0.25
+Kedah,share_state_min,A,2018,0.26
+Kedah,share_state_min,A,2019,0.27
+Kedah,share_state_min,A,2020,0.24
+Kedah,share_state_min,A,2021,0.22
+Kedah,share_state_min,A,2022,0.22
+Kedah,share_state_min,A,2023,0.24
+Kedah,share_state_min,A,2024,0.22
+Kedah,share_state_min,A,2025,0.21
+Kelantan,share_state_min,A,2015,1.07
+Kelantan,share_state_min,A,2016,1.14
+Kelantan,share_state_min,A,2017,1.28
+Kelantan,share_state_min,A,2018,1.49
+Kelantan,share_state_min,A,2019,1.64
+Kelantan,share_state_min,A,2020,1.36
+Kelantan,share_state_min,A,2021,1.37
+Kelantan,share_state_min,A,2022,1.46
+Kelantan,share_state_min,A,2023,1.55
+Kelantan,share_state_min,A,2024,1.64
+Kelantan,share_state_min,A,2025,1.54
+Melaka,share_state_min,A,2015,0.12
+Melaka,share_state_min,A,2016,0.14
+Melaka,share_state_min,A,2017,0.14
+Melaka,share_state_min,A,2018,0.15
+Melaka,share_state_min,A,2019,0.16
+Melaka,share_state_min,A,2020,0.14
+Melaka,share_state_min,A,2021,0.13
+Melaka,share_state_min,A,2022,0.13
+Melaka,share_state_min,A,2023,0.14
+Melaka,share_state_min,A,2024,0.14
+Melaka,share_state_min,A,2025,0.14
+Negeri Sembilan,share_state_min,A,2015,0.41
+Negeri Sembilan,share_state_min,A,2016,0.47
+Negeri Sembilan,share_state_min,A,2017,0.5
+Negeri Sembilan,share_state_min,A,2018,0.49
+Negeri Sembilan,share_state_min,A,2019,0.49
+Negeri Sembilan,share_state_min,A,2020,0.43
+Negeri Sembilan,share_state_min,A,2021,0.39
+Negeri Sembilan,share_state_min,A,2022,0.41
+Negeri Sembilan,share_state_min,A,2023,0.44
+Negeri Sembilan,share_state_min,A,2024,0.4
+Negeri Sembilan,share_state_min,A,2025,0.42
+Pahang,share_state_min,A,2015,2.65
+Pahang,share_state_min,A,2016,1.73
+Pahang,share_state_min,A,2017,1.3
+Pahang,share_state_min,A,2018,1.25
+Pahang,share_state_min,A,2019,1.4
+Pahang,share_state_min,A,2020,1.12
+Pahang,share_state_min,A,2021,0.91
+Pahang,share_state_min,A,2022,0.93
+Pahang,share_state_min,A,2023,0.97
+Pahang,share_state_min,A,2024,0.89
+Pahang,share_state_min,A,2025,0.82
+Perak,share_state_min,A,2015,0.56
+Perak,share_state_min,A,2016,0.63
+Perak,share_state_min,A,2017,0.63
+Perak,share_state_min,A,2018,0.63
+Perak,share_state_min,A,2019,0.66
+Perak,share_state_min,A,2020,0.58
+Perak,share_state_min,A,2021,0.52
+Perak,share_state_min,A,2022,0.56
+Perak,share_state_min,A,2023,0.6
+Perak,share_state_min,A,2024,0.56
+Perak,share_state_min,A,2025,0.57
+Perlis,share_state_min,A,2015,0.59
+Perlis,share_state_min,A,2016,0.51
+Perlis,share_state_min,A,2017,0.54
+Perlis,share_state_min,A,2018,0.55
+Perlis,share_state_min,A,2019,0.54
+Perlis,share_state_min,A,2020,0.52
+Perlis,share_state_min,A,2021,0.49
+Perlis,share_state_min,A,2022,0.51
+Perlis,share_state_min,A,2023,0.52
+Perlis,share_state_min,A,2024,0.52
+Perlis,share_state_min,A,2025,0.53
+Pulau Pinang,share_state_min,A,2015,0.16
+Pulau Pinang,share_state_min,A,2016,0.16
+Pulau Pinang,share_state_min,A,2017,0.17
+Pulau Pinang,share_state_min,A,2018,0.17
+Pulau Pinang,share_state_min,A,2019,0.18
+Pulau Pinang,share_state_min,A,2020,0.15
+Pulau Pinang,share_state_min,A,2021,0.13
+Pulau Pinang,share_state_min,A,2022,0.13
+Pulau Pinang,share_state_min,A,2023,0.13
+Pulau Pinang,share_state_min,A,2024,0.14
+Pulau Pinang,share_state_min,A,2025,0.13
+Sabah,share_state_min,A,2015,24.68
+Sabah,share_state_min,A,2016,28.37
+Sabah,share_state_min,A,2017,30.36
+Sabah,share_state_min,A,2018,28.22
+Sabah,share_state_min,A,2019,26.55
+Sabah,share_state_min,A,2020,25.61
+Sabah,share_state_min,A,2021,26.04
+Sabah,share_state_min,A,2022,24.91
+Sabah,share_state_min,A,2023,23.4
+Sabah,share_state_min,A,2024,21.99
+Sabah,share_state_min,A,2025,21.97
+Sarawak,share_state_min,A,2015,24.55
+Sarawak,share_state_min,A,2016,23.49
+Sarawak,share_state_min,A,2017,23.21
+Sarawak,share_state_min,A,2018,22.27
+Sarawak,share_state_min,A,2019,21.95
+Sarawak,share_state_min,A,2020,22.41
+Sarawak,share_state_min,A,2021,21.18
+Sarawak,share_state_min,A,2022,21.26
+Sarawak,share_state_min,A,2023,20.92
+Sarawak,share_state_min,A,2024,21.13
+Sarawak,share_state_min,A,2025,20.95
+Selangor,share_state_min,A,2015,0.19
+Selangor,share_state_min,A,2016,0.23
+Selangor,share_state_min,A,2017,0.23
+Selangor,share_state_min,A,2018,0.23
+Selangor,share_state_min,A,2019,0.25
+Selangor,share_state_min,A,2020,0.23
+Selangor,share_state_min,A,2021,0.21
+Selangor,share_state_min,A,2022,0.21
+Selangor,share_state_min,A,2023,0.2
+Selangor,share_state_min,A,2024,0.22
+Selangor,share_state_min,A,2025,0.22
+Terengganu,share_state_min,A,2015,0.47
+Terengganu,share_state_min,A,2016,0.5
+Terengganu,share_state_min,A,2017,0.51
+Terengganu,share_state_min,A,2018,0.53
+Terengganu,share_state_min,A,2019,0.56
+Terengganu,share_state_min,A,2020,0.52
+Terengganu,share_state_min,A,2021,0.5
+Terengganu,share_state_min,A,2022,0.53
+Terengganu,share_state_min,A,2023,0.54
+Terengganu,share_state_min,A,2024,0.6
+Terengganu,share_state_min,A,2025,0.57
+W.P. Kuala Lumpur,share_state_min,A,2015,0.06
+W.P. Kuala Lumpur,share_state_min,A,2016,0.07
+W.P. Kuala Lumpur,share_state_min,A,2017,0.07
+W.P. Kuala Lumpur,share_state_min,A,2018,0.07
+W.P. Kuala Lumpur,share_state_min,A,2019,0.07
+W.P. Kuala Lumpur,share_state_min,A,2020,0.06
+W.P. Kuala Lumpur,share_state_min,A,2021,0.06
+W.P. Kuala Lumpur,share_state_min,A,2022,0.06
+W.P. Kuala Lumpur,share_state_min,A,2023,0.06
+W.P. Kuala Lumpur,share_state_min,A,2024,0.06
+W.P. Kuala Lumpur,share_state_min,A,2025,0.06
+W.P. Labuan,share_state_min,A,2015,0.0
+W.P. Labuan,share_state_min,A,2016,0.0
+W.P. Labuan,share_state_min,A,2017,0.0
+W.P. Labuan,share_state_min,A,2018,0.0
+W.P. Labuan,share_state_min,A,2019,0.0
+W.P. Labuan,share_state_min,A,2020,0.0
+W.P. Labuan,share_state_min,A,2021,0.0
+W.P. Labuan,share_state_min,A,2022,0.0
+W.P. Labuan,share_state_min,A,2023,0.0
+W.P. Labuan,share_state_min,A,2024,0.0
+W.P. Labuan,share_state_min,A,2025,0.0
+W.P. Putrajaya,share_state_min,A,2023,0.0
+W.P. Putrajaya,share_state_min,A,2024,0.0
+W.P. Putrajaya,share_state_min,A,2025,0.0
+Johor,share_state_srv,A,2015,48.23
+Johor,share_state_srv,A,2016,48.22
+Johor,share_state_srv,A,2017,48.56
+Johor,share_state_srv,A,2018,49.32
+Johor,share_state_srv,A,2019,51.09
+Johor,share_state_srv,A,2020,51.85
+Johor,share_state_srv,A,2021,52.09
+Johor,share_state_srv,A,2022,53.29
+Johor,share_state_srv,A,2023,54.05
+Johor,share_state_srv,A,2024,53.8
+Johor,share_state_srv,A,2025,54.76
+Kedah,share_state_srv,A,2015,54.27
+Kedah,share_state_srv,A,2016,54.92
+Kedah,share_state_srv,A,2017,55.28
+Kedah,share_state_srv,A,2018,56.03
+Kedah,share_state_srv,A,2019,56.2
+Kedah,share_state_srv,A,2020,55.24
+Kedah,share_state_srv,A,2021,54.57
+Kedah,share_state_srv,A,2022,54.91
+Kedah,share_state_srv,A,2023,56.32
+Kedah,share_state_srv,A,2024,56.05
+Kedah,share_state_srv,A,2025,55.96
+Kelantan,share_state_srv,A,2015,67.52
+Kelantan,share_state_srv,A,2016,67.45
+Kelantan,share_state_srv,A,2017,67.65
+Kelantan,share_state_srv,A,2018,69.26
+Kelantan,share_state_srv,A,2019,68.82
+Kelantan,share_state_srv,A,2020,68.98
+Kelantan,share_state_srv,A,2021,69.3
+Kelantan,share_state_srv,A,2022,70.83
+Kelantan,share_state_srv,A,2023,71.8
+Kelantan,share_state_srv,A,2024,71.88
+Kelantan,share_state_srv,A,2025,71.78
+Melaka,share_state_srv,A,2015,46.6
+Melaka,share_state_srv,A,2016,46.82
+Melaka,share_state_srv,A,2017,45.59
+Melaka,share_state_srv,A,2018,46.56
+Melaka,share_state_srv,A,2019,47.99
+Melaka,share_state_srv,A,2020,48.67
+Melaka,share_state_srv,A,2021,48.98
+Melaka,share_state_srv,A,2022,50.59
+Melaka,share_state_srv,A,2023,51.3
+Melaka,share_state_srv,A,2024,51.53
+Melaka,share_state_srv,A,2025,52.44
+Negeri Sembilan,share_state_srv,A,2015,47.16
+Negeri Sembilan,share_state_srv,A,2016,47.82
+Negeri Sembilan,share_state_srv,A,2017,47.74
+Negeri Sembilan,share_state_srv,A,2018,48.42
+Negeri Sembilan,share_state_srv,A,2019,50.04
+Negeri Sembilan,share_state_srv,A,2020,51.41
+Negeri Sembilan,share_state_srv,A,2021,50.98
+Negeri Sembilan,share_state_srv,A,2022,51.54
+Negeri Sembilan,share_state_srv,A,2023,52.91
+Negeri Sembilan,share_state_srv,A,2024,52.87
+Negeri Sembilan,share_state_srv,A,2025,53.05
+Pahang,share_state_srv,A,2015,48.3
+Pahang,share_state_srv,A,2016,49.48
+Pahang,share_state_srv,A,2017,48.94
+Pahang,share_state_srv,A,2018,50.55
+Pahang,share_state_srv,A,2019,51.71
+Pahang,share_state_srv,A,2020,50.28
+Pahang,share_state_srv,A,2021,49.22
+Pahang,share_state_srv,A,2022,51.67
+Pahang,share_state_srv,A,2023,52.13
+Pahang,share_state_srv,A,2024,51.73
+Pahang,share_state_srv,A,2025,52.62
+Perak,share_state_srv,A,2015,61.14
+Perak,share_state_srv,A,2016,61.8
+Perak,share_state_srv,A,2017,62.06
+Perak,share_state_srv,A,2018,62.86
+Perak,share_state_srv,A,2019,63.13
+Perak,share_state_srv,A,2020,62.13
+Perak,share_state_srv,A,2021,61.54
+Perak,share_state_srv,A,2022,63.18
+Perak,share_state_srv,A,2023,63.44
+Perak,share_state_srv,A,2024,63.2
+Perak,share_state_srv,A,2025,61.84
+Perlis,share_state_srv,A,2015,63.78
+Perlis,share_state_srv,A,2016,64.26
+Perlis,share_state_srv,A,2017,65.37
+Perlis,share_state_srv,A,2018,65.95
+Perlis,share_state_srv,A,2019,66.24
+Perlis,share_state_srv,A,2020,69.7
+Perlis,share_state_srv,A,2021,70.22
+Perlis,share_state_srv,A,2022,70.05
+Perlis,share_state_srv,A,2023,70.43
+Perlis,share_state_srv,A,2024,70.45
+Perlis,share_state_srv,A,2025,71.23
+Pulau Pinang,share_state_srv,A,2015,49.8
+Pulau Pinang,share_state_srv,A,2016,49.9
+Pulau Pinang,share_state_srv,A,2017,50.09
+Pulau Pinang,share_state_srv,A,2018,50.55
+Pulau Pinang,share_state_srv,A,2019,51.4
+Pulau Pinang,share_state_srv,A,2020,49.6
+Pulau Pinang,share_state_srv,A,2021,47.5
+Pulau Pinang,share_state_srv,A,2022,46.75
+Pulau Pinang,share_state_srv,A,2023,48.01
+Pulau Pinang,share_state_srv,A,2024,48.11
+Pulau Pinang,share_state_srv,A,2025,46.7
+Sabah,share_state_srv,A,2015,43.04
+Sabah,share_state_srv,A,2016,43.31
+Sabah,share_state_srv,A,2017,42.29
+Sabah,share_state_srv,A,2018,44.02
+Sabah,share_state_srv,A,2019,46.04
+Sabah,share_state_srv,A,2020,47.02
+Sabah,share_state_srv,A,2021,47.3
+Sabah,share_state_srv,A,2022,49.38
+Sabah,share_state_srv,A,2023,50.88
+Sabah,share_state_srv,A,2024,52.34
+Sabah,share_state_srv,A,2025,52.05
+Sarawak,share_state_srv,A,2015,31.56
+Sarawak,share_state_srv,A,2016,32.91
+Sarawak,share_state_srv,A,2017,33.45
+Sarawak,share_state_srv,A,2018,34.82
+Sarawak,share_state_srv,A,2019,35.65
+Sarawak,share_state_srv,A,2020,36.19
+Sarawak,share_state_srv,A,2021,35.95
+Sarawak,share_state_srv,A,2022,36.77
+Sarawak,share_state_srv,A,2023,38.3
+Sarawak,share_state_srv,A,2024,38.67
+Sarawak,share_state_srv,A,2025,39.34
+Selangor,share_state_srv,A,2015,60.99
+Selangor,share_state_srv,A,2016,61.69
+Selangor,share_state_srv,A,2017,61.56
+Selangor,share_state_srv,A,2018,61.98
+Selangor,share_state_srv,A,2019,62.13
+Selangor,share_state_srv,A,2020,61.24
+Selangor,share_state_srv,A,2021,59.7
+Selangor,share_state_srv,A,2022,60.59
+Selangor,share_state_srv,A,2023,61.06
+Selangor,share_state_srv,A,2024,60.97
+Selangor,share_state_srv,A,2025,60.83
+Terengganu,share_state_srv,A,2015,51.29
+Terengganu,share_state_srv,A,2016,50.44
+Terengganu,share_state_srv,A,2017,49.79
+Terengganu,share_state_srv,A,2018,50.31
+Terengganu,share_state_srv,A,2019,51.41
+Terengganu,share_state_srv,A,2020,52.78
+Terengganu,share_state_srv,A,2021,51.65
+Terengganu,share_state_srv,A,2022,51.63
+Terengganu,share_state_srv,A,2023,52.13
+Terengganu,share_state_srv,A,2024,51.93
+Terengganu,share_state_srv,A,2025,52.96
+W.P. Kuala Lumpur,share_state_srv,A,2015,88.33
+W.P. Kuala Lumpur,share_state_srv,A,2016,88.05
+W.P. Kuala Lumpur,share_state_srv,A,2017,87.4
+W.P. Kuala Lumpur,share_state_srv,A,2018,87.8
+W.P. Kuala Lumpur,share_state_srv,A,2019,87.83
+W.P. Kuala Lumpur,share_state_srv,A,2020,89.31
+W.P. Kuala Lumpur,share_state_srv,A,2021,90.04
+W.P. Kuala Lumpur,share_state_srv,A,2022,91.34
+W.P. Kuala Lumpur,share_state_srv,A,2023,92.29
+W.P. Kuala Lumpur,share_state_srv,A,2024,91.72
+W.P. Kuala Lumpur,share_state_srv,A,2025,91.73
+W.P. Labuan,share_state_srv,A,2015,74.85
+W.P. Labuan,share_state_srv,A,2016,75.55
+W.P. Labuan,share_state_srv,A,2017,75.0
+W.P. Labuan,share_state_srv,A,2018,75.65
+W.P. Labuan,share_state_srv,A,2019,77.36
+W.P. Labuan,share_state_srv,A,2020,77.63
+W.P. Labuan,share_state_srv,A,2021,78.39
+W.P. Labuan,share_state_srv,A,2022,78.89
+W.P. Labuan,share_state_srv,A,2023,79.14
+W.P. Labuan,share_state_srv,A,2024,79.94
+W.P. Labuan,share_state_srv,A,2025,80.24
+W.P. Putrajaya,share_state_srv,A,2023,96.43
+W.P. Putrajaya,share_state_srv,A,2024,96.29
+W.P. Putrajaya,share_state_srv,A,2025,96.42
 MYS,u_rate_m,M,2010-01,3.5
 MYS,u_rate_m,M,2010-02,3.5
 MYS,u_rate_m,M,2010-03,3.5

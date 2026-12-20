@@ -1,7 +1,7 @@
 {
  "last_refresh": "2026-12-20",
- "rows": 25477,
- "indicators_with_data": 124,
+ "rows": 27339,
+ "indicators_with_data": 137,
  "latest_period": {
   "BN.CAB.XOKA.GD.ZS": "2025",
   "BX.KLT.DINV.WD.GD.ZS": "2025",
@@ -97,6 +97,7 @@
   "conv_dist_between_share": "2024",
   "conv_dist_cv_state": "2024",
   "conv_dist_theil": "2024",
+  "conv_gdppc_sdlog": "2023",
   "conv_inc_maxmin_all": "2024",
   "conv_inc_maxmin_core": "2024",
   "conv_inc_sdlog_all": "2024",
@@ -114,7 +115,13 @@
   "gdp_real_q_yoy": "2026-Q3",
   "gdp_srv_q_yoy": "2026-Q3",
   "gdp_state_real": "2025",
+  "gdp_state_real_agr": "2025",
+  "gdp_state_real_con": "2025",
+  "gdp_state_real_mfg": "2025",
+  "gdp_state_real_min": "2025",
+  "gdp_state_real_srv": "2025",
   "gdp_state_real_yoy": "2025",
+  "gdppc_state_real": "2023",
   "gini_district": "2024",
   "gini_state": "2024",
   "hh_income_mean_district": "2024",
@@ -124,8 +131,14 @@
   "imports_m": "2026-11",
   "ipi_yoy_m": "2026-10",
   "p_rate_m": "2026-10",
+  "pop_state": "2023",
   "poverty_abs_district": "2024",
   "poverty_abs_state": "2024",
+  "share_state_agr": "2025",
+  "share_state_con": "2025",
+  "share_state_mfg": "2025",
+  "share_state_min": "2025",
+  "share_state_srv": "2025",
   "u_rate_m": "2026-10"
  }
 }

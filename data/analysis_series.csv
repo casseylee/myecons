@@ -146,3 +146,907 @@ Sabah,conv_dist_cv_state,A,2024,0.211
 Sarawak,conv_dist_cv_state,A,2024,0.2788
 Selangor,conv_dist_cv_state,A,2024,0.156
 Terengganu,conv_dist_cv_state,A,2024,0.0953
+Johor,gdppc_state_real,A,2020,31941.0
+Kedah,gdppc_state_real,A,2020,21602.0
+Kelantan,gdppc_state_real,A,2020,14052.0
+Melaka,gdppc_state_real,A,2020,41096.0
+Negeri Sembilan,gdppc_state_real,A,2020,38613.0
+Pahang,gdppc_state_real,A,2020,34491.0
+Perak,gdppc_state_real,A,2020,29753.0
+Perlis,gdppc_state_real,A,2020,20306.0
+Pulau Pinang,gdppc_state_real,A,2020,53258.0
+Sabah,gdppc_state_real,A,2020,22768.0
+Sarawak,gdppc_state_real,A,2020,51985.0
+Selangor,gdppc_state_real,A,2020,46724.0
+Terengganu,gdppc_state_real,A,2020,29575.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2020,109705.0
+W.P. Labuan,gdppc_state_real,A,2020,80056.0
+MYS,conv_gdppc_sdlog,A,2020,0.5185
+Johor,gdppc_state_real,A,2021,32648.0
+Kedah,gdppc_state_real,A,2021,22078.0
+Kelantan,gdppc_state_real,A,2021,14226.0
+Melaka,gdppc_state_real,A,2021,41684.0
+Negeri Sembilan,gdppc_state_real,A,2021,39684.0
+Pahang,gdppc_state_real,A,2021,34618.0
+Perak,gdppc_state_real,A,2021,30567.0
+Perlis,gdppc_state_real,A,2021,20399.0
+Pulau Pinang,gdppc_state_real,A,2021,56968.0
+Sabah,gdppc_state_real,A,2021,23150.0
+Sarawak,gdppc_state_real,A,2021,53372.0
+Selangor,gdppc_state_real,A,2021,49055.0
+Terengganu,gdppc_state_real,A,2021,30098.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2021,111957.0
+W.P. Labuan,gdppc_state_real,A,2021,79684.0
+MYS,conv_gdppc_sdlog,A,2021,0.522
+Johor,gdppc_state_real,A,2022,35342.0
+Kedah,gdppc_state_real,A,2022,23569.0
+Kelantan,gdppc_state_real,A,2022,14714.0
+Melaka,gdppc_state_real,A,2022,45190.0
+Negeri Sembilan,gdppc_state_real,A,2022,42172.0
+Pahang,gdppc_state_real,A,2022,38250.0
+Perak,gdppc_state_real,A,2022,31987.0
+Perlis,gdppc_state_real,A,2022,21428.0
+Pulau Pinang,gdppc_state_real,A,2022,64496.0
+Sabah,gdppc_state_real,A,2022,24044.0
+Sarawak,gdppc_state_real,A,2022,56882.0
+Selangor,gdppc_state_real,A,2022,54630.0
+Terengganu,gdppc_state_real,A,2022,31480.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2022,122638.0
+W.P. Labuan,gdppc_state_real,A,2022,82172.0
+MYS,conv_gdppc_sdlog,A,2022,0.535
+Johor,gdppc_state_real,A,2023,36263.0
+Kedah,gdppc_state_real,A,2023,23724.0
+Kelantan,gdppc_state_real,A,2023,14898.0
+Melaka,gdppc_state_real,A,2023,45613.0
+Negeri Sembilan,gdppc_state_real,A,2023,42414.0
+Pahang,gdppc_state_real,A,2023,39566.0
+Perak,gdppc_state_real,A,2023,32550.0
+Perlis,gdppc_state_real,A,2023,21676.0
+Pulau Pinang,gdppc_state_real,A,2023,65468.0
+Sabah,gdppc_state_real,A,2023,23233.0
+Sarawak,gdppc_state_real,A,2023,56888.0
+Selangor,gdppc_state_real,A,2023,56456.0
+Terengganu,gdppc_state_real,A,2023,31615.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2023,118676.0
+W.P. Labuan,gdppc_state_real,A,2023,81658.0
+W.P. Putrajaya,gdppc_state_real,A,2023,109297.0
+MYS,conv_gdppc_sdlog,A,2023,0.5688
+Johor,share_state_agr,A,2015,14.19
+Kedah,share_state_agr,A,2015,13.71
+Kelantan,share_state_agr,A,2015,23.83
+Melaka,share_state_agr,A,2015,11.48
+Negeri Sembilan,share_state_agr,A,2015,8.05
+Pahang,share_state_agr,A,2015,23.59
+Perak,share_state_agr,A,2015,16.39
+Perlis,share_state_agr,A,2015,21.69
+Pulau Pinang,share_state_agr,A,2015,2.67
+Sabah,share_state_agr,A,2015,20.08
+Sarawak,share_state_agr,A,2015,13.97
+Selangor,share_state_agr,A,2015,1.52
+Terengganu,share_state_agr,A,2015,8.88
+W.P. Kuala Lumpur,share_state_agr,A,2015,0.0
+W.P. Labuan,share_state_agr,A,2015,1.97
+Johor,share_state_agr,A,2016,12.88
+Kedah,share_state_agr,A,2016,12.64
+Kelantan,share_state_agr,A,2016,23.53
+Melaka,share_state_agr,A,2016,11.43
+Negeri Sembilan,share_state_agr,A,2016,7.32
+Pahang,share_state_agr,A,2016,22.0
+Perak,share_state_agr,A,2016,15.39
+Perlis,share_state_agr,A,2016,21.55
+Pulau Pinang,share_state_agr,A,2016,2.41
+Sabah,share_state_agr,A,2016,17.1
+Sarawak,share_state_agr,A,2016,13.36
+Selangor,share_state_agr,A,2016,1.37
+Terengganu,share_state_agr,A,2016,8.34
+W.P. Kuala Lumpur,share_state_agr,A,2016,0.0
+W.P. Labuan,share_state_agr,A,2016,1.78
+Johor,share_state_agr,A,2017,13.09
+Kedah,share_state_agr,A,2017,12.69
+Kelantan,share_state_agr,A,2017,23.3
+Melaka,share_state_agr,A,2017,11.33
+Negeri Sembilan,share_state_agr,A,2017,7.58
+Pahang,share_state_agr,A,2017,22.45
+Perak,share_state_agr,A,2017,15.78
+Perlis,share_state_agr,A,2017,21.93
+Pulau Pinang,share_state_agr,A,2017,2.34
+Sabah,share_state_agr,A,2017,16.57
+Sarawak,share_state_agr,A,2017,12.85
+Selangor,share_state_agr,A,2017,1.43
+Terengganu,share_state_agr,A,2017,8.6
+W.P. Kuala Lumpur,share_state_agr,A,2017,0.0
+W.P. Labuan,share_state_agr,A,2017,1.75
+Johor,share_state_agr,A,2018,12.44
+Kedah,share_state_agr,A,2018,12.2
+Kelantan,share_state_agr,A,2018,22.49
+Melaka,share_state_agr,A,2018,10.78
+Negeri Sembilan,share_state_agr,A,2018,7.27
+Pahang,share_state_agr,A,2018,22.06
+Perak,share_state_agr,A,2018,15.05
+Perlis,share_state_agr,A,2018,21.41
+Pulau Pinang,share_state_agr,A,2018,2.16
+Sabah,share_state_agr,A,2018,16.28
+Sarawak,share_state_agr,A,2018,12.49
+Selangor,share_state_agr,A,2018,1.4
+Terengganu,share_state_agr,A,2018,8.17
+W.P. Kuala Lumpur,share_state_agr,A,2018,0.0
+W.P. Labuan,share_state_agr,A,2018,1.73
+Johor,share_state_agr,A,2019,12.22
+Kedah,share_state_agr,A,2019,12.05
+Kelantan,share_state_agr,A,2019,22.82
+Melaka,share_state_agr,A,2019,10.17
+Negeri Sembilan,share_state_agr,A,2019,7.4
+Pahang,share_state_agr,A,2019,21.99
+Perak,share_state_agr,A,2019,14.89
+Perlis,share_state_agr,A,2019,21.69
+Pulau Pinang,share_state_agr,A,2019,2.18
+Sabah,share_state_agr,A,2019,16.02
+Sarawak,share_state_agr,A,2019,12.12
+Selangor,share_state_agr,A,2019,1.36
+Terengganu,share_state_agr,A,2019,8.38
+W.P. Kuala Lumpur,share_state_agr,A,2019,0.0
+W.P. Labuan,share_state_agr,A,2019,1.75
+Johor,share_state_agr,A,2020,13.16
+Kedah,share_state_agr,A,2020,11.98
+Kelantan,share_state_agr,A,2020,23.1
+Melaka,share_state_agr,A,2020,11.17
+Negeri Sembilan,share_state_agr,A,2020,7.16
+Pahang,share_state_agr,A,2020,23.69
+Perak,share_state_agr,A,2020,15.39
+Perlis,share_state_agr,A,2020,18.8
+Pulau Pinang,share_state_agr,A,2020,2.21
+Sabah,share_state_agr,A,2020,16.44
+Sarawak,share_state_agr,A,2020,11.69
+Selangor,share_state_agr,A,2020,1.44
+Terengganu,share_state_agr,A,2020,8.54
+W.P. Kuala Lumpur,share_state_agr,A,2020,0.0
+W.P. Labuan,share_state_agr,A,2020,1.51
+Johor,share_state_agr,A,2021,12.86
+Kedah,share_state_agr,A,2021,11.93
+Kelantan,share_state_agr,A,2021,22.77
+Melaka,share_state_agr,A,2021,10.79
+Negeri Sembilan,share_state_agr,A,2021,6.91
+Pahang,share_state_agr,A,2021,23.46
+Perak,share_state_agr,A,2021,15.3
+Perlis,share_state_agr,A,2021,17.45
+Pulau Pinang,share_state_agr,A,2021,2.02
+Sabah,share_state_agr,A,2021,15.85
+Sarawak,share_state_agr,A,2021,10.99
+Selangor,share_state_agr,A,2021,1.44
+Terengganu,share_state_agr,A,2021,7.81
+W.P. Kuala Lumpur,share_state_agr,A,2021,0.0
+W.P. Labuan,share_state_agr,A,2021,1.52
+Johor,share_state_agr,A,2022,12.22
+Kedah,share_state_agr,A,2022,11.16
+Kelantan,share_state_agr,A,2022,20.94
+Melaka,share_state_agr,A,2022,9.97
+Negeri Sembilan,share_state_agr,A,2022,6.52
+Pahang,share_state_agr,A,2022,22.49
+Perak,share_state_agr,A,2022,14.26
+Perlis,share_state_agr,A,2022,17.04
+Pulau Pinang,share_state_agr,A,2022,1.87
+Sabah,share_state_agr,A,2022,15.28
+Sarawak,share_state_agr,A,2022,10.47
+Selangor,share_state_agr,A,2022,1.28
+Terengganu,share_state_agr,A,2022,7.12
+W.P. Kuala Lumpur,share_state_agr,A,2022,0.0
+W.P. Labuan,share_state_agr,A,2022,1.53
+Johor,share_state_agr,A,2023,11.63
+Kedah,share_state_agr,A,2023,10.61
+Kelantan,share_state_agr,A,2023,20.27
+Melaka,share_state_agr,A,2023,10.05
+Negeri Sembilan,share_state_agr,A,2023,6.03
+Pahang,share_state_agr,A,2023,21.75
+Perak,share_state_agr,A,2023,14.16
+Perlis,share_state_agr,A,2023,17.18
+Pulau Pinang,share_state_agr,A,2023,1.91
+Sabah,share_state_agr,A,2023,15.16
+Sarawak,share_state_agr,A,2023,10.49
+Selangor,share_state_agr,A,2023,1.13
+Terengganu,share_state_agr,A,2023,7.4
+W.P. Kuala Lumpur,share_state_agr,A,2023,0.0
+W.P. Labuan,share_state_agr,A,2023,1.55
+W.P. Putrajaya,share_state_agr,A,2023,0.0
+Johor,share_state_agr,A,2024,11.49
+Kedah,share_state_agr,A,2024,10.69
+Kelantan,share_state_agr,A,2024,19.91
+Melaka,share_state_agr,A,2024,9.42
+Negeri Sembilan,share_state_agr,A,2024,6.25
+Pahang,share_state_agr,A,2024,22.48
+Perak,share_state_agr,A,2024,14.2
+Perlis,share_state_agr,A,2024,17.11
+Pulau Pinang,share_state_agr,A,2024,1.81
+Sabah,share_state_agr,A,2024,14.5
+Sarawak,share_state_agr,A,2024,10.12
+Selangor,share_state_agr,A,2024,1.14
+Terengganu,share_state_agr,A,2024,7.34
+W.P. Kuala Lumpur,share_state_agr,A,2024,0.0
+W.P. Labuan,share_state_agr,A,2024,1.5
+W.P. Putrajaya,share_state_agr,A,2024,0.0
+Johor,share_state_agr,A,2025,10.76
+Kedah,share_state_agr,A,2025,10.5
+Kelantan,share_state_agr,A,2025,19.82
+Melaka,share_state_agr,A,2025,9.32
+Negeri Sembilan,share_state_agr,A,2025,6.16
+Pahang,share_state_agr,A,2025,22.38
+Perak,share_state_agr,A,2025,13.6
+Perlis,share_state_agr,A,2025,16.46
+Pulau Pinang,share_state_agr,A,2025,1.72
+Sabah,share_state_agr,A,2025,13.93
+Sarawak,share_state_agr,A,2025,10.2
+Selangor,share_state_agr,A,2025,1.12
+Terengganu,share_state_agr,A,2025,7.52
+W.P. Kuala Lumpur,share_state_agr,A,2025,0.0
+W.P. Labuan,share_state_agr,A,2025,1.47
+W.P. Putrajaya,share_state_agr,A,2025,0.0
+Johor,share_state_min,A,2015,0.43
+Kedah,share_state_min,A,2015,0.21
+Kelantan,share_state_min,A,2015,1.07
+Melaka,share_state_min,A,2015,0.12
+Negeri Sembilan,share_state_min,A,2015,0.41
+Pahang,share_state_min,A,2015,2.65
+Perak,share_state_min,A,2015,0.56
+Perlis,share_state_min,A,2015,0.59
+Pulau Pinang,share_state_min,A,2015,0.16
+Sabah,share_state_min,A,2015,24.68
+Sarawak,share_state_min,A,2015,24.55
+Selangor,share_state_min,A,2015,0.19
+Terengganu,share_state_min,A,2015,0.47
+W.P. Kuala Lumpur,share_state_min,A,2015,0.06
+W.P. Labuan,share_state_min,A,2015,0.0
+Johor,share_state_min,A,2016,0.49
+Kedah,share_state_min,A,2016,0.23
+Kelantan,share_state_min,A,2016,1.14
+Melaka,share_state_min,A,2016,0.14
+Negeri Sembilan,share_state_min,A,2016,0.47
+Pahang,share_state_min,A,2016,1.73
+Perak,share_state_min,A,2016,0.63
+Perlis,share_state_min,A,2016,0.51
+Pulau Pinang,share_state_min,A,2016,0.16
+Sabah,share_state_min,A,2016,28.37
+Sarawak,share_state_min,A,2016,23.49
+Selangor,share_state_min,A,2016,0.23
+Terengganu,share_state_min,A,2016,0.5
+W.P. Kuala Lumpur,share_state_min,A,2016,0.07
+W.P. Labuan,share_state_min,A,2016,0.0
+Johor,share_state_min,A,2017,0.53
+Kedah,share_state_min,A,2017,0.25
+Kelantan,share_state_min,A,2017,1.28
+Melaka,share_state_min,A,2017,0.14
+Negeri Sembilan,share_state_min,A,2017,0.5
+Pahang,share_state_min,A,2017,1.3
+Perak,share_state_min,A,2017,0.63
+Perlis,share_state_min,A,2017,0.54
+Pulau Pinang,share_state_min,A,2017,0.17
+Sabah,share_state_min,A,2017,30.36
+Sarawak,share_state_min,A,2017,23.21
+Selangor,share_state_min,A,2017,0.23
+Terengganu,share_state_min,A,2017,0.51
+W.P. Kuala Lumpur,share_state_min,A,2017,0.07
+W.P. Labuan,share_state_min,A,2017,0.0
+Johor,share_state_min,A,2018,0.54
+Kedah,share_state_min,A,2018,0.26
+Kelantan,share_state_min,A,2018,1.49
+Melaka,share_state_min,A,2018,0.15
+Negeri Sembilan,share_state_min,A,2018,0.49
+Pahang,share_state_min,A,2018,1.25
+Perak,share_state_min,A,2018,0.63
+Perlis,share_state_min,A,2018,0.55
+Pulau Pinang,share_state_min,A,2018,0.17
+Sabah,share_state_min,A,2018,28.22
+Sarawak,share_state_min,A,2018,22.27
+Selangor,share_state_min,A,2018,0.23
+Terengganu,share_state_min,A,2018,0.53
+W.P. Kuala Lumpur,share_state_min,A,2018,0.07
+W.P. Labuan,share_state_min,A,2018,0.0
+Johor,share_state_min,A,2019,0.61
+Kedah,share_state_min,A,2019,0.27
+Kelantan,share_state_min,A,2019,1.64
+Melaka,share_state_min,A,2019,0.16
+Negeri Sembilan,share_state_min,A,2019,0.49
+Pahang,share_state_min,A,2019,1.4
+Perak,share_state_min,A,2019,0.66
+Perlis,share_state_min,A,2019,0.54
+Pulau Pinang,share_state_min,A,2019,0.18
+Sabah,share_state_min,A,2019,26.55
+Sarawak,share_state_min,A,2019,21.95
+Selangor,share_state_min,A,2019,0.25
+Terengganu,share_state_min,A,2019,0.56
+W.P. Kuala Lumpur,share_state_min,A,2019,0.07
+W.P. Labuan,share_state_min,A,2019,0.0
+Johor,share_state_min,A,2020,0.51
+Kedah,share_state_min,A,2020,0.24
+Kelantan,share_state_min,A,2020,1.36
+Melaka,share_state_min,A,2020,0.14
+Negeri Sembilan,share_state_min,A,2020,0.43
+Pahang,share_state_min,A,2020,1.12
+Perak,share_state_min,A,2020,0.58
+Perlis,share_state_min,A,2020,0.52
+Pulau Pinang,share_state_min,A,2020,0.15
+Sabah,share_state_min,A,2020,25.61
+Sarawak,share_state_min,A,2020,22.41
+Selangor,share_state_min,A,2020,0.23
+Terengganu,share_state_min,A,2020,0.52
+W.P. Kuala Lumpur,share_state_min,A,2020,0.06
+W.P. Labuan,share_state_min,A,2020,0.0
+Johor,share_state_min,A,2021,0.45
+Kedah,share_state_min,A,2021,0.22
+Kelantan,share_state_min,A,2021,1.37
+Melaka,share_state_min,A,2021,0.13
+Negeri Sembilan,share_state_min,A,2021,0.39
+Pahang,share_state_min,A,2021,0.91
+Perak,share_state_min,A,2021,0.52
+Perlis,share_state_min,A,2021,0.49
+Pulau Pinang,share_state_min,A,2021,0.13
+Sabah,share_state_min,A,2021,26.04
+Sarawak,share_state_min,A,2021,21.18
+Selangor,share_state_min,A,2021,0.21
+Terengganu,share_state_min,A,2021,0.5
+W.P. Kuala Lumpur,share_state_min,A,2021,0.06
+W.P. Labuan,share_state_min,A,2021,0.0
+Johor,share_state_min,A,2022,0.46
+Kedah,share_state_min,A,2022,0.22
+Kelantan,share_state_min,A,2022,1.46
+Melaka,share_state_min,A,2022,0.13
+Negeri Sembilan,share_state_min,A,2022,0.41
+Pahang,share_state_min,A,2022,0.93
+Perak,share_state_min,A,2022,0.56
+Perlis,share_state_min,A,2022,0.51
+Pulau Pinang,share_state_min,A,2022,0.13
+Sabah,share_state_min,A,2022,24.91
+Sarawak,share_state_min,A,2022,21.26
+Selangor,share_state_min,A,2022,0.21
+Terengganu,share_state_min,A,2022,0.53
+W.P. Kuala Lumpur,share_state_min,A,2022,0.06
+W.P. Labuan,share_state_min,A,2022,0.0
+Johor,share_state_min,A,2023,0.47
+Kedah,share_state_min,A,2023,0.24
+Kelantan,share_state_min,A,2023,1.55
+Melaka,share_state_min,A,2023,0.14
+Negeri Sembilan,share_state_min,A,2023,0.44
+Pahang,share_state_min,A,2023,0.97
+Perak,share_state_min,A,2023,0.6
+Perlis,share_state_min,A,2023,0.52
+Pulau Pinang,share_state_min,A,2023,0.13
+Sabah,share_state_min,A,2023,23.4
+Sarawak,share_state_min,A,2023,20.92
+Selangor,share_state_min,A,2023,0.2
+Terengganu,share_state_min,A,2023,0.54
+W.P. Kuala Lumpur,share_state_min,A,2023,0.06
+W.P. Labuan,share_state_min,A,2023,0.0
+W.P. Putrajaya,share_state_min,A,2023,0.0
+Johor,share_state_min,A,2024,0.49
+Kedah,share_state_min,A,2024,0.22
+Kelantan,share_state_min,A,2024,1.64
+Melaka,share_state_min,A,2024,0.14
+Negeri Sembilan,share_state_min,A,2024,0.4
+Pahang,share_state_min,A,2024,0.89
+Perak,share_state_min,A,2024,0.56
+Perlis,share_state_min,A,2024,0.52
+Pulau Pinang,share_state_min,A,2024,0.14
+Sabah,share_state_min,A,2024,21.99
+Sarawak,share_state_min,A,2024,21.13
+Selangor,share_state_min,A,2024,0.22
+Terengganu,share_state_min,A,2024,0.6
+W.P. Kuala Lumpur,share_state_min,A,2024,0.06
+W.P. Labuan,share_state_min,A,2024,0.0
+W.P. Putrajaya,share_state_min,A,2024,0.0
+Johor,share_state_min,A,2025,0.44
+Kedah,share_state_min,A,2025,0.21
+Kelantan,share_state_min,A,2025,1.54
+Melaka,share_state_min,A,2025,0.14
+Negeri Sembilan,share_state_min,A,2025,0.42
+Pahang,share_state_min,A,2025,0.82
+Perak,share_state_min,A,2025,0.57
+Perlis,share_state_min,A,2025,0.53
+Pulau Pinang,share_state_min,A,2025,0.13
+Sabah,share_state_min,A,2025,21.97
+Sarawak,share_state_min,A,2025,20.95
+Selangor,share_state_min,A,2025,0.22
+Terengganu,share_state_min,A,2025,0.57
+W.P. Kuala Lumpur,share_state_min,A,2025,0.06
+W.P. Labuan,share_state_min,A,2025,0.0
+W.P. Putrajaya,share_state_min,A,2025,0.0
+Johor,share_state_mfg,A,2015,29.42
+Kedah,share_state_mfg,A,2015,28.89
+Kelantan,share_state_mfg,A,2015,5.36
+Melaka,share_state_mfg,A,2015,38.99
+Negeri Sembilan,share_state_mfg,A,2015,39.01
+Pahang,share_state_mfg,A,2015,21.07
+Perak,share_state_mfg,A,2015,17.71
+Perlis,share_state_mfg,A,2015,8.56
+Pulau Pinang,share_state_mfg,A,2015,42.99
+Sabah,share_state_mfg,A,2015,8.49
+Sarawak,share_state_mfg,A,2015,26.42
+Selangor,share_state_mfg,A,2015,28.1
+Terengganu,share_state_mfg,A,2015,36.29
+W.P. Kuala Lumpur,share_state_mfg,A,2015,3.12
+W.P. Labuan,share_state_mfg,A,2015,19.48
+Johor,share_state_mfg,A,2016,29.24
+Kedah,share_state_mfg,A,2016,29.0
+Kelantan,share_state_mfg,A,2016,5.21
+Melaka,share_state_mfg,A,2016,38.78
+Negeri Sembilan,share_state_mfg,A,2016,38.62
+Pahang,share_state_mfg,A,2016,21.27
+Perak,share_state_mfg,A,2016,17.82
+Perlis,share_state_mfg,A,2016,8.05
+Pulau Pinang,share_state_mfg,A,2016,42.93
+Sabah,share_state_mfg,A,2016,7.79
+Sarawak,share_state_mfg,A,2016,26.96
+Selangor,share_state_mfg,A,2016,27.93
+Terengganu,share_state_mfg,A,2016,37.71
+W.P. Kuala Lumpur,share_state_mfg,A,2016,3.02
+W.P. Labuan,share_state_mfg,A,2016,19.59
+Johor,share_state_mfg,A,2017,29.51
+Kedah,share_state_mfg,A,2017,28.91
+Kelantan,share_state_mfg,A,2017,5.44
+Melaka,share_state_mfg,A,2017,38.26
+Negeri Sembilan,share_state_mfg,A,2017,38.01
+Pahang,share_state_mfg,A,2017,21.12
+Perak,share_state_mfg,A,2017,18.3
+Perlis,share_state_mfg,A,2017,8.05
+Pulau Pinang,share_state_mfg,A,2017,43.13
+Sabah,share_state_mfg,A,2017,7.59
+Sarawak,share_state_mfg,A,2017,26.74
+Selangor,share_state_mfg,A,2017,28.12
+Terengganu,share_state_mfg,A,2017,37.04
+W.P. Kuala Lumpur,share_state_mfg,A,2017,2.85
+W.P. Labuan,share_state_mfg,A,2017,19.08
+Johor,share_state_mfg,A,2018,29.36
+Kedah,share_state_mfg,A,2018,28.63
+Kelantan,share_state_mfg,A,2018,5.31
+Melaka,share_state_mfg,A,2018,38.55
+Negeri Sembilan,share_state_mfg,A,2018,37.66
+Pahang,share_state_mfg,A,2018,21.66
+Perak,share_state_mfg,A,2018,18.1
+Perlis,share_state_mfg,A,2018,7.91
+Pulau Pinang,share_state_mfg,A,2018,43.25
+Sabah,share_state_mfg,A,2018,7.66
+Sarawak,share_state_mfg,A,2018,26.75
+Selangor,share_state_mfg,A,2018,28.2
+Terengganu,share_state_mfg,A,2018,37.47
+W.P. Kuala Lumpur,share_state_mfg,A,2018,2.66
+W.P. Labuan,share_state_mfg,A,2018,18.84
+Johor,share_state_mfg,A,2019,29.89
+Kedah,share_state_mfg,A,2019,28.67
+Kelantan,share_state_mfg,A,2019,5.1
+Melaka,share_state_mfg,A,2019,38.42
+Negeri Sembilan,share_state_mfg,A,2019,36.7
+Pahang,share_state_mfg,A,2019,21.85
+Perak,share_state_mfg,A,2019,18.01
+Perlis,share_state_mfg,A,2019,7.65
+Pulau Pinang,share_state_mfg,A,2019,42.8
+Sabah,share_state_mfg,A,2019,7.56
+Sarawak,share_state_mfg,A,2019,26.77
+Selangor,share_state_mfg,A,2019,27.81
+Terengganu,share_state_mfg,A,2019,36.37
+W.P. Kuala Lumpur,share_state_mfg,A,2019,2.62
+W.P. Labuan,share_state_mfg,A,2019,18.15
+Johor,share_state_mfg,A,2020,30.18
+Kedah,share_state_mfg,A,2020,29.58
+Kelantan,share_state_mfg,A,2020,4.9
+Melaka,share_state_mfg,A,2020,37.34
+Negeri Sembilan,share_state_mfg,A,2020,36.17
+Pahang,share_state_mfg,A,2020,22.31
+Perak,share_state_mfg,A,2020,19.06
+Perlis,share_state_mfg,A,2020,7.67
+Pulau Pinang,share_state_mfg,A,2020,44.91
+Sabah,share_state_mfg,A,2020,7.76
+Sarawak,share_state_mfg,A,2020,26.21
+Selangor,share_state_mfg,A,2020,29.1
+Terengganu,share_state_mfg,A,2020,34.89
+W.P. Kuala Lumpur,share_state_mfg,A,2020,2.64
+W.P. Labuan,share_state_mfg,A,2020,17.96
+Johor,share_state_mfg,A,2021,31.03
+Kedah,share_state_mfg,A,2021,30.45
+Kelantan,share_state_mfg,A,2021,4.89
+Melaka,share_state_mfg,A,2021,37.82
+Negeri Sembilan,share_state_mfg,A,2021,37.59
+Pahang,share_state_mfg,A,2021,23.43
+Perak,share_state_mfg,A,2021,20.1
+Perlis,share_state_mfg,A,2021,7.98
+Pulau Pinang,share_state_mfg,A,2021,47.18
+Sabah,share_state_mfg,A,2021,7.51
+Sarawak,share_state_mfg,A,2021,28.19
+Selangor,share_state_mfg,A,2021,31.23
+Terengganu,share_state_mfg,A,2021,36.85
+W.P. Kuala Lumpur,share_state_mfg,A,2021,2.72
+W.P. Labuan,share_state_mfg,A,2021,17.7
+Johor,share_state_mfg,A,2022,30.17
+Kedah,share_state_mfg,A,2022,30.66
+Kelantan,share_state_mfg,A,2022,4.82
+Melaka,share_state_mfg,A,2022,37.09
+Negeri Sembilan,share_state_mfg,A,2022,38.07
+Pahang,share_state_mfg,A,2022,22.26
+Perak,share_state_mfg,A,2022,19.4
+Perlis,share_state_mfg,A,2022,7.88
+Pulau Pinang,share_state_mfg,A,2022,48.26
+Sabah,share_state_mfg,A,2022,7.04
+Sarawak,share_state_mfg,A,2022,27.88
+Selangor,share_state_mfg,A,2022,30.42
+Terengganu,share_state_mfg,A,2022,37.64
+W.P. Kuala Lumpur,share_state_mfg,A,2022,2.62
+W.P. Labuan,share_state_mfg,A,2022,17.29
+Johor,share_state_mfg,A,2023,29.7
+Kedah,share_state_mfg,A,2023,29.17
+Kelantan,share_state_mfg,A,2023,4.57
+Melaka,share_state_mfg,A,2023,36.17
+Negeri Sembilan,share_state_mfg,A,2023,37.8
+Pahang,share_state_mfg,A,2023,21.6
+Perak,share_state_mfg,A,2023,19.29
+Perlis,share_state_mfg,A,2023,7.63
+Pulau Pinang,share_state_mfg,A,2023,46.47
+Sabah,share_state_mfg,A,2023,7.26
+Sarawak,share_state_mfg,A,2023,26.41
+Selangor,share_state_mfg,A,2023,29.42
+Terengganu,share_state_mfg,A,2023,36.83
+W.P. Kuala Lumpur,share_state_mfg,A,2023,2.7
+W.P. Labuan,share_state_mfg,A,2023,17.01
+Johor,share_state_mfg,A,2024,29.05
+Kedah,share_state_mfg,A,2024,29.82
+Kelantan,share_state_mfg,A,2024,4.52
+Melaka,share_state_mfg,A,2024,36.01
+Negeri Sembilan,share_state_mfg,A,2024,37.54
+Pahang,share_state_mfg,A,2024,21.13
+Perak,share_state_mfg,A,2024,19.36
+Perlis,share_state_mfg,A,2024,7.5
+Pulau Pinang,share_state_mfg,A,2024,46.17
+Sabah,share_state_mfg,A,2024,7.25
+Sarawak,share_state_mfg,A,2024,25.77
+Selangor,share_state_mfg,A,2024,29.05
+Terengganu,share_state_mfg,A,2024,36.61
+W.P. Kuala Lumpur,share_state_mfg,A,2024,2.65
+W.P. Labuan,share_state_mfg,A,2024,16.05
+W.P. Putrajaya,share_state_mfg,A,2024,0.0
+Johor,share_state_mfg,A,2025,28.0
+Kedah,share_state_mfg,A,2025,30.1
+Kelantan,share_state_mfg,A,2025,4.74
+Melaka,share_state_mfg,A,2025,35.35
+Negeri Sembilan,share_state_mfg,A,2025,37.26
+Pahang,share_state_mfg,A,2025,20.75
+Perak,share_state_mfg,A,2025,21.11
+Perlis,share_state_mfg,A,2025,7.67
+Pulau Pinang,share_state_mfg,A,2025,47.33
+Sabah,share_state_mfg,A,2025,7.25
+Sarawak,share_state_mfg,A,2025,24.89
+Selangor,share_state_mfg,A,2025,28.47
+Terengganu,share_state_mfg,A,2025,35.61
+W.P. Kuala Lumpur,share_state_mfg,A,2025,2.6
+W.P. Labuan,share_state_mfg,A,2025,15.79
+W.P. Putrajaya,share_state_mfg,A,2025,0.0
+Johor,share_state_con,A,2015,6.61
+Kedah,share_state_con,A,2015,2.18
+Kelantan,share_state_con,A,2015,2.08
+Melaka,share_state_con,A,2015,2.62
+Negeri Sembilan,share_state_con,A,2015,3.33
+Pahang,share_state_con,A,2015,4.26
+Perak,share_state_con,A,2015,4.08
+Perlis,share_state_con,A,2015,3.61
+Pulau Pinang,share_state_con,A,2015,3.47
+Sabah,share_state_con,A,2015,3.32
+Sarawak,share_state_con,A,2015,3.16
+Selangor,share_state_con,A,2015,6.2
+Terengganu,share_state_con,A,2015,2.9
+W.P. Kuala Lumpur,share_state_con,A,2015,7.14
+W.P. Labuan,share_state_con,A,2015,2.47
+Johor,share_state_con,A,2016,7.69
+Kedah,share_state_con,A,2016,2.42
+Kelantan,share_state_con,A,2016,2.56
+Melaka,share_state_con,A,2016,2.65
+Negeri Sembilan,share_state_con,A,2016,3.51
+Pahang,share_state_con,A,2016,5.36
+Perak,share_state_con,A,2016,4.22
+Perlis,share_state_con,A,2016,3.81
+Pulau Pinang,share_state_con,A,2016,3.62
+Sabah,share_state_con,A,2016,3.04
+Sarawak,share_state_con,A,2016,2.92
+Selangor,share_state_con,A,2016,5.76
+Terengganu,share_state_con,A,2016,2.86
+W.P. Kuala Lumpur,share_state_con,A,2016,7.57
+W.P. Labuan,share_state_con,A,2016,1.88
+Johor,share_state_con,A,2017,6.8
+Kedah,share_state_con,A,2017,2.15
+Kelantan,share_state_con,A,2017,2.22
+Melaka,share_state_con,A,2017,4.21
+Negeri Sembilan,share_state_con,A,2017,3.92
+Pahang,share_state_con,A,2017,5.92
+Perak,share_state_con,A,2017,3.05
+Perlis,share_state_con,A,2017,2.13
+Pulau Pinang,share_state_con,A,2017,3.1
+Sabah,share_state_con,A,2017,2.77
+Sarawak,share_state_con,A,2017,3.35
+Selangor,share_state_con,A,2017,5.82
+Terengganu,share_state_con,A,2017,3.76
+W.P. Kuala Lumpur,share_state_con,A,2017,7.96
+W.P. Labuan,share_state_con,A,2017,2.0
+Johor,share_state_con,A,2018,7.06
+Kedah,share_state_con,A,2018,2.25
+Kelantan,share_state_con,A,2018,1.34
+Melaka,share_state_con,A,2018,3.53
+Negeri Sembilan,share_state_con,A,2018,4.19
+Pahang,share_state_con,A,2018,4.26
+Perak,share_state_con,A,2018,3.2
+Perlis,share_state_con,A,2018,2.5
+Pulau Pinang,share_state_con,A,2018,2.87
+Sabah,share_state_con,A,2018,3.43
+Sarawak,share_state_con,A,2018,3.31
+Selangor,share_state_con,A,2018,5.77
+Terengganu,share_state_con,A,2018,3.33
+W.P. Kuala Lumpur,share_state_con,A,2018,7.92
+W.P. Labuan,share_state_con,A,2018,2.15
+Johor,share_state_con,A,2019,4.99
+Kedah,share_state_con,A,2019,2.33
+Kelantan,share_state_con,A,2019,1.5
+Melaka,share_state_con,A,2019,3.12
+Negeri Sembilan,share_state_con,A,2019,3.84
+Pahang,share_state_con,A,2019,2.96
+Perak,share_state_con,A,2019,3.28
+Perlis,share_state_con,A,2019,2.71
+Pulau Pinang,share_state_con,A,2019,2.79
+Sabah,share_state_con,A,2019,3.62
+Sarawak,share_state_con,A,2019,3.27
+Selangor,share_state_con,A,2019,5.99
+Terengganu,share_state_con,A,2019,3.24
+W.P. Kuala Lumpur,share_state_con,A,2019,7.9
+W.P. Labuan,share_state_con,A,2019,2.32
+Johor,share_state_con,A,2020,3.26
+Kedah,share_state_con,A,2020,2.42
+Kelantan,share_state_con,A,2020,1.57
+Melaka,share_state_con,A,2020,2.42
+Negeri Sembilan,share_state_con,A,2020,2.96
+Pahang,share_state_con,A,2020,2.46
+Perak,share_state_con,A,2020,2.77
+Perlis,share_state_con,A,2020,2.6
+Pulau Pinang,share_state_con,A,2020,2.41
+Sabah,share_state_con,A,2020,2.82
+Sarawak,share_state_con,A,2020,3.2
+Selangor,share_state_con,A,2020,5.71
+Terengganu,share_state_con,A,2020,3.18
+W.P. Kuala Lumpur,share_state_con,A,2020,6.25
+W.P. Labuan,share_state_con,A,2020,2.14
+Johor,share_state_con,A,2021,2.6
+Kedah,share_state_con,A,2021,2.14
+Kelantan,share_state_con,A,2021,1.55
+Melaka,share_state_con,A,2021,2.14
+Negeri Sembilan,share_state_con,A,2021,2.86
+Pahang,share_state_con,A,2021,2.89
+Perak,share_state_con,A,2021,2.5
+Perlis,share_state_con,A,2021,2.57
+Pulau Pinang,share_state_con,A,2021,2.54
+Sabah,share_state_con,A,2021,3.0
+Sarawak,share_state_con,A,2021,3.41
+Selangor,share_state_con,A,2021,5.08
+Terengganu,share_state_con,A,2021,3.14
+W.P. Kuala Lumpur,share_state_con,A,2021,5.44
+W.P. Labuan,share_state_con,A,2021,1.87
+Johor,share_state_con,A,2022,2.78
+Kedah,share_state_con,A,2022,2.36
+Kelantan,share_state_con,A,2022,1.78
+Melaka,share_state_con,A,2022,2.07
+Negeri Sembilan,share_state_con,A,2022,2.84
+Pahang,share_state_con,A,2022,2.57
+Perak,share_state_con,A,2022,2.53
+Perlis,share_state_con,A,2022,2.46
+Pulau Pinang,share_state_con,A,2022,2.42
+Sabah,share_state_con,A,2022,3.06
+Sarawak,share_state_con,A,2022,3.32
+Selangor,share_state_con,A,2022,4.73
+Terengganu,share_state_con,A,2022,3.06
+W.P. Kuala Lumpur,share_state_con,A,2022,5.08
+W.P. Labuan,share_state_con,A,2022,1.86
+Johor,share_state_con,A,2023,3.01
+Kedah,share_state_con,A,2023,3.08
+Kelantan,share_state_con,A,2023,1.68
+Melaka,share_state_con,A,2023,2.21
+Negeri Sembilan,share_state_con,A,2023,2.63
+Pahang,share_state_con,A,2023,3.49
+Perak,share_state_con,A,2023,2.44
+Perlis,share_state_con,A,2023,2.44
+Pulau Pinang,share_state_con,A,2023,2.91
+Sabah,share_state_con,A,2023,2.99
+Sarawak,share_state_con,A,2023,3.59
+Selangor,share_state_con,A,2023,4.91
+Terengganu,share_state_con,A,2023,3.05
+W.P. Kuala Lumpur,share_state_con,A,2023,4.43
+W.P. Labuan,share_state_con,A,2023,1.81
+W.P. Putrajaya,share_state_con,A,2023,3.45
+Johor,share_state_con,A,2024,4.02
+Kedah,share_state_con,A,2024,2.61
+Kelantan,share_state_con,A,2024,1.93
+Melaka,share_state_con,A,2024,2.71
+Negeri Sembilan,share_state_con,A,2024,2.71
+Pahang,share_state_con,A,2024,3.59
+Perak,share_state_con,A,2024,2.6
+Perlis,share_state_con,A,2024,2.65
+Pulau Pinang,share_state_con,A,2024,3.13
+Sabah,share_state_con,A,2024,3.59
+Sarawak,share_state_con,A,2024,3.96
+Selangor,share_state_con,A,2024,5.34
+Terengganu,share_state_con,A,2024,3.43
+W.P. Kuala Lumpur,share_state_con,A,2024,5.05
+W.P. Labuan,share_state_con,A,2024,1.78
+W.P. Putrajaya,share_state_con,A,2024,3.59
+Johor,share_state_con,A,2025,4.72
+Kedah,share_state_con,A,2025,2.5
+Kelantan,share_state_con,A,2025,2.01
+Melaka,share_state_con,A,2025,2.5
+Negeri Sembilan,share_state_con,A,2025,2.67
+Pahang,share_state_con,A,2025,3.29
+Perak,share_state_con,A,2025,2.66
+Perlis,share_state_con,A,2025,2.38
+Pulau Pinang,share_state_con,A,2025,3.31
+Sabah,share_state_con,A,2025,4.38
+Sarawak,share_state_con,A,2025,4.24
+Selangor,share_state_con,A,2025,5.83
+Terengganu,share_state_con,A,2025,3.18
+W.P. Kuala Lumpur,share_state_con,A,2025,5.09
+W.P. Labuan,share_state_con,A,2025,1.78
+W.P. Putrajaya,share_state_con,A,2025,3.45
+Johor,share_state_srv,A,2015,48.23
+Kedah,share_state_srv,A,2015,54.27
+Kelantan,share_state_srv,A,2015,67.52
+Melaka,share_state_srv,A,2015,46.6
+Negeri Sembilan,share_state_srv,A,2015,47.16
+Pahang,share_state_srv,A,2015,48.3
+Perak,share_state_srv,A,2015,61.14
+Perlis,share_state_srv,A,2015,63.78
+Pulau Pinang,share_state_srv,A,2015,49.8
+Sabah,share_state_srv,A,2015,43.04
+Sarawak,share_state_srv,A,2015,31.56
+Selangor,share_state_srv,A,2015,60.99
+Terengganu,share_state_srv,A,2015,51.29
+W.P. Kuala Lumpur,share_state_srv,A,2015,88.33
+W.P. Labuan,share_state_srv,A,2015,74.85
+Johor,share_state_srv,A,2016,48.22
+Kedah,share_state_srv,A,2016,54.92
+Kelantan,share_state_srv,A,2016,67.45
+Melaka,share_state_srv,A,2016,46.82
+Negeri Sembilan,share_state_srv,A,2016,47.82
+Pahang,share_state_srv,A,2016,49.48
+Perak,share_state_srv,A,2016,61.8
+Perlis,share_state_srv,A,2016,64.26
+Pulau Pinang,share_state_srv,A,2016,49.9
+Sabah,share_state_srv,A,2016,43.31
+Sarawak,share_state_srv,A,2016,32.91
+Selangor,share_state_srv,A,2016,61.69
+Terengganu,share_state_srv,A,2016,50.44
+W.P. Kuala Lumpur,share_state_srv,A,2016,88.05
+W.P. Labuan,share_state_srv,A,2016,75.55
+Johor,share_state_srv,A,2017,48.56
+Kedah,share_state_srv,A,2017,55.28
+Kelantan,share_state_srv,A,2017,67.65
+Melaka,share_state_srv,A,2017,45.59
+Negeri Sembilan,share_state_srv,A,2017,47.74
+Pahang,share_state_srv,A,2017,48.94
+Perak,share_state_srv,A,2017,62.06
+Perlis,share_state_srv,A,2017,65.37
+Pulau Pinang,share_state_srv,A,2017,50.09
+Sabah,share_state_srv,A,2017,42.29
+Sarawak,share_state_srv,A,2017,33.45
+Selangor,share_state_srv,A,2017,61.56
+Terengganu,share_state_srv,A,2017,49.79
+W.P. Kuala Lumpur,share_state_srv,A,2017,87.4
+W.P. Labuan,share_state_srv,A,2017,75.0
+Johor,share_state_srv,A,2018,49.32
+Kedah,share_state_srv,A,2018,56.03
+Kelantan,share_state_srv,A,2018,69.26
+Melaka,share_state_srv,A,2018,46.56
+Negeri Sembilan,share_state_srv,A,2018,48.42
+Pahang,share_state_srv,A,2018,50.55
+Perak,share_state_srv,A,2018,62.86
+Perlis,share_state_srv,A,2018,65.95
+Pulau Pinang,share_state_srv,A,2018,50.55
+Sabah,share_state_srv,A,2018,44.02
+Sarawak,share_state_srv,A,2018,34.82
+Selangor,share_state_srv,A,2018,61.98
+Terengganu,share_state_srv,A,2018,50.31
+W.P. Kuala Lumpur,share_state_srv,A,2018,87.8
+W.P. Labuan,share_state_srv,A,2018,75.65
+Johor,share_state_srv,A,2019,51.09
+Kedah,share_state_srv,A,2019,56.2
+Kelantan,share_state_srv,A,2019,68.82
+Melaka,share_state_srv,A,2019,47.99
+Negeri Sembilan,share_state_srv,A,2019,50.04
+Pahang,share_state_srv,A,2019,51.71
+Perak,share_state_srv,A,2019,63.13
+Perlis,share_state_srv,A,2019,66.24
+Pulau Pinang,share_state_srv,A,2019,51.4
+Sabah,share_state_srv,A,2019,46.04
+Sarawak,share_state_srv,A,2019,35.65
+Selangor,share_state_srv,A,2019,62.13
+Terengganu,share_state_srv,A,2019,51.41
+W.P. Kuala Lumpur,share_state_srv,A,2019,87.83
+W.P. Labuan,share_state_srv,A,2019,77.36
+Johor,share_state_srv,A,2020,51.85
+Kedah,share_state_srv,A,2020,55.24
+Kelantan,share_state_srv,A,2020,68.98
+Melaka,share_state_srv,A,2020,48.67
+Negeri Sembilan,share_state_srv,A,2020,51.41
+Pahang,share_state_srv,A,2020,50.28
+Perak,share_state_srv,A,2020,62.13
+Perlis,share_state_srv,A,2020,69.7
+Pulau Pinang,share_state_srv,A,2020,49.6
+Sabah,share_state_srv,A,2020,47.02
+Sarawak,share_state_srv,A,2020,36.19
+Selangor,share_state_srv,A,2020,61.24
+Terengganu,share_state_srv,A,2020,52.78
+W.P. Kuala Lumpur,share_state_srv,A,2020,89.31
+W.P. Labuan,share_state_srv,A,2020,77.63
+Johor,share_state_srv,A,2021,52.09
+Kedah,share_state_srv,A,2021,54.57
+Kelantan,share_state_srv,A,2021,69.3
+Melaka,share_state_srv,A,2021,48.98
+Negeri Sembilan,share_state_srv,A,2021,50.98
+Pahang,share_state_srv,A,2021,49.22
+Perak,share_state_srv,A,2021,61.54
+Perlis,share_state_srv,A,2021,70.22
+Pulau Pinang,share_state_srv,A,2021,47.5
+Sabah,share_state_srv,A,2021,47.3
+Sarawak,share_state_srv,A,2021,35.95
+Selangor,share_state_srv,A,2021,59.7
+Terengganu,share_state_srv,A,2021,51.65
+W.P. Kuala Lumpur,share_state_srv,A,2021,90.04
+W.P. Labuan,share_state_srv,A,2021,78.39
+Johor,share_state_srv,A,2022,53.29
+Kedah,share_state_srv,A,2022,54.91
+Kelantan,share_state_srv,A,2022,70.83
+Melaka,share_state_srv,A,2022,50.59
+Negeri Sembilan,share_state_srv,A,2022,51.54
+Pahang,share_state_srv,A,2022,51.67
+Perak,share_state_srv,A,2022,63.18
+Perlis,share_state_srv,A,2022,70.05
+Pulau Pinang,share_state_srv,A,2022,46.75
+Sabah,share_state_srv,A,2022,49.38
+Sarawak,share_state_srv,A,2022,36.77
+Selangor,share_state_srv,A,2022,60.59
+Terengganu,share_state_srv,A,2022,51.63
+W.P. Kuala Lumpur,share_state_srv,A,2022,91.34
+W.P. Labuan,share_state_srv,A,2022,78.89
+Johor,share_state_srv,A,2023,54.05
+Kedah,share_state_srv,A,2023,56.32
+Kelantan,share_state_srv,A,2023,71.8
+Melaka,share_state_srv,A,2023,51.3
+Negeri Sembilan,share_state_srv,A,2023,52.91
+Pahang,share_state_srv,A,2023,52.13
+Perak,share_state_srv,A,2023,63.44
+Perlis,share_state_srv,A,2023,70.43
+Pulau Pinang,share_state_srv,A,2023,48.01
+Sabah,share_state_srv,A,2023,50.88
+Sarawak,share_state_srv,A,2023,38.3
+Selangor,share_state_srv,A,2023,61.06
+Terengganu,share_state_srv,A,2023,52.13
+W.P. Kuala Lumpur,share_state_srv,A,2023,92.29
+W.P. Labuan,share_state_srv,A,2023,79.14
+W.P. Putrajaya,share_state_srv,A,2023,96.43
+Johor,share_state_srv,A,2024,53.8
+Kedah,share_state_srv,A,2024,56.05
+Kelantan,share_state_srv,A,2024,71.88
+Melaka,share_state_srv,A,2024,51.53
+Negeri Sembilan,share_state_srv,A,2024,52.87
+Pahang,share_state_srv,A,2024,51.73
+Perak,share_state_srv,A,2024,63.2
+Perlis,share_state_srv,A,2024,70.45
+Pulau Pinang,share_state_srv,A,2024,48.11
+Sabah,share_state_srv,A,2024,52.34
+Sarawak,share_state_srv,A,2024,38.67
+Selangor,share_state_srv,A,2024,60.97
+Terengganu,share_state_srv,A,2024,51.93
+W.P. Kuala Lumpur,share_state_srv,A,2024,91.72
+W.P. Labuan,share_state_srv,A,2024,79.94
+W.P. Putrajaya,share_state_srv,A,2024,96.29
+Johor,share_state_srv,A,2025,54.76
+Kedah,share_state_srv,A,2025,55.96
+Kelantan,share_state_srv,A,2025,71.78
+Melaka,share_state_srv,A,2025,52.44
+Negeri Sembilan,share_state_srv,A,2025,53.05
+Pahang,share_state_srv,A,2025,52.62
+Perak,share_state_srv,A,2025,61.84
+Perlis,share_state_srv,A,2025,71.23
+Pulau Pinang,share_state_srv,A,2025,46.7
+Sabah,share_state_srv,A,2025,52.05
+Sarawak,share_state_srv,A,2025,39.34
+Selangor,share_state_srv,A,2025,60.83
+Terengganu,share_state_srv,A,2025,52.96
+W.P. Kuala Lumpur,share_state_srv,A,2025,91.73
+W.P. Labuan,share_state_srv,A,2025,80.24
+W.P. Putrajaya,share_state_srv,A,2025,96.42
