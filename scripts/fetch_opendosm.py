@@ -20,6 +20,9 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 API = "https://api.data.gov.my/data-catalogue?id={id}"
+# Rows that are not states: "Supra" is DOSM's extra-regional category in state GDP
+# (offshore activity not assigned to a state). Their data are kept but not listed as states.
+NOT_STATES = {"Supra", "Malaysia"}
 
 
 def get_dataset(ds_id):
@@ -60,7 +63,7 @@ def schema_of(df):
         out["date_min"], out["date_max"] = str(df["date"].min()), str(df["date"].max())
     cats = {}
     for c in df.columns:
-        if c != "date" and df[c].dtype == object:
+        if c != "date" and not pd.api.types.is_numeric_dtype(df[c]):
             vals = sorted(map(str, df[c].dropna().unique()))
             cats[c] = vals[:60] + (["..."] if len(vals) > 60 else [])
     out["categories"] = cats
@@ -128,6 +131,7 @@ def main():
     out = out.drop_duplicates(["geo", "indicator", "period"], keep="last")
     out.to_csv(old_path, index=False)
     (DATA / "dosm_schema.json").write_text(json.dumps(schema, indent=1))
+    states -= NOT_STATES
     if states:
         geo = {"states": sorted(states), "districts": {k: sorted(v) for k, v in sorted(districts.items())}}
         (DATA / "geo.json").write_text(json.dumps(geo, indent=1))
