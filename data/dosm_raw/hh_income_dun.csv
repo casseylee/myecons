@@ -1,0 +1,1801 @@
+dun,date,state,parlimen,income_mean,income_median
+N.30 Kinrara,2022-01-01,Selangor,P.104 Subang,11863,9584
+N.30 Kinrara,2024-01-01,Selangor,P.104 Subang,14505,12180
+N.31 Subang Jaya,2019-01-01,Selangor,P.104 Subang,12656,9980
+N.31 Subang Jaya,2022-01-01,Selangor,P.104 Subang,12607,9520
+N.31 Subang Jaya,2024-01-01,Selangor,P.104 Subang,15934,12054
+N.32 Seri Setia,2019-01-01,Selangor,P.105 Petaling Jaya,11456,8624
+N.32 Seri Setia,2022-01-01,Selangor,P.105 Petaling Jaya,11753,9112
+N.32 Seri Setia,2024-01-01,Selangor,P.105 Petaling Jaya,20604,12219
+N.33 Taman Medan,2019-01-01,Selangor,P.105 Petaling Jaya,8923,7401
+N.33 Taman Medan,2022-01-01,Selangor,P.105 Petaling Jaya,9726,8667
+N.33 Taman Medan,2024-01-01,Selangor,P.105 Petaling Jaya,9994,9009
+N.34 Bukit Gasing,2019-01-01,Selangor,P.105 Petaling Jaya,21444,11300
+N.34 Bukit Gasing,2022-01-01,Selangor,P.105 Petaling Jaya,11755,7386
+N.34 Bukit Gasing,2024-01-01,Selangor,P.105 Petaling Jaya,16297,13630
+N.35 Kampung Tunku,2019-01-01,Selangor,P.106 Damansara,10357,8685
+N.01 Titi Tinggi,2019-01-01,Perlis,P.001 Padang Besar,4662,4417
+N.01 Titi Tinggi,2022-01-01,Perlis,P.001 Padang Besar,4673,4206
+N.01 Titi Tinggi,2024-01-01,Perlis,P.001 Padang Besar,5404,4983
+N.02 Beseri,2019-01-01,Perlis,P.001 Padang Besar,4696,4066
+N.02 Beseri,2022-01-01,Perlis,P.001 Padang Besar,5347,4548
+N.02 Beseri,2024-01-01,Perlis,P.001 Padang Besar,5818,6232
+N.03 Chuping,2019-01-01,Perlis,P.001 Padang Besar,4681,4016
+N.03 Chuping,2022-01-01,Perlis,P.001 Padang Besar,4823,4324
+N.03 Chuping,2024-01-01,Perlis,P.001 Padang Besar,5269,4725
+N.04 Mata Ayer,2019-01-01,Perlis,P.001 Padang Besar,5352,4621
+N.04 Mata Ayer,2022-01-01,Perlis,P.001 Padang Besar,5460,4744
+N.04 Mata Ayer,2024-01-01,Perlis,P.001 Padang Besar,6356,4342
+N.05 Santan,2019-01-01,Perlis,P.001 Padang Besar,4801,4043
+N.05 Santan,2022-01-01,Perlis,P.001 Padang Besar,5035,4373
+N.05 Santan,2024-01-01,Perlis,P.001 Padang Besar,6424,4801
+N.06 Bintong,2019-01-01,Perlis,P.002 Kangar,5711,4547
+N.06 Bintong,2022-01-01,Perlis,P.002 Kangar,6093,5170
+N.06 Bintong,2024-01-01,Perlis,P.002 Kangar,5567,4926
+N.07 Sena,2019-01-01,Perlis,P.002 Kangar,6598,4920
+N.07 Sena,2022-01-01,Perlis,P.002 Kangar,6780,5456
+N.07 Sena,2024-01-01,Perlis,P.002 Kangar,7232,5868
+N.08 Indera Kayangan,2019-01-01,Perlis,P.002 Kangar,6042,5021
+N.08 Indera Kayangan,2022-01-01,Perlis,P.002 Kangar,7801,5808
+N.08 Indera Kayangan,2024-01-01,Perlis,P.002 Kangar,6856,5342
+N.09 Kuala Perlis,2019-01-01,Perlis,P.002 Kangar,5129,4062
+N.09 Kuala Perlis,2022-01-01,Perlis,P.002 Kangar,4991,4559
+N.09 Kuala Perlis,2024-01-01,Perlis,P.002 Kangar,5149,4564
+N.10 Kayang,2019-01-01,Perlis,P.002 Kangar,6357,6313
+N.10 Kayang,2022-01-01,Perlis,P.002 Kangar,5442,4455
+N.10 Kayang,2024-01-01,Perlis,P.002 Kangar,6369,5363
+N.11 Pauh,2019-01-01,Perlis,P.003 Arau,5805,4854
+N.11 Pauh,2022-01-01,Perlis,P.003 Arau,6483,5040
+N.11 Pauh,2024-01-01,Perlis,P.003 Arau,6518,5424
+N.12 Tambun Tulang,2019-01-01,Perlis,P.003 Arau,5670,4967
+N.12 Tambun Tulang,2022-01-01,Perlis,P.003 Arau,6309,5384
+N.12 Tambun Tulang,2024-01-01,Perlis,P.003 Arau,7072,6483
+N.13 Guar Sanji,2019-01-01,Perlis,P.003 Arau,4905,4082
+N.13 Guar Sanji,2022-01-01,Perlis,P.003 Arau,5064,4573
+N.13 Guar Sanji,2024-01-01,Perlis,P.003 Arau,5494,4809
+N.14 Simpang Empat,2019-01-01,Perlis,P.003 Arau,4450,3833
+N.14 Simpang Empat,2022-01-01,Perlis,P.003 Arau,4653,4140
+N.14 Simpang Empat,2024-01-01,Perlis,P.003 Arau,4398,3438
+N.15 Sanglang,2019-01-01,Perlis,P.003 Arau,4943,4195
+N.15 Sanglang,2022-01-01,Perlis,P.003 Arau,5102,4247
+N.15 Sanglang,2024-01-01,Perlis,P.003 Arau,4810,4188
+N.01 Ayer Hangat,2019-01-01,Kedah,P.004 Langkawi,6131,5743
+N.01 Ayer Hangat,2022-01-01,Kedah,P.004 Langkawi,5640,4968
+N.01 Ayer Hangat,2024-01-01,Kedah,P.004 Langkawi,5899,5016
+N.02 Kuah,2019-01-01,Kedah,P.004 Langkawi,7193,6602
+N.02 Kuah,2022-01-01,Kedah,P.004 Langkawi,6482,5483
+N.02 Kuah,2024-01-01,Kedah,P.004 Langkawi,6600,5169
+N.03 Kota Siputeh,2019-01-01,Kedah,P.005 Jerlun,4996,3961
+N.03 Kota Siputeh,2022-01-01,Kedah,P.005 Jerlun,5157,4502
+N.03 Kota Siputeh,2024-01-01,Kedah,P.005 Jerlun,5813,5025
+N.04 Ayer Hitam,2019-01-01,Kedah,P.005 Jerlun,4848,4276
+N.04 Ayer Hitam,2022-01-01,Kedah,P.005 Jerlun,4978,4414
+N.04 Ayer Hitam,2024-01-01,Kedah,P.005 Jerlun,5294,4704
+N.05 Bukit Kayu Hitam,2019-01-01,Kedah,P.006 Kubang Pasu,5710,4511
+N.05 Bukit Kayu Hitam,2022-01-01,Kedah,P.006 Kubang Pasu,5691,4703
+N.05 Bukit Kayu Hitam,2024-01-01,Kedah,P.006 Kubang Pasu,6117,4771
+N.06 Jitra,2019-01-01,Kedah,P.006 Kubang Pasu,7300,5468
+N.06 Jitra,2022-01-01,Kedah,P.006 Kubang Pasu,7076,5761
+N.06 Jitra,2024-01-01,Kedah,P.006 Kubang Pasu,6958,6067
+N.07 Kuala Nerang,2019-01-01,Kedah,P.007 Padang Terap,5255,4017
+N.07 Kuala Nerang,2022-01-01,Kedah,P.007 Padang Terap,5215,3969
+N.07 Kuala Nerang,2024-01-01,Kedah,P.007 Padang Terap,5389,4126
+N.08 Pedu,2019-01-01,Kedah,P.007 Padang Terap,4222,3501
+N.08 Pedu,2022-01-01,Kedah,P.007 Padang Terap,4275,3489
+N.08 Pedu,2024-01-01,Kedah,P.007 Padang Terap,4631,3881
+N.09 Bukit Lada,2019-01-01,Kedah,P.008 Pokok Sena,5004,4236
+N.09 Bukit Lada,2022-01-01,Kedah,P.008 Pokok Sena,5378,4583
+N.09 Bukit Lada,2024-01-01,Kedah,P.008 Pokok Sena,5780,5209
+N.10 Bukit Pinang,2019-01-01,Kedah,P.008 Pokok Sena,5945,4884
+N.10 Bukit Pinang,2022-01-01,Kedah,P.008 Pokok Sena,5860,4752
+N.10 Bukit Pinang,2024-01-01,Kedah,P.008 Pokok Sena,7151,5840
+N.11 Derga,2019-01-01,Kedah,P.008 Pokok Sena,5704,4420
+N.11 Derga,2022-01-01,Kedah,P.008 Pokok Sena,6998,5030
+N.11 Derga,2024-01-01,Kedah,P.008 Pokok Sena,5976,5049
+N.12 Suka Menanti,2019-01-01,Kedah,P.009 Alor Setar,5531,4494
+N.12 Suka Menanti,2022-01-01,Kedah,P.009 Alor Setar,5323,4600
+N.12 Suka Menanti,2024-01-01,Kedah,P.009 Alor Setar,5799,4988
+N.13 Kota Darul Aman,2019-01-01,Kedah,P.009 Alor Setar,4532,5773
+N.13 Kota Darul Aman,2022-01-01,Kedah,P.009 Alor Setar,7229,4030
+N.13 Kota Darul Aman,2024-01-01,Kedah,P.009 Alor Setar,4279,3583
+N.14 Alor Mengkudu,2019-01-01,Kedah,P.009 Alor Setar,5830,4899
+N.14 Alor Mengkudu,2022-01-01,Kedah,P.009 Alor Setar,5594,5157
+N.14 Alor Mengkudu,2024-01-01,Kedah,P.009 Alor Setar,5801,5010
+N.15 Anak Bukit,2019-01-01,Kedah,P.010 Kuala Kedah,6486,4419
+N.15 Anak Bukit,2022-01-01,Kedah,P.010 Kuala Kedah,6125,4640
+N.15 Anak Bukit,2024-01-01,Kedah,P.010 Kuala Kedah,6638,5537
+N.16 Kubang Rotan,2019-01-01,Kedah,P.010 Kuala Kedah,5128,4096
+N.16 Kubang Rotan,2022-01-01,Kedah,P.010 Kuala Kedah,5955,4754
+N.16 Kubang Rotan,2024-01-01,Kedah,P.010 Kuala Kedah,5648,4807
+N.17 Pengkalan Kundor,2019-01-01,Kedah,P.010 Kuala Kedah,6163,4805
+N.17 Pengkalan Kundor,2022-01-01,Kedah,P.010 Kuala Kedah,5682,4592
+N.17 Pengkalan Kundor,2024-01-01,Kedah,P.010 Kuala Kedah,5972,5221
+N.18 Tokai,2019-01-01,Kedah,P.011 Pendang,5200,4277
+N.18 Tokai,2022-01-01,Kedah,P.011 Pendang,5850,4313
+N.18 Tokai,2024-01-01,Kedah,P.011 Pendang,6023,4935
+N.19 Sungai Tiang,2019-01-01,Kedah,P.011 Pendang,4051,3235
+N.19 Sungai Tiang,2022-01-01,Kedah,P.011 Pendang,4388,3710
+N.19 Sungai Tiang,2024-01-01,Kedah,P.011 Pendang,4819,3768
+N.20 Sungai Limau,2019-01-01,Kedah,P.012 Jerai,4411,3565
+N.20 Sungai Limau,2022-01-01,Kedah,P.012 Jerai,4946,4227
+N.20 Sungai Limau,2024-01-01,Kedah,P.012 Jerai,4870,4695
+N.21 Guar Chempedak,2019-01-01,Kedah,P.012 Jerai,4390,3502
+N.21 Guar Chempedak,2022-01-01,Kedah,P.012 Jerai,4379,3858
+N.21 Guar Chempedak,2024-01-01,Kedah,P.012 Jerai,5612,4666
+N.22 Gurun,2019-01-01,Kedah,P.012 Jerai,4411,2978
+N.22 Gurun,2022-01-01,Kedah,P.012 Jerai,4042,3188
+N.22 Gurun,2024-01-01,Kedah,P.012 Jerai,5673,4953
+N.23 Belantek,2019-01-01,Kedah,P.013 Sik,4615,3682
+N.23 Belantek,2022-01-01,Kedah,P.013 Sik,4454,3515
+N.23 Belantek,2024-01-01,Kedah,P.013 Sik,4653,3899
+N.24 Jeneri,2019-01-01,Kedah,P.013 Sik,5271,4301
+N.24 Jeneri,2022-01-01,Kedah,P.013 Sik,5608,4560
+N.24 Jeneri,2024-01-01,Kedah,P.013 Sik,5506,4479
+N.25 Bukit Selambau,2019-01-01,Kedah,P.014 Merbok,6804,5149
+N.25 Bukit Selambau,2022-01-01,Kedah,P.014 Merbok,7541,4897
+N.25 Bukit Selambau,2024-01-01,Kedah,P.014 Merbok,6702,5253
+N.26 Tanjong Dawai,2019-01-01,Kedah,P.014 Merbok,4460,3501
+N.26 Tanjong Dawai,2022-01-01,Kedah,P.014 Merbok,4282,3716
+N.26 Tanjong Dawai,2024-01-01,Kedah,P.014 Merbok,4864,4232
+N.27 Pantai Merdeka,2019-01-01,Kedah,P.015 Sungai Petani,4442,3795
+N.27 Pantai Merdeka,2022-01-01,Kedah,P.015 Sungai Petani,4096,3609
+N.27 Pantai Merdeka,2024-01-01,Kedah,P.015 Sungai Petani,4619,4187
+N.28 Bakar Arang,2019-01-01,Kedah,P.015 Sungai Petani,6644,5092
+N.28 Bakar Arang,2022-01-01,Kedah,P.015 Sungai Petani,4736,4172
+N.28 Bakar Arang,2024-01-01,Kedah,P.015 Sungai Petani,5504,4982
+N.29 Sidam,2019-01-01,Kedah,P.015 Sungai Petani,5628,4305
+N.29 Sidam,2022-01-01,Kedah,P.015 Sungai Petani,6064,4679
+N.29 Sidam,2024-01-01,Kedah,P.015 Sungai Petani,5903,5246
+N.30 Bayu,2019-01-01,Kedah,P.016 Baling,4342,3527
+N.30 Bayu,2022-01-01,Kedah,P.016 Baling,3966,3334
+N.30 Bayu,2024-01-01,Kedah,P.016 Baling,4546,3549
+N.31 Kupang,2019-01-01,Kedah,P.016 Baling,4477,3899
+N.31 Kupang,2022-01-01,Kedah,P.016 Baling,4393,3568
+N.31 Kupang,2024-01-01,Kedah,P.016 Baling,4178,3264
+N.32 Kuala Ketil,2019-01-01,Kedah,P.016 Baling,4149,3444
+N.32 Kuala Ketil,2022-01-01,Kedah,P.016 Baling,4397,3327
+N.32 Kuala Ketil,2024-01-01,Kedah,P.016 Baling,4294,3372
+N.33 Merbau Pulas,2019-01-01,Kedah,P.017 Padang Serai,5100,4252
+N.33 Merbau Pulas,2022-01-01,Kedah,P.017 Padang Serai,5907,4537
+N.33 Merbau Pulas,2024-01-01,Kedah,P.017 Padang Serai,7290,5936
+N.34 Lunas,2019-01-01,Kedah,P.017 Padang Serai,5423,4431
+N.34 Lunas,2022-01-01,Kedah,P.017 Padang Serai,5886,4921
+N.34 Lunas,2024-01-01,Kedah,P.017 Padang Serai,6160,5091
+N.35 Kulim,2019-01-01,Kedah,P.018 Kulim-Bandar Baharu,6126,4999
+N.35 Kulim,2022-01-01,Kedah,P.018 Kulim-Bandar Baharu,5010,4023
+N.35 Kulim,2024-01-01,Kedah,P.018 Kulim-Bandar Baharu,5663,4692
+N.36 Bandar Baharu,2019-01-01,Kedah,P.018 Kulim-Bandar Baharu,4959,4022
+N.36 Bandar Baharu,2022-01-01,Kedah,P.018 Kulim-Bandar Baharu,4565,3922
+N.36 Bandar Baharu,2024-01-01,Kedah,P.018 Kulim-Bandar Baharu,4835,4310
+N.01 Pengkalan Kubor,2019-01-01,Kelantan,P.019 Tumpat,3453,2815
+N.01 Pengkalan Kubor,2022-01-01,Kelantan,P.019 Tumpat,4069,3342
+N.01 Pengkalan Kubor,2024-01-01,Kelantan,P.019 Tumpat,4516,3234
+N.02 Kelaboran,2019-01-01,Kelantan,P.019 Tumpat,3956,3108
+N.02 Kelaboran,2022-01-01,Kelantan,P.019 Tumpat,4698,3533
+N.02 Kelaboran,2024-01-01,Kelantan,P.019 Tumpat,4533,3662
+N.03 Pasir Pekan,2019-01-01,Kelantan,P.019 Tumpat,5506,3789
+N.03 Pasir Pekan,2022-01-01,Kelantan,P.019 Tumpat,5175,4377
+N.03 Pasir Pekan,2024-01-01,Kelantan,P.019 Tumpat,5939,5122
+N.04 Wakaf Bharu,2019-01-01,Kelantan,P.019 Tumpat,6309,4688
+N.04 Wakaf Bharu,2022-01-01,Kelantan,P.019 Tumpat,4974,4164
+N.04 Wakaf Bharu,2024-01-01,Kelantan,P.019 Tumpat,4877,4035
+N.05 Kijang,2019-01-01,Kelantan,P.020 Pengkalan Chepa,4363,3595
+N.05 Kijang,2022-01-01,Kelantan,P.020 Pengkalan Chepa,5208,3616
+N.05 Kijang,2024-01-01,Kelantan,P.020 Pengkalan Chepa,5128,4224
+N.06 Chempaka,2019-01-01,Kelantan,P.020 Pengkalan Chepa,5383,4343
+N.06 Chempaka,2022-01-01,Kelantan,P.020 Pengkalan Chepa,6125,4504
+N.06 Chempaka,2024-01-01,Kelantan,P.020 Pengkalan Chepa,6732,5149
+N.07 Panchor,2019-01-01,Kelantan,P.020 Pengkalan Chepa,5979,4670
+N.07 Panchor,2022-01-01,Kelantan,P.020 Pengkalan Chepa,5601,4452
+N.07 Panchor,2024-01-01,Kelantan,P.020 Pengkalan Chepa,6499,5049
+N.08 Tanjong Mas,2019-01-01,Kelantan,P.021 Kota Bharu,5095,3950
+N.08 Tanjong Mas,2022-01-01,Kelantan,P.021 Kota Bharu,5250,4383
+N.08 Tanjong Mas,2024-01-01,Kelantan,P.021 Kota Bharu,6713,4729
+N.09 Kota Lama,2019-01-01,Kelantan,P.021 Kota Bharu,5465,4251
+N.09 Kota Lama,2022-01-01,Kelantan,P.021 Kota Bharu,4849,4146
+N.09 Kota Lama,2024-01-01,Kelantan,P.021 Kota Bharu,5356,4439
+N.10 Bunut Payong,2019-01-01,Kelantan,P.021 Kota Bharu,5203,4272
+N.10 Bunut Payong,2022-01-01,Kelantan,P.021 Kota Bharu,5787,4302
+N.10 Bunut Payong,2024-01-01,Kelantan,P.021 Kota Bharu,6762,5469
+N.11 Tendong,2019-01-01,Kelantan,P.022 Pasir Mas,5273,3783
+N.11 Tendong,2022-01-01,Kelantan,P.022 Pasir Mas,4557,3248
+N.11 Tendong,2024-01-01,Kelantan,P.022 Pasir Mas,5746,4358
+N.12 Pengkalan Pasir,2019-01-01,Kelantan,P.022 Pasir Mas,6038,4217
+N.12 Pengkalan Pasir,2022-01-01,Kelantan,P.022 Pasir Mas,5057,3548
+N.12 Pengkalan Pasir,2024-01-01,Kelantan,P.022 Pasir Mas,6386,4822
+N.13 Meranti,2019-01-01,Kelantan,P.022 Pasir Mas,5115,3561
+N.13 Meranti,2022-01-01,Kelantan,P.022 Pasir Mas,4256,3609
+N.13 Meranti,2024-01-01,Kelantan,P.022 Pasir Mas,4649,3096
+N.14 Chetok,2019-01-01,Kelantan,P.023 Rantau Panjang,4396,3219
+N.14 Chetok,2022-01-01,Kelantan,P.023 Rantau Panjang,4860,3427
+N.14 Chetok,2024-01-01,Kelantan,P.023 Rantau Panjang,4505,3535
+N.15 Gual Periok,2019-01-01,Kelantan,P.023 Rantau Panjang,3527,2920
+N.15 Gual Periok,2022-01-01,Kelantan,P.023 Rantau Panjang,4384,3671
+N.15 Gual Periok,2024-01-01,Kelantan,P.023 Rantau Panjang,3928,3197
+N.16 Apam Putra,2019-01-01,Kelantan,P.023 Rantau Panjang,3941,3039
+N.16 Apam Putra,2022-01-01,Kelantan,P.023 Rantau Panjang,4593,3219
+N.16 Apam Putra,2024-01-01,Kelantan,P.023 Rantau Panjang,5160,3792
+N.17 Salor,2019-01-01,Kelantan,P.024 Kubang Kerian,5178,4087
+N.17 Salor,2022-01-01,Kelantan,P.024 Kubang Kerian,4674,3350
+N.17 Salor,2024-01-01,Kelantan,P.024 Kubang Kerian,5754,4202
+N.18 Pasir Tumboh,2019-01-01,Kelantan,P.024 Kubang Kerian,6531,4421
+N.18 Pasir Tumboh,2022-01-01,Kelantan,P.024 Kubang Kerian,6155,4912
+N.18 Pasir Tumboh,2024-01-01,Kelantan,P.024 Kubang Kerian,6749,4758
+N.19 Demit,2019-01-01,Kelantan,P.024 Kubang Kerian,6351,4420
+N.19 Demit,2022-01-01,Kelantan,P.024 Kubang Kerian,7782,5160
+N.19 Demit,2024-01-01,Kelantan,P.024 Kubang Kerian,5949,4803
+N.20 Tawang,2019-01-01,Kelantan,P.025 Bachok,4898,3938
+N.20 Tawang,2022-01-01,Kelantan,P.025 Bachok,5060,3839
+N.20 Tawang,2024-01-01,Kelantan,P.025 Bachok,4864,4150
+N.21 Pantai Irama,2019-01-01,Kelantan,P.025 Bachok,4558,3417
+N.21 Pantai Irama,2022-01-01,Kelantan,P.025 Bachok,5010,3646
+N.21 Pantai Irama,2024-01-01,Kelantan,P.025 Bachok,4989,4294
+N.22 Jelawat,2019-01-01,Kelantan,P.025 Bachok,4828,3712
+N.22 Jelawat,2022-01-01,Kelantan,P.025 Bachok,4142,3477
+N.22 Jelawat,2024-01-01,Kelantan,P.025 Bachok,5620,3725
+N.23 Melor,2019-01-01,Kelantan,P.026 Ketereh,5268,3612
+N.23 Melor,2022-01-01,Kelantan,P.026 Ketereh,5685,4160
+N.23 Melor,2024-01-01,Kelantan,P.026 Ketereh,6158,4801
+N.24 Kadok,2019-01-01,Kelantan,P.026 Ketereh,6151,4210
+N.24 Kadok,2022-01-01,Kelantan,P.026 Ketereh,5218,3883
+N.24 Kadok,2024-01-01,Kelantan,P.026 Ketereh,7001,5475
+N.25 Kok Lanas,2019-01-01,Kelantan,P.026 Ketereh,5621,4325
+N.25 Kok Lanas,2022-01-01,Kelantan,P.026 Ketereh,4734,3672
+N.25 Kok Lanas,2024-01-01,Kelantan,P.026 Ketereh,4788,3937
+N.26 Bukit Panau,2019-01-01,Kelantan,P.027 Tanah Merah,5088,3740
+N.26 Bukit Panau,2022-01-01,Kelantan,P.027 Tanah Merah,4643,3228
+N.26 Bukit Panau,2024-01-01,Kelantan,P.027 Tanah Merah,6156,4380
+N.27 Gual Ipoh,2019-01-01,Kelantan,P.027 Tanah Merah,2710,2430
+N.27 Gual Ipoh,2022-01-01,Kelantan,P.027 Tanah Merah,2866,2496
+N.27 Gual Ipoh,2024-01-01,Kelantan,P.027 Tanah Merah,3605,3014
+N.28 Kemahang,2019-01-01,Kelantan,P.027 Tanah Merah,4136,3630
+N.28 Kemahang,2022-01-01,Kelantan,P.027 Tanah Merah,4310,3480
+N.28 Kemahang,2024-01-01,Kelantan,P.027 Tanah Merah,3668,2996
+N.29 Selising,2019-01-01,Kelantan,P.028 Pasir Puteh,4713,3530
+N.29 Selising,2022-01-01,Kelantan,P.028 Pasir Puteh,4509,3779
+N.29 Selising,2024-01-01,Kelantan,P.028 Pasir Puteh,4514,4433
+N.30 Limbongan,2019-01-01,Kelantan,P.028 Pasir Puteh,5447,3781
+N.30 Limbongan,2022-01-01,Kelantan,P.028 Pasir Puteh,5584,4065
+N.30 Limbongan,2024-01-01,Kelantan,P.028 Pasir Puteh,5475,5120
+N.31 Semerak,2019-01-01,Kelantan,P.028 Pasir Puteh,3730,2683
+N.31 Semerak,2022-01-01,Kelantan,P.028 Pasir Puteh,3971,3346
+N.31 Semerak,2024-01-01,Kelantan,P.028 Pasir Puteh,4684,4169
+N.32 Gaal,2019-01-01,Kelantan,P.028 Pasir Puteh,4011,3344
+N.32 Gaal,2022-01-01,Kelantan,P.028 Pasir Puteh,4217,2754
+N.32 Gaal,2024-01-01,Kelantan,P.028 Pasir Puteh,5328,4873
+N.33 Pulai Chondong,2019-01-01,Kelantan,P.029 Machang,4474,3516
+N.33 Pulai Chondong,2022-01-01,Kelantan,P.029 Machang,4015,2944
+N.33 Pulai Chondong,2024-01-01,Kelantan,P.029 Machang,4903,4088
+N.34 Temangan,2019-01-01,Kelantan,P.029 Machang,3829,3077
+N.34 Temangan,2022-01-01,Kelantan,P.029 Machang,4629,3338
+N.34 Temangan,2024-01-01,Kelantan,P.029 Machang,4993,4045
+N.35 Kemuning,2019-01-01,Kelantan,P.029 Machang,5496,4039
+N.35 Kemuning,2022-01-01,Kelantan,P.029 Machang,5545,3821
+N.35 Kemuning,2024-01-01,Kelantan,P.029 Machang,5659,4323
+N.36 Bukit Bunga,2019-01-01,Kelantan,P.030 Jeli,3469,2561
+N.36 Bukit Bunga,2022-01-01,Kelantan,P.030 Jeli,3637,2867
+N.36 Bukit Bunga,2024-01-01,Kelantan,P.030 Jeli,4723,3484
+N.37 Air Lanas,2019-01-01,Kelantan,P.030 Jeli,4105,3080
+N.37 Air Lanas,2022-01-01,Kelantan,P.030 Jeli,4070,2605
+N.37 Air Lanas,2024-01-01,Kelantan,P.030 Jeli,3617,2824
+N.38 Kuala Balah,2019-01-01,Kelantan,P.030 Jeli,3519,2760
+N.38 Kuala Balah,2022-01-01,Kelantan,P.030 Jeli,3633,3326
+N.38 Kuala Balah,2024-01-01,Kelantan,P.030 Jeli,4012,3146
+N.39 Mengkebang,2019-01-01,Kelantan,P.031 Kuala Krai,4107,3195
+N.39 Mengkebang,2022-01-01,Kelantan,P.031 Kuala Krai,3848,2695
+N.39 Mengkebang,2024-01-01,Kelantan,P.031 Kuala Krai,3758,2942
+N.40 Guchil,2019-01-01,Kelantan,P.031 Kuala Krai,4843,3491
+N.40 Guchil,2022-01-01,Kelantan,P.031 Kuala Krai,4747,3581
+N.40 Guchil,2024-01-01,Kelantan,P.031 Kuala Krai,4893,3791
+N.41 Manek Urai,2019-01-01,Kelantan,P.031 Kuala Krai,3061,2499
+N.41 Manek Urai,2022-01-01,Kelantan,P.031 Kuala Krai,3439,2713
+N.41 Manek Urai,2024-01-01,Kelantan,P.031 Kuala Krai,3033,2806
+N.42 Dabong,2019-01-01,Kelantan,P.031 Kuala Krai,2777,2180
+N.42 Dabong,2022-01-01,Kelantan,P.031 Kuala Krai,2427,1648
+N.42 Dabong,2024-01-01,Kelantan,P.031 Kuala Krai,3161,3080
+N.43 Nenggiri,2019-01-01,Kelantan,P.032 Gua Musang,2419,2069
+N.43 Nenggiri,2022-01-01,Kelantan,P.032 Gua Musang,3834,2972
+N.43 Nenggiri,2024-01-01,Kelantan,P.032 Gua Musang,3731,3308
+N.44 Paloh,2019-01-01,Kelantan,P.032 Gua Musang,3871,2867
+N.44 Paloh,2022-01-01,Kelantan,P.032 Gua Musang,5013,3901
+N.44 Paloh,2024-01-01,Kelantan,P.032 Gua Musang,5175,4169
+N.45 Galas,2019-01-01,Kelantan,P.032 Gua Musang,4311,3328
+N.45 Galas,2022-01-01,Kelantan,P.032 Gua Musang,4195,3176
+N.45 Galas,2024-01-01,Kelantan,P.032 Gua Musang,4571,4028
+N.01 Kuala Besut,2019-01-01,Terengganu,P.033 Besut,6136,4662
+N.01 Kuala Besut,2022-01-01,Terengganu,P.033 Besut,5259,4152
+N.01 Kuala Besut,2024-01-01,Terengganu,P.033 Besut,4805,3959
+N.02 Kota Putera,2019-01-01,Terengganu,P.033 Besut,6357,4609
+N.02 Kota Putera,2022-01-01,Terengganu,P.033 Besut,7798,5837
+N.02 Kota Putera,2024-01-01,Terengganu,P.033 Besut,7600,5441
+N.03 Jertih,2019-01-01,Terengganu,P.033 Besut,5857,4526
+N.03 Jertih,2022-01-01,Terengganu,P.033 Besut,6080,4535
+N.03 Jertih,2024-01-01,Terengganu,P.033 Besut,7388,6550
+N.04 Hulu Besut,2019-01-01,Terengganu,P.033 Besut,5594,4595
+N.04 Hulu Besut,2022-01-01,Terengganu,P.033 Besut,5583,4379
+N.04 Hulu Besut,2024-01-01,Terengganu,P.033 Besut,6367,6373
+N.05 Jabi,2019-01-01,Terengganu,P.034 Setiu,4563,4313
+N.05 Jabi,2022-01-01,Terengganu,P.034 Setiu,5859,4520
+N.05 Jabi,2024-01-01,Terengganu,P.034 Setiu,6767,5980
+N.06 Permaisuri,2019-01-01,Terengganu,P.034 Setiu,5586,4099
+N.06 Permaisuri,2022-01-01,Terengganu,P.034 Setiu,5931,4951
+N.06 Permaisuri,2024-01-01,Terengganu,P.034 Setiu,6267,6062
+N.07 Langkap,2019-01-01,Terengganu,P.034 Setiu,5624,4403
+N.07 Langkap,2022-01-01,Terengganu,P.034 Setiu,6134,5273
+N.07 Langkap,2024-01-01,Terengganu,P.034 Setiu,6507,6137
+N.08 Batu Rakit,2019-01-01,Terengganu,P.034 Setiu,6137,4943
+N.08 Batu Rakit,2022-01-01,Terengganu,P.034 Setiu,8306,7055
+N.08 Batu Rakit,2024-01-01,Terengganu,P.034 Setiu,9426,8378
+N.09 Tepuh,2019-01-01,Terengganu,P.035 Kuala Nerus,8166,7336
+N.09 Tepuh,2022-01-01,Terengganu,P.035 Kuala Nerus,8175,6765
+N.09 Tepuh,2024-01-01,Terengganu,P.035 Kuala Nerus,8127,7409
+N.10 Buluh Gading,2019-01-01,Terengganu,P.035 Kuala Nerus,6503,5004
+N.10 Buluh Gading,2022-01-01,Terengganu,P.035 Kuala Nerus,6974,5924
+N.10 Buluh Gading,2024-01-01,Terengganu,P.035 Kuala Nerus,6567,6379
+N.11 Seberang Takir,2019-01-01,Terengganu,P.035 Kuala Nerus,8073,6917
+N.11 Seberang Takir,2022-01-01,Terengganu,P.035 Kuala Nerus,7324,6192
+N.11 Seberang Takir,2024-01-01,Terengganu,P.035 Kuala Nerus,8937,7461
+N.12 Bukit Tunggal,2019-01-01,Terengganu,P.035 Kuala Nerus,7231,6537
+N.12 Bukit Tunggal,2022-01-01,Terengganu,P.035 Kuala Nerus,7737,6800
+N.12 Bukit Tunggal,2024-01-01,Terengganu,P.035 Kuala Nerus,5966,5260
+N.13 Wakaf Mempelam,2019-01-01,Terengganu,P.036 Kuala Terengganu,7228,6293
+N.13 Wakaf Mempelam,2022-01-01,Terengganu,P.036 Kuala Terengganu,8811,6399
+N.13 Wakaf Mempelam,2024-01-01,Terengganu,P.036 Kuala Terengganu,8829,7408
+N.14 Bandar,2019-01-01,Terengganu,P.036 Kuala Terengganu,5881,5198
+N.14 Bandar,2022-01-01,Terengganu,P.036 Kuala Terengganu,6313,5510
+N.14 Bandar,2024-01-01,Terengganu,P.036 Kuala Terengganu,6227,5955
+N.15 Ladang,2019-01-01,Terengganu,P.036 Kuala Terengganu,6489,5560
+N.15 Ladang,2022-01-01,Terengganu,P.036 Kuala Terengganu,6875,5337
+N.15 Ladang,2024-01-01,Terengganu,P.036 Kuala Terengganu,6271,5493
+N.16 Batu Buruk,2019-01-01,Terengganu,P.036 Kuala Terengganu,6689,5537
+N.16 Batu Buruk,2022-01-01,Terengganu,P.036 Kuala Terengganu,7228,5939
+N.16 Batu Buruk,2024-01-01,Terengganu,P.036 Kuala Terengganu,7804,6969
+N.17 Alur Limbat,2019-01-01,Terengganu,P.037 Marang,7595,6377
+N.17 Alur Limbat,2022-01-01,Terengganu,P.037 Marang,6736,5931
+N.17 Alur Limbat,2024-01-01,Terengganu,P.037 Marang,7081,6693
+N.18 Bukit Payung,2019-01-01,Terengganu,P.037 Marang,6252,5253
+N.18 Bukit Payung,2022-01-01,Terengganu,P.037 Marang,6876,5476
+N.18 Bukit Payung,2024-01-01,Terengganu,P.037 Marang,7492,6825
+N.19 Ru Rendang,2019-01-01,Terengganu,P.037 Marang,5989,5210
+N.19 Ru Rendang,2022-01-01,Terengganu,P.037 Marang,6303,5520
+N.19 Ru Rendang,2024-01-01,Terengganu,P.037 Marang,7132,6321
+N.20 Pengkalan Berangan,2019-01-01,Terengganu,P.037 Marang,5306,4627
+N.20 Pengkalan Berangan,2022-01-01,Terengganu,P.037 Marang,5996,5035
+N.20 Pengkalan Berangan,2024-01-01,Terengganu,P.037 Marang,6426,5908
+N.21 Telemung,2019-01-01,Terengganu,P.038 Hulu Terengganu,4916,4247
+N.21 Telemung,2022-01-01,Terengganu,P.038 Hulu Terengganu,5422,4742
+N.21 Telemung,2024-01-01,Terengganu,P.038 Hulu Terengganu,4605,4418
+N.22 Manir,2019-01-01,Terengganu,P.038 Hulu Terengganu,6518,5350
+N.22 Manir,2022-01-01,Terengganu,P.038 Hulu Terengganu,6991,5793
+N.22 Manir,2024-01-01,Terengganu,P.038 Hulu Terengganu,6603,6127
+N.23 Kuala Berang,2019-01-01,Terengganu,P.038 Hulu Terengganu,5577,4119
+N.23 Kuala Berang,2022-01-01,Terengganu,P.038 Hulu Terengganu,6484,5580
+N.23 Kuala Berang,2024-01-01,Terengganu,P.038 Hulu Terengganu,7782,7054
+N.24 Ajil,2019-01-01,Terengganu,P.038 Hulu Terengganu,5708,5395
+N.24 Ajil,2022-01-01,Terengganu,P.038 Hulu Terengganu,5672,5315
+N.24 Ajil,2024-01-01,Terengganu,P.038 Hulu Terengganu,6787,6564
+N.25 Bukit Besi,2019-01-01,Terengganu,P.039 Dungun,4891,4357
+N.25 Bukit Besi,2022-01-01,Terengganu,P.039 Dungun,6060,5591
+N.25 Bukit Besi,2024-01-01,Terengganu,P.039 Dungun,6058,5902
+N.26 Rantau Abang,2019-01-01,Terengganu,P.039 Dungun,7296,5692
+N.26 Rantau Abang,2022-01-01,Terengganu,P.039 Dungun,8109,6204
+N.26 Rantau Abang,2024-01-01,Terengganu,P.039 Dungun,6859,6138
+N.27 Sura,2019-01-01,Terengganu,P.039 Dungun,8731,7852
+N.27 Sura,2022-01-01,Terengganu,P.039 Dungun,8412,6517
+N.27 Sura,2024-01-01,Terengganu,P.039 Dungun,9220,7456
+N.28 Paka,2019-01-01,Terengganu,P.039 Dungun,7452,5774
+N.28 Paka,2022-01-01,Terengganu,P.039 Dungun,8152,6833
+N.28 Paka,2024-01-01,Terengganu,P.039 Dungun,8863,7896
+N.29 Kemasik,2019-01-01,Terengganu,P.040 Kemaman,10913,7018
+N.29 Kemasik,2022-01-01,Terengganu,P.040 Kemaman,10512,6717
+N.29 Kemasik,2024-01-01,Terengganu,P.040 Kemaman,10520,8029
+N.30 Kijal,2019-01-01,Terengganu,P.040 Kemaman,7908,6997
+N.30 Kijal,2022-01-01,Terengganu,P.040 Kemaman,7026,5546
+N.30 Kijal,2024-01-01,Terengganu,P.040 Kemaman,8180,7656
+N.31 Cukai,2019-01-01,Terengganu,P.040 Kemaman,7036,6592
+N.31 Cukai,2022-01-01,Terengganu,P.040 Kemaman,8631,6614
+N.31 Cukai,2024-01-01,Terengganu,P.040 Kemaman,9008,7356
+N.32 Air Putih,2019-01-01,Terengganu,P.040 Kemaman,6806,6255
+N.32 Air Putih,2022-01-01,Terengganu,P.040 Kemaman,7952,6676
+N.32 Air Putih,2024-01-01,Terengganu,P.040 Kemaman,8414,7744
+N.01 Penaga,2019-01-01,Pulau Pinang,P.041 Kepala Batas,5876,5512
+N.01 Penaga,2022-01-01,Pulau Pinang,P.041 Kepala Batas,5519,4949
+N.01 Penaga,2024-01-01,Pulau Pinang,P.041 Kepala Batas,6907,6048
+N.02 Bertam,2019-01-01,Pulau Pinang,P.041 Kepala Batas,6237,5704
+N.02 Bertam,2022-01-01,Pulau Pinang,P.041 Kepala Batas,6141,5232
+N.02 Bertam,2024-01-01,Pulau Pinang,P.041 Kepala Batas,8051,7393
+N.03 Pinang Tunggal,2019-01-01,Pulau Pinang,P.041 Kepala Batas,7036,5625
+N.03 Pinang Tunggal,2022-01-01,Pulau Pinang,P.041 Kepala Batas,7408,6123
+N.03 Pinang Tunggal,2024-01-01,Pulau Pinang,P.041 Kepala Batas,7713,6537
+N.04 Permatang Berangan,2019-01-01,Pulau Pinang,P.042 Tasek Gelugor,6505,6079
+N.04 Permatang Berangan,2022-01-01,Pulau Pinang,P.042 Tasek Gelugor,6683,6324
+N.04 Permatang Berangan,2024-01-01,Pulau Pinang,P.042 Tasek Gelugor,7331,6174
+N.05 Sungai Dua,2019-01-01,Pulau Pinang,P.042 Tasek Gelugor,6225,5644
+N.05 Sungai Dua,2022-01-01,Pulau Pinang,P.042 Tasek Gelugor,7308,6103
+N.05 Sungai Dua,2024-01-01,Pulau Pinang,P.042 Tasek Gelugor,6908,6062
+N.06 Telok Ayer Tawar,2019-01-01,Pulau Pinang,P.042 Tasek Gelugor,6635,5336
+N.06 Telok Ayer Tawar,2022-01-01,Pulau Pinang,P.042 Tasek Gelugor,9618,7312
+N.06 Telok Ayer Tawar,2024-01-01,Pulau Pinang,P.042 Tasek Gelugor,8662,6188
+N.07 Sungai Puyu,2019-01-01,Pulau Pinang,P.043 Bagan,6843,5901
+N.07 Sungai Puyu,2022-01-01,Pulau Pinang,P.043 Bagan,7856,6626
+N.07 Sungai Puyu,2024-01-01,Pulau Pinang,P.043 Bagan,8761,7091
+N.08 Bagan Jermal,2019-01-01,Pulau Pinang,P.043 Bagan,8084,4855
+N.08 Bagan Jermal,2022-01-01,Pulau Pinang,P.043 Bagan,7592,6232
+N.08 Bagan Jermal,2024-01-01,Pulau Pinang,P.043 Bagan,9338,8111
+N.09 Bagan Dalam,2019-01-01,Pulau Pinang,P.043 Bagan,8245,5578
+N.09 Bagan Dalam,2022-01-01,Pulau Pinang,P.043 Bagan,7815,6305
+N.09 Bagan Dalam,2024-01-01,Pulau Pinang,P.043 Bagan,9407,7138
+N.10 Seberang Jaya,2019-01-01,Pulau Pinang,P.044 Permatang Pauh,6822,5528
+N.10 Seberang Jaya,2022-01-01,Pulau Pinang,P.044 Permatang Pauh,8308,6499
+N.10 Seberang Jaya,2024-01-01,Pulau Pinang,P.044 Permatang Pauh,8018,6630
+N.11 Permatang Pasir,2019-01-01,Pulau Pinang,P.044 Permatang Pauh,5412,3653
+N.11 Permatang Pasir,2022-01-01,Pulau Pinang,P.044 Permatang Pauh,6168,4963
+N.11 Permatang Pasir,2024-01-01,Pulau Pinang,P.044 Permatang Pauh,7821,6530
+N.12 Penanti,2019-01-01,Pulau Pinang,P.044 Permatang Pauh,6100,5079
+N.12 Penanti,2022-01-01,Pulau Pinang,P.044 Permatang Pauh,5727,4515
+N.12 Penanti,2024-01-01,Pulau Pinang,P.044 Permatang Pauh,6113,5144
+N.13 Berapit,2019-01-01,Pulau Pinang,P.045 Bukit Mertajam,9474,6997
+N.13 Berapit,2022-01-01,Pulau Pinang,P.045 Bukit Mertajam,9349,7594
+N.13 Berapit,2024-01-01,Pulau Pinang,P.045 Bukit Mertajam,9582,7891
+N.14 Machang Bubuk,2019-01-01,Pulau Pinang,P.045 Bukit Mertajam,7074,5704
+N.14 Machang Bubuk,2022-01-01,Pulau Pinang,P.045 Bukit Mertajam,7632,5861
+N.14 Machang Bubuk,2024-01-01,Pulau Pinang,P.045 Bukit Mertajam,8901,7072
+N.15 Padang Lalang,2019-01-01,Pulau Pinang,P.045 Bukit Mertajam,8178,6380
+N.15 Padang Lalang,2022-01-01,Pulau Pinang,P.045 Bukit Mertajam,8382,6963
+N.15 Padang Lalang,2024-01-01,Pulau Pinang,P.045 Bukit Mertajam,7710,6656
+N.16 Perai,2019-01-01,Pulau Pinang,P.046 Batu Kawan,7751,5542
+N.16 Perai,2022-01-01,Pulau Pinang,P.046 Batu Kawan,8612,5866
+N.16 Perai,2024-01-01,Pulau Pinang,P.046 Batu Kawan,9405,8318
+N.17 Bukit Tengah,2019-01-01,Pulau Pinang,P.046 Batu Kawan,8140,6239
+N.17 Bukit Tengah,2022-01-01,Pulau Pinang,P.046 Batu Kawan,9295,7627
+N.17 Bukit Tengah,2024-01-01,Pulau Pinang,P.046 Batu Kawan,7867,6427
+N.18 Bukit Tambun,2019-01-01,Pulau Pinang,P.046 Batu Kawan,7278,6153
+N.18 Bukit Tambun,2022-01-01,Pulau Pinang,P.046 Batu Kawan,8452,6402
+N.18 Bukit Tambun,2024-01-01,Pulau Pinang,P.046 Batu Kawan,10027,7003
+N.19 Jawi,2019-01-01,Pulau Pinang,P.047 Nibong Tebal,6292,5486
+N.19 Jawi,2022-01-01,Pulau Pinang,P.047 Nibong Tebal,7362,5823
+N.19 Jawi,2024-01-01,Pulau Pinang,P.047 Nibong Tebal,8341,6872
+N.20 Sungai Bakap,2019-01-01,Pulau Pinang,P.047 Nibong Tebal,6273,5416
+N.20 Sungai Bakap,2022-01-01,Pulau Pinang,P.047 Nibong Tebal,7007,5868
+N.20 Sungai Bakap,2024-01-01,Pulau Pinang,P.047 Nibong Tebal,7316,7041
+N.21 Sungai Acheh,2019-01-01,Pulau Pinang,P.047 Nibong Tebal,7611,6702
+N.21 Sungai Acheh,2022-01-01,Pulau Pinang,P.047 Nibong Tebal,6608,5938
+N.21 Sungai Acheh,2024-01-01,Pulau Pinang,P.047 Nibong Tebal,6344,5439
+N.22 Tanjong Bunga,2019-01-01,Pulau Pinang,P.048 Bukit Bendera,8845,7228
+N.22 Tanjong Bunga,2022-01-01,Pulau Pinang,P.048 Bukit Bendera,11720,8550
+N.22 Tanjong Bunga,2024-01-01,Pulau Pinang,P.048 Bukit Bendera,11971,9670
+N.23 Air Putih,2019-01-01,Pulau Pinang,P.048 Bukit Bendera,9475,8183
+N.23 Air Putih,2022-01-01,Pulau Pinang,P.048 Bukit Bendera,10506,8406
+N.23 Air Putih,2024-01-01,Pulau Pinang,P.048 Bukit Bendera,8717,8092
+N.24 Kebun Bunga,2019-01-01,Pulau Pinang,P.048 Bukit Bendera,6452,4768
+N.24 Kebun Bunga,2022-01-01,Pulau Pinang,P.048 Bukit Bendera,9237,6053
+N.24 Kebun Bunga,2024-01-01,Pulau Pinang,P.048 Bukit Bendera,12731,6132
+N.25 Pulau Tikus,2019-01-01,Pulau Pinang,P.048 Bukit Bendera,13850,9583
+N.25 Pulau Tikus,2022-01-01,Pulau Pinang,P.048 Bukit Bendera,13244,8875
+N.25 Pulau Tikus,2024-01-01,Pulau Pinang,P.048 Bukit Bendera,16963,10532
+N.26 Padang Kota,2019-01-01,Pulau Pinang,P.049 Tanjong,6957,6081
+N.26 Padang Kota,2022-01-01,Pulau Pinang,P.049 Tanjong,6160,4997
+N.26 Padang Kota,2024-01-01,Pulau Pinang,P.049 Tanjong,13055,7487
+N.27 Pengkalan Kota,2019-01-01,Pulau Pinang,P.049 Tanjong,7084,5484
+N.27 Pengkalan Kota,2022-01-01,Pulau Pinang,P.049 Tanjong,5227,4814
+N.27 Pengkalan Kota,2024-01-01,Pulau Pinang,P.049 Tanjong,4212,3498
+N.28 Komtar,2019-01-01,Pulau Pinang,P.049 Tanjong,9437,7374
+N.28 Komtar,2022-01-01,Pulau Pinang,P.049 Tanjong,5890,5309
+N.28 Komtar,2024-01-01,Pulau Pinang,P.049 Tanjong,8313,7741
+N.29 Datok Keramat,2019-01-01,Pulau Pinang,P.050 Jelutong,6969,6864
+N.29 Datok Keramat,2022-01-01,Pulau Pinang,P.050 Jelutong,7116,6698
+N.29 Datok Keramat,2024-01-01,Pulau Pinang,P.050 Jelutong,8570,7560
+N.30 Sungai Pinang,2019-01-01,Pulau Pinang,P.050 Jelutong,7625,7260
+N.30 Sungai Pinang,2022-01-01,Pulau Pinang,P.050 Jelutong,6754,6100
+N.30 Sungai Pinang,2024-01-01,Pulau Pinang,P.050 Jelutong,8168,6965
+N.31 Batu Lancang,2019-01-01,Pulau Pinang,P.050 Jelutong,7913,6995
+N.31 Batu Lancang,2022-01-01,Pulau Pinang,P.050 Jelutong,8409,6958
+N.31 Batu Lancang,2024-01-01,Pulau Pinang,P.050 Jelutong,8377,7227
+N.32 Seri Delima,2019-01-01,Pulau Pinang,P.051 Bukit Gelugor,9658,7777
+N.32 Seri Delima,2022-01-01,Pulau Pinang,P.051 Bukit Gelugor,11335,8298
+N.32 Seri Delima,2024-01-01,Pulau Pinang,P.051 Bukit Gelugor,13295,9841
+N.33 Air Itam,2019-01-01,Pulau Pinang,P.051 Bukit Gelugor,6577,5533
+N.33 Air Itam,2022-01-01,Pulau Pinang,P.051 Bukit Gelugor,7048,6330
+N.33 Air Itam,2024-01-01,Pulau Pinang,P.051 Bukit Gelugor,7613,7054
+N.34 Paya Terubong,2019-01-01,Pulau Pinang,P.051 Bukit Gelugor,7986,6027
+N.34 Paya Terubong,2022-01-01,Pulau Pinang,P.051 Bukit Gelugor,7198,6276
+N.34 Paya Terubong,2024-01-01,Pulau Pinang,P.051 Bukit Gelugor,8414,6993
+N.35 Batu Uban,2019-01-01,Pulau Pinang,P.052 Bayan Baru,9430,7681
+N.35 Batu Uban,2022-01-01,Pulau Pinang,P.052 Bayan Baru,9525,7990
+N.35 Batu Uban,2024-01-01,Pulau Pinang,P.052 Bayan Baru,9675,8467
+N.36 Pantai Jerejak,2019-01-01,Pulau Pinang,P.052 Bayan Baru,9613,6952
+N.36 Pantai Jerejak,2022-01-01,Pulau Pinang,P.052 Bayan Baru,9728,7560
+N.36 Pantai Jerejak,2024-01-01,Pulau Pinang,P.052 Bayan Baru,9669,8250
+N.37 Batu Maung,2019-01-01,Pulau Pinang,P.052 Bayan Baru,7926,6111
+N.37 Batu Maung,2022-01-01,Pulau Pinang,P.052 Bayan Baru,10688,8006
+N.37 Batu Maung,2024-01-01,Pulau Pinang,P.052 Bayan Baru,10977,9313
+N.38 Bayan Lepas,2019-01-01,Pulau Pinang,P.053 Balik Pulau,8431,6981
+N.38 Bayan Lepas,2022-01-01,Pulau Pinang,P.053 Balik Pulau,9356,7377
+N.38 Bayan Lepas,2024-01-01,Pulau Pinang,P.053 Balik Pulau,11282,10159
+N.39 Pulau Betong,2019-01-01,Pulau Pinang,P.053 Balik Pulau,6665,5903
+N.39 Pulau Betong,2022-01-01,Pulau Pinang,P.053 Balik Pulau,6508,5638
+N.39 Pulau Betong,2024-01-01,Pulau Pinang,P.053 Balik Pulau,7748,7494
+N.40 Telok Bahang,2019-01-01,Pulau Pinang,P.053 Balik Pulau,6278,5381
+N.40 Telok Bahang,2022-01-01,Pulau Pinang,P.053 Balik Pulau,6945,5846
+N.40 Telok Bahang,2024-01-01,Pulau Pinang,P.053 Balik Pulau,7826,7023
+N.01 Pengkalan Hulu,2019-01-01,Perak,P.054 Gerik,5039,3733
+N.01 Pengkalan Hulu,2022-01-01,Perak,P.054 Gerik,4332,3567
+N.01 Pengkalan Hulu,2024-01-01,Perak,P.054 Gerik,5112,4487
+N.02 Temengor,2019-01-01,Perak,P.054 Gerik,5224,4478
+N.02 Temengor,2022-01-01,Perak,P.054 Gerik,7035,4315
+N.02 Temengor,2024-01-01,Perak,P.054 Gerik,4987,3736
+N.03 Kenering,2019-01-01,Perak,P.055 Lenggong,5039,3733
+N.03 Kenering,2022-01-01,Perak,P.055 Lenggong,3429,3117
+N.03 Kenering,2024-01-01,Perak,P.055 Lenggong,4414,3467
+N.04 Kota Tampan,2019-01-01,Perak,P.055 Lenggong,5224,4478
+N.04 Kota Tampan,2022-01-01,Perak,P.055 Lenggong,4354,2965
+N.04 Kota Tampan,2024-01-01,Perak,P.055 Lenggong,5409,3266
+N.05 Selama,2019-01-01,Perak,P.056 Larut,4981,3961
+N.05 Selama,2022-01-01,Perak,P.056 Larut,4424,3739
+N.05 Selama,2024-01-01,Perak,P.056 Larut,5384,4014
+N.06 Kubu Gajah,2019-01-01,Perak,P.056 Larut,3700,3299
+N.06 Kubu Gajah,2022-01-01,Perak,P.056 Larut,4468,3566
+N.06 Kubu Gajah,2024-01-01,Perak,P.056 Larut,3884,3315
+N.07 Batu Kurau,2019-01-01,Perak,P.056 Larut,6185,5818
+N.07 Batu Kurau,2022-01-01,Perak,P.056 Larut,4941,4000
+N.07 Batu Kurau,2024-01-01,Perak,P.056 Larut,4338,3741
+N.08 Titi Serong,2019-01-01,Perak,P.057 Parit Buntar,5958,4696
+N.08 Titi Serong,2022-01-01,Perak,P.057 Parit Buntar,5845,3850
+N.08 Titi Serong,2024-01-01,Perak,P.057 Parit Buntar,6231,4657
+N.09 Kuala Kurau,2019-01-01,Perak,P.057 Parit Buntar,5058,4412
+N.09 Kuala Kurau,2022-01-01,Perak,P.057 Parit Buntar,4604,4085
+N.09 Kuala Kurau,2024-01-01,Perak,P.057 Parit Buntar,5625,4771
+N.10 Alor Pongsu,2019-01-01,Perak,P.058 Bagan Serai,5330,4954
+N.10 Alor Pongsu,2022-01-01,Perak,P.058 Bagan Serai,6132,4099
+N.10 Alor Pongsu,2024-01-01,Perak,P.058 Bagan Serai,6007,5200
+N.11 Gunong Semanggol,2019-01-01,Perak,P.058 Bagan Serai,5474,4543
+N.11 Gunong Semanggol,2022-01-01,Perak,P.058 Bagan Serai,4845,4178
+N.11 Gunong Semanggol,2024-01-01,Perak,P.058 Bagan Serai,4558,3826
+N.12 Selinsing,2019-01-01,Perak,P.058 Bagan Serai,5631,4390
+N.12 Selinsing,2022-01-01,Perak,P.058 Bagan Serai,4715,3505
+N.12 Selinsing,2024-01-01,Perak,P.058 Bagan Serai,5274,4352
+N.13 Kuala Sepetang,2019-01-01,Perak,P.059 Bukit Gantang,4312,3812
+N.13 Kuala Sepetang,2022-01-01,Perak,P.059 Bukit Gantang,5555,3827
+N.13 Kuala Sepetang,2024-01-01,Perak,P.059 Bukit Gantang,6287,5648
+N.14 Changkat Jering,2019-01-01,Perak,P.059 Bukit Gantang,4856,3678
+N.14 Changkat Jering,2022-01-01,Perak,P.059 Bukit Gantang,4959,3909
+N.14 Changkat Jering,2024-01-01,Perak,P.059 Bukit Gantang,5409,3903
+N.15 Trong,2019-01-01,Perak,P.059 Bukit Gantang,4719,3691
+N.15 Trong,2022-01-01,Perak,P.059 Bukit Gantang,3807,3291
+N.15 Trong,2024-01-01,Perak,P.059 Bukit Gantang,5141,3821
+N.16 Kamunting,2019-01-01,Perak,P.060 Taiping,6434,4530
+N.16 Kamunting,2022-01-01,Perak,P.060 Taiping,6165,4730
+N.16 Kamunting,2024-01-01,Perak,P.060 Taiping,7430,5926
+N.17 Pokok Assam,2019-01-01,Perak,P.060 Taiping,5954,4500
+N.17 Pokok Assam,2022-01-01,Perak,P.060 Taiping,6019,4305
+N.17 Pokok Assam,2024-01-01,Perak,P.060 Taiping,7237,5196
+N.18 Aulong,2019-01-01,Perak,P.060 Taiping,5562,4920
+N.18 Aulong,2022-01-01,Perak,P.060 Taiping,5256,4083
+N.18 Aulong,2024-01-01,Perak,P.060 Taiping,5883,4860
+N.19 Chenderoh,2019-01-01,Perak,P.061 Padang Rengas,4595,4091
+N.19 Chenderoh,2022-01-01,Perak,P.061 Padang Rengas,4523,3807
+N.19 Chenderoh,2024-01-01,Perak,P.061 Padang Rengas,4098,3191
+N.20 Lubok Merbau,2019-01-01,Perak,P.061 Padang Rengas,8567,5233
+N.20 Lubok Merbau,2022-01-01,Perak,P.061 Padang Rengas,6123,4151
+N.20 Lubok Merbau,2024-01-01,Perak,P.061 Padang Rengas,7935,3724
+N.21 Lintang,2019-01-01,Perak,P.062 Sungai Siput,4412,3289
+N.21 Lintang,2022-01-01,Perak,P.062 Sungai Siput,5067,3512
+N.21 Lintang,2024-01-01,Perak,P.062 Sungai Siput,4410,3769
+N.22 Jalong,2019-01-01,Perak,P.062 Sungai Siput,4391,3602
+N.22 Jalong,2022-01-01,Perak,P.062 Sungai Siput,4672,3263
+N.22 Jalong,2024-01-01,Perak,P.062 Sungai Siput,5539,4477
+N.23 Manjoi,2019-01-01,Perak,P.063 Tambun,6669,5160
+N.23 Manjoi,2022-01-01,Perak,P.063 Tambun,6622,5193
+N.23 Manjoi,2024-01-01,Perak,P.063 Tambun,7554,5528
+N.24 Hulu Kinta,2019-01-01,Perak,P.063 Tambun,5396,4842
+N.24 Hulu Kinta,2022-01-01,Perak,P.063 Tambun,7525,6464
+N.24 Hulu Kinta,2024-01-01,Perak,P.063 Tambun,7929,5720
+N.25 Canning,2019-01-01,Perak,P.064 Ipoh Timor,6989,4169
+N.25 Canning,2022-01-01,Perak,P.064 Ipoh Timor,7658,5101
+N.25 Canning,2024-01-01,Perak,P.064 Ipoh Timor,9797,5843
+N.26 Tebing Tinggi,2019-01-01,Perak,P.064 Ipoh Timor,5519,4783
+N.26 Tebing Tinggi,2022-01-01,Perak,P.064 Ipoh Timor,5993,5191
+N.26 Tebing Tinggi,2024-01-01,Perak,P.064 Ipoh Timor,5432,4434
+N.27 Pasir Pinji,2019-01-01,Perak,P.064 Ipoh Timor,5932,4639
+N.27 Pasir Pinji,2022-01-01,Perak,P.064 Ipoh Timor,6638,4427
+N.27 Pasir Pinji,2024-01-01,Perak,P.064 Ipoh Timor,4704,3165
+N.28 Bercham,2019-01-01,Perak,P.065 Ipoh Barat,6106,4858
+N.28 Bercham,2022-01-01,Perak,P.065 Ipoh Barat,6014,4581
+N.28 Bercham,2024-01-01,Perak,P.065 Ipoh Barat,5103,4417
+N.29 Kepayang,2019-01-01,Perak,P.065 Ipoh Barat,14717,4466
+N.29 Kepayang,2022-01-01,Perak,P.065 Ipoh Barat,5781,4555
+N.29 Kepayang,2024-01-01,Perak,P.065 Ipoh Barat,8843,7335
+N.30 Buntong,2019-01-01,Perak,P.065 Ipoh Barat,5102,3578
+N.30 Buntong,2022-01-01,Perak,P.065 Ipoh Barat,5459,4322
+N.30 Buntong,2024-01-01,Perak,P.065 Ipoh Barat,5184,4619
+N.31 Jelapang,2019-01-01,Perak,P.066 Batu Gajah,4929,4094
+N.31 Jelapang,2022-01-01,Perak,P.066 Batu Gajah,5152,4033
+N.31 Jelapang,2024-01-01,Perak,P.066 Batu Gajah,5646,4623
+N.32 Menglembu,2019-01-01,Perak,P.066 Batu Gajah,4056,3258
+N.32 Menglembu,2022-01-01,Perak,P.066 Batu Gajah,4701,4026
+N.32 Menglembu,2024-01-01,Perak,P.066 Batu Gajah,5824,3943
+N.33 Tronoh,2019-01-01,Perak,P.066 Batu Gajah,4946,4563
+N.33 Tronoh,2022-01-01,Perak,P.066 Batu Gajah,5176,4896
+N.33 Tronoh,2024-01-01,Perak,P.066 Batu Gajah,7284,6310
+N.34 Bukit Chandan,2019-01-01,Perak,P.067 Kuala Kangsar,5651,4717
+N.34 Bukit Chandan,2022-01-01,Perak,P.067 Kuala Kangsar,5263,4538
+N.34 Bukit Chandan,2024-01-01,Perak,P.067 Kuala Kangsar,6205,4523
+N.35 Manong,2019-01-01,Perak,P.067 Kuala Kangsar,4098,3571
+N.35 Manong,2022-01-01,Perak,P.067 Kuala Kangsar,5350,3959
+N.35 Manong,2024-01-01,Perak,P.067 Kuala Kangsar,4531,3743
+N.36 Pengkalan Baharu,2019-01-01,Perak,P.068 Beruas,4438,2777
+N.36 Pengkalan Baharu,2022-01-01,Perak,P.068 Beruas,4725,3801
+N.36 Pengkalan Baharu,2024-01-01,Perak,P.068 Beruas,4726,4059
+N.37 Pantai Remis,2019-01-01,Perak,P.068 Beruas,4020,3678
+N.37 Pantai Remis,2022-01-01,Perak,P.068 Beruas,5348,4199
+N.37 Pantai Remis,2024-01-01,Perak,P.068 Beruas,5033,3966
+N.38 Astaka,2019-01-01,Perak,P.068 Beruas,7441,4977
+N.38 Astaka,2022-01-01,Perak,P.068 Beruas,6139,5172
+N.38 Astaka,2024-01-01,Perak,P.068 Beruas,6932,5547
+N.39 Belanja,2019-01-01,Perak,P.069 Parit,4028,3194
+N.39 Belanja,2022-01-01,Perak,P.069 Parit,3599,2906
+N.39 Belanja,2024-01-01,Perak,P.069 Parit,4445,3794
+N.40 Bota,2019-01-01,Perak,P.069 Parit,6650,5016
+N.40 Bota,2022-01-01,Perak,P.069 Parit,7184,5955
+N.40 Bota,2024-01-01,Perak,P.069 Parit,6942,5255
+N.41 Malim Nawar,2019-01-01,Perak,P.070 Kampar,5028,3135
+N.41 Malim Nawar,2022-01-01,Perak,P.070 Kampar,4527,4011
+N.41 Malim Nawar,2024-01-01,Perak,P.070 Kampar,5274,4294
+N.42 Keranji,2019-01-01,Perak,P.070 Kampar,4792,3941
+N.42 Keranji,2022-01-01,Perak,P.070 Kampar,4705,3858
+N.42 Keranji,2024-01-01,Perak,P.070 Kampar,5853,4388
+N.43 Tualang Sekah,2019-01-01,Perak,P.070 Kampar,4582,3212
+N.43 Tualang Sekah,2022-01-01,Perak,P.070 Kampar,5037,3984
+N.43 Tualang Sekah,2024-01-01,Perak,P.070 Kampar,4559,3664
+N.44 Sungai Rapat,2019-01-01,Perak,P.071 Gopeng,4795,4062
+N.44 Sungai Rapat,2022-01-01,Perak,P.071 Gopeng,6209,5379
+N.44 Sungai Rapat,2024-01-01,Perak,P.071 Gopeng,6239,4988
+N.45 Simpang Pulai,2019-01-01,Perak,P.071 Gopeng,6762,4988
+N.45 Simpang Pulai,2022-01-01,Perak,P.071 Gopeng,6830,5227
+N.45 Simpang Pulai,2024-01-01,Perak,P.071 Gopeng,7788,5992
+N.46 Teja,2019-01-01,Perak,P.071 Gopeng,4865,4066
+N.46 Teja,2022-01-01,Perak,P.071 Gopeng,6173,5526
+N.46 Teja,2024-01-01,Perak,P.071 Gopeng,5473,5145
+N.47 Chenderiang,2019-01-01,Perak,P.072 Tapah,6231,3681
+N.47 Chenderiang,2022-01-01,Perak,P.072 Tapah,5484,4068
+N.47 Chenderiang,2024-01-01,Perak,P.072 Tapah,5735,4668
+N.48 Ayer Kuning,2019-01-01,Perak,P.072 Tapah,4875,4014
+N.48 Ayer Kuning,2022-01-01,Perak,P.072 Tapah,4883,4033
+N.48 Ayer Kuning,2024-01-01,Perak,P.072 Tapah,5011,3851
+N.49 Sungai Manik,2019-01-01,Perak,P.073 Pasir Salak,3946,3357
+N.49 Sungai Manik,2022-01-01,Perak,P.073 Pasir Salak,4914,4230
+N.49 Sungai Manik,2024-01-01,Perak,P.073 Pasir Salak,4297,3769
+N.50 Kampong Gajah,2019-01-01,Perak,P.073 Pasir Salak,3641,3046
+N.50 Kampong Gajah,2022-01-01,Perak,P.073 Pasir Salak,4650,3911
+N.50 Kampong Gajah,2024-01-01,Perak,P.073 Pasir Salak,5739,4554
+N.51 Pasir Panjang,2019-01-01,Perak,P.074 Lumut,6873,5810
+N.51 Pasir Panjang,2022-01-01,Perak,P.074 Lumut,7439,6228
+N.51 Pasir Panjang,2024-01-01,Perak,P.074 Lumut,8086,6534
+N.52 Pangkor,2019-01-01,Perak,P.074 Lumut,5564,3869
+N.52 Pangkor,2022-01-01,Perak,P.074 Lumut,4342,3802
+N.52 Pangkor,2024-01-01,Perak,P.074 Lumut,4670,4416
+N.53 Rungkup,2019-01-01,Perak,P.075 Bagan Datuk,3606,3000
+N.53 Rungkup,2022-01-01,Perak,P.075 Bagan Datuk,4933,3501
+N.53 Rungkup,2024-01-01,Perak,P.075 Bagan Datuk,5161,3884
+N.54 Hutan Melintang,2019-01-01,Perak,P.075 Bagan Datuk,5996,4674
+N.54 Hutan Melintang,2022-01-01,Perak,P.075 Bagan Datuk,5270,4214
+N.54 Hutan Melintang,2024-01-01,Perak,P.075 Bagan Datuk,5448,4280
+N.55 Pasir Bedamar,2019-01-01,Perak,P.076 Teluk Intan,5234,3159
+N.55 Pasir Bedamar,2022-01-01,Perak,P.076 Teluk Intan,5568,3911
+N.55 Pasir Bedamar,2024-01-01,Perak,P.076 Teluk Intan,5702,4238
+N.56 Changkat Jong,2019-01-01,Perak,P.076 Teluk Intan,4926,3958
+N.56 Changkat Jong,2022-01-01,Perak,P.076 Teluk Intan,5145,4204
+N.56 Changkat Jong,2024-01-01,Perak,P.076 Teluk Intan,6360,4840
+N.57 Sungkai,2019-01-01,Perak,P.077 Tanjong Malim,6096,4599
+N.57 Sungkai,2022-01-01,Perak,P.077 Tanjong Malim,5116,3477
+N.57 Sungkai,2024-01-01,Perak,P.077 Tanjong Malim,5656,4495
+N.58 Slim,2019-01-01,Perak,P.077 Tanjong Malim,5318,3975
+N.58 Slim,2022-01-01,Perak,P.077 Tanjong Malim,4885,4379
+N.58 Slim,2024-01-01,Perak,P.077 Tanjong Malim,5605,3946
+N.59 Behrang,2019-01-01,Perak,P.077 Tanjong Malim,5587,3915
+N.59 Behrang,2022-01-01,Perak,P.077 Tanjong Malim,6345,5020
+N.59 Behrang,2024-01-01,Perak,P.077 Tanjong Malim,6360,5014
+N.01 Tanah Rata,2019-01-01,Pahang,P.078 Cameron Highlands,6582,5788
+N.01 Tanah Rata,2022-01-01,Pahang,P.078 Cameron Highlands,6265,5221
+N.01 Tanah Rata,2024-01-01,Pahang,P.078 Cameron Highlands,6895,5655
+N.02 Jelai,2019-01-01,Pahang,P.078 Cameron Highlands,4943,3755
+N.02 Jelai,2022-01-01,Pahang,P.078 Cameron Highlands,3862,3292
+N.02 Jelai,2024-01-01,Pahang,P.078 Cameron Highlands,4728,3650
+N.03 Padang Tengku,2019-01-01,Pahang,P.079 Lipis,4475,3628
+N.03 Padang Tengku,2022-01-01,Pahang,P.079 Lipis,5118,4204
+N.03 Padang Tengku,2024-01-01,Pahang,P.079 Lipis,5341,4603
+N.04 Cheka,2019-01-01,Pahang,P.079 Lipis,5006,3846
+N.04 Cheka,2022-01-01,Pahang,P.079 Lipis,5823,5072
+N.04 Cheka,2024-01-01,Pahang,P.079 Lipis,6131,5474
+N.05 Benta,2019-01-01,Pahang,P.079 Lipis,3775,3154
+N.05 Benta,2022-01-01,Pahang,P.079 Lipis,4782,3939
+N.05 Benta,2024-01-01,Pahang,P.079 Lipis,4607,4314
+N.06 Batu Talam,2019-01-01,Pahang,P.080 Raub,3965,3731
+N.06 Batu Talam,2022-01-01,Pahang,P.080 Raub,5270,4046
+N.06 Batu Talam,2024-01-01,Pahang,P.080 Raub,4207,3660
+N.07 Tras,2019-01-01,Pahang,P.080 Raub,5322,3948
+N.07 Tras,2022-01-01,Pahang,P.080 Raub,5217,4221
+N.07 Tras,2024-01-01,Pahang,P.080 Raub,6425,4452
+N.08 Dong,2019-01-01,Pahang,P.080 Raub,4158,3661
+N.08 Dong,2022-01-01,Pahang,P.080 Raub,6030,5143
+N.08 Dong,2024-01-01,Pahang,P.080 Raub,6610,4897
+N.09 Tahan,2019-01-01,Pahang,P.081 Jerantut,4292,3617
+N.09 Tahan,2022-01-01,Pahang,P.081 Jerantut,3975,3033
+N.09 Tahan,2024-01-01,Pahang,P.081 Jerantut,4602,4146
+N.10 Damak,2019-01-01,Pahang,P.081 Jerantut,4710,3937
+N.10 Damak,2022-01-01,Pahang,P.081 Jerantut,4837,3775
+N.10 Damak,2024-01-01,Pahang,P.081 Jerantut,5063,3872
+N.11 Pulau Tawar,2019-01-01,Pahang,P.081 Jerantut,4072,3518
+N.11 Pulau Tawar,2022-01-01,Pahang,P.081 Jerantut,4744,4282
+N.11 Pulau Tawar,2024-01-01,Pahang,P.081 Jerantut,5870,4790
+N.12 Beserah,2019-01-01,Pahang,P.082 Indera Mahkota,6581,4973
+N.12 Beserah,2022-01-01,Pahang,P.082 Indera Mahkota,7454,6294
+N.12 Beserah,2024-01-01,Pahang,P.082 Indera Mahkota,6440,5505
+N.13 Semambu,2019-01-01,Pahang,P.082 Indera Mahkota,8573,6769
+N.13 Semambu,2022-01-01,Pahang,P.082 Indera Mahkota,7457,5935
+N.13 Semambu,2024-01-01,Pahang,P.082 Indera Mahkota,8827,6608
+N.14 Teruntum,2019-01-01,Pahang,P.083 Kuantan,7634,6125
+N.14 Teruntum,2022-01-01,Pahang,P.083 Kuantan,7396,6777
+N.14 Teruntum,2024-01-01,Pahang,P.083 Kuantan,5652,5097
+N.15 Tanjung Lumpur,2019-01-01,Pahang,P.083 Kuantan,6720,6222
+N.15 Tanjung Lumpur,2022-01-01,Pahang,P.083 Kuantan,6642,5840
+N.15 Tanjung Lumpur,2024-01-01,Pahang,P.083 Kuantan,6358,5099
+N.16 Inderapura,2019-01-01,Pahang,P.083 Kuantan,5885,4603
+N.16 Inderapura,2022-01-01,Pahang,P.083 Kuantan,6131,4994
+N.16 Inderapura,2024-01-01,Pahang,P.083 Kuantan,6482,4986
+N.17 Sungai Lembing,2019-01-01,Pahang,P.084 Paya Besar,4286,3589
+N.17 Sungai Lembing,2022-01-01,Pahang,P.084 Paya Besar,6183,5279
+N.17 Sungai Lembing,2024-01-01,Pahang,P.084 Paya Besar,5968,5234
+N.18 Lepar,2019-01-01,Pahang,P.084 Paya Besar,6184,5071
+N.18 Lepar,2022-01-01,Pahang,P.084 Paya Besar,6005,5242
+N.18 Lepar,2024-01-01,Pahang,P.084 Paya Besar,7661,6228
+N.19 Panching,2019-01-01,Pahang,P.084 Paya Besar,6715,5343
+N.19 Panching,2022-01-01,Pahang,P.084 Paya Besar,6738,6005
+N.19 Panching,2024-01-01,Pahang,P.084 Paya Besar,6657,5578
+N.20 Pulau Manis,2019-01-01,Pahang,P.085 Pekan,5888,5096
+N.20 Pulau Manis,2022-01-01,Pahang,P.085 Pekan,6367,5916
+N.20 Pulau Manis,2024-01-01,Pahang,P.085 Pekan,5911,5211
+N.21 Peramu Jaya,2019-01-01,Pahang,P.085 Pekan,5560,4362
+N.21 Peramu Jaya,2022-01-01,Pahang,P.085 Pekan,5156,4249
+N.21 Peramu Jaya,2024-01-01,Pahang,P.085 Pekan,5481,5093
+N.22 Bebar,2019-01-01,Pahang,P.085 Pekan,3544,3370
+N.22 Bebar,2022-01-01,Pahang,P.085 Pekan,3997,3394
+N.22 Bebar,2024-01-01,Pahang,P.085 Pekan,4484,3443
+N.23 Chini,2019-01-01,Pahang,P.085 Pekan,5587,4559
+N.23 Chini,2022-01-01,Pahang,P.085 Pekan,4656,3950
+N.23 Chini,2024-01-01,Pahang,P.085 Pekan,5191,4681
+N.24 Luit,2019-01-01,Pahang,P.086 Maran,4271,3344
+N.24 Luit,2022-01-01,Pahang,P.086 Maran,4895,4325
+N.24 Luit,2024-01-01,Pahang,P.086 Maran,3812,3571
+N.25 Kuala Sentul,2019-01-01,Pahang,P.086 Maran,4492,4052
+N.25 Kuala Sentul,2022-01-01,Pahang,P.086 Maran,4466,3734
+N.25 Kuala Sentul,2024-01-01,Pahang,P.086 Maran,4933,4044
+N.26 Chenor,2019-01-01,Pahang,P.086 Maran,4438,3617
+N.26 Chenor,2022-01-01,Pahang,P.086 Maran,4833,4008
+N.26 Chenor,2024-01-01,Pahang,P.086 Maran,5317,4381
+N.27 Jenderak,2019-01-01,Pahang,P.087 Kuala Krau,4127,3856
+N.27 Jenderak,2022-01-01,Pahang,P.087 Kuala Krau,4439,3840
+N.27 Jenderak,2024-01-01,Pahang,P.087 Kuala Krau,3942,3562
+N.28 Kerdau,2019-01-01,Pahang,P.087 Kuala Krau,5059,3613
+N.28 Kerdau,2022-01-01,Pahang,P.087 Kuala Krau,5793,5132
+N.28 Kerdau,2024-01-01,Pahang,P.087 Kuala Krau,5582,4938
+N.29 Jengka,2019-01-01,Pahang,P.087 Kuala Krau,5161,3834
+N.29 Jengka,2022-01-01,Pahang,P.087 Kuala Krau,5415,4623
+N.29 Jengka,2024-01-01,Pahang,P.087 Kuala Krau,5465,4895
+N.30 Mentakab,2019-01-01,Pahang,P.088 Temerloh,5283,4120
+N.30 Mentakab,2022-01-01,Pahang,P.088 Temerloh,5317,4343
+N.30 Mentakab,2024-01-01,Pahang,P.088 Temerloh,5749,4657
+N.31 Lanchang,2019-01-01,Pahang,P.088 Temerloh,4960,4278
+N.31 Lanchang,2022-01-01,Pahang,P.088 Temerloh,4649,4144
+N.31 Lanchang,2024-01-01,Pahang,P.088 Temerloh,5103,4659
+N.32 Kuala Semantan,2019-01-01,Pahang,P.088 Temerloh,5580,4335
+N.32 Kuala Semantan,2022-01-01,Pahang,P.088 Temerloh,5501,4450
+N.32 Kuala Semantan,2024-01-01,Pahang,P.088 Temerloh,6122,4704
+N.33 Bilut,2019-01-01,Pahang,P.089 Bentong,5121,4335
+N.33 Bilut,2022-01-01,Pahang,P.089 Bentong,5238,4464
+N.33 Bilut,2024-01-01,Pahang,P.089 Bentong,6243,4473
+N.34 Ketari,2019-01-01,Pahang,P.089 Bentong,5620,4254
+N.34 Ketari,2022-01-01,Pahang,P.089 Bentong,6115,5081
+N.34 Ketari,2024-01-01,Pahang,P.089 Bentong,7046,5883
+N.35 Sabai,2019-01-01,Pahang,P.089 Bentong,4947,4092
+N.35 Sabai,2022-01-01,Pahang,P.089 Bentong,4739,4032
+N.35 Sabai,2024-01-01,Pahang,P.089 Bentong,6288,5498
+N.36 Pelangai,2019-01-01,Pahang,P.089 Bentong,4253,4210
+N.36 Pelangai,2022-01-01,Pahang,P.089 Bentong,5536,5115
+N.36 Pelangai,2024-01-01,Pahang,P.089 Bentong,4531,4352
+N.37 Guai,2019-01-01,Pahang,P.090 Bera,5073,4045
+N.37 Guai,2022-01-01,Pahang,P.090 Bera,4472,3840
+N.37 Guai,2024-01-01,Pahang,P.090 Bera,5381,5052
+N.38 Triang,2019-01-01,Pahang,P.090 Bera,4379,3579
+N.38 Triang,2022-01-01,Pahang,P.090 Bera,4570,3839
+N.38 Triang,2024-01-01,Pahang,P.090 Bera,5047,4242
+N.39 Kemayan,2019-01-01,Pahang,P.090 Bera,4451,3567
+N.39 Kemayan,2022-01-01,Pahang,P.090 Bera,4675,3910
+N.39 Kemayan,2024-01-01,Pahang,P.090 Bera,4452,3855
+N.40 Bukit Ibam,2019-01-01,Pahang,P.091 Rompin,4421,3899
+N.40 Bukit Ibam,2022-01-01,Pahang,P.091 Rompin,5363,4095
+N.40 Bukit Ibam,2024-01-01,Pahang,P.091 Rompin,5640,5304
+N.41 Muadzam Shah,2019-01-01,Pahang,P.091 Rompin,4460,3536
+N.41 Muadzam Shah,2022-01-01,Pahang,P.091 Rompin,4740,3719
+N.41 Muadzam Shah,2024-01-01,Pahang,P.091 Rompin,5861,4752
+N.42 Tioman,2019-01-01,Pahang,P.091 Rompin,4947,3558
+N.42 Tioman,2022-01-01,Pahang,P.091 Rompin,5278,4426
+N.42 Tioman,2024-01-01,Pahang,P.091 Rompin,4979,4322
+N.01 Sungai Air Tawar,2019-01-01,Selangor,P.092 Sabak Bernam,4315,3105
+N.01 Sungai Air Tawar,2022-01-01,Selangor,P.092 Sabak Bernam,6495,5934
+N.01 Sungai Air Tawar,2024-01-01,Selangor,P.092 Sabak Bernam,6701,6641
+N.02 Sabak,2019-01-01,Selangor,P.092 Sabak Bernam,4548,3523
+N.02 Sabak,2022-01-01,Selangor,P.092 Sabak Bernam,6951,4831
+N.02 Sabak,2024-01-01,Selangor,P.092 Sabak Bernam,7390,6850
+N.03 Sungai Panjang,2019-01-01,Selangor,P.093 Sungai Besar,7201,5098
+N.03 Sungai Panjang,2022-01-01,Selangor,P.093 Sungai Besar,6864,5351
+N.03 Sungai Panjang,2024-01-01,Selangor,P.093 Sungai Besar,8084,7387
+N.04 Sekinchan,2019-01-01,Selangor,P.093 Sungai Besar,6828,5250
+N.04 Sekinchan,2022-01-01,Selangor,P.093 Sungai Besar,7335,6241
+N.04 Sekinchan,2024-01-01,Selangor,P.093 Sungai Besar,9765,7695
+N.05 Hulu Bernam,2019-01-01,Selangor,P.094 Hulu Selangor,6176,5379
+N.05 Hulu Bernam,2022-01-01,Selangor,P.094 Hulu Selangor,10640,10222
+N.05 Hulu Bernam,2024-01-01,Selangor,P.094 Hulu Selangor,9221,7659
+N.06 Kuala Kubu Baharu,2019-01-01,Selangor,P.094 Hulu Selangor,7212,5497
+N.06 Kuala Kubu Baharu,2022-01-01,Selangor,P.094 Hulu Selangor,8276,7188
+N.06 Kuala Kubu Baharu,2024-01-01,Selangor,P.094 Hulu Selangor,8098,8090
+N.07 Batang Kali,2019-01-01,Selangor,P.094 Hulu Selangor,7965,6752
+N.07 Batang Kali,2022-01-01,Selangor,P.094 Hulu Selangor,8590,7625
+N.07 Batang Kali,2024-01-01,Selangor,P.094 Hulu Selangor,9972,8822
+N.08 Sungai Burong,2019-01-01,Selangor,P.095 Tanjong Karang,5334,3921
+N.08 Sungai Burong,2022-01-01,Selangor,P.095 Tanjong Karang,6910,6083
+N.08 Sungai Burong,2024-01-01,Selangor,P.095 Tanjong Karang,6514,5786
+N.09 Permatang,2019-01-01,Selangor,P.095 Tanjong Karang,6285,4534
+N.09 Permatang,2022-01-01,Selangor,P.095 Tanjong Karang,7425,5817
+N.09 Permatang,2024-01-01,Selangor,P.095 Tanjong Karang,8895,7603
+N.10 Bukit Melawati,2019-01-01,Selangor,P.096 Kuala Selangor,6003,4876
+N.10 Bukit Melawati,2022-01-01,Selangor,P.096 Kuala Selangor,8002,7453
+N.10 Bukit Melawati,2024-01-01,Selangor,P.096 Kuala Selangor,7034,6201
+N.11 Ijok,2019-01-01,Selangor,P.096 Kuala Selangor,7387,4850
+N.11 Ijok,2022-01-01,Selangor,P.096 Kuala Selangor,7174,5322
+N.11 Ijok,2024-01-01,Selangor,P.096 Kuala Selangor,9870,6423
+N.12 Jeram,2019-01-01,Selangor,P.096 Kuala Selangor,8059,6572
+N.12 Jeram,2022-01-01,Selangor,P.096 Kuala Selangor,10984,8601
+N.12 Jeram,2024-01-01,Selangor,P.096 Kuala Selangor,11563,8533
+N.13 Kuang,2019-01-01,Selangor,P.097 Selayang,9354,7970
+N.13 Kuang,2022-01-01,Selangor,P.097 Selayang,11619,9270
+N.13 Kuang,2024-01-01,Selangor,P.097 Selayang,13600,12863
+N.14 Rawang,2019-01-01,Selangor,P.097 Selayang,9328,7019
+N.14 Rawang,2022-01-01,Selangor,P.097 Selayang,11652,8700
+N.14 Rawang,2024-01-01,Selangor,P.097 Selayang,11092,10119
+N.15 Taman Templer,2019-01-01,Selangor,P.097 Selayang,9918,8284
+N.15 Taman Templer,2022-01-01,Selangor,P.097 Selayang,10134,8194
+N.15 Taman Templer,2024-01-01,Selangor,P.097 Selayang,9287,8626
+N.16 Sungai Tua,2019-01-01,Selangor,P.098 Gombak,11782,8010
+N.16 Sungai Tua,2022-01-01,Selangor,P.098 Gombak,12993,11253
+N.16 Sungai Tua,2024-01-01,Selangor,P.098 Gombak,13941,8808
+N.17 Gombak Setia,2019-01-01,Selangor,P.098 Gombak,9362,7520
+N.17 Gombak Setia,2022-01-01,Selangor,P.098 Gombak,10256,8842
+N.17 Gombak Setia,2024-01-01,Selangor,P.098 Gombak,13735,13016
+N.18 Hulu Kelang,2019-01-01,Selangor,P.098 Gombak,14549,10873
+N.18 Hulu Kelang,2022-01-01,Selangor,P.098 Gombak,20297,17928
+N.18 Hulu Kelang,2024-01-01,Selangor,P.098 Gombak,13149,9556
+N.19 Bukit Antarabangsa,2019-01-01,Selangor,P.099 Ampang,13605,9888
+N.19 Bukit Antarabangsa,2022-01-01,Selangor,P.099 Ampang,17443,10969
+N.19 Bukit Antarabangsa,2024-01-01,Selangor,P.099 Ampang,19722,12635
+N.20 Lembah Jaya,2019-01-01,Selangor,P.099 Ampang,13574,8110
+N.20 Lembah Jaya,2022-01-01,Selangor,P.099 Ampang,10387,9646
+N.20 Lembah Jaya,2024-01-01,Selangor,P.099 Ampang,12160,10823
+N.21 Pandan Indah,2019-01-01,Selangor,P.100 Pandan,9002,7620
+N.21 Pandan Indah,2022-01-01,Selangor,P.100 Pandan,10814,10169
+N.21 Pandan Indah,2024-01-01,Selangor,P.100 Pandan,12110,11181
+N.22 Teratai,2019-01-01,Selangor,P.100 Pandan,9814,8838
+N.22 Teratai,2022-01-01,Selangor,P.100 Pandan,14497,11616
+N.22 Teratai,2024-01-01,Selangor,P.100 Pandan,11739,10584
+N.23 Dusun Tua,2019-01-01,Selangor,P.101 Hulu Langat,10611,9248
+N.23 Dusun Tua,2022-01-01,Selangor,P.101 Hulu Langat,14127,12519
+N.23 Dusun Tua,2024-01-01,Selangor,P.101 Hulu Langat,12717,11089
+N.24 Semenyih,2019-01-01,Selangor,P.101 Hulu Langat,10097,8969
+N.24 Semenyih,2022-01-01,Selangor,P.101 Hulu Langat,11642,11088
+N.24 Semenyih,2024-01-01,Selangor,P.101 Hulu Langat,14914,11681
+N.25 Kajang,2019-01-01,Selangor,P.102 Bangi,9805,8127
+N.25 Kajang,2022-01-01,Selangor,P.102 Bangi,16648,11835
+N.25 Kajang,2024-01-01,Selangor,P.102 Bangi,14062,12942
+N.26 Sungai Ramal,2019-01-01,Selangor,P.102 Bangi,11127,8681
+N.26 Sungai Ramal,2022-01-01,Selangor,P.102 Bangi,13052,11135
+N.26 Sungai Ramal,2024-01-01,Selangor,P.102 Bangi,17280,12655
+N.27 Balakong,2019-01-01,Selangor,P.102 Bangi,9692,8209
+N.27 Balakong,2022-01-01,Selangor,P.102 Bangi,13459,11382
+N.27 Balakong,2024-01-01,Selangor,P.102 Bangi,13346,10945
+N.28 Seri Kembangan,2019-01-01,Selangor,P.103 Puchong,11412,9111
+N.28 Seri Kembangan,2022-01-01,Selangor,P.103 Puchong,11490,9667
+N.28 Seri Kembangan,2024-01-01,Selangor,P.103 Puchong,13479,10825
+N.29 Seri Serdang,2019-01-01,Selangor,P.103 Puchong,9589,6902
+N.29 Seri Serdang,2022-01-01,Selangor,P.103 Puchong,11655,9275
+N.29 Seri Serdang,2024-01-01,Selangor,P.103 Puchong,10553,8603
+N.30 Kinrara,2019-01-01,Selangor,P.104 Subang,12816,9870
+N.44 Jemoreng,2022-01-01,Sarawak,P.207 Igan,4146,3210
+N.44 Jemoreng,2024-01-01,Sarawak,P.207 Igan,4676,4317
+N.45 Repok,2019-01-01,Sarawak,P.208 Sarikei,5143,3743
+N.45 Repok,2022-01-01,Sarawak,P.208 Sarikei,6319,4244
+N.45 Repok,2024-01-01,Sarawak,P.208 Sarikei,6441,5162
+N.46 Meradong,2019-01-01,Sarawak,P.208 Sarikei,4050,2779
+N.46 Meradong,2022-01-01,Sarawak,P.208 Sarikei,3974,3019
+N.46 Meradong,2024-01-01,Sarawak,P.208 Sarikei,4219,3540
+N.47 Pakan,2019-01-01,Sarawak,P.209 Julau,3166,2678
+N.47 Pakan,2022-01-01,Sarawak,P.209 Julau,3677,3363
+N.47 Pakan,2024-01-01,Sarawak,P.209 Julau,4303,3631
+N.48 Meluan,2019-01-01,Sarawak,P.209 Julau,3524,2387
+N.48 Meluan,2022-01-01,Sarawak,P.209 Julau,3615,2715
+N.48 Meluan,2024-01-01,Sarawak,P.209 Julau,4363,3264
+N.49 Ngemah,2019-01-01,Sarawak,P.210 Kanowit,2338,1940
+N.49 Ngemah,2022-01-01,Sarawak,P.210 Kanowit,3551,2566
+N.49 Ngemah,2024-01-01,Sarawak,P.210 Kanowit,2747,3161
+N.50 Machan,2019-01-01,Sarawak,P.210 Kanowit,4178,3107
+N.50 Machan,2022-01-01,Sarawak,P.210 Kanowit,3873,2740
+N.50 Machan,2024-01-01,Sarawak,P.210 Kanowit,4756,3782
+N.51 Bukit Assek,2019-01-01,Sarawak,P.211 Lanang,5395,4013
+N.51 Bukit Assek,2022-01-01,Sarawak,P.211 Lanang,5757,4247
+N.51 Bukit Assek,2024-01-01,Sarawak,P.211 Lanang,5259,4808
+N.52 Dudong,2019-01-01,Sarawak,P.211 Lanang,5855,4879
+N.52 Dudong,2022-01-01,Sarawak,P.211 Lanang,6573,5405
+N.52 Dudong,2024-01-01,Sarawak,P.211 Lanang,6479,5454
+N.53 Bawang Assan,2019-01-01,Sarawak,P.212 Sibu,3095,2589
+N.53 Bawang Assan,2022-01-01,Sarawak,P.212 Sibu,4140,3317
+N.53 Bawang Assan,2024-01-01,Sarawak,P.212 Sibu,5010,4254
+N.54 Pelawan,2019-01-01,Sarawak,P.212 Sibu,7896,6380
+N.54 Pelawan,2022-01-01,Sarawak,P.212 Sibu,8206,6357
+N.54 Pelawan,2024-01-01,Sarawak,P.212 Sibu,8172,6580
+N.55 Nangka,2019-01-01,Sarawak,P.212 Sibu,6476,5248
+N.55 Nangka,2022-01-01,Sarawak,P.212 Sibu,7263,5834
+N.55 Nangka,2024-01-01,Sarawak,P.212 Sibu,8083,7103
+N.56 Dalat,2019-01-01,Sarawak,P.213 Mukah,5143,3848
+N.56 Dalat,2022-01-01,Sarawak,P.213 Mukah,5115,4420
+N.56 Dalat,2024-01-01,Sarawak,P.213 Mukah,4938,4289
+N.57 Tellian,2019-01-01,Sarawak,P.213 Mukah,5687,4572
+N.57 Tellian,2022-01-01,Sarawak,P.213 Mukah,6003,4362
+N.57 Tellian,2024-01-01,Sarawak,P.213 Mukah,7304,6513
+N.58 Balingian,2019-01-01,Sarawak,P.213 Mukah,4068,3122
+N.58 Balingian,2022-01-01,Sarawak,P.213 Mukah,5926,4645
+N.58 Balingian,2024-01-01,Sarawak,P.213 Mukah,6013,5015
+N.59 Tamin,2019-01-01,Sarawak,P.214 Selangau,3492,2685
+N.59 Tamin,2022-01-01,Sarawak,P.214 Selangau,4292,3214
+N.59 Tamin,2024-01-01,Sarawak,P.214 Selangau,4863,4171
+N.60 Kakus,2019-01-01,Sarawak,P.214 Selangau,4892,4026
+N.60 Kakus,2022-01-01,Sarawak,P.214 Selangau,5203,4313
+N.60 Kakus,2024-01-01,Sarawak,P.214 Selangau,5618,4588
+N.61 Pelagus,2019-01-01,Sarawak,P.215 Kapit,4186,3192
+N.61 Pelagus,2022-01-01,Sarawak,P.215 Kapit,3941,3172
+N.61 Pelagus,2024-01-01,Sarawak,P.215 Kapit,3794,3131
+N.62 Katibas,2019-01-01,Sarawak,P.215 Kapit,3443,2662
+N.62 Katibas,2022-01-01,Sarawak,P.215 Kapit,3477,2926
+N.62 Katibas,2024-01-01,Sarawak,P.215 Kapit,4157,3080
+N.63 Bukit Goram,2019-01-01,Sarawak,P.215 Kapit,4554,3288
+N.63 Bukit Goram,2022-01-01,Sarawak,P.215 Kapit,4447,3237
+N.63 Bukit Goram,2024-01-01,Sarawak,P.215 Kapit,4514,3312
+N.64 Baleh,2019-01-01,Sarawak,P.216 Hulu Rajang,4452,3594
+N.64 Baleh,2022-01-01,Sarawak,P.216 Hulu Rajang,3286,2801
+N.64 Baleh,2024-01-01,Sarawak,P.216 Hulu Rajang,4009,2641
+N.65 Belaga,2019-01-01,Sarawak,P.216 Hulu Rajang,4676,4169
+N.65 Belaga,2022-01-01,Sarawak,P.216 Hulu Rajang,3480,2428
+N.65 Belaga,2024-01-01,Sarawak,P.216 Hulu Rajang,4397,3667
+N.66 Murum,2019-01-01,Sarawak,P.216 Hulu Rajang,4009,3376
+N.66 Murum,2022-01-01,Sarawak,P.216 Hulu Rajang,4620,4019
+N.66 Murum,2024-01-01,Sarawak,P.216 Hulu Rajang,5504,4670
+N.67 Jepak,2019-01-01,Sarawak,P.217 Bintulu,4986,4679
+N.67 Jepak,2022-01-01,Sarawak,P.217 Bintulu,6426,5478
+N.67 Jepak,2024-01-01,Sarawak,P.217 Bintulu,7698,5713
+N.68 Tanjong Batu,2019-01-01,Sarawak,P.217 Bintulu,9727,9244
+N.68 Tanjong Batu,2022-01-01,Sarawak,P.217 Bintulu,11967,10617
+N.68 Tanjong Batu,2024-01-01,Sarawak,P.217 Bintulu,11489,10211
+N.69 Kemena,2019-01-01,Sarawak,P.217 Bintulu,4835,3704
+N.69 Kemena,2022-01-01,Sarawak,P.217 Bintulu,6404,5214
+N.69 Kemena,2024-01-01,Sarawak,P.217 Bintulu,5423,4470
+N.70 Samalaju,2019-01-01,Sarawak,P.217 Bintulu,7901,6387
+N.70 Samalaju,2022-01-01,Sarawak,P.217 Bintulu,8083,6913
+N.70 Samalaju,2024-01-01,Sarawak,P.217 Bintulu,10228,7306
+N.71 Bekenu,2019-01-01,Sarawak,P.218 Sibuti,5828,5086
+N.71 Bekenu,2022-01-01,Sarawak,P.218 Sibuti,5630,4639
+N.71 Bekenu,2024-01-01,Sarawak,P.218 Sibuti,7204,6150
+N.72 Lambir,2019-01-01,Sarawak,P.218 Sibuti,5836,4697
+N.72 Lambir,2022-01-01,Sarawak,P.218 Sibuti,7106,5877
+N.72 Lambir,2024-01-01,Sarawak,P.218 Sibuti,6597,5531
+N.73 Piasau,2019-01-01,Sarawak,P.219 Miri,8313,6212
+N.73 Piasau,2022-01-01,Sarawak,P.219 Miri,9236,7560
+N.73 Piasau,2024-01-01,Sarawak,P.219 Miri,9593,8329
+N.74 Pujut,2019-01-01,Sarawak,P.219 Miri,7487,6210
+N.74 Pujut,2022-01-01,Sarawak,P.219 Miri,8014,6423
+N.74 Pujut,2024-01-01,Sarawak,P.219 Miri,8181,6457
+N.75 Senadin,2019-01-01,Sarawak,P.219 Miri,7432,6148
+N.75 Senadin,2022-01-01,Sarawak,P.219 Miri,7613,6182
+N.75 Senadin,2024-01-01,Sarawak,P.219 Miri,8134,6935
+N.76 Marudi,2019-01-01,Sarawak,P.220 Baram,4521,3375
+N.76 Marudi,2022-01-01,Sarawak,P.220 Baram,5237,4355
+N.76 Marudi,2024-01-01,Sarawak,P.220 Baram,5186,4478
+N.77 Telang Usan,2019-01-01,Sarawak,P.220 Baram,4339,3194
+N.77 Telang Usan,2022-01-01,Sarawak,P.220 Baram,4694,3870
+N.77 Telang Usan,2024-01-01,Sarawak,P.220 Baram,4795,4281
+N.78 Mulu,2019-01-01,Sarawak,P.220 Baram,4054,2868
+N.78 Mulu,2022-01-01,Sarawak,P.220 Baram,5382,4234
+N.78 Mulu,2024-01-01,Sarawak,P.220 Baram,5066,4369
+N.79 Bukit Kota,2019-01-01,Sarawak,P.221 Limbang,6187,4861
+N.79 Bukit Kota,2022-01-01,Sarawak,P.221 Limbang,6018,5080
+N.79 Bukit Kota,2024-01-01,Sarawak,P.221 Limbang,5519,4380
+N.80 Batu Danau,2019-01-01,Sarawak,P.221 Limbang,4797,3670
+N.80 Batu Danau,2022-01-01,Sarawak,P.221 Limbang,3542,3034
+N.80 Batu Danau,2024-01-01,Sarawak,P.221 Limbang,4284,3304
+N.81 Ba'kelalan,2019-01-01,Sarawak,P.222 Lawas,3299,2829
+N.81 Ba'kelalan,2022-01-01,Sarawak,P.222 Lawas,2914,2601
+N.81 Ba'kelalan,2024-01-01,Sarawak,P.222 Lawas,3695,2965
+N.82 Bukit Sari,2019-01-01,Sarawak,P.222 Lawas,5753,4257
+N.82 Bukit Sari,2022-01-01,Sarawak,P.222 Lawas,5462,3794
+N.82 Bukit Sari,2024-01-01,Sarawak,P.222 Lawas,5610,4500
+N.35 Kampung Tunku,2022-01-01,Selangor,P.106 Damansara,13103,9652
+N.35 Kampung Tunku,2024-01-01,Selangor,P.106 Damansara,12864,6854
+N.36 Bandar Utama,2019-01-01,Selangor,P.106 Damansara,15351,12533
+N.36 Bandar Utama,2022-01-01,Selangor,P.106 Damansara,14458,12426
+N.36 Bandar Utama,2024-01-01,Selangor,P.106 Damansara,15492,12780
+N.37 Bukit Lanjan,2019-01-01,Selangor,P.106 Damansara,11321,8174
+N.37 Bukit Lanjan,2022-01-01,Selangor,P.106 Damansara,12482,9844
+N.37 Bukit Lanjan,2024-01-01,Selangor,P.106 Damansara,12803,10568
+N.38 Paya Jaras,2019-01-01,Selangor,P.107 Sungai Buloh,8758,6554
+N.38 Paya Jaras,2022-01-01,Selangor,P.107 Sungai Buloh,9773,8057
+N.38 Paya Jaras,2024-01-01,Selangor,P.107 Sungai Buloh,16524,13214
+N.39 Kota Damansara,2019-01-01,Selangor,P.107 Sungai Buloh,13655,8047
+N.39 Kota Damansara,2022-01-01,Selangor,P.107 Sungai Buloh,14172,10134
+N.39 Kota Damansara,2024-01-01,Selangor,P.107 Sungai Buloh,15455,9128
+N.40 Kota Anggerik,2019-01-01,Selangor,P.108 Shah Alam,15274,12195
+N.40 Kota Anggerik,2022-01-01,Selangor,P.108 Shah Alam,14852,11448
+N.40 Kota Anggerik,2024-01-01,Selangor,P.108 Shah Alam,15834,12457
+N.41 Batu Tiga,2019-01-01,Selangor,P.108 Shah Alam,11130,8002
+N.41 Batu Tiga,2022-01-01,Selangor,P.108 Shah Alam,17176,8858
+N.41 Batu Tiga,2024-01-01,Selangor,P.108 Shah Alam,11917,8512
+N.42 Meru,2019-01-01,Selangor,P.109 Kapar,8759,7438
+N.42 Meru,2022-01-01,Selangor,P.109 Kapar,12364,8239
+N.42 Meru,2024-01-01,Selangor,P.109 Kapar,10096,8913
+N.43 Sementa,2019-01-01,Selangor,P.109 Kapar,7607,6750
+N.43 Sementa,2022-01-01,Selangor,P.109 Kapar,8897,7745
+N.43 Sementa,2024-01-01,Selangor,P.109 Kapar,11132,8716
+N.44 Selat Klang,2019-01-01,Selangor,P.109 Kapar,7474,5528
+N.44 Selat Klang,2022-01-01,Selangor,P.109 Kapar,8002,7163
+N.44 Selat Klang,2024-01-01,Selangor,P.109 Kapar,9802,8482
+N.45 Bandar Baru Klang,2019-01-01,Selangor,P.110 Klang,9840,8100
+N.45 Bandar Baru Klang,2022-01-01,Selangor,P.110 Klang,10667,8407
+N.45 Bandar Baru Klang,2024-01-01,Selangor,P.110 Klang,9809,8591
+N.46 Pelabuhan Klang,2019-01-01,Selangor,P.110 Klang,9431,8150
+N.46 Pelabuhan Klang,2022-01-01,Selangor,P.110 Klang,8841,7473
+N.46 Pelabuhan Klang,2024-01-01,Selangor,P.110 Klang,11065,9022
+N.47 Pandamaran,2019-01-01,Selangor,P.110 Klang,11820,8643
+N.47 Pandamaran,2022-01-01,Selangor,P.110 Klang,11300,9572
+N.47 Pandamaran,2024-01-01,Selangor,P.110 Klang,11716,8568
+N.48 Sentosa,2019-01-01,Selangor,P.111 Kota Raja,9364,8039
+N.48 Sentosa,2022-01-01,Selangor,P.111 Kota Raja,9063,7723
+N.48 Sentosa,2024-01-01,Selangor,P.111 Kota Raja,10691,8917
+N.49 Sungai Kandis,2019-01-01,Selangor,P.111 Kota Raja,11051,9164
+N.49 Sungai Kandis,2022-01-01,Selangor,P.111 Kota Raja,11798,9393
+N.49 Sungai Kandis,2024-01-01,Selangor,P.111 Kota Raja,11959,8913
+N.50 Kota Kemuning,2019-01-01,Selangor,P.111 Kota Raja,12730,9164
+N.50 Kota Kemuning,2022-01-01,Selangor,P.111 Kota Raja,12833,9157
+N.50 Kota Kemuning,2024-01-01,Selangor,P.111 Kota Raja,11776,9145
+N.51 Sijangkang,2019-01-01,Selangor,P.112 Kuala Langat,9131,7732
+N.51 Sijangkang,2022-01-01,Selangor,P.112 Kuala Langat,11395,10753
+N.51 Sijangkang,2024-01-01,Selangor,P.112 Kuala Langat,12509,12602
+N.52 Banting,2019-01-01,Selangor,P.112 Kuala Langat,7609,6057
+N.52 Banting,2022-01-01,Selangor,P.112 Kuala Langat,13171,11083
+N.52 Banting,2024-01-01,Selangor,P.112 Kuala Langat,11876,10761
+N.53 Morib,2019-01-01,Selangor,P.112 Kuala Langat,8965,7096
+N.53 Morib,2022-01-01,Selangor,P.112 Kuala Langat,8629,7383
+N.53 Morib,2024-01-01,Selangor,P.112 Kuala Langat,10511,9624
+N.54 Tanjong Sepat,2019-01-01,Selangor,P.113 Sepang,7175,6264
+N.54 Tanjong Sepat,2022-01-01,Selangor,P.113 Sepang,11241,10278
+N.54 Tanjong Sepat,2024-01-01,Selangor,P.113 Sepang,11033,10120
+N.55 Dengkil,2019-01-01,Selangor,P.113 Sepang,12381,8738
+N.55 Dengkil,2022-01-01,Selangor,P.113 Sepang,14023,12755
+N.55 Dengkil,2024-01-01,Selangor,P.113 Sepang,16808,11123
+N.56 Sungai Pelek,2019-01-01,Selangor,P.113 Sepang,10895,8722
+N.56 Sungai Pelek,2022-01-01,Selangor,P.113 Sepang,10332,10606
+N.56 Sungai Pelek,2024-01-01,Selangor,P.113 Sepang,11307,11445
+N.01 Chennah,2019-01-01,Negeri Sembilan,P.126 Jelebu,5051,3106
+N.01 Chennah,2022-01-01,Negeri Sembilan,P.126 Jelebu,4539,3538
+N.01 Chennah,2024-01-01,Negeri Sembilan,P.126 Jelebu,4051,3741
+N.02 Pertang,2019-01-01,Negeri Sembilan,P.126 Jelebu,4272,4031
+N.02 Pertang,2022-01-01,Negeri Sembilan,P.126 Jelebu,3127,2376
+N.02 Pertang,2024-01-01,Negeri Sembilan,P.126 Jelebu,5041,3622
+N.03 Sungai Lui,2019-01-01,Negeri Sembilan,P.126 Jelebu,5106,4289
+N.03 Sungai Lui,2022-01-01,Negeri Sembilan,P.126 Jelebu,4998,3788
+N.03 Sungai Lui,2024-01-01,Negeri Sembilan,P.126 Jelebu,4702,3768
+N.04 Klawang,2019-01-01,Negeri Sembilan,P.126 Jelebu,6171,4990
+N.04 Klawang,2022-01-01,Negeri Sembilan,P.126 Jelebu,4633,3971
+N.04 Klawang,2024-01-01,Negeri Sembilan,P.126 Jelebu,4867,3758
+N.05 Serting,2019-01-01,Negeri Sembilan,P.127 Jempol,4471,3876
+N.05 Serting,2022-01-01,Negeri Sembilan,P.127 Jempol,5203,3979
+N.05 Serting,2024-01-01,Negeri Sembilan,P.127 Jempol,6199,4116
+N.06 Palong,2019-01-01,Negeri Sembilan,P.127 Jempol,3827,3302
+N.06 Palong,2022-01-01,Negeri Sembilan,P.127 Jempol,3472,3089
+N.06 Palong,2024-01-01,Negeri Sembilan,P.127 Jempol,4416,4488
+N.07 Jeram Padang,2019-01-01,Negeri Sembilan,P.127 Jempol,5021,3587
+N.07 Jeram Padang,2022-01-01,Negeri Sembilan,P.127 Jempol,4354,3819
+N.07 Jeram Padang,2024-01-01,Negeri Sembilan,P.127 Jempol,4619,4173
+N.08 Bahau,2019-01-01,Negeri Sembilan,P.127 Jempol,5732,3699
+N.08 Bahau,2022-01-01,Negeri Sembilan,P.127 Jempol,5733,4490
+N.08 Bahau,2024-01-01,Negeri Sembilan,P.127 Jempol,6995,4759
+N.09 Lenggeng,2019-01-01,Negeri Sembilan,P.128 Seremban,8265,6215
+N.09 Lenggeng,2022-01-01,Negeri Sembilan,P.128 Seremban,6674,5664
+N.09 Lenggeng,2024-01-01,Negeri Sembilan,P.128 Seremban,5504,4497
+N.10 Nilai,2019-01-01,Negeri Sembilan,P.128 Seremban,7644,6041
+N.10 Nilai,2022-01-01,Negeri Sembilan,P.128 Seremban,7492,6058
+N.10 Nilai,2024-01-01,Negeri Sembilan,P.128 Seremban,9069,6901
+N.11 Lobak,2019-01-01,Negeri Sembilan,P.128 Seremban,6847,4320
+N.11 Lobak,2022-01-01,Negeri Sembilan,P.128 Seremban,8571,5664
+N.11 Lobak,2024-01-01,Negeri Sembilan,P.128 Seremban,6435,4245
+N.12 Temiang,2019-01-01,Negeri Sembilan,P.128 Seremban,8222,5533
+N.12 Temiang,2022-01-01,Negeri Sembilan,P.128 Seremban,7165,5325
+N.12 Temiang,2024-01-01,Negeri Sembilan,P.128 Seremban,6314,5388
+N.13 Sikamat,2019-01-01,Negeri Sembilan,P.128 Seremban,7544,7118
+N.13 Sikamat,2022-01-01,Negeri Sembilan,P.128 Seremban,8595,8212
+N.13 Sikamat,2024-01-01,Negeri Sembilan,P.128 Seremban,7127,6168
+N.14 Ampangan,2019-01-01,Negeri Sembilan,P.128 Seremban,6562,5337
+N.14 Ampangan,2022-01-01,Negeri Sembilan,P.128 Seremban,7567,5801
+N.14 Ampangan,2024-01-01,Negeri Sembilan,P.128 Seremban,6946,5756
+N.15 Juasseh,2019-01-01,Negeri Sembilan,P.129 Kuala Pilah,4951,3817
+N.15 Juasseh,2022-01-01,Negeri Sembilan,P.129 Kuala Pilah,4080,3222
+N.15 Juasseh,2024-01-01,Negeri Sembilan,P.129 Kuala Pilah,5104,3996
+N.16 Seri Menanti,2019-01-01,Negeri Sembilan,P.129 Kuala Pilah,4569,3180
+N.16 Seri Menanti,2022-01-01,Negeri Sembilan,P.129 Kuala Pilah,3839,2795
+N.16 Seri Menanti,2024-01-01,Negeri Sembilan,P.129 Kuala Pilah,4914,4110
+N.17 Senaling,2019-01-01,Negeri Sembilan,P.129 Kuala Pilah,4294,2998
+N.17 Senaling,2022-01-01,Negeri Sembilan,P.129 Kuala Pilah,4506,3846
+N.17 Senaling,2024-01-01,Negeri Sembilan,P.129 Kuala Pilah,5072,3941
+N.18 Pilah,2019-01-01,Negeri Sembilan,P.129 Kuala Pilah,5909,5000
+N.18 Pilah,2022-01-01,Negeri Sembilan,P.129 Kuala Pilah,5924,4726
+N.18 Pilah,2024-01-01,Negeri Sembilan,P.129 Kuala Pilah,5331,4602
+N.19 Johol,2019-01-01,Negeri Sembilan,P.129 Kuala Pilah,4432,3146
+N.19 Johol,2022-01-01,Negeri Sembilan,P.129 Kuala Pilah,3671,2642
+N.19 Johol,2024-01-01,Negeri Sembilan,P.129 Kuala Pilah,3823,2858
+N.20 Labu,2019-01-01,Negeri Sembilan,P.130 Rasah,8194,5871
+N.20 Labu,2022-01-01,Negeri Sembilan,P.130 Rasah,9519,8430
+N.20 Labu,2024-01-01,Negeri Sembilan,P.130 Rasah,8220,7056
+N.21 Bukit Kepayang,2019-01-01,Negeri Sembilan,P.130 Rasah,9507,7293
+N.21 Bukit Kepayang,2022-01-01,Negeri Sembilan,P.130 Rasah,8763,7229
+N.21 Bukit Kepayang,2024-01-01,Negeri Sembilan,P.130 Rasah,10797,7946
+N.22 Rahang,2019-01-01,Negeri Sembilan,P.130 Rasah,6537,4234
+N.22 Rahang,2022-01-01,Negeri Sembilan,P.130 Rasah,12363,10603
+N.22 Rahang,2024-01-01,Negeri Sembilan,P.130 Rasah,8117,7569
+N.23 Mambau,2019-01-01,Negeri Sembilan,P.130 Rasah,8413,5836
+N.23 Mambau,2022-01-01,Negeri Sembilan,P.130 Rasah,7332,5077
+N.23 Mambau,2024-01-01,Negeri Sembilan,P.130 Rasah,9596,5764
+N.24 Seremban Jaya,2019-01-01,Negeri Sembilan,P.130 Rasah,6857,5282
+N.24 Seremban Jaya,2022-01-01,Negeri Sembilan,P.130 Rasah,7045,5895
+N.24 Seremban Jaya,2024-01-01,Negeri Sembilan,P.130 Rasah,8663,6618
+N.25 Paroi,2019-01-01,Negeri Sembilan,P.131 Rembau,7143,5620
+N.25 Paroi,2022-01-01,Negeri Sembilan,P.131 Rembau,7988,7049
+N.25 Paroi,2024-01-01,Negeri Sembilan,P.131 Rembau,7961,6035
+N.26 Chembong,2019-01-01,Negeri Sembilan,P.131 Rembau,5771,4212
+N.26 Chembong,2022-01-01,Negeri Sembilan,P.131 Rembau,6191,5207
+N.26 Chembong,2024-01-01,Negeri Sembilan,P.131 Rembau,6116,4956
+N.27 Rantau,2019-01-01,Negeri Sembilan,P.131 Rembau,5785,5135
+N.27 Rantau,2022-01-01,Negeri Sembilan,P.131 Rembau,6947,5906
+N.27 Rantau,2024-01-01,Negeri Sembilan,P.131 Rembau,7647,6449
+N.28 Kota,2019-01-01,Negeri Sembilan,P.131 Rembau,4475,3718
+N.28 Kota,2022-01-01,Negeri Sembilan,P.131 Rembau,4287,3843
+N.28 Kota,2024-01-01,Negeri Sembilan,P.131 Rembau,5174,4255
+N.29 Chuah,2019-01-01,Negeri Sembilan,P.132 Port Dickson,6099,5438
+N.29 Chuah,2022-01-01,Negeri Sembilan,P.132 Port Dickson,5152,3927
+N.29 Chuah,2024-01-01,Negeri Sembilan,P.132 Port Dickson,6699,4240
+N.30 Lukut,2019-01-01,Negeri Sembilan,P.132 Port Dickson,6597,5020
+N.30 Lukut,2022-01-01,Negeri Sembilan,P.132 Port Dickson,6257,4774
+N.30 Lukut,2024-01-01,Negeri Sembilan,P.132 Port Dickson,6447,5430
+N.31 Bagan Pinang,2019-01-01,Negeri Sembilan,P.132 Port Dickson,5756,4821
+N.31 Bagan Pinang,2022-01-01,Negeri Sembilan,P.132 Port Dickson,5712,4772
+N.31 Bagan Pinang,2024-01-01,Negeri Sembilan,P.132 Port Dickson,6655,6162
+N.32 Linggi,2019-01-01,Negeri Sembilan,P.132 Port Dickson,5268,4572
+N.32 Linggi,2022-01-01,Negeri Sembilan,P.132 Port Dickson,4997,4370
+N.32 Linggi,2024-01-01,Negeri Sembilan,P.132 Port Dickson,5057,4074
+N.33 Sri Tanjung,2019-01-01,Negeri Sembilan,P.132 Port Dickson,7750,5102
+N.33 Sri Tanjung,2022-01-01,Negeri Sembilan,P.132 Port Dickson,7525,5808
+N.33 Sri Tanjung,2024-01-01,Negeri Sembilan,P.132 Port Dickson,6170,5232
+N.34 Gemas,2019-01-01,Negeri Sembilan,P.133 Tampin,5044,3747
+N.34 Gemas,2022-01-01,Negeri Sembilan,P.133 Tampin,4842,3808
+N.34 Gemas,2024-01-01,Negeri Sembilan,P.133 Tampin,5907,4954
+N.35 Gemencheh,2019-01-01,Negeri Sembilan,P.133 Tampin,4770,3708
+N.35 Gemencheh,2022-01-01,Negeri Sembilan,P.133 Tampin,4349,3200
+N.35 Gemencheh,2024-01-01,Negeri Sembilan,P.133 Tampin,6361,4247
+N.36 Repah,2019-01-01,Negeri Sembilan,P.133 Tampin,6437,4875
+N.36 Repah,2022-01-01,Negeri Sembilan,P.133 Tampin,5857,4598
+N.36 Repah,2024-01-01,Negeri Sembilan,P.133 Tampin,4984,4276
+N.01 Kuala Linggi,2019-01-01,Melaka,P.134 Masjid Tanah,6711,5199
+N.01 Kuala Linggi,2022-01-01,Melaka,P.134 Masjid Tanah,6231,4669
+N.01 Kuala Linggi,2024-01-01,Melaka,P.134 Masjid Tanah,7729,7075
+N.02 Tanjung Bidara,2019-01-01,Melaka,P.134 Masjid Tanah,5812,4625
+N.02 Tanjung Bidara,2022-01-01,Melaka,P.134 Masjid Tanah,9762,7239
+N.02 Tanjung Bidara,2024-01-01,Melaka,P.134 Masjid Tanah,6328,5334
+N.03 Ayer Limau,2019-01-01,Melaka,P.134 Masjid Tanah,6836,5929
+N.03 Ayer Limau,2022-01-01,Melaka,P.134 Masjid Tanah,6004,4331
+N.03 Ayer Limau,2024-01-01,Melaka,P.134 Masjid Tanah,7765,6475
+N.04 Lendu,2019-01-01,Melaka,P.134 Masjid Tanah,9473,6995
+N.04 Lendu,2022-01-01,Melaka,P.134 Masjid Tanah,6463,4996
+N.04 Lendu,2024-01-01,Melaka,P.134 Masjid Tanah,8600,7234
+N.05 Taboh Naning,2019-01-01,Melaka,P.134 Masjid Tanah,5706,5951
+N.05 Taboh Naning,2022-01-01,Melaka,P.134 Masjid Tanah,6747,5760
+N.05 Taboh Naning,2024-01-01,Melaka,P.134 Masjid Tanah,6236,5290
+N.06 Rembia,2019-01-01,Melaka,P.135 Alor Gajah,7020,5989
+N.06 Rembia,2022-01-01,Melaka,P.135 Alor Gajah,6469,5063
+N.06 Rembia,2024-01-01,Melaka,P.135 Alor Gajah,6917,5602
+N.07 Gadek,2019-01-01,Melaka,P.135 Alor Gajah,6596,4738
+N.07 Gadek,2022-01-01,Melaka,P.135 Alor Gajah,4683,4277
+N.07 Gadek,2024-01-01,Melaka,P.135 Alor Gajah,7203,6181
+N.08 Machap Jaya,2019-01-01,Melaka,P.135 Alor Gajah,7553,7376
+N.08 Machap Jaya,2022-01-01,Melaka,P.135 Alor Gajah,5573,5056
+N.08 Machap Jaya,2024-01-01,Melaka,P.135 Alor Gajah,6333,5349
+N.09 Durian Tunggal,2019-01-01,Melaka,P.135 Alor Gajah,8357,6846
+N.09 Durian Tunggal,2022-01-01,Melaka,P.135 Alor Gajah,8730,7306
+N.09 Durian Tunggal,2024-01-01,Melaka,P.135 Alor Gajah,10135,7231
+N.10 Asahan,2019-01-01,Melaka,P.135 Alor Gajah,6197,4557
+N.10 Asahan,2022-01-01,Melaka,P.135 Alor Gajah,5986,4970
+N.10 Asahan,2024-01-01,Melaka,P.135 Alor Gajah,7403,5886
+N.11 Sungai Udang,2019-01-01,Melaka,P.136 Tangga Batu,8627,6994
+N.11 Sungai Udang,2022-01-01,Melaka,P.136 Tangga Batu,8435,7465
+N.11 Sungai Udang,2024-01-01,Melaka,P.136 Tangga Batu,8132,6543
+N.12 Pantai Kundor,2019-01-01,Melaka,P.136 Tangga Batu,7274,5169
+N.12 Pantai Kundor,2022-01-01,Melaka,P.136 Tangga Batu,7250,5445
+N.12 Pantai Kundor,2024-01-01,Melaka,P.136 Tangga Batu,7005,5690
+N.13 Paya Rumput,2019-01-01,Melaka,P.136 Tangga Batu,8558,6679
+N.13 Paya Rumput,2022-01-01,Melaka,P.136 Tangga Batu,8767,6957
+N.13 Paya Rumput,2024-01-01,Melaka,P.136 Tangga Batu,10681,9656
+N.14 Kelebang,2019-01-01,Melaka,P.136 Tangga Batu,6536,5700
+N.14 Kelebang,2022-01-01,Melaka,P.136 Tangga Batu,5966,5064
+N.14 Kelebang,2024-01-01,Melaka,P.136 Tangga Batu,7586,5101
+N.15 Pengkalan Batu,2019-01-01,Melaka,P.137 Hang Tuah Jaya,7065,5674
+N.15 Pengkalan Batu,2022-01-01,Melaka,P.137 Hang Tuah Jaya,7969,5726
+N.15 Pengkalan Batu,2024-01-01,Melaka,P.137 Hang Tuah Jaya,10391,7724
+N.16 Ayer Keroh,2019-01-01,Melaka,P.137 Hang Tuah Jaya,9063,6815
+N.16 Ayer Keroh,2022-01-01,Melaka,P.137 Hang Tuah Jaya,9815,8428
+N.16 Ayer Keroh,2024-01-01,Melaka,P.137 Hang Tuah Jaya,11096,8811
+N.17 Bukit Katil,2019-01-01,Melaka,P.137 Hang Tuah Jaya,10616,7243
+N.17 Bukit Katil,2022-01-01,Melaka,P.137 Hang Tuah Jaya,7530,6362
+N.17 Bukit Katil,2024-01-01,Melaka,P.137 Hang Tuah Jaya,8881,7998
+N.18 Ayer Molek,2019-01-01,Melaka,P.137 Hang Tuah Jaya,7544,5961
+N.18 Ayer Molek,2022-01-01,Melaka,P.137 Hang Tuah Jaya,8757,6990
+N.18 Ayer Molek,2024-01-01,Melaka,P.137 Hang Tuah Jaya,9041,7872
+N.19 Kesidang,2019-01-01,Melaka,P.138 Kota Melaka,7370,6258
+N.19 Kesidang,2022-01-01,Melaka,P.138 Kota Melaka,9595,7174
+N.19 Kesidang,2024-01-01,Melaka,P.138 Kota Melaka,10361,7888
+N.20 Kota Laksamana,2019-01-01,Melaka,P.138 Kota Melaka,8451,6045
+N.20 Kota Laksamana,2022-01-01,Melaka,P.138 Kota Melaka,6973,5612
+N.20 Kota Laksamana,2024-01-01,Melaka,P.138 Kota Melaka,6398,4604
+N.21 Duyong,2019-01-01,Melaka,P.138 Kota Melaka,6983,5953
+N.21 Duyong,2022-01-01,Melaka,P.138 Kota Melaka,7992,5719
+N.21 Duyong,2024-01-01,Melaka,P.138 Kota Melaka,8175,6194
+N.22 Bandar Hilir,2019-01-01,Melaka,P.138 Kota Melaka,6820,6153
+N.22 Bandar Hilir,2022-01-01,Melaka,P.138 Kota Melaka,5785,4856
+N.22 Bandar Hilir,2024-01-01,Melaka,P.138 Kota Melaka,8620,6958
+N.23 Telok Mas,2019-01-01,Melaka,P.138 Kota Melaka,9154,6140
+N.23 Telok Mas,2022-01-01,Melaka,P.138 Kota Melaka,11291,7507
+N.23 Telok Mas,2024-01-01,Melaka,P.138 Kota Melaka,7301,5852
+N.24 Bemban,2019-01-01,Melaka,P.139 Jasin,7684,6258
+N.24 Bemban,2022-01-01,Melaka,P.139 Jasin,8027,6780
+N.24 Bemban,2024-01-01,Melaka,P.139 Jasin,7681,6062
+N.25 Rim,2019-01-01,Melaka,P.139 Jasin,7857,4885
+N.25 Rim,2022-01-01,Melaka,P.139 Jasin,6222,5134
+N.25 Rim,2024-01-01,Melaka,P.139 Jasin,7624,6415
+N.26 Serkam,2019-01-01,Melaka,P.139 Jasin,6231,5243
+N.26 Serkam,2022-01-01,Melaka,P.139 Jasin,7814,6368
+N.26 Serkam,2024-01-01,Melaka,P.139 Jasin,9540,8138
+N.27 Merlimau,2019-01-01,Melaka,P.139 Jasin,7909,5700
+N.27 Merlimau,2022-01-01,Melaka,P.139 Jasin,6832,6200
+N.27 Merlimau,2024-01-01,Melaka,P.139 Jasin,6615,5947
+N.28 Sungai Rambai,2019-01-01,Melaka,P.139 Jasin,5339,4112
+N.28 Sungai Rambai,2022-01-01,Melaka,P.139 Jasin,6750,5836
+N.28 Sungai Rambai,2024-01-01,Melaka,P.139 Jasin,8094,7227
+N.01 Buloh Kasap,2019-01-01,Johor,P.140 Segamat,6399,5645
+N.01 Buloh Kasap,2022-01-01,Johor,P.140 Segamat,5826,4339
+N.01 Buloh Kasap,2024-01-01,Johor,P.140 Segamat,6575,5457
+N.02 Jementah,2019-01-01,Johor,P.140 Segamat,6726,5449
+N.02 Jementah,2022-01-01,Johor,P.140 Segamat,7284,5591
+N.02 Jementah,2024-01-01,Johor,P.140 Segamat,8672,7528
+N.03 Pemanis,2019-01-01,Johor,P.141 Sekijang,6979,5931
+N.03 Pemanis,2022-01-01,Johor,P.141 Sekijang,6744,6377
+N.03 Pemanis,2024-01-01,Johor,P.141 Sekijang,6230,6073
+N.04 Kemelah,2019-01-01,Johor,P.141 Sekijang,5984,4829
+N.04 Kemelah,2022-01-01,Johor,P.141 Sekijang,6719,5175
+N.04 Kemelah,2024-01-01,Johor,P.141 Sekijang,7077,6227
+N.05 Tenang,2019-01-01,Johor,P.142 Labis,5887,5631
+N.05 Tenang,2022-01-01,Johor,P.142 Labis,6256,6083
+N.05 Tenang,2024-01-01,Johor,P.142 Labis,8755,7882
+N.06 Bekok,2019-01-01,Johor,P.142 Labis,6695,5983
+N.06 Bekok,2022-01-01,Johor,P.142 Labis,5605,4373
+N.06 Bekok,2024-01-01,Johor,P.142 Labis,6502,5095
+N.07 Bukit Kepong,2019-01-01,Johor,P.143 Pagoh,5394,4413
+N.07 Bukit Kepong,2022-01-01,Johor,P.143 Pagoh,6505,4730
+N.07 Bukit Kepong,2024-01-01,Johor,P.143 Pagoh,7210,6730
+N.08 Bukit Pasir,2019-01-01,Johor,P.143 Pagoh,6122,5336
+N.08 Bukit Pasir,2022-01-01,Johor,P.143 Pagoh,5811,4913
+N.08 Bukit Pasir,2024-01-01,Johor,P.143 Pagoh,6524,5705
+N.09 Gambir,2019-01-01,Johor,P.144 Ledang,6151,5490
+N.09 Gambir,2022-01-01,Johor,P.144 Ledang,8279,6763
+N.09 Gambir,2024-01-01,Johor,P.144 Ledang,6624,5302
+N.10 Tangkak,2019-01-01,Johor,P.144 Ledang,7036,6101
+N.10 Tangkak,2022-01-01,Johor,P.144 Ledang,7205,5698
+N.10 Tangkak,2024-01-01,Johor,P.144 Ledang,7765,7023
+N.11 Serom,2019-01-01,Johor,P.144 Ledang,6848,5440
+N.11 Serom,2022-01-01,Johor,P.144 Ledang,6281,5107
+N.11 Serom,2024-01-01,Johor,P.144 Ledang,7753,6681
+N.12 Bentayan,2019-01-01,Johor,P.145 Bakri,8427,6398
+N.12 Bentayan,2022-01-01,Johor,P.145 Bakri,9155,6653
+N.12 Bentayan,2024-01-01,Johor,P.145 Bakri,9384,7792
+N.13 Simpang Jeram,2019-01-01,Johor,P.145 Bakri,7951,6682
+N.13 Simpang Jeram,2022-01-01,Johor,P.145 Bakri,9747,7419
+N.13 Simpang Jeram,2024-01-01,Johor,P.145 Bakri,7768,6662
+N.14 Bukit Naning,2019-01-01,Johor,P.145 Bakri,6988,5199
+N.14 Bukit Naning,2022-01-01,Johor,P.145 Bakri,8533,5059
+N.14 Bukit Naning,2024-01-01,Johor,P.145 Bakri,9131,7495
+N.15 Maharani,2019-01-01,Johor,P.146 Muar,8169,6394
+N.15 Maharani,2022-01-01,Johor,P.146 Muar,6993,5575
+N.15 Maharani,2024-01-01,Johor,P.146 Muar,10086,9383
+N.16 Sungai Balang,2019-01-01,Johor,P.146 Muar,7038,6340
+N.16 Sungai Balang,2022-01-01,Johor,P.146 Muar,6368,5616
+N.16 Sungai Balang,2024-01-01,Johor,P.146 Muar,8673,7534
+N.17 Semerah,2019-01-01,Johor,P.147 Parit Sulong,7109,5809
+N.17 Semerah,2022-01-01,Johor,P.147 Parit Sulong,6853,5941
+N.17 Semerah,2024-01-01,Johor,P.147 Parit Sulong,8308,7815
+N.18 Sri Medan,2019-01-01,Johor,P.147 Parit Sulong,6739,5347
+N.18 Sri Medan,2022-01-01,Johor,P.147 Parit Sulong,6832,5646
+N.18 Sri Medan,2024-01-01,Johor,P.147 Parit Sulong,9690,8104
+N.19 Yong Peng,2019-01-01,Johor,P.148 Ayer Hitam,6501,6213
+N.19 Yong Peng,2022-01-01,Johor,P.148 Ayer Hitam,6729,6076
+N.19 Yong Peng,2024-01-01,Johor,P.148 Ayer Hitam,6439,5208
+N.20 Semarang,2019-01-01,Johor,P.148 Ayer Hitam,6389,6067
+N.20 Semarang,2022-01-01,Johor,P.148 Ayer Hitam,8214,7620
+N.20 Semarang,2024-01-01,Johor,P.148 Ayer Hitam,9224,8028
+N.21 Parit Yaani,2019-01-01,Johor,P.149 Sri Gading,7795,6674
+N.21 Parit Yaani,2022-01-01,Johor,P.149 Sri Gading,7385,6776
+N.21 Parit Yaani,2024-01-01,Johor,P.149 Sri Gading,9961,8115
+N.22 Parit Raja,2019-01-01,Johor,P.149 Sri Gading,8721,7482
+N.22 Parit Raja,2022-01-01,Johor,P.149 Sri Gading,6290,5430
+N.22 Parit Raja,2024-01-01,Johor,P.149 Sri Gading,9145,7910
+N.23 Penggaram,2019-01-01,Johor,P.150 Batu Pahat,7483,6691
+N.23 Penggaram,2022-01-01,Johor,P.150 Batu Pahat,8792,7300
+N.23 Penggaram,2024-01-01,Johor,P.150 Batu Pahat,9114,7068
+N.24 Senggarang,2019-01-01,Johor,P.150 Batu Pahat,6952,5439
+N.24 Senggarang,2022-01-01,Johor,P.150 Batu Pahat,7532,6390
+N.24 Senggarang,2024-01-01,Johor,P.150 Batu Pahat,8857,7395
+N.25 Rengit,2019-01-01,Johor,P.150 Batu Pahat,6603,5548
+N.25 Rengit,2022-01-01,Johor,P.150 Batu Pahat,6756,5820
+N.25 Rengit,2024-01-01,Johor,P.150 Batu Pahat,8487,7925
+N.26 Machap,2019-01-01,Johor,P.151 Simpang Renggam,5671,4532
+N.26 Machap,2022-01-01,Johor,P.151 Simpang Renggam,5710,4903
+N.26 Machap,2024-01-01,Johor,P.151 Simpang Renggam,7188,6469
+N.27 Layang-Layang,2019-01-01,Johor,P.151 Simpang Renggam,4386,3660
+N.27 Layang-Layang,2022-01-01,Johor,P.151 Simpang Renggam,5169,4422
+N.27 Layang-Layang,2024-01-01,Johor,P.151 Simpang Renggam,6274,5886
+N.28 Mengkibol,2019-01-01,Johor,P.152 Kluang,6390,5340
+N.28 Mengkibol,2022-01-01,Johor,P.152 Kluang,6886,5866
+N.28 Mengkibol,2024-01-01,Johor,P.152 Kluang,6985,6661
+N.29 Mahkota,2019-01-01,Johor,P.152 Kluang,6174,5207
+N.29 Mahkota,2022-01-01,Johor,P.152 Kluang,7112,5265
+N.29 Mahkota,2024-01-01,Johor,P.152 Kluang,6504,6116
+N.30 Paloh,2019-01-01,Johor,P.153 Sembrong,4976,4156
+N.30 Paloh,2022-01-01,Johor,P.153 Sembrong,5379,4679
+N.30 Paloh,2024-01-01,Johor,P.153 Sembrong,4789,4664
+N.31 Kahang,2019-01-01,Johor,P.153 Sembrong,5406,4661
+N.31 Kahang,2022-01-01,Johor,P.153 Sembrong,6394,5629
+N.31 Kahang,2024-01-01,Johor,P.153 Sembrong,6342,5731
+N.32 Endau,2019-01-01,Johor,P.154 Mersing,3865,3096
+N.32 Endau,2022-01-01,Johor,P.154 Mersing,4911,4042
+N.32 Endau,2024-01-01,Johor,P.154 Mersing,5845,5039
+N.33 Tenggaroh,2019-01-01,Johor,P.154 Mersing,5445,4288
+N.33 Tenggaroh,2022-01-01,Johor,P.154 Mersing,5795,4937
+N.33 Tenggaroh,2024-01-01,Johor,P.154 Mersing,6261,5605
+N.34 Panti,2019-01-01,Johor,P.155 Tenggara,7107,5366
+N.34 Panti,2022-01-01,Johor,P.155 Tenggara,7776,6203
+N.34 Panti,2024-01-01,Johor,P.155 Tenggara,6878,6051
+N.35 Pasir Raja,2019-01-01,Johor,P.155 Tenggara,7987,6428
+N.35 Pasir Raja,2022-01-01,Johor,P.155 Tenggara,9431,7525
+N.35 Pasir Raja,2024-01-01,Johor,P.155 Tenggara,8944,7331
+N.36 Sedili,2019-01-01,Johor,P.156 Kota Tinggi,5412,3529
+N.36 Sedili,2022-01-01,Johor,P.156 Kota Tinggi,5814,4469
+N.36 Sedili,2024-01-01,Johor,P.156 Kota Tinggi,5518,4938
+N.37 Johor Lama,2019-01-01,Johor,P.156 Kota Tinggi,6275,5512
+N.37 Johor Lama,2022-01-01,Johor,P.156 Kota Tinggi,7212,6503
+N.37 Johor Lama,2024-01-01,Johor,P.156 Kota Tinggi,6779,5571
+N.38 Penawar,2019-01-01,Johor,P.157 Pengerang,7520,5878
+N.38 Penawar,2022-01-01,Johor,P.157 Pengerang,7721,6514
+N.38 Penawar,2024-01-01,Johor,P.157 Pengerang,9115,6990
+N.39 Tanjung Surat,2019-01-01,Johor,P.157 Pengerang,6423,5457
+N.39 Tanjung Surat,2022-01-01,Johor,P.157 Pengerang,6431,5555
+N.39 Tanjung Surat,2024-01-01,Johor,P.157 Pengerang,12846,6161
+N.40 Tiram,2019-01-01,Johor,P.158 Tebrau,6688,5646
+N.40 Tiram,2022-01-01,Johor,P.158 Tebrau,8586,6764
+N.40 Tiram,2024-01-01,Johor,P.158 Tebrau,9144,7926
+N.41 Puteri Wangsa,2019-01-01,Johor,P.158 Tebrau,10130,8235
+N.41 Puteri Wangsa,2022-01-01,Johor,P.158 Tebrau,11237,9354
+N.41 Puteri Wangsa,2024-01-01,Johor,P.158 Tebrau,11262,9409
+N.42 Johor Jaya,2019-01-01,Johor,P.159 Pasir Gudang,9415,7142
+N.42 Johor Jaya,2022-01-01,Johor,P.159 Pasir Gudang,10198,8575
+N.42 Johor Jaya,2024-01-01,Johor,P.159 Pasir Gudang,11155,8188
+N.43 Permas,2019-01-01,Johor,P.159 Pasir Gudang,7893,6528
+N.43 Permas,2022-01-01,Johor,P.159 Pasir Gudang,8975,6862
+N.43 Permas,2024-01-01,Johor,P.159 Pasir Gudang,10887,8430
+N.44 Larkin,2019-01-01,Johor,P.160 Johor Bahru,10306,6886
+N.44 Larkin,2022-01-01,Johor,P.160 Johor Bahru,9016,7222
+N.44 Larkin,2024-01-01,Johor,P.160 Johor Bahru,9118,7733
+N.45 Stulang,2019-01-01,Johor,P.160 Johor Bahru,9653,6353
+N.45 Stulang,2022-01-01,Johor,P.160 Johor Bahru,8684,7185
+N.45 Stulang,2024-01-01,Johor,P.160 Johor Bahru,11891,10014
+N.46 Perling,2019-01-01,Johor,P.161 Pulai,10637,9373
+N.46 Perling,2022-01-01,Johor,P.161 Pulai,10649,8923
+N.46 Perling,2024-01-01,Johor,P.161 Pulai,13643,10764
+N.47 Kempas,2019-01-01,Johor,P.161 Pulai,6893,6284
+N.47 Kempas,2022-01-01,Johor,P.161 Pulai,11259,8508
+N.47 Kempas,2024-01-01,Johor,P.161 Pulai,9559,8431
+N.48 Skudai,2019-01-01,Johor,P.162 Iskandar Puteri,8867,6699
+N.48 Skudai,2022-01-01,Johor,P.162 Iskandar Puteri,8623,7442
+N.48 Skudai,2024-01-01,Johor,P.162 Iskandar Puteri,9959,8183
+N.49 Kota Iskandar,2019-01-01,Johor,P.162 Iskandar Puteri,11027,8928
+N.49 Kota Iskandar,2022-01-01,Johor,P.162 Iskandar Puteri,10093,8990
+N.49 Kota Iskandar,2024-01-01,Johor,P.162 Iskandar Puteri,11644,10421
+N.50 Bukit Permai,2019-01-01,Johor,P.163 Kulai,9105,7250
+N.50 Bukit Permai,2022-01-01,Johor,P.163 Kulai,9656,8112
+N.50 Bukit Permai,2024-01-01,Johor,P.163 Kulai,11693,9374
+N.51 Bukit Batu,2019-01-01,Johor,P.163 Kulai,7745,5848
+N.51 Bukit Batu,2022-01-01,Johor,P.163 Kulai,7628,6157
+N.51 Bukit Batu,2024-01-01,Johor,P.163 Kulai,8607,7688
+N.52 Senai,2019-01-01,Johor,P.163 Kulai,7772,7072
+N.52 Senai,2022-01-01,Johor,P.163 Kulai,10253,7647
+N.52 Senai,2024-01-01,Johor,P.163 Kulai,9871,8114
+N.53 Benut,2019-01-01,Johor,P.164 Pontian,5434,4697
+N.53 Benut,2022-01-01,Johor,P.164 Pontian,5514,4513
+N.53 Benut,2024-01-01,Johor,P.164 Pontian,5740,4689
+N.54 Pulai Sebatang,2019-01-01,Johor,P.164 Pontian,7080,6345
+N.54 Pulai Sebatang,2022-01-01,Johor,P.164 Pontian,6706,5334
+N.54 Pulai Sebatang,2024-01-01,Johor,P.164 Pontian,6605,5512
+N.55 Pekan Nanas,2019-01-01,Johor,P.165 Tanjung Piai,7806,6490
+N.55 Pekan Nanas,2022-01-01,Johor,P.165 Tanjung Piai,8297,6876
+N.55 Pekan Nanas,2024-01-01,Johor,P.165 Tanjung Piai,8362,7202
+N.56 Kukup,2019-01-01,Johor,P.165 Tanjung Piai,5983,4586
+N.56 Kukup,2022-01-01,Johor,P.165 Tanjung Piai,6400,4519
+N.56 Kukup,2024-01-01,Johor,P.165 Tanjung Piai,6626,5404
+N.01 Banggi,2019-01-01,Sabah,P.167 Kudat,2592,3966
+N.01 Banggi,2022-01-01,Sabah,P.167 Kudat,3093,2614
+N.01 Banggi,2024-01-01,Sabah,P.167 Kudat,3162,2565
+N.02 Bengkoka,2019-01-01,Sabah,P.167 Kudat,2117,1747
+N.02 Bengkoka,2022-01-01,Sabah,P.167 Kudat,2799,2311
+N.02 Bengkoka,2024-01-01,Sabah,P.167 Kudat,2927,2281
+N.03 Pitas,2019-01-01,Sabah,P.167 Kudat,3876,2120
+N.03 Pitas,2022-01-01,Sabah,P.167 Kudat,3833,2399
+N.03 Pitas,2024-01-01,Sabah,P.167 Kudat,5367,3445
+N.04 Tanjong Kapor,2019-01-01,Sabah,P.167 Kudat,4460,2971
+N.04 Tanjong Kapor,2022-01-01,Sabah,P.167 Kudat,4822,3745
+N.04 Tanjong Kapor,2024-01-01,Sabah,P.167 Kudat,4742,3689
+N.05 Matunggong,2019-01-01,Sabah,P.168 Kota Marudu,3125,2124
+N.05 Matunggong,2022-01-01,Sabah,P.168 Kota Marudu,3291,2420
+N.05 Matunggong,2024-01-01,Sabah,P.168 Kota Marudu,4060,2512
+N.06 Bandau,2019-01-01,Sabah,P.168 Kota Marudu,3356,2328
+N.06 Bandau,2022-01-01,Sabah,P.168 Kota Marudu,3897,2661
+N.06 Bandau,2024-01-01,Sabah,P.168 Kota Marudu,4696,2877
+N.07 Tandek,2019-01-01,Sabah,P.168 Kota Marudu,4795,3286
+N.07 Tandek,2022-01-01,Sabah,P.168 Kota Marudu,4172,2824
+N.07 Tandek,2024-01-01,Sabah,P.168 Kota Marudu,5377,3891
+N.08 Pintasan,2019-01-01,Sabah,P.169 Kota Belud,3081,1973
+N.08 Pintasan,2022-01-01,Sabah,P.169 Kota Belud,3764,2358
+N.08 Pintasan,2024-01-01,Sabah,P.169 Kota Belud,5281,4249
+N.09 Tempasuk,2019-01-01,Sabah,P.169 Kota Belud,4656,3316
+N.09 Tempasuk,2022-01-01,Sabah,P.169 Kota Belud,6307,4555
+N.09 Tempasuk,2024-01-01,Sabah,P.169 Kota Belud,5170,3170
+N.10 Usukan,2019-01-01,Sabah,P.169 Kota Belud,5045,3779
+N.10 Usukan,2022-01-01,Sabah,P.169 Kota Belud,5829,3917
+N.10 Usukan,2024-01-01,Sabah,P.169 Kota Belud,5498,4032
+N.11 Kadamaian,2019-01-01,Sabah,P.169 Kota Belud,3914,2570
+N.11 Kadamaian,2022-01-01,Sabah,P.169 Kota Belud,4040,3136
+N.11 Kadamaian,2024-01-01,Sabah,P.169 Kota Belud,4265,3419
+N.12 Sulaman,2019-01-01,Sabah,P.170 Tuaran,6266,4719
+N.12 Sulaman,2022-01-01,Sabah,P.170 Tuaran,5412,4086
+N.12 Sulaman,2024-01-01,Sabah,P.170 Tuaran,6113,4689
+N.13 Pantai Dalit,2019-01-01,Sabah,P.170 Tuaran,5040,4136
+N.13 Pantai Dalit,2022-01-01,Sabah,P.170 Tuaran,5146,4053
+N.13 Pantai Dalit,2024-01-01,Sabah,P.170 Tuaran,5232,4306
+N.14 Tamparuli,2019-01-01,Sabah,P.170 Tuaran,5183,3736
+N.14 Tamparuli,2022-01-01,Sabah,P.170 Tuaran,5272,3677
+N.14 Tamparuli,2024-01-01,Sabah,P.170 Tuaran,5263,4326
+N.15 Kiulu,2019-01-01,Sabah,P.170 Tuaran,3567,2690
+N.15 Kiulu,2022-01-01,Sabah,P.170 Tuaran,4421,3698
+N.15 Kiulu,2024-01-01,Sabah,P.170 Tuaran,4490,3475
+N.16 Karambunai,2019-01-01,Sabah,P.171 Sepanggar,6874,5346
+N.16 Karambunai,2022-01-01,Sabah,P.171 Sepanggar,6979,5129
+N.16 Karambunai,2024-01-01,Sabah,P.171 Sepanggar,7246,5118
+N.17 Darau,2019-01-01,Sabah,P.171 Sepanggar,7231,5809
+N.17 Darau,2022-01-01,Sabah,P.171 Sepanggar,6598,5235
+N.17 Darau,2024-01-01,Sabah,P.171 Sepanggar,7882,6483
+N.18 Inanam,2019-01-01,Sabah,P.171 Sepanggar,7198,5408
+N.18 Inanam,2022-01-01,Sabah,P.171 Sepanggar,6843,5835
+N.18 Inanam,2024-01-01,Sabah,P.171 Sepanggar,7333,5543
+N.19 Likas,2019-01-01,Sabah,P.172 Kota Kinabalu,8928,7600
+N.19 Likas,2022-01-01,Sabah,P.172 Kota Kinabalu,13301,8807
+N.19 Likas,2024-01-01,Sabah,P.172 Kota Kinabalu,18322,14057
+N.20 Api-Api,2019-01-01,Sabah,P.172 Kota Kinabalu,7546,5925
+N.20 Api-Api,2022-01-01,Sabah,P.172 Kota Kinabalu,11022,9857
+N.20 Api-Api,2024-01-01,Sabah,P.172 Kota Kinabalu,8743,8622
+N.21 Luyang,2019-01-01,Sabah,P.172 Kota Kinabalu,9273,7440
+N.21 Luyang,2022-01-01,Sabah,P.172 Kota Kinabalu,11226,7816
+N.21 Luyang,2024-01-01,Sabah,P.172 Kota Kinabalu,9637,7715
+N.22 Tanjung Aru,2019-01-01,Sabah,P.173 Putatan,8657,5571
+N.22 Tanjung Aru,2022-01-01,Sabah,P.173 Putatan,11761,4567
+N.22 Tanjung Aru,2024-01-01,Sabah,P.173 Putatan,7481,5142
+N.23 Petagas,2019-01-01,Sabah,P.173 Putatan,5387,4007
+N.23 Petagas,2022-01-01,Sabah,P.173 Putatan,7148,5455
+N.23 Petagas,2024-01-01,Sabah,P.173 Putatan,6328,5218
+N.24 Tanjung Keramat,2019-01-01,Sabah,P.173 Putatan,7370,6244
+N.24 Tanjung Keramat,2022-01-01,Sabah,P.173 Putatan,7058,6238
+N.24 Tanjung Keramat,2024-01-01,Sabah,P.173 Putatan,8055,6928
+N.25 Kapayan,2019-01-01,Sabah,P.174 Penampang,6703,5669
+N.25 Kapayan,2022-01-01,Sabah,P.174 Penampang,7717,6275
+N.25 Kapayan,2024-01-01,Sabah,P.174 Penampang,8097,6142
+N.26 Moyog,2019-01-01,Sabah,P.174 Penampang,6502,5336
+N.26 Moyog,2022-01-01,Sabah,P.174 Penampang,7388,6288
+N.26 Moyog,2024-01-01,Sabah,P.174 Penampang,6758,5461
+N.27 Limbahau,2019-01-01,Sabah,P.175 Papar,5976,4686
+N.27 Limbahau,2022-01-01,Sabah,P.175 Papar,5731,4248
+N.27 Limbahau,2024-01-01,Sabah,P.175 Papar,5248,4647
+N.28 Kawang,2019-01-01,Sabah,P.175 Papar,5762,4665
+N.28 Kawang,2022-01-01,Sabah,P.175 Papar,6179,5241
+N.28 Kawang,2024-01-01,Sabah,P.175 Papar,5846,4754
+N.29 Pantai Manis,2019-01-01,Sabah,P.175 Papar,5910,4634
+N.29 Pantai Manis,2022-01-01,Sabah,P.175 Papar,7115,6107
+N.29 Pantai Manis,2024-01-01,Sabah,P.175 Papar,6555,5500
+N.30 Bongawan,2019-01-01,Sabah,P.176 Kimanis,5216,3743
+N.30 Bongawan,2022-01-01,Sabah,P.176 Kimanis,4679,3614
+N.30 Bongawan,2024-01-01,Sabah,P.176 Kimanis,5418,4045
+N.31 Membakut,2019-01-01,Sabah,P.176 Kimanis,5590,4280
+N.31 Membakut,2022-01-01,Sabah,P.176 Kimanis,4011,3443
+N.31 Membakut,2024-01-01,Sabah,P.176 Kimanis,4401,1794
+N.32 Klias,2019-01-01,Sabah,P.177 Beaufort,4569,3334
+N.32 Klias,2022-01-01,Sabah,P.177 Beaufort,4719,3988
+N.32 Klias,2024-01-01,Sabah,P.177 Beaufort,5743,4297
+N.33 Kuala Penyu,2019-01-01,Sabah,P.177 Beaufort,4275,2949
+N.33 Kuala Penyu,2022-01-01,Sabah,P.177 Beaufort,4311,3487
+N.33 Kuala Penyu,2024-01-01,Sabah,P.177 Beaufort,4750,3733
+N.34 Lumadan,2019-01-01,Sabah,P.178 Sipitang,4885,3959
+N.34 Lumadan,2022-01-01,Sabah,P.178 Sipitang,5469,4688
+N.34 Lumadan,2024-01-01,Sabah,P.178 Sipitang,4041,3389
+N.35 Sindumin,2019-01-01,Sabah,P.178 Sipitang,5271,3944
+N.35 Sindumin,2022-01-01,Sabah,P.178 Sipitang,5479,4182
+N.35 Sindumin,2024-01-01,Sabah,P.178 Sipitang,5548,4606
+N.36 Kundasang,2019-01-01,Sabah,P.179 Ranau,4408,2943
+N.36 Kundasang,2022-01-01,Sabah,P.179 Ranau,4846,3675
+N.36 Kundasang,2024-01-01,Sabah,P.179 Ranau,2585,2086
+N.37 Karanaan,2019-01-01,Sabah,P.179 Ranau,5817,4484
+N.37 Karanaan,2022-01-01,Sabah,P.179 Ranau,6647,5237
+N.37 Karanaan,2024-01-01,Sabah,P.179 Ranau,5998,3616
+N.38 Paginatan,2019-01-01,Sabah,P.179 Ranau,4020,3027
+N.38 Paginatan,2022-01-01,Sabah,P.179 Ranau,5148,4244
+N.38 Paginatan,2024-01-01,Sabah,P.179 Ranau,7315,5537
+N.39 Tambunan,2019-01-01,Sabah,P.180 Keningau,4826,3581
+N.39 Tambunan,2022-01-01,Sabah,P.180 Keningau,5113,4055
+N.39 Tambunan,2024-01-01,Sabah,P.180 Keningau,5361,4854
+N.40 Bingkor,2019-01-01,Sabah,P.180 Keningau,5904,4529
+N.40 Bingkor,2022-01-01,Sabah,P.180 Keningau,6177,4726
+N.40 Bingkor,2024-01-01,Sabah,P.180 Keningau,5574,4904
+N.41 Liawan,2019-01-01,Sabah,P.180 Keningau,5677,4184
+N.41 Liawan,2022-01-01,Sabah,P.180 Keningau,6296,4459
+N.41 Liawan,2024-01-01,Sabah,P.180 Keningau,6838,4978
+N.42 Melalap,2019-01-01,Sabah,P.181 Tenom,5394,4285
+N.42 Melalap,2022-01-01,Sabah,P.181 Tenom,5423,4379
+N.42 Melalap,2024-01-01,Sabah,P.181 Tenom,5991,4772
+N.43 Kemabong,2019-01-01,Sabah,P.181 Tenom,3791,3029
+N.43 Kemabong,2022-01-01,Sabah,P.181 Tenom,5082,3889
+N.43 Kemabong,2024-01-01,Sabah,P.181 Tenom,4691,3828
+N.44 Tulid,2019-01-01,Sabah,P.182 Pensiangan,4267,3636
+N.44 Tulid,2022-01-01,Sabah,P.182 Pensiangan,7296,5690
+N.44 Tulid,2024-01-01,Sabah,P.182 Pensiangan,6052,4566
+N.45 Sook,2019-01-01,Sabah,P.182 Pensiangan,4330,3732
+N.45 Sook,2022-01-01,Sabah,P.182 Pensiangan,3880,3149
+N.45 Sook,2024-01-01,Sabah,P.182 Pensiangan,5693,4716
+N.46 Nabawan,2019-01-01,Sabah,P.182 Pensiangan,4430,3692
+N.46 Nabawan,2022-01-01,Sabah,P.182 Pensiangan,4886,4072
+N.46 Nabawan,2024-01-01,Sabah,P.182 Pensiangan,4942,4224
+N.47 Telupid,2019-01-01,Sabah,P.183 Beluran,4643,3158
+N.47 Telupid,2022-01-01,Sabah,P.183 Beluran,4560,3508
+N.47 Telupid,2024-01-01,Sabah,P.183 Beluran,5162,4696
+N.48 Sugut,2019-01-01,Sabah,P.183 Beluran,3352,2538
+N.48 Sugut,2022-01-01,Sabah,P.183 Beluran,3972,2753
+N.48 Sugut,2024-01-01,Sabah,P.183 Beluran,4272,3212
+N.49 Labuk,2019-01-01,Sabah,P.183 Beluran,4383,3064
+N.49 Labuk,2022-01-01,Sabah,P.183 Beluran,5257,3810
+N.49 Labuk,2024-01-01,Sabah,P.183 Beluran,5285,4735
+N.50 Gum-Gum,2019-01-01,Sabah,P.184 Libaran,5074,3753
+N.50 Gum-Gum,2022-01-01,Sabah,P.184 Libaran,4940,4028
+N.50 Gum-Gum,2024-01-01,Sabah,P.184 Libaran,5895,4412
+N.51 Sungai Manila,2019-01-01,Sabah,P.184 Libaran,5223,4250
+N.51 Sungai Manila,2022-01-01,Sabah,P.184 Libaran,5027,4501
+N.51 Sungai Manila,2024-01-01,Sabah,P.184 Libaran,5898,5815
+N.52 Sungai Sibuga,2019-01-01,Sabah,P.184 Libaran,5976,5101
+N.52 Sungai Sibuga,2022-01-01,Sabah,P.184 Libaran,6228,5432
+N.52 Sungai Sibuga,2024-01-01,Sabah,P.184 Libaran,7407,5957
+N.53 Sekong,2019-01-01,Sabah,P.185 Batu Sapi,7635,5805
+N.53 Sekong,2022-01-01,Sabah,P.185 Batu Sapi,7089,5305
+N.53 Sekong,2024-01-01,Sabah,P.185 Batu Sapi,7623,6031
+N.54 Karamunting,2019-01-01,Sabah,P.185 Batu Sapi,4641,3831
+N.54 Karamunting,2022-01-01,Sabah,P.185 Batu Sapi,4265,3428
+N.54 Karamunting,2024-01-01,Sabah,P.185 Batu Sapi,5534,3608
+N.55 Elopura,2019-01-01,Sabah,P.186 Sandakan,7451,5661
+N.55 Elopura,2022-01-01,Sabah,P.186 Sandakan,6916,5376
+N.55 Elopura,2024-01-01,Sabah,P.186 Sandakan,7096,5460
+N.56 Tanjong Papat,2019-01-01,Sabah,P.186 Sandakan,4082,3019
+N.56 Tanjong Papat,2022-01-01,Sabah,P.186 Sandakan,5872,4557
+N.56 Tanjong Papat,2024-01-01,Sabah,P.186 Sandakan,3241,2834
+N.57 Kuamut,2019-01-01,Sabah,P.187 Kinabatangan,3364,2197
+N.57 Kuamut,2022-01-01,Sabah,P.187 Kinabatangan,3915,2799
+N.57 Kuamut,2024-01-01,Sabah,P.187 Kinabatangan,4060,3463
+N.58 Lamag,2019-01-01,Sabah,P.187 Kinabatangan,4419,3535
+N.58 Lamag,2022-01-01,Sabah,P.187 Kinabatangan,5689,4353
+N.58 Lamag,2024-01-01,Sabah,P.187 Kinabatangan,5392,4798
+N.59 Sukau,2019-01-01,Sabah,P.187 Kinabatangan,5342,4127
+N.59 Sukau,2022-01-01,Sabah,P.187 Kinabatangan,5578,4497
+N.59 Sukau,2024-01-01,Sabah,P.187 Kinabatangan,5318,4357
+N.60 Tungku,2019-01-01,Sabah,P.188 Lahad Datu,4911,4116
+N.60 Tungku,2022-01-01,Sabah,P.188 Lahad Datu,5524,4480
+N.60 Tungku,2024-01-01,Sabah,P.188 Lahad Datu,5996,5208
+N.61 Segama,2019-01-01,Sabah,P.188 Lahad Datu,6598,4830
+N.61 Segama,2022-01-01,Sabah,P.188 Lahad Datu,6819,4763
+N.61 Segama,2024-01-01,Sabah,P.188 Lahad Datu,7074,5643
+N.62 Silam,2019-01-01,Sabah,P.188 Lahad Datu,4468,3257
+N.62 Silam,2022-01-01,Sabah,P.188 Lahad Datu,4658,3588
+N.62 Silam,2024-01-01,Sabah,P.188 Lahad Datu,6123,5470
+N.63 Kunak,2019-01-01,Sabah,P.188 Lahad Datu,5329,3830
+N.63 Kunak,2022-01-01,Sabah,P.188 Lahad Datu,5838,4480
+N.63 Kunak,2024-01-01,Sabah,P.188 Lahad Datu,6608,4539
+N.64 Sulabayan,2019-01-01,Sabah,P.189 Semporna,2443,2101
+N.64 Sulabayan,2022-01-01,Sabah,P.189 Semporna,3370,2875
+N.64 Sulabayan,2024-01-01,Sabah,P.189 Semporna,3522,3092
+N.65 Senallang,2019-01-01,Sabah,P.189 Semporna,6882,3679
+N.65 Senallang,2022-01-01,Sabah,P.189 Semporna,5764,4653
+N.65 Senallang,2024-01-01,Sabah,P.189 Semporna,6431,4366
+N.66 Bugaya,2019-01-01,Sabah,P.189 Semporna,5950,4106
+N.66 Bugaya,2022-01-01,Sabah,P.189 Semporna,5163,4377
+N.66 Bugaya,2024-01-01,Sabah,P.189 Semporna,5912,4495
+N.67 Balung,2019-01-01,Sabah,P.190 Tawau,5756,4640
+N.67 Balung,2022-01-01,Sabah,P.190 Tawau,5798,4716
+N.67 Balung,2024-01-01,Sabah,P.190 Tawau,5599,4560
+N.68 Apas,2019-01-01,Sabah,P.190 Tawau,4234,3209
+N.68 Apas,2022-01-01,Sabah,P.190 Tawau,5728,4303
+N.68 Apas,2024-01-01,Sabah,P.190 Tawau,5400,4360
+N.69 Sri Tanjong,2019-01-01,Sabah,P.190 Tawau,7425,5518
+N.69 Sri Tanjong,2022-01-01,Sabah,P.190 Tawau,7599,5514
+N.69 Sri Tanjong,2024-01-01,Sabah,P.190 Tawau,9832,6386
+N.70 Kukusan,2019-01-01,Sabah,P.191 Kalabakan,9007,7596
+N.70 Kukusan,2022-01-01,Sabah,P.191 Kalabakan,7900,5310
+N.70 Kukusan,2024-01-01,Sabah,P.191 Kalabakan,7545,5393
+N.71 Tanjung Batu,2019-01-01,Sabah,P.191 Kalabakan,5722,4225
+N.71 Tanjung Batu,2022-01-01,Sabah,P.191 Kalabakan,5128,4211
+N.71 Tanjung Batu,2024-01-01,Sabah,P.191 Kalabakan,4545,3549
+N.72 Merotai,2019-01-01,Sabah,P.191 Kalabakan,6003,4262
+N.72 Merotai,2022-01-01,Sabah,P.191 Kalabakan,5697,4783
+N.72 Merotai,2024-01-01,Sabah,P.191 Kalabakan,7166,4934
+N.73 Sebatik,2019-01-01,Sabah,P.191 Kalabakan,4031,3310
+N.73 Sebatik,2022-01-01,Sabah,P.191 Kalabakan,4651,3839
+N.73 Sebatik,2024-01-01,Sabah,P.191 Kalabakan,4604,3506
+N.01 Opar,2019-01-01,Sarawak,P.192 Mas Gading,4088,3381
+N.01 Opar,2022-01-01,Sarawak,P.192 Mas Gading,4520,3485
+N.01 Opar,2024-01-01,Sarawak,P.192 Mas Gading,4666,3545
+N.02 Tasik Biru,2019-01-01,Sarawak,P.192 Mas Gading,5511,4379
+N.02 Tasik Biru,2022-01-01,Sarawak,P.192 Mas Gading,5349,5037
+N.02 Tasik Biru,2024-01-01,Sarawak,P.192 Mas Gading,5462,4383
+N.03 Tanjong Datu,2019-01-01,Sarawak,P.193 Santubong,5021,3739
+N.03 Tanjong Datu,2022-01-01,Sarawak,P.193 Santubong,5343,4530
+N.03 Tanjong Datu,2024-01-01,Sarawak,P.193 Santubong,5623,4444
+N.04 Pantai Damai,2019-01-01,Sarawak,P.193 Santubong,6547,5490
+N.04 Pantai Damai,2022-01-01,Sarawak,P.193 Santubong,6552,5623
+N.04 Pantai Damai,2024-01-01,Sarawak,P.193 Santubong,7601,6734
+N.05 Demak Laut,2019-01-01,Sarawak,P.193 Santubong,5164,4354
+N.05 Demak Laut,2022-01-01,Sarawak,P.193 Santubong,6412,5525
+N.05 Demak Laut,2024-01-01,Sarawak,P.193 Santubong,6976,5441
+N.06 Tupong,2019-01-01,Sarawak,P.194 Petra Jaya,7314,5852
+N.06 Tupong,2022-01-01,Sarawak,P.194 Petra Jaya,7666,6037
+N.06 Tupong,2024-01-01,Sarawak,P.194 Petra Jaya,7910,6459
+N.07 Samariang,2019-01-01,Sarawak,P.194 Petra Jaya,8855,7688
+N.07 Samariang,2022-01-01,Sarawak,P.194 Petra Jaya,9741,7095
+N.07 Samariang,2024-01-01,Sarawak,P.194 Petra Jaya,10631,8257
+N.08 Satok,2019-01-01,Sarawak,P.194 Petra Jaya,6600,5393
+N.08 Satok,2022-01-01,Sarawak,P.194 Petra Jaya,6529,6116
+N.08 Satok,2024-01-01,Sarawak,P.194 Petra Jaya,7680,7277
+N.09 Padungan,2019-01-01,Sarawak,P.195 Bandar Kuching,6699,5002
+N.09 Padungan,2022-01-01,Sarawak,P.195 Bandar Kuching,8454,6209
+N.09 Padungan,2024-01-01,Sarawak,P.195 Bandar Kuching,8556,6155
+N.10 Pending,2019-01-01,Sarawak,P.195 Bandar Kuching,6159,4215
+N.10 Pending,2022-01-01,Sarawak,P.195 Bandar Kuching,7077,5131
+N.10 Pending,2024-01-01,Sarawak,P.195 Bandar Kuching,6573,4695
+N.11 Batu Lintang,2019-01-01,Sarawak,P.195 Bandar Kuching,8952,6316
+N.11 Batu Lintang,2022-01-01,Sarawak,P.195 Bandar Kuching,8414,6038
+N.11 Batu Lintang,2024-01-01,Sarawak,P.195 Bandar Kuching,8720,7082
+N.12 Kota Sentosa,2019-01-01,Sarawak,P.196 Stampin,9175,7352
+N.12 Kota Sentosa,2022-01-01,Sarawak,P.196 Stampin,8019,6444
+N.12 Kota Sentosa,2024-01-01,Sarawak,P.196 Stampin,8490,7089
+N.13 Batu Kitang,2019-01-01,Sarawak,P.196 Stampin,7214,5514
+N.13 Batu Kitang,2022-01-01,Sarawak,P.196 Stampin,7488,6238
+N.13 Batu Kitang,2024-01-01,Sarawak,P.196 Stampin,7647,6785
+N.14 Batu Kawah,2019-01-01,Sarawak,P.196 Stampin,7354,5717
+N.14 Batu Kawah,2022-01-01,Sarawak,P.196 Stampin,7821,6292
+N.14 Batu Kawah,2024-01-01,Sarawak,P.196 Stampin,8428,7101
+N.15 Asajaya,2019-01-01,Sarawak,P.197 Kota Samarahan,4595,3155
+N.15 Asajaya,2022-01-01,Sarawak,P.197 Kota Samarahan,4887,4191
+N.15 Asajaya,2024-01-01,Sarawak,P.197 Kota Samarahan,4893,3834
+N.16 Muara Tuang,2019-01-01,Sarawak,P.197 Kota Samarahan,5539,4417
+N.16 Muara Tuang,2022-01-01,Sarawak,P.197 Kota Samarahan,6869,5504
+N.16 Muara Tuang,2024-01-01,Sarawak,P.197 Kota Samarahan,7469,5975
+N.17 Stakan,2019-01-01,Sarawak,P.197 Kota Samarahan,7100,6074
+N.17 Stakan,2022-01-01,Sarawak,P.197 Kota Samarahan,7001,6060
+N.17 Stakan,2024-01-01,Sarawak,P.197 Kota Samarahan,8879,7513
+N.18 Serembu,2019-01-01,Sarawak,P.198 Puncak Borneo,4798,3396
+N.18 Serembu,2022-01-01,Sarawak,P.198 Puncak Borneo,5972,4158
+N.18 Serembu,2024-01-01,Sarawak,P.198 Puncak Borneo,6114,4797
+N.19 Mambong,2019-01-01,Sarawak,P.198 Puncak Borneo,5164,4374
+N.19 Mambong,2022-01-01,Sarawak,P.198 Puncak Borneo,5368,4360
+N.19 Mambong,2024-01-01,Sarawak,P.198 Puncak Borneo,6736,5217
+N.20 Tarat,2019-01-01,Sarawak,P.198 Puncak Borneo,4694,3502
+N.20 Tarat,2022-01-01,Sarawak,P.198 Puncak Borneo,4876,4022
+N.20 Tarat,2024-01-01,Sarawak,P.198 Puncak Borneo,4707,3544
+N.21 Tebedu,2019-01-01,Sarawak,P.199 Serian,3926,2736
+N.21 Tebedu,2022-01-01,Sarawak,P.199 Serian,3934,2686
+N.21 Tebedu,2024-01-01,Sarawak,P.199 Serian,4215,3207
+N.22 Kedup,2019-01-01,Sarawak,P.199 Serian,3380,2874
+N.22 Kedup,2022-01-01,Sarawak,P.199 Serian,3325,2823
+N.22 Kedup,2024-01-01,Sarawak,P.199 Serian,3685,3400
+N.23 Bukit Semuja,2019-01-01,Sarawak,P.199 Serian,6042,4838
+N.23 Bukit Semuja,2022-01-01,Sarawak,P.199 Serian,5766,4628
+N.23 Bukit Semuja,2024-01-01,Sarawak,P.199 Serian,5685,4674
+N.24 Sadong Jaya,2019-01-01,Sarawak,P.200 Batang Sadong,4314,3401
+N.24 Sadong Jaya,2022-01-01,Sarawak,P.200 Batang Sadong,4059,3634
+N.24 Sadong Jaya,2024-01-01,Sarawak,P.200 Batang Sadong,5681,5030
+N.25 Simunjan,2019-01-01,Sarawak,P.200 Batang Sadong,4191,2988
+N.25 Simunjan,2022-01-01,Sarawak,P.200 Batang Sadong,4209,3599
+N.25 Simunjan,2024-01-01,Sarawak,P.200 Batang Sadong,4500,3663
+N.26 Gedong,2019-01-01,Sarawak,P.200 Batang Sadong,3349,2547
+N.26 Gedong,2022-01-01,Sarawak,P.200 Batang Sadong,4523,3274
+N.26 Gedong,2024-01-01,Sarawak,P.200 Batang Sadong,4712,3118
+N.27 Sebuyau,2019-01-01,Sarawak,P.201 Batang Lupar,3901,2836
+N.27 Sebuyau,2022-01-01,Sarawak,P.201 Batang Lupar,3953,3255
+N.27 Sebuyau,2024-01-01,Sarawak,P.201 Batang Lupar,3926,3151
+N.28 Lingga,2019-01-01,Sarawak,P.201 Batang Lupar,3347,2827
+N.28 Lingga,2022-01-01,Sarawak,P.201 Batang Lupar,3281,2570
+N.28 Lingga,2024-01-01,Sarawak,P.201 Batang Lupar,3151,2799
+N.29 Beting Maro,2019-01-01,Sarawak,P.201 Batang Lupar,2770,2342
+N.29 Beting Maro,2022-01-01,Sarawak,P.201 Batang Lupar,3658,3438
+N.29 Beting Maro,2024-01-01,Sarawak,P.201 Batang Lupar,4292,3578
+N.30 Balai Ringin,2019-01-01,Sarawak,P.202 Sri Aman,3301,2543
+N.30 Balai Ringin,2022-01-01,Sarawak,P.202 Sri Aman,3497,3084
+N.30 Balai Ringin,2024-01-01,Sarawak,P.202 Sri Aman,3345,2655
+N.31 Bukit Begunan,2019-01-01,Sarawak,P.202 Sri Aman,2892,2384
+N.31 Bukit Begunan,2022-01-01,Sarawak,P.202 Sri Aman,3319,2967
+N.31 Bukit Begunan,2024-01-01,Sarawak,P.202 Sri Aman,3589,2833
+N.32 Simanggang,2019-01-01,Sarawak,P.202 Sri Aman,5271,4291
+N.32 Simanggang,2022-01-01,Sarawak,P.202 Sri Aman,6185,4475
+N.32 Simanggang,2024-01-01,Sarawak,P.202 Sri Aman,5798,4162
+N.33 Engkilili,2019-01-01,Sarawak,P.203 Lubok Antu,3125,2634
+N.33 Engkilili,2022-01-01,Sarawak,P.203 Lubok Antu,2965,2513
+N.33 Engkilili,2024-01-01,Sarawak,P.203 Lubok Antu,3773,3265
+N.34 Batang Ai,2019-01-01,Sarawak,P.203 Lubok Antu,4314,3021
+N.34 Batang Ai,2022-01-01,Sarawak,P.203 Lubok Antu,4533,3724
+N.34 Batang Ai,2024-01-01,Sarawak,P.203 Lubok Antu,5578,4638
+N.35 Saribas,2019-01-01,Sarawak,P.204 Betong,3359,2638
+N.35 Saribas,2022-01-01,Sarawak,P.204 Betong,4198,3578
+N.35 Saribas,2024-01-01,Sarawak,P.204 Betong,4167,3959
+N.36 Layar,2019-01-01,Sarawak,P.204 Betong,4851,3763
+N.36 Layar,2022-01-01,Sarawak,P.204 Betong,5359,4235
+N.36 Layar,2024-01-01,Sarawak,P.204 Betong,5471,4741
+N.37 Bukit Saban,2019-01-01,Sarawak,P.204 Betong,4073,2575
+N.37 Bukit Saban,2022-01-01,Sarawak,P.204 Betong,4171,3486
+N.37 Bukit Saban,2024-01-01,Sarawak,P.204 Betong,3916,3329
+N.38 Kalaka,2019-01-01,Sarawak,P.205 Saratok,4762,3735
+N.38 Kalaka,2022-01-01,Sarawak,P.205 Saratok,4923,3783
+N.38 Kalaka,2024-01-01,Sarawak,P.205 Saratok,4680,3674
+N.39 Krian,2019-01-01,Sarawak,P.205 Saratok,3511,2627
+N.39 Krian,2022-01-01,Sarawak,P.205 Saratok,4201,3750
+N.39 Krian,2024-01-01,Sarawak,P.205 Saratok,4799,3396
+N.40 Kabong,2019-01-01,Sarawak,P.205 Saratok,3290,2669
+N.40 Kabong,2022-01-01,Sarawak,P.205 Saratok,4011,3060
+N.40 Kabong,2024-01-01,Sarawak,P.205 Saratok,3989,3159
+N.41 Kuala Rajang,2019-01-01,Sarawak,P.206 Tanjong Manis,3948,2995
+N.41 Kuala Rajang,2022-01-01,Sarawak,P.206 Tanjong Manis,4771,3494
+N.41 Kuala Rajang,2024-01-01,Sarawak,P.206 Tanjong Manis,4959,4282
+N.42 Semop,2019-01-01,Sarawak,P.206 Tanjong Manis,3590,2964
+N.42 Semop,2022-01-01,Sarawak,P.206 Tanjong Manis,3384,2711
+N.42 Semop,2024-01-01,Sarawak,P.206 Tanjong Manis,4437,3800
+N.43 Daro,2019-01-01,Sarawak,P.207 Igan,3976,3234
+N.43 Daro,2022-01-01,Sarawak,P.207 Igan,4930,4000
+N.43 Daro,2024-01-01,Sarawak,P.207 Igan,4546,3355
+N.44 Jemoreng,2019-01-01,Sarawak,P.207 Igan,3961,2709
