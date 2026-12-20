@@ -8,7 +8,8 @@ export default {
       ["Potential growth scenarios", "Medium-term growth under demographic, investment and productivity scenarios.", "Growth & productivity", "#growth"],
       ["Growth diagnostics", "A screen for the binding constraints on growth.", "Growth & productivity"],
       ["Sub-national convergence", "Whether poorer states and districts are catching up, and how fast.", "Distribution"],
-      ["Value chains and servicification", "Malaysia's place in Asian production networks; services embodied in manufacturing.", "Linkages"],
+      ["Trade, technology goods and value chains", "What Malaysia exports, its share of world electronics trade, its place in Asian production networks and its exposure to demand abroad.", "Linkages", "#linkages"],
+      ["Servicification", "Services embodied in Malaysian manufacturing (ADB MRIO).", "Linkages"],
       ["Crisis look-back and shock watch", "How past crises unfolded and how exposed the economy is now.", "Shocks & resilience"],
     ];
     main.innerHTML = `<h2 class="h">Research</h2>

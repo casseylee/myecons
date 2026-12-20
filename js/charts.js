@@ -137,7 +137,12 @@ export function lineChart(c, series, opts = {}) {
       const pts = [...s.points].sort((a, b) => a.x - b.x);
       let d = "", prev = null;
       const step = pts.length > 1 ? pts.slice(1).map((p, k) => p.x - pts[k].x).sort((a, b) => a - b)[0] : 1;
-      pts.forEach(p => { d += (prev && p.x - prev.x <= step * 1.5 ? "L" : "M") + X(p.x).toFixed(1) + "," + Y(p.value).toFixed(1); prev = p; });
+      pts.forEach((p, k) => {
+        const joinPrev = prev && p.x - prev.x <= step * 1.5, nx = pts[k + 1], joinNext = nx && nx.x - p.x <= step * 1.5;
+        d += (joinPrev ? "L" : "M") + X(p.x).toFixed(1) + "," + Y(p.value).toFixed(1);
+        if (!joinPrev && !joinNext && pts.length > 1) el("circle", { cx: X(p.x), cy: Y(p.value), r: 3, style: `fill:${s.color || SERIES[i % 8]}` }, svg);
+        prev = p;
+      });
       el("path", { d, class: "line", style: `stroke:${s.color || SERIES[i % 8]}` }, svg);
       if (pts.length === 1) el("circle", { cx: X(pts[0].x), cy: Y(pts[0].value), r: 4, style: `fill:${s.color || SERIES[i % 8]}` }, svg);
       if (direct) { const last = pts[pts.length - 1]; labs.push({ x: X(last.x) + 5, y: Y(last.value) + 4, name: s.name }); }
@@ -145,7 +150,8 @@ export function lineChart(c, series, opts = {}) {
     labs.sort((a, b) => a.y - b.y);
     for (let k = 1; k < labs.length; k++) if (labs[k].y - labs[k - 1].y < 13) labs[k].y = labs[k - 1].y + 13;
     for (let k = labs.length - 2; k >= 0; k--) if (labs[k].y > labs[k + 1].y - 13) labs[k].y = labs[k + 1].y - 13;
-    labs.forEach(l => { const t = el("text", { x: l.x, y: l.y, class: "dlabel" }, svg); t.textContent = l.name; });
+    const lmax = Math.floor((m.r - 6) / 6.0);
+    labs.forEach(l => { const t = el("text", { x: l.x, y: l.y, class: "dlabel" }, svg); t.textContent = l.name.length > lmax ? l.name.slice(0, lmax - 1) + "…" : l.name; });
     // hover layer
     const cross = el("line", { y1: m.t, y2: H - m.b, class: "cross", visibility: "hidden" }, svg);
     const dots = series.map((s, i) => el("circle", { r: 4, class: "hdot", style: `fill:${s.color || SERIES[i % 8]}`, visibility: "hidden" }, svg));
@@ -190,14 +196,15 @@ export function barChart(c, items, opts = {}) {
   const draw = () => {
     plot.innerHTML = "";
     const W = Math.max(plot.clientWidth || 600, 280), bh = 18, gap = 4;
-    const m = { l: Math.min(170, Math.max(...items.map(d => d.name.length)) * 6.6 + 10), r: 52, t: 4, b: 4 };
+    const m = { l: Math.min(Math.max(120, W * 0.36), Math.max(...items.map(d => d.name.length)) * 6.2 + 12), r: 52, t: 4, b: 4 };
+    const maxc = Math.floor((m.l - 12) / 6.0), cut = t => t.length > maxc ? t.slice(0, maxc - 1) + "…" : t;
     const H = m.t + m.b + items.length * (bh + gap);
     const lo = Math.min(0, ...items.map(d => d.value)), hi = Math.max(0, ...items.map(d => d.value));
     const X = v => m.l + (v - lo) / ((hi - lo) || 1) * (W - m.l - m.r);
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
     items.forEach((d, i) => {
       const y = m.t + i * (bh + gap), a = X(Math.min(0, d.value)), z = X(Math.max(0, d.value));
-      const nm = el("text", { x: m.l - 6, y: y + bh / 2 + 4, class: "tick" + (d.highlight ? " strong" : ""), "text-anchor": "end" }, svg); nm.textContent = d.name;
+      const nm = el("text", { x: m.l - 6, y: y + bh / 2 + 4, class: "tick" + (d.highlight ? " strong" : ""), "text-anchor": "end" }, svg); nm.textContent = cut(d.name);
       const r = el("rect", { x: a, y, width: Math.max(1, z - a), height: bh, rx: 3, class: "bar" + (d.highlight ? " hl" : "") }, svg);
       const v = el("text", { x: z + 4, y: y + bh / 2 + 4, class: "tick" }, svg); v.textContent = fmt(d.value, opts.unit || "");
       const show = evt => showTip(`<div class="tt">${d.name}</div><div><b>${fmt(d.value, opts.unit || "")}</b> ${opts.unit || ""}</div>${d.extra || ""}`, evt);
