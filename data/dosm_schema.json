@@ -8,7 +8,13 @@
   ],
   "date_min": "2015-01-01",
   "date_max": "2026-07-01",
-  "categories": {}
+  "categories": {
+   "series": [
+    "abs",
+    "growth_qoq",
+    "growth_yoy"
+   ]
+  }
  },
  "gdp_qtr_real_supply": {
   "rows": 952,
@@ -20,7 +26,22 @@
   ],
   "date_min": "2015-01-01",
   "date_max": "2026-07-01",
-  "categories": {}
+  "categories": {
+   "sector": [
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6"
+   ],
+   "series": [
+    "abs",
+    "growth_qoq",
+    "growth_yoy"
+   ]
+  }
  },
  "cpi_headline": {
   "rows": 7882,
@@ -31,7 +52,24 @@
   ],
   "date_min": "1980-01-01",
   "date_max": "2026-11-01",
-  "categories": {}
+  "categories": {
+   "division": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "overall"
+   ]
+  }
  },
  "ipi": {
   "rows": 413,
@@ -43,7 +81,13 @@
   ],
   "date_min": "2015-01-01",
   "date_max": "2026-10-01",
-  "categories": {}
+  "categories": {
+   "series": [
+    "abs",
+    "growth_mom",
+    "growth_yoy"
+   ]
+  }
  },
  "lfs_month": {
   "rows": 202,
@@ -71,7 +115,21 @@
   ],
   "date_min": "1990-01-01",
   "date_max": "2026-11-01",
-  "categories": {}
+  "categories": {
+   "section": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "overall"
+   ]
+  }
  },
  "gdp_state_real_supply": {
   "rows": 2163,
@@ -84,7 +142,40 @@
   ],
   "date_min": "2015-01-01",
   "date_max": "2025-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Supra",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ],
+   "sector": [
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6"
+   ],
+   "series": [
+    "abs",
+    "growth_yoy"
+   ]
+  }
  },
  "hh_income_state": {
   "rows": 319,
@@ -96,7 +187,26 @@
   ],
   "date_min": "1970-01-01",
   "date_max": "2024-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ]
+  }
  },
  "hh_poverty_state": {
   "rows": 310,
@@ -109,7 +219,26 @@
   ],
   "date_min": "1970-01-01",
   "date_max": "2024-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ]
+  }
  },
  "hh_inequality_state": {
   "rows": 289,
@@ -120,7 +249,26 @@
   ],
   "date_min": "1974-01-01",
   "date_max": "2024-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ]
+  }
  },
  "hh_income_district": {
   "rows": 480,
@@ -133,7 +281,89 @@
   ],
   "date_min": "2019-01-01",
   "date_max": "2024-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ],
+   "district": [
+    "Alor Gajah",
+    "Asajaya",
+    "Bachok",
+    "Bagan Datuk",
+    "Baling",
+    "Bandar Baharu",
+    "Barat Daya",
+    "Batang Padang",
+    "Batu Pahat",
+    "Bau",
+    "Beaufort",
+    "Belaga",
+    "Beluran",
+    "Beluru",
+    "Bentong",
+    "Bera",
+    "Besut",
+    "Betong",
+    "Bintulu",
+    "Bukit Mabong",
+    "Cameron Highlands",
+    "Dalat",
+    "Daro",
+    "Dungun",
+    "Gedong",
+    "Gombak",
+    "Gua Musang",
+    "Hilir Perak",
+    "Hulu",
+    "Hulu Perak",
+    "Hulu Terengganu",
+    "Jasin",
+    "Jelebu",
+    "Jeli",
+    "Jempol",
+    "Jerantut",
+    "Johor Bahru",
+    "Julau",
+    "Kabong",
+    "Kalabakan",
+    "Kampar",
+    "Kanowit",
+    "Kapit",
+    "Kecil Lojing",
+    "Kemaman",
+    "Keningau",
+    "Kerian",
+    "Kinabatangan",
+    "Kinta",
+    "Klang",
+    "Kluang",
+    "Kota Belud",
+    "Kota Bharu",
+    "Kota Kinabalu",
+    "Kota Marudu",
+    "Kota Setar",
+    "Kota Tinggi",
+    "Kuala Kangsar",
+    "Kuala Krai",
+    "Kuala Langat",
+    "..."
+   ]
+  }
  },
  "hh_poverty_district": {
   "rows": 480,
@@ -146,7 +376,89 @@
   ],
   "date_min": "2019-01-01",
   "date_max": "2024-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ],
+   "district": [
+    "Alor Gajah",
+    "Asajaya",
+    "Bachok",
+    "Bagan Datuk",
+    "Baling",
+    "Bandar Baharu",
+    "Barat Daya",
+    "Batang Padang",
+    "Batu Pahat",
+    "Bau",
+    "Beaufort",
+    "Belaga",
+    "Beluran",
+    "Beluru",
+    "Bentong",
+    "Bera",
+    "Besut",
+    "Betong",
+    "Bintulu",
+    "Bukit Mabong",
+    "Cameron Highlands",
+    "Dalat",
+    "Daro",
+    "Dungun",
+    "Gedong",
+    "Gombak",
+    "Gua Musang",
+    "Hilir Perak",
+    "Hulu",
+    "Hulu Perak",
+    "Hulu Terengganu",
+    "Jasin",
+    "Jelebu",
+    "Jeli",
+    "Jempol",
+    "Jerantut",
+    "Johor Bahru",
+    "Julau",
+    "Kabong",
+    "Kalabakan",
+    "Kampar",
+    "Kanowit",
+    "Kapit",
+    "Kecil Lojing",
+    "Kemaman",
+    "Keningau",
+    "Kerian",
+    "Kinabatangan",
+    "Kinta",
+    "Klang",
+    "Kluang",
+    "Kota Belud",
+    "Kota Bharu",
+    "Kota Kinabalu",
+    "Kota Marudu",
+    "Kota Setar",
+    "Kota Tinggi",
+    "Kuala Kangsar",
+    "Kuala Krai",
+    "Kuala Langat",
+    "..."
+   ]
+  }
  },
  "hh_inequality_district": {
   "rows": 480,
@@ -158,6 +470,88 @@
   ],
   "date_min": "2019-01-01",
   "date_max": "2024-01-01",
-  "categories": {}
+  "categories": {
+   "state": [
+    "Johor",
+    "Kedah",
+    "Kelantan",
+    "Melaka",
+    "Negeri Sembilan",
+    "Pahang",
+    "Perak",
+    "Perlis",
+    "Pulau Pinang",
+    "Sabah",
+    "Sarawak",
+    "Selangor",
+    "Terengganu",
+    "W.P. Kuala Lumpur",
+    "W.P. Labuan",
+    "W.P. Putrajaya"
+   ],
+   "district": [
+    "Alor Gajah",
+    "Asajaya",
+    "Bachok",
+    "Bagan Datuk",
+    "Baling",
+    "Bandar Baharu",
+    "Barat Daya",
+    "Batang Padang",
+    "Batu Pahat",
+    "Bau",
+    "Beaufort",
+    "Belaga",
+    "Beluran",
+    "Beluru",
+    "Bentong",
+    "Bera",
+    "Besut",
+    "Betong",
+    "Bintulu",
+    "Bukit Mabong",
+    "Cameron Highlands",
+    "Dalat",
+    "Daro",
+    "Dungun",
+    "Gedong",
+    "Gombak",
+    "Gua Musang",
+    "Hilir Perak",
+    "Hulu",
+    "Hulu Perak",
+    "Hulu Terengganu",
+    "Jasin",
+    "Jelebu",
+    "Jeli",
+    "Jempol",
+    "Jerantut",
+    "Johor Bahru",
+    "Julau",
+    "Kabong",
+    "Kalabakan",
+    "Kampar",
+    "Kanowit",
+    "Kapit",
+    "Kecil Lojing",
+    "Kemaman",
+    "Keningau",
+    "Kerian",
+    "Kinabatangan",
+    "Kinta",
+    "Klang",
+    "Kluang",
+    "Kota Belud",
+    "Kota Bharu",
+    "Kota Kinabalu",
+    "Kota Marudu",
+    "Kota Setar",
+    "Kota Tinggi",
+    "Kuala Kangsar",
+    "Kuala Krai",
+    "Kuala Langat",
+    "..."
+   ]
+  }
  }
 }
