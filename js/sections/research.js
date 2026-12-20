@@ -12,6 +12,7 @@ export default {
       ["Growth diagnostics", "A screen for the binding constraints on growth.", "Growth & productivity", "#growth"],
       ["Sub-national convergence", "Whether poorer states and districts are catching up, and how fast: σ and β convergence since 1974, and a between/within-state decomposition across 160 districts.", "Distribution", "#distribution", "MyEcons"],
       ["Trade, technology goods and value chains", "What Malaysia exports, its share of world electronics trade, its place in Asian production networks and its exposure to demand abroad.", "Linkages", "#linkages"],
+      ["Semiconductors", "Malaysia's position along the chip value chain, upgrading, trading partners, the electronics industry in the input–output tables, and exposure to Taiwan.", "Semiconductors", "#semis"],
       ["Servicification", "Services embodied in Malaysian manufacturing (ADB MRIO).", "Linkages"],
       ["Crisis look-back and shock watch", "How past crises unfolded, how exposed the economy is now, and how current shocks reach Malaysia.", "Shocks & resilience", "#shocks"],
     ];

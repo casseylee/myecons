@@ -1,7 +1,7 @@
 {
  "last_refresh": "2026-12-20",
- "rows": 29610,
- "indicators_with_data": 159,
+ "rows": 29790,
+ "indicators_with_data": 162,
  "latest_period": {
   "BN.CAB.XOKA.GD.ZS": "2025",
   "BX.KLT.DINV.WD.GD.ZS": "2025",
@@ -64,6 +64,9 @@
   "bnm_hhloan_yoy_m": "2026-10",
   "bnm_hhloans_gdp_a": "2025",
   "bnm_lcr_m": "2026-10",
+  "bnm_loans_ee_m": "2026-10",
+  "bnm_loans_ee_share_m": "2026-10",
+  "bnm_loans_ee_yoy_m": "2026-10",
   "bnm_loans_state_m": "2026-10",
   "bnm_loans_state_share_m": "2026-10",
   "bnm_m2_gdp_a": "2025",

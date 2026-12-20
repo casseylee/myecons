@@ -94,6 +94,16 @@ def main():
         for comp, ind in [("total", "bnm_credit_yoy_m"), ("loans_household", "bnm_hhloan_yoy_m"), ("loans_business", "bnm_bizloan_yoy_m")]:
             s = pick(cp, component=comp).set_index("date")["outstanding"].sort_index()
             add(ind, s.pct_change(12) * 100, "M", dec=1)
+    ls = rd("loans_sector_monthly")
+    if ls is not None:
+        b = pick(ls, institution="banking_system")
+        ee = pick(b, sector="manufacturing_electrical_machinery").set_index("date")["outstanding"]
+        mf = pick(b, sector="manufacturing").set_index("date")["outstanding"]
+        add("bnm_loans_ee_m", ee / 1e9, "M", dec=2)
+        add("bnm_loans_ee_share_m", ee / mf * 100, "M", dec=1)
+        add("bnm_loans_ee_yoy_m", ee.sort_index().pct_change(12) * 100, "M", dec=1)
+        app = pick(b, sector="manufacturing_electrical_machinery").set_index("date")["applied"]
+        add("bnm_loans_ee_applied_m", app / 1e9, "M", dec=2)
     hh = rd("household_loans_purpose_monthly")
     if hh is not None:
         h = pick(hh, institution="banking_system")

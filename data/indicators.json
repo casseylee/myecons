@@ -1551,6 +1551,38 @@
    "freq": "Q",
    "section": "profiles",
    "source": "MyEcons"
+  },
+  {
+   "id": "bnm_loans_ee_m",
+   "label": "Bank loans to electrical and electronics manufacturing",
+   "unit": "RM billion",
+   "freq": "M",
+   "section": "semis",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_loans_ee_share_m",
+   "label": "Electrical and electronics share of bank loans to manufacturing",
+   "unit": "% of manufacturing loans",
+   "freq": "M",
+   "section": "semis",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_loans_ee_yoy_m",
+   "label": "Bank loans to electrical and electronics manufacturing, growth",
+   "unit": "% on a year earlier",
+   "freq": "M",
+   "section": "semis",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_loans_ee_applied_m",
+   "label": "Loan applications by electrical and electronics manufacturers",
+   "unit": "RM billion a month",
+   "freq": "M",
+   "section": "semis",
+   "source": "BNM"
   }
  ]
 }

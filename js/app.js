@@ -7,6 +7,7 @@ import longrun from "./sections/longrun.js";
 import growth from "./sections/growth.js";
 import distribution from "./sections/distribution.js";
 import linkages from "./sections/linkages.js";
+import semis from "./sections/semis.js";
 import macro from "./sections/macro.js";
 import finance from "./sections/finance.js";
 import shocks from "./sections/shocks.js";
@@ -15,7 +16,7 @@ import research from "./sections/research.js";
 import methods from "./sections/methods.js";
 import download from "./sections/download.js";
 
-const SECTIONS = [home, profiles, longrun, growth, distribution, linkages, macro, finance, shocks, current, research, methods, download];
+const SECTIONS = [home, profiles, longrun, growth, distribution, linkages, semis, macro, finance, shocks, current, research, methods, download];
 export const GEO_NAMES = { MYS: "Malaysia", THA: "Thailand", IDN: "Indonesia", PHL: "Philippines", VNM: "Vietnam", SGP: "Singapore", KOR: "Korea", CHN: "China" };
 
 function xOf(period, freq) {
