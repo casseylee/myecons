@@ -23,6 +23,7 @@ on:
       - scripts/fetch_bnm.py
       - scripts/build_bnm.py
       - scripts/analysis_states.py
+      - scripts/dosm_breaks.py
 
 permissions:
   contents: write
@@ -62,6 +63,8 @@ jobs:
         run: pip install --quiet numpy && python scripts/analysis_states.py || echo "analysis_states failed; keeping previous outputs"
       - name: Build series.csv and meta.json
         run: python scripts/build_series.py
+      - name: Break tests on DOSM monthly and quarterly series
+        run: pip install --quiet numpy scipy statsmodels && python scripts/dosm_breaks.py || echo "dosm_breaks failed; keeping previous results"
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"

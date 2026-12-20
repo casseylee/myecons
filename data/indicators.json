@@ -141,6 +141,19 @@
    "transform": "yoy"
   },
   {
+   "id": "ipi_m",
+   "label": "Industrial production index",
+   "unit": "index, 2015 = 100",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "ipi",
+   "filter": {
+    "series": "abs"
+   },
+   "value": "index"
+  },
+  {
    "id": "ipi_yoy_m",
    "label": "Industrial production (y-o-y)",
    "unit": "%",
