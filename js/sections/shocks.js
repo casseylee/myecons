@@ -18,6 +18,7 @@ export default {
       <h2 class="h">Shock watch</h2><div class="grid" id="sw"></div>
       <h2 class="h">The ringgit</h2><div class="grid" id="fx"></div>
       <h2 class="h">Energy prices and natural disasters</h2><div class="grid" id="en"></div>
+      <h2 class="h">Climate exposure</h2><div class="grid" id="cl"></div>
       <p class="from-seasc" id="src"></p>`;
     const g = main.querySelector("#g");
     ctx.line(g, { title: "Real GDP growth through the crises", ids: ["NY.GDP.MKTP.KD.ZG"], events: true, wide: true, from: 1980 });
@@ -126,6 +127,14 @@ export default {
         ctx.lineChart(c2, [{ name: "Effect", points: r.path.map(p => ({ x: p.h, label: `year ${p.h}`, value: p.b })) }, { name: "+1 s.e.", points: r.path.map(p => ({ x: p.h, label: `year ${p.h}`, value: p.b + p.se })), color: "var(--grid)" }, { name: "−1 s.e.", points: r.path.map(p => ({ x: p.h, label: `year ${p.h}`, value: p.b - p.se })), color: "var(--grid)" }], { unit: "% of GDP level", file: "disaster_gdp_effect" });
       }
     }
+    // Climate
+    const clEl = main.querySelector("#cl"), S = (id, c = "MYS") => ctx.seascSeries(id, c);
+    const nd = await Promise.all(["MYS", "THA", "IDN", "VNM"].map(async c => ({ name: PEER[c], points: await S("CLM.NDGAIN", c) })));
+    const k1 = ctx.card(clEl, { title: "Readiness for climate change (ND-GAIN)", subtitle: "index, 0 to 100 (higher = better prepared)", note: "Source: Notre Dame Global Adaptation Initiative; via SEASC." });
+    ctx.lineChart(k1, nd, { zero: false, file: "ndgain" });
+    const inf = await Promise.all([["CLM.INFORM.NAT", "Natural hazard and exposure"], ["CLM.INFORM.VU", "Vulnerability"], ["CLM.INFORM.CC", "Lack of coping capacity"], ["CLM.INFORM", "Overall risk"]].map(async ([k, n]) => ({ name: n, points: await S(k) })));
+    const k2 = ctx.card(clEl, { title: "Disaster and climate risk (INFORM)", subtitle: "score, 0 to 10 (higher = more risk)", note: "Source: European Commission JRC INFORM Risk Index; via SEASC." });
+    ctx.lineChart(k2, inf, { file: "inform_risk" });
     if (meta) main.querySelector("#src").textContent = `Crisis look-back, vulnerability check, shock watch, exchange-rate, energy and disaster analysis are computed by SEASC (seasc.org) and synced to MyEcons on ${meta.synced}.`;
   },
 };

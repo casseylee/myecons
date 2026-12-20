@@ -17,6 +17,8 @@ export default {
       <h2 class="h">Turning points in growth</h2><div class="grid" id="tp"></div>
       <h2 class="h">Sources of growth <small>supply side and demand side</small></h2><div class="grid" id="ga"></div>
       <h2 class="h">Potential growth to 2035 <small>illustrative scenarios, not forecasts</small></h2><div class="grid" id="pg"></div>
+      <h2 class="h">What holds growth back <small>growth diagnostics screen</small></h2><div class="grid" id="dg"></div>
+      <h2 class="h">Demography <small>UN World Population Prospects, with projections</small></h2><div class="grid" id="dm"></div>
       <p class="from-seasc" id="src"></p>`;
     const g = main.querySelector("#g");
     ctx.line(g, { title: "GDP per capita", ids: ["NY.GDP.PCAP.KD"], geos: ["MYS", "THA", "CHN", "KOR"] });
@@ -81,6 +83,28 @@ export default {
         ctx.stackedBars(cb, cats, cols.map((k, i) => ({ name: ["Capital", "Labour", "Human capital", "Productivity (TFP)", "Reallocation"][i], values: av.map(a => a[i + 1]) })), { total: { name: "Potential growth", values: av.map(a => a[0]) }, unit: "percentage points", file: "potential_drivers" });
       }
     }
-    if (meta) main.querySelector("#src").textContent = `Turning points, growth accounting, demand contributions and potential growth are computed by SEASC (seasc.org) and synced to MyEcons on ${meta.synced}.`;
+    // Growth diagnostics
+    const [dgn, wpp, wppp] = await Promise.all(["diagnostics.json", "wpp_series.csv", "wpp_projections.csv"].map(f => ctx.seasc(f)));
+    const dm = dgn?.economies?.MYS, dgEl = main.querySelector("#dg");
+    if (dm) {
+      const bn = Object.fromEntries(dgn.branches.map(b => [b.id, b.name])), call = dm.call_f?.status === "clear" ? dm.call_f : dm.call;
+      const items = Object.entries(dm.branches).map(([k, v]) => ({ name: bn[k] || k, value: v.score_f ?? v.score, highlight: k === call?.first, extra: `<div class="tu">${v.n} of ${v.of} indicators</div>` })).filter(d => d.value != null).sort((a, b) => a.value - b.value);
+      const c = ctx.card(dgEl, { title: "Where Malaysia lags its income peers", subtitle: "score by branch of the Hausmann–Rodrik–Velasco tree; below 0 = weaker than expected at Malaysia's income, below −0.5 = possible binding constraint", note: `Benchmark: ${dgn.method.benchmark.split(":")[0]}${dm.call_f?.status === "clear" ? ", against fast-growing FDI-led economies" : ""}. Weakest branch: ${bn[call?.first] || "–"}. A screen for further study, not a diagnosis. Computed by SEASC.`, wide: true });
+      ctx.barChart(c, items, { sort: false, unit: "score", file: "growth_diagnostics" });
+    }
+    // Demography
+    const dmEl = main.querySelector("#dm"), W = (rows, id) => (rows || []).filter(r => r.country === "MYS" && r.indicator === id).map(r => ({ x: +r.year, label: r.year, value: +r.value }));
+    if ((wpp || []).length) {
+      const pair = (id, title, sub) => {
+        const c = ctx.card(dmEl, { title, subtitle: sub, note: "Source: UN World Population Prospects (medium variant for projections); via SEASC." });
+        const hist = W(wpp, id), proj = W(wppp, id).filter(p => !hist.length || p.x > hist[hist.length - 1].x - 1);
+        ctx.lineChart(c, [{ name: "Estimate", points: hist }, { name: "Projection", points: proj, color: "var(--s2)" }], { zero: false, file: "wpp_" + id });
+      };
+      pair("WPP.TFR", "Births per woman", "total fertility rate (replacement ≈ 2.1)");
+      pair("WPP.DEP.OLD", "Old-age dependency", "people aged 65+ per 100 aged 15–64");
+      pair("WPP.POP.1564.ZS", "Working-age share of the population", "% aged 15–64; the peak marks the end of the demographic dividend");
+      pair("WPP.MEDAGE", "Median age", "years");
+    }
+    if (meta) main.querySelector("#src").textContent = `Turning points, growth accounting, demand contributions, potential growth and the diagnostics screen are computed by SEASC (seasc.org) and synced to MyEcons on ${meta.synced}.`;
   },
 };

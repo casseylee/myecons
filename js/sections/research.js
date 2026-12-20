@@ -6,7 +6,7 @@ export default {
       ["Speed of change and turning points", "How fast each indicator is moving and when growth regimes turned.", "Long-run change", "#longrun"],
       ["Growth accounting and demand contributions", "Contributions of capital, labour and productivity; and of consumption, investment and net exports.", "Growth & productivity", "#growth"],
       ["Potential growth scenarios", "Medium-term growth under demographic, investment and productivity scenarios.", "Growth & productivity", "#growth"],
-      ["Growth diagnostics", "A screen for the binding constraints on growth.", "Growth & productivity"],
+      ["Growth diagnostics", "A screen for the binding constraints on growth.", "Growth & productivity", "#growth"],
       ["Sub-national convergence", "Whether poorer states and districts are catching up, and how fast.", "Distribution"],
       ["Trade, technology goods and value chains", "What Malaysia exports, its share of world electronics trade, its place in Asian production networks and its exposure to demand abroad.", "Linkages", "#linkages"],
       ["Servicification", "Services embodied in Malaysian manufacturing (ADB MRIO).", "Linkages"],
