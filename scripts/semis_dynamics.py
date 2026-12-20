@@ -65,7 +65,9 @@ def series(M, G, field="value"):
                 S[(fl, st, int(p))] = piv[p]
         sub = G[G.cmd.isin(codes)]
         if not sub.empty:
-            S[("G", st, 0)] = sub.groupby("period")[field].sum()
+            piv = sub.pivot_table(index="period", columns="rep", values=field, aggfunc="sum")
+            for r in piv.columns:
+                S[("Gr", st, int(r))] = piv[r]
     return S
 
 
@@ -120,7 +122,19 @@ def main():
     if M.empty:
         print("No cached Comtrade data; keeping previous output"); return
     S = series(M, G)
-    g = {k: growth(v) for k, v in S.items()}
+    g = {k: growth(v) for k, v in S.items() if k[0] != "Gr"}
+    # World cycle: weighted mean of each reporter's own growth, over the reporters that have
+    # data in both months compared (summing values would read late or missing reports as collapses).
+    for st in STAGE:
+        reps = {k[2]: v for k, v in S.items() if k[0] == "Gr" and k[1] == st}
+        if not reps:
+            continue
+        gr = pd.DataFrame({r: growth(v) for r, v in reps.items()})
+        w = pd.Series({r: v.sum() for r, v in reps.items()})
+        ok = gr.notna()
+        num = (gr.fillna(0) * w).sum(axis=1); den = (ok * w).sum(axis=1)
+        gg = (num / den).where(ok.sum(axis=1) >= 3)
+        g[("G", st, 0)] = gg.rename(None)
     gchip, gfinal, gequip = g.get(("G", "chips", 0)), g.get(("G", "final", 0)), g.get(("G", "equip", 0))
     first, last = str(min(M.period)), str(max(M.period))
     print(f"{len(S)} series, {first} to {last}")
