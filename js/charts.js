@@ -37,7 +37,8 @@ function niceTicks(lo, hi, n = 5) {
 
 function tickFmt(t, step) {
   if (Math.abs(t) >= 1e4) return fmt(t);
-  const dec = step >= 1 ? 0 : Math.min(3, Math.ceil(-Math.log10(step) - 1e-9));
+  const frac = String(+step.toPrecision(6)).split(".")[1] || "";
+  const dec = Math.min(3, frac.length);
   return t.toFixed(dec);
 }
 
@@ -208,4 +209,93 @@ export function barChart(c, items, opts = {}) {
   draw();
   new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
   attachTableAndCsv(c, items.map(d => [d.name, d.value]), ["Name", opts.unit || "Value"], opts.file || "myecons");
+}
+
+// Stacked columns with positive and negative parts (growth contributions).
+// cats: ["1971-80", ...]; parts: [{name, values:[...]}]; total: optional [{name, values}] drawn as a dot
+export function stackedBars(c, cats, parts, opts = {}) {
+  if (!cats.length) return empty(c);
+  const plot = c.querySelector(".plot");
+  const draw = () => {
+    plot.innerHTML = "";
+    const W = Math.max(plot.clientWidth || 600, 280), H = opts.height || 260, m = { l: 40, r: 10, t: 10, b: 26 };
+    let lo = 0, hi = 0;
+    cats.forEach((_, j) => {
+      let p = 0, n = 0;
+      parts.forEach(s => { const v = s.values[j] || 0; if (v > 0) p += v; else n += v; });
+      hi = Math.max(hi, p, opts.total ? opts.total.values[j] ?? 0 : 0); lo = Math.min(lo, n, opts.total ? opts.total.values[j] ?? 0 : 0);
+    });
+    const yt = niceTicks(lo, hi); lo = Math.min(lo, yt[0]); hi = Math.max(hi, yt[yt.length - 1]);
+    const Y = v => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+    const bw = (W - m.l - m.r) / cats.length, w = Math.min(46, bw * 0.62);
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
+    yt.forEach(t => {
+      el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: t === 0 ? "zero" : "grid" }, svg);
+      const tx = el("text", { x: m.l - 6, y: Y(t) + 4, class: "tick", "text-anchor": "end" }, svg); tx.textContent = tickFmt(t, yt.step);
+    });
+    cats.forEach((cat, j) => {
+      const cx = m.l + bw * (j + 0.5);
+      let p = 0, n = 0;
+      const g = el("g", {}, svg);
+      parts.forEach((s, i) => {
+        const v = s.values[j]; if (v == null || !v) return;
+        const a = v > 0 ? p : n + v, b = v > 0 ? p + v : n;
+        if (v > 0) p += v; else n += v;
+        el("rect", { x: cx - w / 2, y: Y(b) + 1, width: w, height: Math.max(0, Y(a) - Y(b) - 2), style: `fill:${s.color || SERIES[i % 8]}` }, g);
+      });
+      if (opts.total && opts.total.values[j] != null) el("circle", { cx, cy: Y(opts.total.values[j]), r: 4.5, class: "totdot" }, g);
+      const tx = el("text", { x: cx, y: H - 8, class: "tick", "text-anchor": "middle" }, svg); tx.textContent = cat;
+      const hit = el("rect", { x: cx - bw / 2, y: m.t, width: bw, height: H - m.t - m.b, fill: "transparent" }, svg);
+      hit.addEventListener("mousemove", evt => showTip(`<div class="tt">${cat}</div>${opts.total ? `<div><b>${opts.total.name}: ${fmt(opts.total.values[j])}</b></div>` : ""}${
+        parts.map((s, i) => `<div><i style="background:${s.color || SERIES[i % 8]}"></i>${s.name}: ${fmt(s.values[j])}</div>`).join("")}${opts.unit ? `<div class="tu">${opts.unit}</div>` : ""}`, evt));
+      hit.addEventListener("mouseleave", hideTip);
+    });
+  };
+  draw();
+  new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
+  const lg = document.createElement("div"); lg.className = "legend";
+  lg.innerHTML = parts.map((s, i) => `<span><i style="background:${s.color || SERIES[i % 8]}"></i>${s.name}</span>`).join("") + (opts.total ? `<span><i class="dot"></i>${opts.total.name}</span>` : "");
+  plot.after(lg);
+  const header = ["Period", ...(opts.total ? [opts.total.name] : []), ...parts.map(s => s.name)];
+  attachTableAndCsv(c, cats.map((cat, j) => [cat, ...(opts.total ? [opts.total.values[j]] : []), ...parts.map(s => s.values[j] ?? "")]), header, opts.file || "myecons");
+}
+
+// Break heatmap: rows = indicators, columns = years. cells: {row: {year: level}} with level 1 (flag) or 2 (significant)
+export function heatmap(c, rows, years, cells, opts = {}) {
+  if (!rows.length) return empty(c);
+  const plot = c.querySelector(".plot");
+  const draw = () => {
+    plot.innerHTML = "";
+    const W = Math.max(plot.clientWidth || 600, 300), lw = Math.min(230, W * 0.34), rh = 15, m = { t: 6, b: 22 };
+    const cw = (W - lw - 6) / years.length, H = m.t + m.b + rows.length * rh;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
+    (opts.marks || []).forEach(mk => {
+      const j = years.indexOf(mk.year); if (j < 0) return;
+      el("line", { x1: lw + cw * (j + 0.5), x2: lw + cw * (j + 0.5), y1: m.t, y2: H - m.b, class: "event" }, svg);
+    });
+    rows.forEach((r, i) => {
+      const y = m.t + i * rh;
+      const t = el("text", { x: lw - 6, y: y + rh - 4, class: "tick" + (opts.onClick ? " link" : ""), "text-anchor": "end" }, svg);
+      t.textContent = r.name.length > 38 ? r.name.slice(0, 36) + "…" : r.name;
+      if (opts.onClick) t.addEventListener("click", () => opts.onClick(r));
+      years.forEach((yr, j) => {
+        const lv = (cells[r.id] || {})[yr];
+        const has = (r.first ?? 0) <= yr && yr <= (r.last ?? 9999);
+        const rc = el("rect", { x: lw + cw * j + 0.5, y: y + 1, width: Math.max(1, cw - 1), height: rh - 2, rx: 2, class: "hm " + (lv === 2 ? "hm2" : lv === 1 ? "hm1" : has ? "hm0" : "hmna") }, svg);
+        if (lv) {
+          rc.addEventListener("mousemove", evt => showTip(`<div class="tt">${r.name}</div><div>${yr}: ${lv === 2 ? "significant break (Bai–Perron, 5%)" : "candidate break, not significant"}</div>${(opts.marks || []).find(mk => mk.year === yr) ? `<div class="te">${opts.marks.find(mk => mk.year === yr).title}</div>` : ""}`, evt));
+          rc.addEventListener("mouseleave", hideTip);
+          if (opts.onClick) rc.addEventListener("click", () => opts.onClick(r));
+        }
+      });
+    });
+    years.forEach((yr, j) => { if (yr % 10 === 0) { const t = el("text", { x: lw + cw * (j + 0.5), y: H - 6, class: "tick", "text-anchor": "middle" }, svg); t.textContent = yr; } });
+  };
+  draw();
+  new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
+  const lg = document.createElement("div"); lg.className = "legend";
+  lg.innerHTML = `<span><i class="hm2"></i>Significant break</span><span><i class="hm1"></i>Candidate break (not significant)</span><span><i class="hm0"></i>No break</span><span><i class="hmna"></i>No data</span>`;
+  plot.after(lg);
+  const flat = rows.flatMap(r => Object.entries(cells[r.id] || {}).map(([y, l]) => [r.name, r.id, +y, l === 2 ? "significant" : "candidate"]));
+  attachTableAndCsv(c, flat, ["Indicator", "Code", "Break year", "Status"], opts.file || "breaks");
 }

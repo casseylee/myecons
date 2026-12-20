@@ -1,5 +1,5 @@
 // MyEcons app shell: loads the data files, builds the navigation and routes between sections.
-import { card, lineChart, barChart, empty, fmt } from "./charts.js";
+import { card, lineChart, barChart, stackedBars, heatmap, empty, fmt } from "./charts.js";
 
 import home from "./sections/home.js";
 import profiles from "./sections/profiles.js";
@@ -97,7 +97,19 @@ export function makeCtx(D) {
       barChart(c, items, { unit: s0.unit, file: title.replace(/\W+/g, "_") });
       return c;
     },
-    card, lineChart, barChart, empty, fmt,
+    card, lineChart, barChart, stackedBars, heatmap, empty, fmt,
+    // Results synced from SEASC (data/seasc/); loaded on demand and cached.
+    seasc: (() => {
+      const cache = {};
+      return f => cache[f] || (cache[f] = (f.endsWith(".csv")
+        ? fetch("data/seasc/" + f).then(r => r.ok ? r.text() : "").then(t => t ? parseCSV(t) : [])
+        : fetch("data/seasc/" + f).then(r => r.ok ? r.json() : null)).catch(() => (f.endsWith(".csv") ? [] : null)));
+    })(),
+    // SEASC series as points for one country and indicator
+    async seascSeries(ind, country = "MYS") {
+      const rows = await ctx.seasc("series.csv");
+      return rows.filter(r => r.indicator === ind && r.country === country).map(r => ({ x: +r.year, label: r.year, value: +r.value })).sort((a, b) => a.x - b.x);
+    },
   };
   return ctx;
 }

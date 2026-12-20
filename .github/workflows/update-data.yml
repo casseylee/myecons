@@ -1,6 +1,7 @@
 # Refreshes the data the site reads.
 #  - OpenDOSM (monthly and quarterly series, state and district data): every Monday
 #  - World Bank WDI (annual long-run series): on the same run; cheap, so no separate schedule
+#  - SEASC results for Malaysia and peers (break tests, turning points, growth accounting, ...): same run
 # Also runs by hand (Actions -> Update data -> Run workflow) and when the catalogue or a
 # fetch script changes.
 name: Update data
@@ -17,6 +18,7 @@ on:
       - scripts/fetch_opendosm.py
       - scripts/fetch_wdi.py
       - scripts/build_series.py
+      - scripts/sync_seasc.py
 
 permissions:
   contents: write
@@ -40,6 +42,10 @@ jobs:
           PYTHONUNBUFFERED: "1"
       - name: Fetch World Bank WDI
         run: python scripts/fetch_wdi.py || echo "WDI fetch failed; keeping previous values"
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Sync results from SEASC (Malaysia and ASEAN peers)
+        run: python scripts/sync_seasc.py || echo "SEASC sync failed; keeping previous copies"
         env:
           PYTHONUNBUFFERED: "1"
       - name: Build series.csv and meta.json
