@@ -15,7 +15,7 @@ COLS = ["geo", "indicator", "freq", "period", "value"]
 
 def main():
     parts = []
-    for name in ["dosm_series.csv", "wdi_series.csv", "manual_series.csv"]:
+    for name in ["dosm_series.csv", "wdi_series.csv", "bnm_series.csv", "manual_series.csv"]:
         p = DATA / name
         if p.exists():
             df = pd.read_csv(p, dtype={"period": str})

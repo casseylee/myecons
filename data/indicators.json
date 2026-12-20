@@ -1,65 +1,1141 @@
 {
-  "_note": "Catalogue of indicators. To add one, add a row. source DOSM = OpenDOSM / data.gov.my API (dataset = catalogue id, filter = rows to keep, value = column). source WDI = World Bank WDI (code). transform: yoy = % change on the same period a year earlier; scale multiplies values. geo_col: state or district for sub-national data.",
-  "comparators": ["MYS", "THA", "IDN", "PHL", "VNM", "SGP", "KOR", "CHN"],
-  "indicators": [
-    {"id": "gdp_real_q", "label": "Real GDP", "unit": "RM million, 2015 prices", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real", "filter": {"series": "abs"}, "value": "value"},
-    {"id": "gdp_real_q_yoy", "label": "Real GDP growth (y-o-y)", "unit": "%", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real", "filter": {"series": "abs"}, "value": "value", "transform": "yoy"},
-    {"id": "gdp_agr_q_yoy", "label": "Agriculture real GDP growth (y-o-y)", "unit": "%", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real_supply", "filter": {"series": "abs", "sector": "p1"}, "value": "value", "transform": "yoy"},
-    {"id": "gdp_min_q_yoy", "label": "Mining real GDP growth (y-o-y)", "unit": "%", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real_supply", "filter": {"series": "abs", "sector": "p2"}, "value": "value", "transform": "yoy"},
-    {"id": "gdp_mfg_q_yoy", "label": "Manufacturing real GDP growth (y-o-y)", "unit": "%", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real_supply", "filter": {"series": "abs", "sector": "p3"}, "value": "value", "transform": "yoy"},
-    {"id": "gdp_con_q_yoy", "label": "Construction real GDP growth (y-o-y)", "unit": "%", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real_supply", "filter": {"series": "abs", "sector": "p4"}, "value": "value", "transform": "yoy"},
-    {"id": "gdp_srv_q_yoy", "label": "Services real GDP growth (y-o-y)", "unit": "%", "freq": "Q", "section": "current", "source": "DOSM", "dataset": "gdp_qtr_real_supply", "filter": {"series": "abs", "sector": "p5"}, "value": "value", "transform": "yoy"},
-    {"id": "cpi_m", "label": "Consumer price index", "unit": "index, 2010 = 100", "freq": "M", "section": "current", "source": "DOSM", "dataset": "cpi_headline", "filter": {"division": "overall"}, "value": "index"},
-    {"id": "cpi_infl_m", "label": "Headline inflation (y-o-y)", "unit": "%", "freq": "M", "section": "current", "source": "DOSM", "dataset": "cpi_headline", "filter": {"division": "overall"}, "value": "index", "transform": "yoy"},
-    {"id": "ipi_yoy_m", "label": "Industrial production (y-o-y)", "unit": "%", "freq": "M", "section": "current", "source": "DOSM", "dataset": "ipi", "filter": {"series": "abs"}, "value": "index", "transform": "yoy"},
-    {"id": "u_rate_m", "label": "Unemployment rate", "unit": "%", "freq": "M", "section": "current", "source": "DOSM", "dataset": "lfs_month", "value": "u_rate"},
-    {"id": "p_rate_m", "label": "Labour force participation rate", "unit": "%", "freq": "M", "section": "current", "source": "DOSM", "dataset": "lfs_month", "value": "p_rate"},
-    {"id": "exports_m", "label": "Gross exports", "unit": "RM billion", "freq": "M", "section": "current", "source": "DOSM", "dataset": "trade_sitc_1d", "filter": {"section": "overall"}, "value": "exports", "scale": 1e-9},
-    {"id": "imports_m", "label": "Gross imports", "unit": "RM billion", "freq": "M", "section": "current", "source": "DOSM", "dataset": "trade_sitc_1d", "filter": {"section": "overall"}, "value": "imports", "scale": 1e-9},
-    {"id": "exports_yoy_m", "label": "Gross exports (y-o-y)", "unit": "%", "freq": "M", "section": "current", "source": "DOSM", "dataset": "trade_sitc_1d", "filter": {"section": "overall"}, "value": "exports", "transform": "yoy"},
-
-    {"id": "gdp_state_real", "label": "Real GDP by state", "unit": "RM million, 2015 prices", "freq": "A", "section": "profiles", "source": "DOSM", "dataset": "gdp_state_real_supply", "filter": {"series": "abs", "sector": "p0"}, "value": "value", "geo_col": "state"},
-    {"id": "gdp_state_real_yoy", "label": "Real GDP growth by state", "unit": "%", "freq": "A", "section": "profiles", "source": "DOSM", "dataset": "gdp_state_real_supply", "filter": {"series": "abs", "sector": "p0"}, "value": "value", "geo_col": "state", "transform": "yoy"},
-    {"id": "hh_income_mean_state", "label": "Mean monthly household gross income", "unit": "RM", "freq": "A", "section": "distribution", "source": "DOSM", "dataset": "hh_income_state", "value": "income_mean", "geo_col": "state"},
-    {"id": "hh_income_median_state", "label": "Median monthly household gross income", "unit": "RM", "freq": "A", "section": "distribution", "source": "DOSM", "dataset": "hh_income_state", "value": "income_median", "geo_col": "state"},
-    {"id": "poverty_abs_state", "label": "Absolute poverty rate", "unit": "% of households", "freq": "A", "section": "distribution", "source": "DOSM", "dataset": "hh_poverty_state", "value": "poverty_absolute", "geo_col": "state"},
-    {"id": "gini_state", "label": "Gini coefficient (household income)", "unit": "index, 0 to 1", "freq": "A", "section": "distribution", "source": "DOSM", "dataset": "hh_inequality_state", "value": "gini", "geo_col": "state"},
-    {"id": "hh_income_mean_district", "label": "Mean monthly household gross income", "unit": "RM", "freq": "A", "section": "profiles", "source": "DOSM", "dataset": "hh_income_district", "value": "income_mean", "geo_col": "district"},
-    {"id": "hh_income_median_district", "label": "Median monthly household gross income", "unit": "RM", "freq": "A", "section": "profiles", "source": "DOSM", "dataset": "hh_income_district", "value": "income_median", "geo_col": "district"},
-    {"id": "poverty_abs_district", "label": "Absolute poverty rate", "unit": "% of households", "freq": "A", "section": "profiles", "source": "DOSM", "dataset": "hh_poverty_district", "value": "poverty_absolute", "geo_col": "district"},
-    {"id": "gini_district", "label": "Gini coefficient (household income)", "unit": "index, 0 to 1", "freq": "A", "section": "profiles", "source": "DOSM", "dataset": "hh_inequality_district", "value": "gini", "geo_col": "district"},
-
-    {"id": "NY.GDP.MKTP.KD.ZG", "label": "Real GDP growth", "unit": "%", "freq": "A", "section": "growth", "source": "WDI"},
-    {"id": "NY.GDP.PCAP.KD", "label": "GDP per capita", "unit": "constant 2015 US$", "freq": "A", "section": "growth", "source": "WDI"},
-    {"id": "NE.GDI.TOTL.ZS", "label": "Gross capital formation", "unit": "% of GDP", "freq": "A", "section": "growth", "source": "WDI"},
-    {"id": "NY.GNS.ICTR.ZS", "label": "Gross national saving", "unit": "% of GDP", "freq": "A", "section": "growth", "source": "WDI"},
-    {"id": "SP.POP.TOTL", "label": "Population", "unit": "persons", "freq": "A", "section": "growth", "source": "WDI"},
-    {"id": "SP.POP.65UP.TO.ZS", "label": "Population aged 65 and over", "unit": "% of population", "freq": "A", "section": "growth", "source": "WDI"},
-    {"id": "SL.TLF.CACT.FE.ZS", "label": "Female labour force participation", "unit": "% of females 15+ (modelled ILO)", "freq": "A", "section": "growth", "source": "WDI"},
-
-    {"id": "NV.AGR.TOTL.ZS", "label": "Agriculture, forestry and fishing value added", "unit": "% of GDP", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "NV.IND.TOTL.ZS", "label": "Industry (incl. construction) value added", "unit": "% of GDP", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "NV.IND.MANF.ZS", "label": "Manufacturing value added", "unit": "% of GDP", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "NV.SRV.TOTL.ZS", "label": "Services value added", "unit": "% of GDP", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "SL.AGR.EMPL.ZS", "label": "Employment in agriculture", "unit": "% of employment (modelled ILO)", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "SL.IND.EMPL.ZS", "label": "Employment in industry", "unit": "% of employment (modelled ILO)", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "SL.SRV.EMPL.ZS", "label": "Employment in services", "unit": "% of employment (modelled ILO)", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "SP.URB.TOTL.IN.ZS", "label": "Urban population", "unit": "% of population", "freq": "A", "section": "longrun", "source": "WDI"},
-    {"id": "NY.GDP.TOTL.RT.ZS", "label": "Natural resource rents", "unit": "% of GDP", "freq": "A", "section": "longrun", "source": "WDI"},
-
-    {"id": "SI.POV.GINI", "label": "Gini index (World Bank estimate)", "unit": "index, 0 to 100", "freq": "A", "section": "distribution", "source": "WDI"},
-
-    {"id": "NE.TRD.GNFS.ZS", "label": "Trade in goods and services", "unit": "% of GDP", "freq": "A", "section": "linkages", "source": "WDI"},
-    {"id": "NE.EXP.GNFS.ZS", "label": "Exports of goods and services", "unit": "% of GDP", "freq": "A", "section": "linkages", "source": "WDI"},
-    {"id": "TX.VAL.TECH.MF.ZS", "label": "High-technology exports", "unit": "% of manufactured exports", "freq": "A", "section": "linkages", "source": "WDI"},
-    {"id": "BX.KLT.DINV.WD.GD.ZS", "label": "Foreign direct investment, net inflows", "unit": "% of GDP", "freq": "A", "section": "linkages", "source": "WDI"},
-
-    {"id": "FP.CPI.TOTL.ZG", "label": "Inflation, consumer prices", "unit": "% a year", "freq": "A", "section": "macro", "source": "WDI"},
-    {"id": "PA.NUS.FCRF", "label": "Official exchange rate", "unit": "local currency per US$, period average", "freq": "A", "section": "macro", "source": "WDI"},
-    {"id": "BN.CAB.XOKA.GD.ZS", "label": "Current account balance", "unit": "% of GDP", "freq": "A", "section": "macro", "source": "WDI"},
-    {"id": "FI.RES.TOTL.MO", "label": "Total reserves", "unit": "months of imports", "freq": "A", "section": "macro", "source": "WDI"},
-    {"id": "FS.AST.PRVT.GD.ZS", "label": "Domestic credit to private sector", "unit": "% of GDP", "freq": "A", "section": "macro", "source": "WDI"},
-    {"id": "GC.REV.XGRT.GD.ZS", "label": "Government revenue (excl. grants)", "unit": "% of GDP", "freq": "A", "section": "macro", "source": "WDI"},
-    {"id": "GC.XPN.TOTL.GD.ZS", "label": "Government expense", "unit": "% of GDP", "freq": "A", "section": "macro", "source": "WDI"}
-  ]
+ "_note": "Catalogue of indicators. To add one, add a row. source DOSM = OpenDOSM / data.gov.my API (dataset = catalogue id, filter = rows to keep, value = column). source WDI = World Bank WDI (code). transform: yoy = % change on the same period a year earlier; scale multiplies values. geo_col: state or district for sub-national data. source BNM = Bank Negara Malaysia open data (data.bnm.gov.my), computed by scripts/build_bnm.py.",
+ "comparators": [
+  "MYS",
+  "THA",
+  "IDN",
+  "PHL",
+  "VNM",
+  "SGP",
+  "KOR",
+  "CHN"
+ ],
+ "indicators": [
+  {
+   "id": "gdp_real_q",
+   "label": "Real GDP",
+   "unit": "RM million, 2015 prices",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real",
+   "filter": {
+    "series": "abs"
+   },
+   "value": "value"
+  },
+  {
+   "id": "gdp_real_q_yoy",
+   "label": "Real GDP growth (y-o-y)",
+   "unit": "%",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real",
+   "filter": {
+    "series": "abs"
+   },
+   "value": "value",
+   "transform": "yoy"
+  },
+  {
+   "id": "gdp_agr_q_yoy",
+   "label": "Agriculture real GDP growth (y-o-y)",
+   "unit": "%",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p1"
+   },
+   "value": "value",
+   "transform": "yoy"
+  },
+  {
+   "id": "gdp_min_q_yoy",
+   "label": "Mining real GDP growth (y-o-y)",
+   "unit": "%",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p2"
+   },
+   "value": "value",
+   "transform": "yoy"
+  },
+  {
+   "id": "gdp_mfg_q_yoy",
+   "label": "Manufacturing real GDP growth (y-o-y)",
+   "unit": "%",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p3"
+   },
+   "value": "value",
+   "transform": "yoy"
+  },
+  {
+   "id": "gdp_con_q_yoy",
+   "label": "Construction real GDP growth (y-o-y)",
+   "unit": "%",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p4"
+   },
+   "value": "value",
+   "transform": "yoy"
+  },
+  {
+   "id": "gdp_srv_q_yoy",
+   "label": "Services real GDP growth (y-o-y)",
+   "unit": "%",
+   "freq": "Q",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "gdp_qtr_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p5"
+   },
+   "value": "value",
+   "transform": "yoy"
+  },
+  {
+   "id": "cpi_m",
+   "label": "Consumer price index",
+   "unit": "index, 2010 = 100",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "cpi_headline",
+   "filter": {
+    "division": "overall"
+   },
+   "value": "index"
+  },
+  {
+   "id": "cpi_infl_m",
+   "label": "Headline inflation (y-o-y)",
+   "unit": "%",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "cpi_headline",
+   "filter": {
+    "division": "overall"
+   },
+   "value": "index",
+   "transform": "yoy"
+  },
+  {
+   "id": "ipi_yoy_m",
+   "label": "Industrial production (y-o-y)",
+   "unit": "%",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "ipi",
+   "filter": {
+    "series": "abs"
+   },
+   "value": "index",
+   "transform": "yoy"
+  },
+  {
+   "id": "u_rate_m",
+   "label": "Unemployment rate",
+   "unit": "%",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "lfs_month",
+   "value": "u_rate"
+  },
+  {
+   "id": "p_rate_m",
+   "label": "Labour force participation rate",
+   "unit": "%",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "lfs_month",
+   "value": "p_rate"
+  },
+  {
+   "id": "exports_m",
+   "label": "Gross exports",
+   "unit": "RM billion",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "trade_sitc_1d",
+   "filter": {
+    "section": "overall"
+   },
+   "value": "exports",
+   "scale": 1e-09
+  },
+  {
+   "id": "imports_m",
+   "label": "Gross imports",
+   "unit": "RM billion",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "trade_sitc_1d",
+   "filter": {
+    "section": "overall"
+   },
+   "value": "imports",
+   "scale": 1e-09
+  },
+  {
+   "id": "exports_yoy_m",
+   "label": "Gross exports (y-o-y)",
+   "unit": "%",
+   "freq": "M",
+   "section": "current",
+   "source": "DOSM",
+   "dataset": "trade_sitc_1d",
+   "filter": {
+    "section": "overall"
+   },
+   "value": "exports",
+   "transform": "yoy"
+  },
+  {
+   "id": "gdp_state_real",
+   "label": "Real GDP by state",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p0"
+   },
+   "value": "value",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdp_state_real_yoy",
+   "label": "Real GDP growth by state",
+   "unit": "%",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p0"
+   },
+   "value": "value",
+   "geo_col": "state",
+   "transform": "yoy"
+  },
+  {
+   "id": "hh_income_mean_state",
+   "label": "Mean monthly household gross income",
+   "unit": "RM",
+   "freq": "A",
+   "section": "distribution",
+   "source": "DOSM",
+   "dataset": "hh_income_state",
+   "value": "income_mean",
+   "geo_col": "state"
+  },
+  {
+   "id": "hh_income_median_state",
+   "label": "Median monthly household gross income",
+   "unit": "RM",
+   "freq": "A",
+   "section": "distribution",
+   "source": "DOSM",
+   "dataset": "hh_income_state",
+   "value": "income_median",
+   "geo_col": "state"
+  },
+  {
+   "id": "poverty_abs_state",
+   "label": "Absolute poverty rate",
+   "unit": "% of households",
+   "freq": "A",
+   "section": "distribution",
+   "source": "DOSM",
+   "dataset": "hh_poverty_state",
+   "value": "poverty_absolute",
+   "geo_col": "state"
+  },
+  {
+   "id": "gini_state",
+   "label": "Gini coefficient (household income)",
+   "unit": "index, 0 to 1",
+   "freq": "A",
+   "section": "distribution",
+   "source": "DOSM",
+   "dataset": "hh_inequality_state",
+   "value": "gini",
+   "geo_col": "state"
+  },
+  {
+   "id": "hh_income_mean_district",
+   "label": "Mean monthly household gross income",
+   "unit": "RM",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hh_income_district",
+   "value": "income_mean",
+   "geo_col": "district"
+  },
+  {
+   "id": "hh_income_median_district",
+   "label": "Median monthly household gross income",
+   "unit": "RM",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hh_income_district",
+   "value": "income_median",
+   "geo_col": "district"
+  },
+  {
+   "id": "poverty_abs_district",
+   "label": "Absolute poverty rate",
+   "unit": "% of households",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hh_poverty_district",
+   "value": "poverty_absolute",
+   "geo_col": "district"
+  },
+  {
+   "id": "gini_district",
+   "label": "Gini coefficient (household income)",
+   "unit": "index, 0 to 1",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hh_inequality_district",
+   "value": "gini",
+   "geo_col": "district"
+  },
+  {
+   "id": "NY.GDP.MKTP.KD.ZG",
+   "label": "Real GDP growth",
+   "unit": "%",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "NY.GDP.PCAP.KD",
+   "label": "GDP per capita",
+   "unit": "constant 2015 US$",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "NE.GDI.TOTL.ZS",
+   "label": "Gross capital formation",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "NY.GNS.ICTR.ZS",
+   "label": "Gross national saving",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "SP.POP.TOTL",
+   "label": "Population",
+   "unit": "persons",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "SP.POP.65UP.TO.ZS",
+   "label": "Population aged 65 and over",
+   "unit": "% of population",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "SL.TLF.CACT.FE.ZS",
+   "label": "Female labour force participation",
+   "unit": "% of females 15+ (modelled ILO)",
+   "freq": "A",
+   "section": "growth",
+   "source": "WDI"
+  },
+  {
+   "id": "NV.AGR.TOTL.ZS",
+   "label": "Agriculture, forestry and fishing value added",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "NV.IND.TOTL.ZS",
+   "label": "Industry (incl. construction) value added",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "NV.IND.MANF.ZS",
+   "label": "Manufacturing value added",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "NV.SRV.TOTL.ZS",
+   "label": "Services value added",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "SL.AGR.EMPL.ZS",
+   "label": "Employment in agriculture",
+   "unit": "% of employment (modelled ILO)",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "SL.IND.EMPL.ZS",
+   "label": "Employment in industry",
+   "unit": "% of employment (modelled ILO)",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "SL.SRV.EMPL.ZS",
+   "label": "Employment in services",
+   "unit": "% of employment (modelled ILO)",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "SP.URB.TOTL.IN.ZS",
+   "label": "Urban population",
+   "unit": "% of population",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "NY.GDP.TOTL.RT.ZS",
+   "label": "Natural resource rents",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "longrun",
+   "source": "WDI"
+  },
+  {
+   "id": "SI.POV.GINI",
+   "label": "Gini index (World Bank estimate)",
+   "unit": "index, 0 to 100",
+   "freq": "A",
+   "section": "distribution",
+   "source": "WDI"
+  },
+  {
+   "id": "NE.TRD.GNFS.ZS",
+   "label": "Trade in goods and services",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "linkages",
+   "source": "WDI"
+  },
+  {
+   "id": "NE.EXP.GNFS.ZS",
+   "label": "Exports of goods and services",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "linkages",
+   "source": "WDI"
+  },
+  {
+   "id": "TX.VAL.TECH.MF.ZS",
+   "label": "High-technology exports",
+   "unit": "% of manufactured exports",
+   "freq": "A",
+   "section": "linkages",
+   "source": "WDI"
+  },
+  {
+   "id": "BX.KLT.DINV.WD.GD.ZS",
+   "label": "Foreign direct investment, net inflows",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "linkages",
+   "source": "WDI"
+  },
+  {
+   "id": "FP.CPI.TOTL.ZG",
+   "label": "Inflation, consumer prices",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "PA.NUS.FCRF",
+   "label": "Official exchange rate",
+   "unit": "local currency per US$, period average",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "BN.CAB.XOKA.GD.ZS",
+   "label": "Current account balance",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "FI.RES.TOTL.MO",
+   "label": "Total reserves",
+   "unit": "months of imports",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "FS.AST.PRVT.GD.ZS",
+   "label": "Domestic credit to private sector",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "GC.REV.XGRT.GD.ZS",
+   "label": "Government revenue (excl. grants)",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "GC.XPN.TOTL.GD.ZS",
+   "label": "Government expense",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "NY.GDP.MKTP.CN",
+   "label": "GDP, current prices",
+   "unit": "ringgit",
+   "freq": "A",
+   "section": "macro",
+   "source": "WDI"
+  },
+  {
+   "id": "bnm_opr_m",
+   "label": "Overnight Policy Rate",
+   "unit": "% a year, end of month",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opr_a",
+   "label": "Overnight Policy Rate",
+   "unit": "% a year, annual average",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_alr_a",
+   "label": "Average lending rate, commercial banks",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_blr_a",
+   "label": "Base lending rate, commercial banks",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fd12_a",
+   "label": "12-month fixed deposit rate, commercial banks",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_sav_a",
+   "label": "Savings deposit rate, commercial banks",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_alr_m",
+   "label": "Average lending rate, commercial banks",
+   "unit": "% a year",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fd12_m",
+   "label": "12-month fixed deposit rate, commercial banks",
+   "unit": "% a year",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_mgs3y_m",
+   "label": "3-year MGS benchmark yield",
+   "unit": "% a year, monthly average",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_mgs10y_m",
+   "label": "10-year MGS benchmark yield",
+   "unit": "% a year, monthly average",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_mgs10_a",
+   "label": "10-year MGS indicative yield",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_m3_gdp_a",
+   "label": "Broad money (M3)",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_m2_gdp_a",
+   "label": "Money supply (M2)",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_m3_g_a",
+   "label": "Broad money (M3) growth",
+   "unit": "% a year",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_m3_yoy_m",
+   "label": "Broad money (M3) growth",
+   "unit": "% on a year earlier",
+   "freq": "M",
+   "section": "current",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_credit_yoy_m",
+   "label": "Credit to the private non-financial sector, growth",
+   "unit": "% on a year earlier",
+   "freq": "M",
+   "section": "current",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hhloan_yoy_m",
+   "label": "Household loans growth",
+   "unit": "% on a year earlier",
+   "freq": "M",
+   "section": "current",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_bizloan_yoy_m",
+   "label": "Business loans growth",
+   "unit": "% on a year earlier",
+   "freq": "M",
+   "section": "current",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hhloans_gdp_a",
+   "label": "Household loans from the banking system",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hh_res_m",
+   "label": "Household loans: residential property",
+   "unit": "% of household loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hh_car_m",
+   "label": "Household loans: cars",
+   "unit": "% of household loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hh_pers_m",
+   "label": "Household loans: personal use",
+   "unit": "% of household loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hh_cc_m",
+   "label": "Household loans: credit cards",
+   "unit": "% of household loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hh_sec_m",
+   "label": "Household loans: securities",
+   "unit": "% of household loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_hh_nres_m",
+   "label": "Household loans: non-residential property",
+   "unit": "% of household loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_loans_state_share_m",
+   "label": "Share of bank loans outstanding",
+   "unit": "% of total",
+   "freq": "M",
+   "section": "profiles",
+   "source": "BNM",
+   "geo_col": "state"
+  },
+  {
+   "id": "bnm_loans_state_m",
+   "label": "Bank loans outstanding",
+   "unit": "RM billion",
+   "freq": "M",
+   "section": "profiles",
+   "source": "BNM",
+   "geo_col": "state"
+  },
+  {
+   "id": "bnm_gil_m",
+   "label": "Gross impaired loans ratio, banking system",
+   "unit": "% of loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_stage2_m",
+   "label": "Loans in MFRS 9 stage 2 (significant rise in credit risk)",
+   "unit": "% of loans",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_tcr_m",
+   "label": "Total capital ratio, banking system",
+   "unit": "% of risk-weighted assets",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_cet1_m",
+   "label": "Common equity tier 1 ratio, banking system",
+   "unit": "% of risk-weighted assets",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_lcr_m",
+   "label": "Liquidity coverage ratio, banking system",
+   "unit": "%",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_extdebt_gdp_a",
+   "label": "External debt (current definition, from 2009)",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_offshore_gdp_a",
+   "label": "External debt: offshore borrowing (long series)",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_offshore_st_share_a",
+   "label": "Short-term share of offshore borrowing",
+   "unit": "% of offshore borrowing",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_extdebt_st_share_a",
+   "label": "Short-term share of external debt",
+   "unit": "% of external debt",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_dsr_a",
+   "label": "External debt service ratio",
+   "unit": "% of exports of goods and services",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_nir_gdp_a",
+   "label": "Net international reserves",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fh_mgs_m",
+   "label": "Non-resident holdings of MGS",
+   "unit": "RM billion",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fh_ringgit_m",
+   "label": "Non-resident holdings of ringgit debt securities",
+   "unit": "RM billion",
+   "freq": "M",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fedebt_dom_gdp_a",
+   "label": "Federal government debt (end-year)",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_rev_gdp_a",
+   "label": "Federal government revenue",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_gdp_a",
+   "label": "Federal government operating expenditure",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_devex_gdp_a",
+   "label": "Federal government development expenditure",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_balance_gdp_a",
+   "label": "Federal government overall balance",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_curbal_gdp_a",
+   "label": "Federal government current balance",
+   "unit": "% of GDP",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_rev_direct_sh_a",
+   "label": "Direct taxes",
+   "unit": "% of federal revenue",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_rev_indirect_sh_a",
+   "label": "Indirect taxes",
+   "unit": "% of federal revenue",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_rev_nontax_sh_a",
+   "label": "Non-tax revenue",
+   "unit": "% of federal revenue",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_rev_petro_sh_a",
+   "label": "Petroleum income tax and royalty",
+   "unit": "% of federal revenue",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_rev_inv_sh_a",
+   "label": "Interest and investment returns (incl. PETRONAS dividend)",
+   "unit": "% of federal revenue",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_dsc_rev_a",
+   "label": "Debt service charges",
+   "unit": "% of federal revenue",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_emoluments_sh_a",
+   "label": "Emoluments",
+   "unit": "% of operating expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_retirement_charges_sh_a",
+   "label": "Retirement charges",
+   "unit": "% of operating expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_debt_service_charges_sh_a",
+   "label": "Debt service charges",
+   "unit": "% of operating expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_subsidies_social_assistance_sh_a",
+   "label": "Subsidies and social assistance",
+   "unit": "% of operating expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_grants_transfers_sh_a",
+   "label": "Grants and transfers (incl. to states)",
+   "unit": "% of operating expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_opex_supplies_services_sh_a",
+   "label": "Supplies and services",
+   "unit": "% of operating expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_devex_economic_services_sh_a",
+   "label": "Economic services",
+   "unit": "% of development expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_devex_social_services_sh_a",
+   "label": "Social services",
+   "unit": "% of development expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_devex_defence_security_sh_a",
+   "label": "Defence and security",
+   "unit": "% of development expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_devex_general_administration_sh_a",
+   "label": "General administration",
+   "unit": "% of development expenditure",
+   "freq": "A",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_foreign_holders_q",
+   "label": "Foreign holders",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_employees_provident_fund_q",
+   "label": "EPF",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_banking_institutions_q",
+   "label": "Banking institutions",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_central_bank_q",
+   "label": "Bank Negara Malaysia",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_kwap_q",
+   "label": "KWAP",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_insurance_companies_q",
+   "label": "Insurance companies",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_development_financial_institutions_q",
+   "label": "Development financial institutions",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_non_bank_financial_institutions_q",
+   "label": "Other non-bank financial institutions",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  },
+  {
+   "id": "bnm_fdh_others_q",
+   "label": "Others",
+   "unit": "% of federal government debt",
+   "freq": "Q",
+   "section": "macro",
+   "source": "BNM"
+  }
+ ]
 }

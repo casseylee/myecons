@@ -21,6 +21,7 @@ on:
       - scripts/build_series.py
       - scripts/sync_seasc.py
       - scripts/fetch_bnm.py
+      - scripts/build_bnm.py
 
 permissions:
   contents: write
@@ -54,6 +55,8 @@ jobs:
         run: python scripts/sync_seasc.py || echo "SEASC sync failed; keeping previous copies"
         env:
           PYTHONUNBUFFERED: "1"
+      - name: Compute BNM indicators (needs WDI nominal GDP)
+        run: python scripts/build_bnm.py || echo "build_bnm failed; keeping previous bnm_series.csv"
       - name: Build series.csv and meta.json
         run: python scripts/build_series.py
       - name: Commit if changed
