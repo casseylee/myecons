@@ -1,0 +1,61 @@
+# Supply-chain dynamics module (Semiconductors tab): monthly UN Comtrade trade in
+# chip-chain products, then lead-lag, bullwhip and link statistics.
+# Raw Comtrade values stay in the Actions cache (never committed); only derived
+# statistics are written to data/analysis/semis_dynamics.json.
+# Uses the COMTRADE_API_KEY secret if present, else Comtrade's public preview endpoint
+# (slower: the first run fetches ~200 months and takes about half an hour).
+name: Update semiconductor dynamics
+
+on:
+  schedule:
+    - cron: "30 2 * * 2"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/fetch_comtrade_monthly.py
+      - scripts/semis_dynamics.py
+      - .github/workflows/update-semis-dynamics.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-semis-dynamics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas numpy
+      - name: Restore Comtrade cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/comtrade_m
+          key: comtrade-m-${{ github.run_id }}
+          restore-keys: comtrade-m-
+      - name: Fetch monthly Comtrade data (new and recent months only)
+        run: python scripts/fetch_comtrade_monthly.py || echo "Comtrade fetch incomplete; using what is cached"
+        env:
+          PYTHONUNBUFFERED: "1"
+          COMTRADE_API_KEY: ${{ secrets.COMTRADE_API_KEY }}
+      - name: Save Comtrade cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/comtrade_m
+          key: comtrade-m-${{ github.run_id }}
+      - name: Compute dynamics
+        run: python scripts/semis_dynamics.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/analysis/semis_dynamics.json || true
+          git diff --cached --quiet || (git commit -m "Update semiconductor dynamics" && git pull --rebase && git push)

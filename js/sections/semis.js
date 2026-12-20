@@ -24,6 +24,7 @@ export default {
       <h2 class="h">Along the value chain <small>from materials to finished electronics</small></h2><div class="grid" id="vc"></div>
       <h2 class="h">The innovation gap</h2><div class="grid" id="inn"></div>
       <h2 class="h">Trading partners in the chain</h2><div id="flmap"></div><div class="grid" id="fl"></div>
+      <h2 class="h">Supply-chain dynamics <small>what monthly co-movement says about how the chain is organised</small></h2><div id="dyn"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
       <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
@@ -218,6 +219,97 @@ export default {
       c13.querySelector(".plot").innerHTML = `<ul class="plain">${P.risks.map(x => `<li>${x}</li>`).join("")}</ul><p class="note">The window to capture relocating supply chains is judged to be the next five to ten years.</p>`;
       c13.querySelector(".note").textContent = `Source: ${cite}.`; c13.querySelector(".btns").hidden = true;
     }
+    await dynamics(ctx, $("#dyn"));
     if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia; industry census, patents, policy and risk analysis from Cassey Lee and Francis E. Hutchinson, "Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential", Trends in Southeast Asia TRS16/26 (ISEAS, 2026).`;
   },
 };
+
+
+// ---- Supply-chain dynamics (MyEcons analysis of monthly UN Comtrade data) ----
+async function dynamics(ctx, host) {
+  const D = await ctx.analysis("semis_dynamics.json");
+  const intro = document.createElement("p"); intro.className = "lede";
+  intro.innerHTML = `If every stage of the chain answered only to the same industry cycle, all of Malaysia's chip-chain flows would rise and fall together and their correlations would say little. The informative part is how flows <em>depart</em> from that common cycle: which move first (the order of stages), which swing harder (distance from final demand, the "bullwhip"), and which import and export links still move together once the common cycle is removed (physical links rather than a shared market). This module measures all three from monthly UN Comtrade data on Malaysia's trade by product and partner.`;
+  host.appendChild(intro);
+  if (!D || !D.lead_lag) {
+    const p = document.createElement("p"); p.className = "note";
+    p.textContent = "Results will appear after the first monthly Comtrade download, which runs in the weekly data update.";
+    host.appendChild(p); return;
+  }
+  const yr = s => +s.slice(0, 4) + (+s.slice(5, 7) - 0.5) / 12;
+  const lagTxt = k => k > 0 ? `lead by ${k} month${k > 1 ? "s" : ""}` : k < 0 ? `lag by ${-k} month${k < -1 ? "s" : ""}` : "move in the same month";
+  const src = `MyEcons analysis of monthly UN Comtrade data (Malaysia's reported trade; Taiwan is "Other Asia, nes"), ${D.span[0]} to ${D.span[1]}. Growth = year-on-year log change of 3-month sums. Only derived statistics are published.`;
+
+  // findings
+  const ll0 = D.lead_lag[0], pos = D.position || [], kf = document.createElement("div"); kf.className = "findings";
+  const fx = [];
+  if (ll0) fx.push(["Order", `Chip imports ${lagTxt(ll0.peak_raw)} chip exports`, `Peak correlation ${ctx.fmt(ll0.max_raw)} (5% critical value ${ctx.fmt(ll0.crit_raw)}). After removing the world chip cycle the peak is at ${ll0.peak_resid} month(s), r = ${ctx.fmt(ll0.max_resid)}.`]);
+  const mx = pos.find(p => p.name === "Malaysia: chip exports"), me = pos.find(p => p.name.startsWith("Malaysia: equipment"));
+  if (mx) fx.push(["Bullwhip", `Chip exports swing ${ctx.fmt(mx.relvol)}× as much as final demand`, `${me ? `Equipment and wafer imports swing ${ctx.fmt(me.relvol)}×. ` : ""}Volatility rising up the chain is the inventory signature of upstream stages.`]);
+  if (pos.length) { const s = pos.slice().sort((a, b) => b.lead - a.lead); fx.push(["Position", `Earliest: ${s[0].name.replace("Malaysia: ", "Malaysia's ")}`, `Lead over world final-goods demand: ${s.map(p => `${p.name.replace("Malaysia: ", "").replace(" (computers, phones)", "")} ${p.lead > 0 ? "+" : ""}${p.lead}`).join("; ")} months.`]); }
+  const L = D.links, per = Object.keys(L.periods), lastP = per[per.length - 1];
+  const strongest = lab => { let b = null; L.periods[lab].corr.forEach((row, i) => row.forEach((v, j) => { const cr = L.periods[lab].crit[i][j]; if (v != null && cr != null && v > cr && (!b || v > b.v)) b = { v, s: L.sources[i], d: L.dests[j], k: L.periods[lab].lag[i][j] }; })); return b; };
+  const st = strongest(lastP);
+  if (st) fx.push(["Links", `Tightest link since 2023: ${st.s} → Malaysia → ${st.d}`, `Residual correlation ${ctx.fmt(st.v)} at a ${st.k}-month lag, after removing the world chip cycle.`]);
+  kf.innerHTML = fx.map(([h, b, t]) => `<div class="card finding"><span class="kicker">${h}</span><h3>${b}</h3><p>${t}</p></div>`).join("");
+  host.appendChild(kf);
+
+  const grid = document.createElement("div"); grid.className = "grid"; host.appendChild(grid);
+  // growth lines
+  if (D.growth?.length) {
+    const c = ctx.card(grid, { title: "Malaysia's chip trade and the industry cycle", subtitle: "year-on-year growth of 3-month sums, %", wide: true, note: `World chip cycle: chip (HS 8542) exports of China, Korea, Japan, the US, Singapore and Germany. World final goods: their exports of computers and phones. ${src}` });
+    ctx.lineChart(c, D.growth.map(g => ({ name: g.name, points: g.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "% y-o-y", file: "chip_cycle_growth" });
+  }
+  // lead-lag
+  const c1 = ctx.card(grid, { title: "Who moves first: lead–lag profile", subtitle: "correlation of growth in x (month t) with growth in y (month t + k)", note: `A peak at k > 0 means the first flow leads the second by k months; k < 0 means it lags. "After removing the world cycle" uses each flow's residual growth. ${src}` });
+  const sel = document.createElement("div"); sel.className = "controls";
+  sel.innerHTML = `<label>Pair <select>${D.lead_lag.map((p, i) => `<option value="${i}">${p.name}</option>`).join("")}</select></label>`;
+  c1.querySelector(".plot").before(sel);
+  const drawLL = i => {
+    const p = D.lead_lag[i], plot = c1.querySelector(".plot");
+    plot.innerHTML = ""; c1.querySelectorAll(".legend").forEach(e => e.remove());
+    ctx.lineChart(c1, [{ name: "Raw growth", points: p.lags.map((k, j) => ({ x: k, label: `k = ${k}`, value: p.raw[j] })).filter(q => q.value != null) },
+      { name: "After removing the world cycle", points: p.lags.map((k, j) => ({ x: k, label: `k = ${k}`, value: p.resid[j] })).filter(q => q.value != null) }],
+      { unit: "correlation", zero: false, file: "lead_lag", height: 230 });
+    c1.querySelector(".note").textContent = `Peak: k = ${p.peak_raw} (r = ${ctx.fmt(p.max_raw)}; 5% critical value ${ctx.fmt(p.crit_raw)}). After removing the world cycle: k = ${p.peak_resid} (r = ${ctx.fmt(p.max_resid)}${p.crit_resid ? `; critical ${ctx.fmt(p.crit_resid)}` : ""}). A peak at k > 0 means the first flow leads. ${src}`;
+  };
+  sel.querySelector("select").onchange = e => drawLL(+e.target.value);
+  drawLL(0);
+  // position and bullwhip
+  if (pos.length) {
+    const c2 = ctx.card(grid, { title: "Position in the chain: lead over final demand", subtitle: "months by which each flow's cycle leads world final-goods demand (computers, phones)", note: `Peak of the cross-correlation with world final-goods exports, lags −12 to +12. Upstream stages should lead. ${src}` });
+    ctx.barChart(c2, pos.map(p => ({ name: p.name, value: p.lead, highlight: p.name.startsWith("Malaysia"), extra: `<div>Peak correlation ${ctx.fmt(p.corr)} (critical ${ctx.fmt(p.crit)})</div>` })), { unit: "months lead", file: "chain_position" });
+    const c3 = ctx.card(grid, { title: "The bullwhip: volatility up the chain", subtitle: "standard deviation of growth relative to world final-goods demand (= 1)", note: `Inventory adjustments amplify swings at each step back from final demand. ${src}` });
+    ctx.barChart(c3, pos.map(p => ({ name: p.name, value: p.relvol, highlight: p.name.startsWith("Malaysia") })), { unit: "× final demand", file: "bullwhip" });
+  }
+  // link matrix
+  const c4 = ctx.card(host, { title: "Which inbound links feed which outbound links", subtitle: "residual correlation of chip imports by source (rows) with chip exports by destination (columns), best lag 0–3 months", wide: true, note: `Common chip cycle removed first, so a high value indicates co-movement beyond the shared cycle: a sign of a physical processing link (chips in, packaged chips out) rather than a common market. Bold = significant at 5%; small number = lag in months. Blank = too few months. ${src}` });
+  const ctl = document.createElement("div"); ctl.className = "controls";
+  ctl.innerHTML = `<label>Period <select>${per.map(p => `<option ${p === "All years" ? "selected" : ""}>${p}</option>`).join("")}</select></label>`;
+  c4.querySelector(".plot").before(ctl);
+  const drawM = lab => {
+    const P = L.periods[lab];
+    const cell = (v, k, cr) => {
+      if (v == null) return `<td class="mx na"></td>`;
+      const a = Math.min(1, Math.abs(v)), col = v >= 0 ? "var(--s1)" : "var(--s2)", sig = cr != null && Math.abs(v) > cr;
+      return `<td class="mx" style="background:color-mix(in srgb, ${col} ${Math.round(a * 70)}%, transparent)" title="r = ${ctx.fmt(v)}, lag ${k}, critical ${ctx.fmt(cr)}">${sig ? `<b>${ctx.fmt(v)}</b>` : ctx.fmt(v)}<sup>${k ?? ""}</sup></td>`;
+    };
+    c4.querySelector(".plot").innerHTML = `<div class="scroll"><table class="matrix"><thead><tr><th>Imports from ↓ · exports to →</th>${L.dests.map(d => `<th>${d}</th>`).join("")}</tr></thead><tbody>${
+      L.sources.map((s, i) => `<tr><td>${s}</td>${P.corr[i].map((v, j) => cell(v, P.lag[i][j], P.crit[i][j])).join("")}</tr>`).join("")}</tbody></table></div>`;
+  };
+  ctl.querySelector("select").onchange = e => drawM(e.target.value);
+  drawM("All years"); c4.querySelector(".btns").hidden = true;
+  const grid2 = document.createElement("div"); grid2.className = "grid"; host.appendChild(grid2);
+  // rolling
+  if (D.rolling?.series?.length) {
+    const c5 = ctx.card(grid2, { title: "How the links have changed", subtitle: `rolling ${D.rolling.window}-month correlation of growth`, note: `Residual series have the world chip cycle removed, at the pair's best lag. A rising China → US correlation would be consistent with chips routed through Malaysia (the "Malaysia washing" risk); a falling one with decoupling. ${src}` });
+    ctx.lineChart(c5, D.rolling.series.map(s => ({ name: s.name.replace("Chip imports from ", "").replace(" → chip exports to ", " → ").replace(" (residual)", " (resid.)"), points: s.points.map(([p, v]) => ({ x: yr(p), label: p, value: v })) })), { unit: "correlation", zero: false, file: "rolling_links" });
+  }
+  if (D.types?.length) {
+    const c6 = ctx.card(grid2, { title: "Not one cycle: chip types", subtitle: "correlation of Malaysia's chip exports by type with the world chip cycle", note: `${D.logic_memory_corr != null ? `Malaysia's logic and memory exports correlate at ${ctx.fmt(D.logic_memory_corr)}. ` : ""}Memory, logic and analog chips follow different cycles, so the common-cycle assumption holds only partly. ${(D.qty_check || []).length ? `Robustness, units instead of values (peak lag of imports on exports): ${D.qty_check.map(q => `${q.type} ${q.peak_qty} vs ${q.peak_value} in values`).join("; ")}. ` : ""}${src}` });
+    ctx.barChart(c6, D.types.flatMap(t => [{ name: `${t.name}: world chips`, value: t.corr_chip }, ...(t.corr_own != null ? [{ name: `${t.name}: world same type`, value: t.corr_own }] : [])]), { unit: "correlation", sort: false, file: "chip_types" });
+  }
+  const cav = document.createElement("p"); cav.className = "note";
+  cav.innerHTML = `<b>Reading these results.</b> Correlation shows co-movement, not a physical flow: pair it with the trade-flow diagram above. Values mix prices and volumes (memory prices especially), so the quantity check matters. Consignment processing, re-exports through Singapore and Hong Kong, and Taiwan's absence from Comtrade (it appears as "Other Asia, nes") blur bilateral signals. Assembly and test turnaround can be shorter than a month, so a same-month peak is still consistent with a tight link. ${D.method}`;
+  host.appendChild(cav);
+}
