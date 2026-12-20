@@ -3,6 +3,8 @@ export default {
   render(main) {
     const mods = [
       ["Structural breaks", "Bai–Perron, Chow and Zivot–Andrews tests on every series, with analysts' verdicts on each flag.", "Long-run change", "#longrun"],
+      ["GDP nowcast", "A bridge-equation estimate of the current quarter's GDP growth from monthly industrial production and trade, with real-time accuracy tests.", "Current conditions", "#current", "MyEcons"],
+      ["Income groups and growth incidence", "B40, M40 and T20 shares and thresholds, growth by percentile, and median income in every parliament seat.", "Distribution", "#distribution", "MyEcons"],
       ["Breaks in current data", "Monthly and quarterly break tests on DOSM's GDP, trade, prices and labour series, with a check on whether the latest months depart from the current regime.", "Current conditions", "#current", "MyEcons"],
       ["Speed of change and turning points", "How fast each indicator is moving and when growth regimes turned.", "Long-run change", "#longrun"],
       ["Growth accounting and demand contributions", "Contributions of capital, labour and productivity; and of consumption, investment and net exports.", "Growth & productivity", "#growth"],

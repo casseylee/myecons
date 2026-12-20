@@ -25,6 +25,7 @@ on:
       - scripts/analysis_states.py
       - scripts/dosm_breaks.py
       - scripts/analysis_income.py
+      - scripts/nowcast.py
 
 permissions:
   contents: write
@@ -68,7 +69,10 @@ jobs:
       - name: Build series.csv and meta.json
         run: python scripts/build_series.py
       - name: Break tests on DOSM monthly and quarterly series
-        run: pip install --quiet numpy scipy statsmodels && python scripts/dosm_breaks.py || echo "dosm_breaks failed; keeping previous results"
+        run: |
+          pip install --quiet numpy scipy statsmodels
+          python scripts/dosm_breaks.py || echo "dosm_breaks failed; keeping previous results"
+          python scripts/nowcast.py || echo "nowcast failed; keeping previous results"
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"

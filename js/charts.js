@@ -181,7 +181,8 @@ export function lineChart(c, series, opts = {}) {
   // legend when more than one series
   if (series.length > 1) {
     const lg = document.createElement("div"); lg.className = "legend";
-    lg.innerHTML = series.map((s, i) => `<span><i style="background:${s.color || SERIES[i % 8]}"></i>${s.name}</span>`).join("");
+    const seen = new Set();
+    lg.innerHTML = series.map((s, i) => { const k = s.name.trim(); if (seen.has(k)) return ""; seen.add(k); return `<span><i style="background:${s.color || SERIES[i % 8]}"></i>${k}</span>`; }).join("");
     plot.after(lg);
   }
   const labels = [...new Set(series.flatMap(s => s.points.map(p => p.label)))].sort();
