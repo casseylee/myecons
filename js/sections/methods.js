@@ -1,7 +1,7 @@
 export default {
   id: "methods", title: "Methods & sources",
   render(main, ctx) {
-    const src = { DOSM: "Department of Statistics Malaysia, via the OpenDOSM / data.gov.my open API", WDI: "World Bank, World Development Indicators (CC BY 4.0)", BNM: "Bank Negara Malaysia, open data catalogue (data.bnm.gov.my); ratios computed by MyEcons" };
+    const src = { DOSM: "Department of Statistics Malaysia, via the OpenDOSM / data.gov.my open API", WDI: "World Bank, World Development Indicators (CC BY 4.0)", BNM: "Bank Negara Malaysia, open data catalogue (data.bnm.gov.my); ratios computed by MyEcons", MyEcons: "Computed by MyEcons from the sources above" };
     const by = {};
     ctx.cat.indicators.forEach(s => (by[s.source] = by[s.source] || []).push(s));
     main.innerHTML = `<h2 class="h">Methods & sources</h2>

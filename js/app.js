@@ -1,5 +1,5 @@
 // MyEcons app shell: loads the data files, builds the navigation and routes between sections.
-import { card, lineChart, barChart, stackedBars, heatmap, empty, fmt } from "./charts.js";
+import { card, lineChart, barChart, stackedBars, heatmap, scatter, empty, fmt } from "./charts.js";
 
 import home from "./sections/home.js";
 import profiles from "./sections/profiles.js";
@@ -68,7 +68,7 @@ export function makeCtx(D) {
     bands: () => D.events.eras || [],
     eventMarks: () => (D.events.events || []).map(e => ({ x: +e.date.slice(0, 4) + (+e.date.slice(5, 7) - 1) / 12, title: `${e.date.slice(0, 7)} · ${e.title}` })),
     sourceNote: ids => {
-      const src = [...new Set(ids.map(i => D.ind[i]?.source).filter(Boolean))].map(s => s === "DOSM" ? "DOSM (OpenDOSM)" : s === "WDI" ? "World Bank WDI" : s === "BNM" ? "Bank Negara Malaysia" : s);
+      const src = [...new Set(ids.map(i => D.ind[i]?.source).filter(Boolean))].map(s => s === "DOSM" ? "DOSM (OpenDOSM)" : s === "WDI" ? "World Bank WDI" : s === "BNM" ? "Bank Negara Malaysia" : s === "MyEcons" ? "MyEcons analysis of DOSM data" : s);
       return src.length ? "Source: " + src.join("; ") : "";
     },
     // A line chart card for one indicator across geographies, or several indicators for one geography.
@@ -98,7 +98,8 @@ export function makeCtx(D) {
       barChart(c, items, { unit: s0.unit, file: title.replace(/\W+/g, "_") });
       return c;
     },
-    card, lineChart, barChart, stackedBars, heatmap, empty, fmt,
+    card, lineChart, barChart, stackedBars, heatmap, scatter, empty, fmt,
+    analysis: f => fetch("data/analysis/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     // Results synced from SEASC (data/seasc/); loaded on demand and cached.
     seasc: (() => {
       const cache = {};

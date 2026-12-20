@@ -22,6 +22,7 @@ on:
       - scripts/sync_seasc.py
       - scripts/fetch_bnm.py
       - scripts/build_bnm.py
+      - scripts/analysis_states.py
 
 permissions:
   contents: write
@@ -57,6 +58,8 @@ jobs:
           PYTHONUNBUFFERED: "1"
       - name: Compute BNM indicators (needs WDI nominal GDP)
         run: python scripts/build_bnm.py || echo "build_bnm failed; keeping previous bnm_series.csv"
+      - name: MyEcons analysis of state and district data
+        run: pip install --quiet numpy && python scripts/analysis_states.py || echo "analysis_states failed; keeping previous outputs"
       - name: Build series.csv and meta.json
         run: python scripts/build_series.py
       - name: Commit if changed

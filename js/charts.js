@@ -21,7 +21,7 @@ export function fmt(v, unit = "") {
   else if (a >= 1000) s = Math.round(v).toLocaleString("en-GB");
   else if (a >= 100) s = v.toFixed(0);
   else if (a >= 10) s = v.toFixed(1);
-  else s = v.toFixed(unit.startsWith("index, 0 to 1") ? 3 : 1);
+  else s = v.toFixed(unit.startsWith("index, 0 to 1") ? 3 : a < 1 && a > 0 ? 2 : 1);
   return s;
 }
 
@@ -136,9 +136,10 @@ export function lineChart(c, series, opts = {}) {
     series.forEach((s, i) => {
       const pts = [...s.points].sort((a, b) => a.x - b.x);
       let d = "", prev = null;
-      const step = pts.length > 1 ? pts.slice(1).map((p, k) => p.x - pts[k].x).sort((a, b) => a - b)[0] : 1;
+      const diffs = pts.slice(1).map((p, k) => p.x - pts[k].x).sort((a, b) => a - b);
+      const step = diffs.length ? diffs[Math.floor(diffs.length / 2)] * 2 : 1; // join gaps up to 3x the median spacing
       pts.forEach((p, k) => {
-        const joinPrev = prev && p.x - prev.x <= step * 1.5, nx = pts[k + 1], joinNext = nx && nx.x - p.x <= step * 1.5;
+        const joinPrev = prev && p.x - prev.x <= step * 1.5 + 1e-9, nx = pts[k + 1], joinNext = nx && nx.x - p.x <= step * 1.5 + 1e-9;
         d += (joinPrev ? "L" : "M") + X(p.x).toFixed(1) + "," + Y(p.value).toFixed(1);
         if (!joinPrev && !joinNext && pts.length > 1) el("circle", { cx: X(p.x), cy: Y(p.value), r: 3, style: `fill:${s.color || SERIES[i % 8]}` }, svg);
         prev = p;
@@ -305,4 +306,36 @@ export function heatmap(c, rows, years, cells, opts = {}) {
   plot.after(lg);
   const flat = rows.flatMap(r => Object.entries(cells[r.id] || {}).map(([y, l]) => [r.name, r.id, +y, l === 2 ? "significant" : "candidate"]));
   attachTableAndCsv(c, flat, ["Indicator", "Code", "Break year", "Status"], opts.file || "breaks");
+}
+
+// Scatter with labelled points and an optional fitted line {a, b} (y = a + b*x on the x scale given by xf).
+export function scatter(c, pts, opts = {}) {
+  if (!pts.length) return empty(c);
+  const plot = c.querySelector(".plot");
+  const xf = opts.logx ? Math.log : (v => v);
+  const draw = () => {
+    plot.innerHTML = "";
+    const W = Math.max(plot.clientWidth || 600, 280), H = opts.height || 300, m = { l: 46, r: 80, t: 10, b: 34 };
+    const xs = pts.map(p => xf(p.x)), ys = pts.map(p => p.y);
+    let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const px = (x1 - x0) * 0.06, py = (y1 - y0) * 0.1 || 1; x0 -= px; x1 += px; y0 -= py; y1 += py;
+    const yt = niceTicks(y0, y1); y0 = Math.min(y0, yt[0]); y1 = Math.max(y1, yt[yt.length - 1]);
+    const X = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b);
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
+    yt.forEach(t => { el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: t === 0 ? "zero" : "grid" }, svg); const tx = el("text", { x: m.l - 6, y: Y(t) + 4, class: "tick", "text-anchor": "end" }, svg); tx.textContent = tickFmt(t, yt.step); });
+    const raw = opts.logx ? niceTicks(Math.exp(x0), Math.exp(x1), 4) : niceTicks(x0, x1, 5);
+    raw.forEach(t => { const v = xf(t); if (v < x0 || v > x1 || t <= 0) return; const tx = el("text", { x: X(v), y: H - 16, class: "tick", "text-anchor": "middle" }, svg); tx.textContent = fmt(t); });
+    if (opts.xlabel) { const t = el("text", { x: (m.l + W - m.r) / 2, y: H - 2, class: "tick", "text-anchor": "middle" }, svg); t.textContent = opts.xlabel; }
+    if (opts.fit) el("line", { x1: X(x0), x2: X(x1), y1: Y(opts.fit.a + opts.fit.b * x0), y2: Y(opts.fit.a + opts.fit.b * x1), class: "fit" }, svg);
+    pts.forEach(p => {
+      const cx = X(xf(p.x)), cy = Y(p.y);
+      const d = el("circle", { cx, cy, r: 5, class: "sdot" }, svg);
+      const t = el("text", { x: cx + 7, y: cy + 4, class: "tick small" }, svg); t.textContent = p.label.replace("W.P. ", "");
+      d.addEventListener("mousemove", evt => showTip(`<div class="tt">${p.label}</div><div>${opts.xname || "x"}: <b>${fmt(p.x)}</b></div><div>${opts.yname || "y"}: <b>${fmt(p.y)}</b></div>`, evt));
+      d.addEventListener("mouseleave", hideTip);
+    });
+  };
+  draw();
+  new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
+  attachTableAndCsv(c, pts.map(p => [p.label, p.x, p.y]), ["Name", opts.xname || "x", opts.yname || "y"], opts.file || "scatter");
 }

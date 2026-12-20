@@ -1,0 +1,1091 @@
+{
+ "note": "MyEcons analysis of DOSM Household Income Survey and state GDP data.",
+ "sigma": [
+  {
+   "year": 1974,
+   "set": "all",
+   "n": 11,
+   "sd_log": 0.3539,
+   "cv": 0.3381,
+   "max_min": 3.361,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1974,
+   "set": "core",
+   "n": 11,
+   "sd_log": 0.3539,
+   "cv": 0.3381,
+   "max_min": 3.361,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1976,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.3591,
+   "cv": 0.3781,
+   "max_min": 3.957,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1976,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2988,
+   "cv": 0.2789,
+   "max_min": 2.706,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1979,
+   "set": "all",
+   "n": 13,
+   "sd_log": 0.3401,
+   "cv": 0.3113,
+   "max_min": 2.901,
+   "richest": "Selangor",
+   "poorest": "Perlis"
+  },
+  {
+   "year": 1979,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.3401,
+   "cv": 0.3113,
+   "max_min": 2.901,
+   "richest": "Selangor",
+   "poorest": "Perlis"
+  },
+  {
+   "year": 1984,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.2799,
+   "cv": 0.2871,
+   "max_min": 2.791,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1984,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2397,
+   "cv": 0.2322,
+   "max_min": 2.317,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1987,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.2602,
+   "cv": 0.2689,
+   "max_min": 2.5,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Terengganu"
+  },
+  {
+   "year": 1987,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2253,
+   "cv": 0.2252,
+   "max_min": 2.222,
+   "richest": "Selangor",
+   "poorest": "Terengganu"
+  },
+  {
+   "year": 1989,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.2647,
+   "cv": 0.2669,
+   "max_min": 2.488,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Terengganu"
+  },
+  {
+   "year": 1989,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.234,
+   "cv": 0.2287,
+   "max_min": 2.202,
+   "richest": "Selangor",
+   "poorest": "Terengganu"
+  },
+  {
+   "year": 1992,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.2907,
+   "cv": 0.3008,
+   "max_min": 2.774,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1992,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2566,
+   "cv": 0.2604,
+   "max_min": 2.487,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1995,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.3354,
+   "cv": 0.3524,
+   "max_min": 3.07,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Terengganu"
+  },
+  {
+   "year": 1995,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.3008,
+   "cv": 0.3162,
+   "max_min": 2.983,
+   "richest": "Selangor",
+   "poorest": "Terengganu"
+  },
+  {
+   "year": 1997,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.3654,
+   "cv": 0.3841,
+   "max_min": 3.544,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1997,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.3265,
+   "cv": 0.3419,
+   "max_min": 3.268,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1999,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.3372,
+   "cv": 0.3547,
+   "max_min": 2.989,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 1999,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.3061,
+   "cv": 0.3257,
+   "max_min": 2.907,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2002,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.3137,
+   "cv": 0.3388,
+   "max_min": 2.915,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2002,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2753,
+   "cv": 0.2972,
+   "max_min": 2.724,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2004,
+   "set": "all",
+   "n": 14,
+   "sd_log": 0.3105,
+   "cv": 0.3317,
+   "max_min": 2.852,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2004,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2848,
+   "cv": 0.3115,
+   "max_min": 2.852,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2007,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.348,
+   "cv": 0.3479,
+   "max_min": 3.606,
+   "richest": "W.P. Putrajaya",
+   "poorest": "Sabah"
+  },
+  {
+   "year": 2007,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.309,
+   "cv": 0.3178,
+   "max_min": 3.403,
+   "richest": "Selangor",
+   "poorest": "Sabah"
+  },
+  {
+   "year": 2009,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.3304,
+   "cv": 0.3582,
+   "max_min": 3.182,
+   "richest": "W.P. Putrajaya",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2009,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2506,
+   "cv": 0.272,
+   "max_min": 2.514,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2012,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.314,
+   "cv": 0.3342,
+   "max_min": 2.85,
+   "richest": "W.P. Putrajaya",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2012,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2292,
+   "cv": 0.2465,
+   "max_min": 2.352,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2014,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.2926,
+   "cv": 0.3114,
+   "max_min": 2.806,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2014,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2133,
+   "cv": 0.2238,
+   "max_min": 2.288,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2016,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.2884,
+   "cv": 0.312,
+   "max_min": 2.947,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2016,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2106,
+   "cv": 0.2219,
+   "max_min": 2.347,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2019,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.3083,
+   "cv": 0.3398,
+   "max_min": 2.961,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2019,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2179,
+   "cv": 0.2332,
+   "max_min": 2.304,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2020,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.3245,
+   "cv": 0.359,
+   "max_min": 3.237,
+   "richest": "W.P. Putrajaya",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2020,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2265,
+   "cv": 0.2406,
+   "max_min": 2.425,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2022,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.3092,
+   "cv": 0.3338,
+   "max_min": 2.832,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2022,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2486,
+   "cv": 0.2814,
+   "max_min": 2.762,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2024,
+   "set": "all",
+   "n": 16,
+   "sd_log": 0.3069,
+   "cv": 0.3269,
+   "max_min": 2.646,
+   "richest": "W.P. Kuala Lumpur",
+   "poorest": "Kelantan"
+  },
+  {
+   "year": 2024,
+   "set": "core",
+   "n": 13,
+   "sd_log": 0.2546,
+   "cv": 0.2843,
+   "max_min": 2.627,
+   "richest": "Selangor",
+   "poorest": "Kelantan"
+  }
+ ],
+ "beta": [
+  {
+   "from": 1974,
+   "to": 2024,
+   "n": 11,
+   "beta": -0.901,
+   "se": 0.352,
+   "t": -2.56,
+   "r2": 0.421,
+   "speed": 1.2,
+   "half_life": 57.9,
+   "points": [
+    {
+     "state": "Johor",
+     "y0": 269,
+     "growth": 6.712
+    },
+    {
+     "state": "Kedah",
+     "y0": 151,
+     "growth": 6.957
+    },
+    {
+     "state": "Kelantan",
+     "y0": 108,
+     "growth": 7.265
+    },
+    {
+     "state": "Melaka",
+     "y0": 255,
+     "growth": 6.593
+    },
+    {
+     "state": "Negeri Sembilan",
+     "y0": 273,
+     "growth": 6.039
+    },
+    {
+     "state": "Pahang",
+     "y0": 210,
+     "growth": 6.33
+    },
+    {
+     "state": "Perak",
+     "y0": 213,
+     "growth": 6.183
+    },
+    {
+     "state": "Perlis",
+     "y0": 147,
+     "growth": 7.033
+    },
+    {
+     "state": "Pulau Pinang",
+     "y0": 241,
+     "growth": 6.845
+    },
+    {
+     "state": "Selangor",
+     "y0": 363,
+     "growth": 6.772
+    },
+    {
+     "state": "Terengganu",
+     "y0": 130,
+     "growth": 7.863
+    }
+   ]
+  },
+  {
+   "from": 1989,
+   "to": 2024,
+   "n": 14,
+   "beta": -0.469,
+   "se": 0.591,
+   "t": -0.79,
+   "r2": 0.05,
+   "speed": 0.51,
+   "half_life": 135.3,
+   "points": [
+    {
+     "state": "Johor",
+     "y0": 880,
+     "growth": 6.202
+    },
+    {
+     "state": "Kedah",
+     "y0": 552,
+     "growth": 6.235
+    },
+    {
+     "state": "Kelantan",
+     "y0": 528,
+     "growth": 5.844
+    },
+    {
+     "state": "Melaka",
+     "y0": 828,
+     "growth": 6.054
+    },
+    {
+     "state": "Negeri Sembilan",
+     "y0": 842,
+     "growth": 5.409
+    },
+    {
+     "state": "Pahang",
+     "y0": 764,
+     "growth": 5.353
+    },
+    {
+     "state": "Perak",
+     "y0": 719,
+     "growth": 5.356
+    },
+    {
+     "state": "Perlis",
+     "y0": 635,
+     "growth": 5.867
+    },
+    {
+     "state": "Pulau Pinang",
+     "y0": 988,
+     "growth": 5.748
+    },
+    {
+     "state": "Sabah",
+     "y0": 863,
+     "growth": 4.956
+    },
+    {
+     "state": "Sarawak",
+     "y0": 819,
+     "growth": 5.443
+    },
+    {
+     "state": "Selangor",
+     "y0": 1145,
+     "growth": 6.392
+    },
+    {
+     "state": "Terengganu",
+     "y0": 520,
+     "growth": 7.272
+    },
+    {
+     "state": "W.P. Kuala Lumpur",
+     "y0": 1294,
+     "growth": 6.063
+    }
+   ]
+  },
+  {
+   "from": 2004,
+   "to": 2024,
+   "n": 14,
+   "beta": -0.903,
+   "se": 0.661,
+   "t": -1.37,
+   "r2": 0.134,
+   "speed": 1.0,
+   "half_life": 69.6,
+   "points": [
+    {
+     "state": "Johor",
+     "y0": 2325,
+     "growth": 5.995
+    },
+    {
+     "state": "Kedah",
+     "y0": 1607,
+     "growth": 5.569
+    },
+    {
+     "state": "Kelantan",
+     "y0": 1258,
+     "growth": 5.887
+    },
+    {
+     "state": "Melaka",
+     "y0": 2308,
+     "growth": 5.469
+    },
+    {
+     "state": "Negeri Sembilan",
+     "y0": 2288,
+     "growth": 4.467
+    },
+    {
+     "state": "Pahang",
+     "y0": 1783,
+     "growth": 5.131
+    },
+    {
+     "state": "Perak",
+     "y0": 1732,
+     "growth": 4.978
+    },
+    {
+     "state": "Perlis",
+     "y0": 1459,
+     "growth": 6.108
+    },
+    {
+     "state": "Pulau Pinang",
+     "y0": 2650,
+     "growth": 5.125
+    },
+    {
+     "state": "Sabah",
+     "y0": 1606,
+     "growth": 5.567
+    },
+    {
+     "state": "Sarawak",
+     "y0": 1804,
+     "growth": 5.577
+    },
+    {
+     "state": "Selangor",
+     "y0": 3588,
+     "growth": 5.475
+    },
+    {
+     "state": "Terengganu",
+     "y0": 1353,
+     "growth": 7.944
+    },
+    {
+     "state": "W.P. Kuala Lumpur",
+     "y0": 3336,
+     "growth": 5.875
+    }
+   ]
+  },
+  {
+   "from": 2014,
+   "to": 2024,
+   "n": 16,
+   "beta": 0.093,
+   "se": 0.764,
+   "t": 0.12,
+   "r2": 0.001,
+   "speed": -0.09,
+   "half_life": null,
+   "points": [
+    {
+     "state": "Johor",
+     "y0": 5197,
+     "growth": 3.947
+    },
+    {
+     "state": "Kedah",
+     "y0": 3451,
+     "growth": 3.496
+    },
+    {
+     "state": "Kelantan",
+     "y0": 2716,
+     "growth": 4.077
+    },
+    {
+     "state": "Melaka",
+     "y0": 5029,
+     "growth": 3.15
+    },
+    {
+     "state": "Negeri Sembilan",
+     "y0": 4128,
+     "growth": 3.034
+    },
+    {
+     "state": "Pahang",
+     "y0": 3389,
+     "growth": 3.839
+    },
+    {
+     "state": "Perak",
+     "y0": 3451,
+     "growth": 3.061
+    },
+    {
+     "state": "Perlis",
+     "y0": 3500,
+     "growth": 3.466
+    },
+    {
+     "state": "Pulau Pinang",
+     "y0": 4702,
+     "growth": 4.516
+    },
+    {
+     "state": "Sabah",
+     "y0": 3745,
+     "growth": 2.668
+    },
+    {
+     "state": "Sarawak",
+     "y0": 3778,
+     "growth": 3.763
+    },
+    {
+     "state": "Selangor",
+     "y0": 6214,
+     "growth": 5.459
+    },
+    {
+     "state": "Terengganu",
+     "y0": 3777,
+     "growth": 5.622
+    },
+    {
+     "state": "W.P. Kuala Lumpur",
+     "y0": 7620,
+     "growth": 3.49
+    },
+    {
+     "state": "W.P. Labuan",
+     "y0": 5684,
+     "growth": 2.615
+    },
+    {
+     "state": "W.P. Putrajaya",
+     "y0": 7512,
+     "growth": 3.602
+    }
+   ]
+  }
+ ],
+ "districts": {
+  "2019": {
+   "n": 158,
+   "theil": 0.0554,
+   "between": 0.0355,
+   "within": 0.02,
+   "between_share": 64.0,
+   "by_state": {
+    "Johor": {
+     "n": 10,
+     "cv": 0.1757,
+     "max_min": 1.934,
+     "richest": "Kulai",
+     "poorest": "Mersing"
+    },
+    "Kedah": {
+     "n": 12,
+     "cv": 0.1489,
+     "max_min": 1.686,
+     "richest": "Langkawi",
+     "poorest": "Yan"
+    },
+    "Kelantan": {
+     "n": 11,
+     "cv": 0.1111,
+     "max_min": 1.44,
+     "richest": "Kota Bharu",
+     "poorest": "Kuala Krai"
+    },
+    "Melaka": {
+     "n": 3,
+     "cv": 0.0421,
+     "max_min": 1.108,
+     "richest": "Melaka Tengah",
+     "poorest": "Jasin"
+    },
+    "Negeri Sembilan": {
+     "n": 7,
+     "cv": 0.1551,
+     "max_min": 1.561,
+     "richest": "Seremban",
+     "poorest": "Kuala Pilah"
+    },
+    "Pahang": {
+     "n": 11,
+     "cv": 0.1779,
+     "max_min": 1.601,
+     "richest": "Cameron Highlands",
+     "poorest": "Rompin"
+    },
+    "Perak": {
+     "n": 12,
+     "cv": 0.0929,
+     "max_min": 1.331,
+     "richest": "Manjung",
+     "poorest": "Hilir Perak"
+    },
+    "Perlis": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "Perlis",
+     "poorest": "Perlis"
+    },
+    "Pulau Pinang": {
+     "n": 5,
+     "cv": 0.0832,
+     "max_min": 1.24,
+     "richest": "Timur Laut",
+     "poorest": "Seberang Perai Utara"
+    },
+    "Sabah": {
+     "n": 26,
+     "cv": 0.2597,
+     "max_min": 3.004,
+     "richest": "Kota Kinabalu",
+     "poorest": "Pitas"
+    },
+    "Sarawak": {
+     "n": 40,
+     "cv": 0.2952,
+     "max_min": 3.013,
+     "richest": "Bintulu",
+     "poorest": "Pusa"
+    },
+    "Selangor": {
+     "n": 9,
+     "cv": 0.2019,
+     "max_min": 2.019,
+     "richest": "Petaling",
+     "poorest": "Sabak Bernam"
+    },
+    "Terengganu": {
+     "n": 8,
+     "cv": 0.1729,
+     "max_min": 1.591,
+     "richest": "Kuala Nerus",
+     "poorest": "Setiu"
+    },
+    "W.P. Kuala Lumpur": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "W.P. Kuala Lumpur",
+     "poorest": "W.P. Kuala Lumpur"
+    },
+    "W.P. Labuan": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "W.P. Labuan",
+     "poorest": "W.P. Labuan"
+    },
+    "W.P. Putrajaya": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "W.P. Putrajaya",
+     "poorest": "W.P. Putrajaya"
+    }
+   }
+  },
+  "2022": {
+   "n": 160,
+   "theil": 0.0597,
+   "between": 0.0407,
+   "within": 0.019,
+   "between_share": 68.2,
+   "by_state": {
+    "Johor": {
+     "n": 10,
+     "cv": 0.1755,
+     "max_min": 1.852,
+     "richest": "Johor Bahru",
+     "poorest": "Mersing"
+    },
+    "Kedah": {
+     "n": 12,
+     "cv": 0.1325,
+     "max_min": 1.544,
+     "richest": "Langkawi",
+     "poorest": "Baling"
+    },
+    "Kelantan": {
+     "n": 11,
+     "cv": 0.1406,
+     "max_min": 1.646,
+     "richest": "Kota Bharu",
+     "poorest": "Kecil Lojing"
+    },
+    "Melaka": {
+     "n": 3,
+     "cv": 0.0658,
+     "max_min": 1.169,
+     "richest": "Melaka Tengah",
+     "poorest": "Alor Gajah"
+    },
+    "Negeri Sembilan": {
+     "n": 7,
+     "cv": 0.212,
+     "max_min": 1.839,
+     "richest": "Seremban",
+     "poorest": "Kuala Pilah"
+    },
+    "Pahang": {
+     "n": 11,
+     "cv": 0.1365,
+     "max_min": 1.567,
+     "richest": "Kuantan",
+     "poorest": "Jerantut"
+    },
+    "Perak": {
+     "n": 13,
+     "cv": 0.1214,
+     "max_min": 1.481,
+     "richest": "Manjung",
+     "poorest": "Hulu Perak"
+    },
+    "Perlis": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "Perlis",
+     "poorest": "Perlis"
+    },
+    "Pulau Pinang": {
+     "n": 5,
+     "cv": 0.0657,
+     "max_min": 1.187,
+     "richest": "Barat Daya",
+     "poorest": "Seberang Perai Utara"
+    },
+    "Sabah": {
+     "n": 27,
+     "cv": 0.2215,
+     "max_min": 2.69,
+     "richest": "Penampang",
+     "poorest": "Pitas"
+    },
+    "Sarawak": {
+     "n": 40,
+     "cv": 0.2939,
+     "max_min": 3.322,
+     "richest": "Bintulu",
+     "poorest": "Tebedu"
+    },
+    "Selangor": {
+     "n": 9,
+     "cv": 0.2198,
+     "max_min": 2.279,
+     "richest": "Sepang",
+     "poorest": "Sabak Bernam"
+    },
+    "Terengganu": {
+     "n": 8,
+     "cv": 0.1218,
+     "max_min": 1.434,
+     "richest": "Kuala Nerus",
+     "poorest": "Besut"
+    },
+    "W.P. Kuala Lumpur": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "W.P. Kuala Lumpur",
+     "poorest": "W.P. Kuala Lumpur"
+    },
+    "W.P. Labuan": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "W.P. Labuan",
+     "poorest": "W.P. Labuan"
+    },
+    "W.P. Putrajaya": {
+     "n": 1,
+     "cv": null,
+     "max_min": null,
+     "richest": "W.P. Putrajaya",
+     "poorest": "W.P. Putrajaya"
+    }
+   }
+  },
+  "2024": {
+   "n": 162,
+   "theil": 0.0534,
+   "between": 0.0362,
+   "within": 0.0171,
+   "between_share": 67.9,
+   "by_state": {
+    "Johor": {
+     "n": 10,
+     "cv": 0.1632,
+     "max_min": 1.683,
+     "richest": "Johor Bahru",
+     "poorest": "Mersing"
+    },
+    "Kedah": {
+     "n": 12,
+     "cv": 0.1216,
+     "max_min": 1.578,
+     "richest": "Kubang Pasu",
+     "poorest": "Baling"
+    },
+    "Kelantan": {
+     "n": 11,
+     "cv": 0.152,
+     "max_min": 1.621,
+     "richest": "Pasir Puteh",
+     "poorest": "Kuala Krai"
+    },
+    "Melaka": {
+     "n": 3,
+     "cv": 0.0747,
+     "max_min": 1.175,
+     "richest": "Melaka Tengah",
+     "poorest": "Alor Gajah"
+    },
+    "Negeri Sembilan": {
+     "n": 7,
+     "cv": 0.1847,
+     "max_min": 1.743,
+     "richest": "Seremban",
+     "poorest": "Jelebu"
+    },
+    "Pahang": {
+     "n": 11,
+     "cv": 0.0982,
+     "max_min": 1.337,
+     "richest": "Cameron Highlands",
+     "poorest": "Jerantut"
+    },
+    "Perak": {
+     "n": 13,
+     "cv": 0.1072,
+     "max_min": 1.454,
+     "richest": "Manjung",
+     "poorest": "Hulu Perak"
+    },
+    "Pulau Pinang": {
+     "n": 5,
+     "cv": 0.1102,
+     "max_min": 1.31,
+     "richest": "Barat Daya",
+     "poorest": "S.P.Utara"
+    },
+    "Sabah": {
+     "n": 28,
+     "cv": 0.211,
+     "max_min": 2.357,
+     "richest": "Putatan",
+     "poorest": "Pitas"
+    },
+    "Sarawak": {
+     "n": 45,
+     "cv": 0.2788,
+     "max_min": 3.294,
+     "richest": "Bintulu",
+     "poorest": "Pantu"
+    },
+    "Selangor": {
+     "n": 9,
+     "cv": 0.156,
+     "max_min": 1.643,
+     "richest": "Ulu Langat",
+     "poorest": "Sabak Bernam"
+    },
+    "Terengganu": {
+     "n": 8,
+     "cv": 0.0953,
+     "max_min": 1.325,
+     "richest": "Kemaman",
+     "poorest": "Besut"
+    }
+   }
+  }
+ }
+}

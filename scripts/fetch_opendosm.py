@@ -95,7 +95,8 @@ def main():
             for k, v in (s.get("filter") or {}).items():
                 if k not in d:
                     raise KeyError(f"filter column '{k}' not in {ds}")
-                d = d[d[k].astype(str) == str(v)]
+                allowed = [str(x) for x in v] if isinstance(v, list) else [str(v)]  # a list = any of these
+                d = d[d[k].astype(str).isin(allowed)]
             if s["value"] not in d:
                 raise KeyError(f"value column '{s['value']}' not in {ds}")
             geo_col = s.get("geo_col")

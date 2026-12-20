@@ -1,5 +1,5 @@
 {
- "_note": "Catalogue of indicators. To add one, add a row. source DOSM = OpenDOSM / data.gov.my API (dataset = catalogue id, filter = rows to keep, value = column). source WDI = World Bank WDI (code). transform: yoy = % change on the same period a year earlier; scale multiplies values. geo_col: state or district for sub-national data. source BNM = Bank Negara Malaysia open data (data.bnm.gov.my), computed by scripts/build_bnm.py.",
+ "_note": "Catalogue of indicators. To add one, add a row. source DOSM = OpenDOSM / data.gov.my API (dataset = catalogue id, filter = rows to keep, value = column). source WDI = World Bank WDI (code). transform: yoy = % change on the same period a year earlier; scale multiplies values. geo_col: state or district for sub-national data. source BNM = Bank Negara Malaysia open data (data.bnm.gov.my), computed by scripts/build_bnm.py. source MyEcons = computed by MyEcons from the other sources (scripts/analysis_*.py).",
  "comparators": [
   "MYS",
   "THA",
@@ -1136,6 +1136,234 @@
    "freq": "Q",
    "section": "macro",
    "source": "BNM"
+  },
+  {
+   "id": "pop_state",
+   "label": "Population by state",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "population_state",
+   "filter": {
+    "age": [
+     "overall",
+     "overall_age"
+    ],
+    "sex": [
+     "both",
+     "overall",
+     "overall_sex"
+    ],
+    "ethnicity": [
+     "overall",
+     "overall_ethnicity"
+    ]
+   },
+   "value": "population",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdp_state_real_agr",
+   "label": "Real GDP by state: agriculture",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p1"
+   },
+   "value": "value",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdp_state_real_min",
+   "label": "Real GDP by state: mining and quarrying",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p2"
+   },
+   "value": "value",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdp_state_real_mfg",
+   "label": "Real GDP by state: manufacturing",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p3"
+   },
+   "value": "value",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdp_state_real_con",
+   "label": "Real GDP by state: construction",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p4"
+   },
+   "value": "value",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdp_state_real_srv",
+   "label": "Real GDP by state: services",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_state_real_supply",
+   "filter": {
+    "series": "abs",
+    "sector": "p5"
+   },
+   "value": "value",
+   "geo_col": "state"
+  },
+  {
+   "id": "conv_inc_sdlog_core",
+   "label": "Dispersion of median household income across states (13 states)",
+   "unit": "standard deviation of log income",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_inc_sdlog_all",
+   "label": "Dispersion of median household income across states and FTs",
+   "unit": "standard deviation of log income",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_inc_maxmin_core",
+   "label": "Richest to poorest state, median household income (13 states)",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_inc_maxmin_all",
+   "label": "Richest to poorest state or FT, median household income",
+   "unit": "ratio",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_pov_range",
+   "label": "Gap in absolute poverty between highest and lowest state",
+   "unit": "percentage points",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_dist_theil",
+   "label": "Inequality of median household income across districts",
+   "unit": "Theil index (districts unweighted)",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_dist_between_share",
+   "label": "Share of district income inequality between states",
+   "unit": "% of Theil index",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "conv_dist_cv_state",
+   "label": "Spread of district median incomes within the state",
+   "unit": "coefficient of variation",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "gdppc_state_real",
+   "label": "Real GDP per head by state",
+   "unit": "RM, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "conv_gdppc_sdlog",
+   "label": "Dispersion of real GDP per head across states",
+   "unit": "standard deviation of log GDP per head",
+   "freq": "A",
+   "section": "distribution",
+   "source": "MyEcons"
+  },
+  {
+   "id": "share_state_agr",
+   "label": "Agriculture share of state GDP",
+   "unit": "% of state real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "share_state_min",
+   "label": "Mining share of state GDP",
+   "unit": "% of state real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "share_state_mfg",
+   "label": "Manufacturing share of state GDP",
+   "unit": "% of state real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "share_state_con",
+   "label": "Construction share of state GDP",
+   "unit": "% of state real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
+  },
+  {
+   "id": "share_state_srv",
+   "label": "Services share of state GDP",
+   "unit": "% of state real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "geo_col": "state"
   }
  ]
 }

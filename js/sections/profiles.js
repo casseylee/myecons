@@ -27,9 +27,11 @@ export default {
       <div class="tiles" id="t"></div><div class="grid" id="g"></div>
       <h2 class="h">Districts of ${state}</h2><div class="grid" id="d"></div><div id="dt"></div>`;
     const tile = (id, l, pre = "", suf = "") => { const p = ctx.latest(id, state); return `<div class="tile"><b>${p ? pre + ctx.fmt(p.value, ctx.ind[id].unit) + suf : "–"}</b><span>${l}${p ? `<br><small>${p.label}</small>` : ""}</span></div>`; };
-    main.querySelector("#t").innerHTML = tile("gdp_state_real_yoy", "real GDP growth", "", "%") + tile("hh_income_median_state", "median household income a month", "RM") + tile("poverty_abs_state", "households in absolute poverty", "", "%") + tile("gini_state", "Gini coefficient") + tile("bnm_loans_state_share_m", "share of Malaysia's bank loans", "", "%");
+    main.querySelector("#t").innerHTML = tile("gdp_state_real_yoy", "real GDP growth", "", "%") + tile("gdppc_state_real", "real GDP per head", "RM") + tile("hh_income_median_state", "median household income a month", "RM") + tile("poverty_abs_state", "households in absolute poverty", "", "%") + tile("gini_state", "Gini coefficient") + tile("bnm_loans_state_share_m", "share of Malaysia's bank loans", "", "%");
     const g = main.querySelector("#g");
     ctx.line(g, { title: `Real GDP, ${state}`, ids: ["gdp_state_real"], geos: [state] });
+    ctx.line(g, { title: `What ${state} produces`, ids: ["share_state_agr", "share_state_min", "share_state_mfg", "share_state_con", "share_state_srv"], geos: [state], names: ["Agriculture", "Mining", "Manufacturing", "Construction", "Services"], subtitle: "% of state real GDP", note: "Computed by MyEcons from DOSM state GDP." });
+    ctx.line(g, { title: `Real GDP per head, ${state}`, ids: ["gdppc_state_real"], geos: [state], subtitle: "RM, 2015 prices", zero: false });
     ctx.line(g, { title: `Household income, ${state}`, ids: ["hh_income_mean_state", "hh_income_median_state"], geos: [state], names: ["Mean", "Median"], subtitle: "RM a month" });
     if (dists.length) {
       const d = main.querySelector("#d");
