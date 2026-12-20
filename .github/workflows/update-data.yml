@@ -1,0 +1,52 @@
+# Refreshes the data the site reads.
+#  - OpenDOSM (monthly and quarterly series, state and district data): every Monday
+#  - World Bank WDI (annual long-run series): on the same run; cheap, so no separate schedule
+# Also runs by hand (Actions -> Update data -> Run workflow) and when the catalogue or a
+# fetch script changes.
+name: Update data
+
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - data/indicators.json
+      - data/manual_series.csv
+      - scripts/fetch_opendosm.py
+      - scripts/fetch_wdi.py
+      - scripts/build_series.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas
+      - name: Fetch OpenDOSM
+        run: python scripts/fetch_opendosm.py || echo "OpenDOSM fetch failed; keeping previous values"
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Fetch World Bank WDI
+        run: python scripts/fetch_wdi.py || echo "WDI fetch failed; keeping previous values"
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Build series.csv and meta.json
+        run: python scripts/build_series.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "Update data" && git pull --rebase && git push)

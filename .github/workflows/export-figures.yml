@@ -1,0 +1,28 @@
+# Draws print versions of the book figures listed in figures/registry.csv and stores them
+# as a downloadable artifact of the run (Actions -> Export book figures -> latest run).
+# Run by hand; pick a data snapshot tag (e.g. book-draft-1) to draw from frozen data.
+name: Export book figures
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Data snapshot tag or branch to draw from"
+        default: "main"
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas matplotlib
+      - run: python scripts/export_figure.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: book-figures-${{ inputs.ref }}
+          path: figures/out/

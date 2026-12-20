@@ -1,0 +1,25 @@
+{
+  "_note": "Policy eras (shaded bands on long-run charts) and events (markers). Edit by hand; keep dates verifiable and add a source.",
+  "eras": [
+    {"start": 1957, "end": 1970, "label": "Post-independence"},
+    {"start": 1971, "end": 1990, "label": "NEP"},
+    {"start": 1991, "end": 2000, "label": "NDP"},
+    {"start": 2001, "end": 2010, "label": "NVP"},
+    {"start": 2011, "end": 2020, "label": "NEM / ETP"},
+    {"start": 2021, "end": 2030, "label": "SPV 2030 / Madani"}
+  ],
+  "events": [
+    {"date": "1957-08-31", "type": "political", "title": "Independence of the Federation of Malaya", "source": ""},
+    {"date": "1963-09-16", "type": "political", "title": "Formation of Malaysia", "source": ""},
+    {"date": "1971-01-01", "type": "policy", "title": "New Economic Policy launched with the Second Malaysia Plan", "source": ""},
+    {"date": "1985-01-01", "type": "shock", "title": "1985–86 recession (commodity price collapse)", "source": ""},
+    {"date": "1997-07-02", "type": "shock", "title": "Asian financial crisis begins", "source": ""},
+    {"date": "1998-09-01", "type": "policy", "title": "Selective capital controls; ringgit pegged at RM3.80 per US$", "source": ""},
+    {"date": "2005-07-21", "type": "policy", "title": "Ringgit peg ended (managed float)", "source": ""},
+    {"date": "2008-09-15", "type": "shock", "title": "Global financial crisis", "source": ""},
+    {"date": "2014-11-27", "type": "shock", "title": "Oil price collapse", "source": ""},
+    {"date": "2015-04-01", "type": "policy", "title": "Goods and Services Tax introduced", "source": ""},
+    {"date": "2018-06-01", "type": "policy", "title": "GST zero-rated; SST reinstated from September 2018", "source": ""},
+    {"date": "2020-03-18", "type": "shock", "title": "COVID-19 Movement Control Order", "source": ""}
+  ]
+}
