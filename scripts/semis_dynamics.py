@@ -40,8 +40,8 @@ def load():
     for f in sorted(glob.glob(f"{CACHE}/*.json")):
         d = json.load(open(f))
         p = pd.Period(f"{d['period'][:4]}-{d['period'][4:]}", "M")
-        rows_m += [(p, *r) for r in d["mys"]]
-        rows_g += [(p, *r) for r in d["global"]]
+        rows_m += [(p, *r[:6]) for r in d["mys"]]
+        rows_g += [(p, *r[:6]) for r in d["global"]]
     cols = ["period", "rep", "flow", "partner", "cmd", "value", "qty"]
     return pd.DataFrame(rows_m, columns=cols), pd.DataFrame(rows_g, columns=cols)
 

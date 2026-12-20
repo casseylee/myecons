@@ -15,6 +15,7 @@ on:
     paths:
       - scripts/fetch_comtrade_monthly.py
       - scripts/semis_dynamics.py
+      - scripts/ai_hardware.py
       - .github/workflows/update-semis-dynamics.yml
 
 permissions:
@@ -52,10 +53,12 @@ jobs:
           path: .cache/comtrade_m
           key: comtrade-m-${{ github.run_id }}
       - name: Compute dynamics
-        run: python scripts/semis_dynamics.py
+        run: |
+          python scripts/semis_dynamics.py
+          python scripts/ai_hardware.py
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/analysis/semis_dynamics.json || true
+          git add data/analysis/semis_dynamics.json data/analysis/ai_hardware.json || true
           git diff --cached --quiet || (git commit -m "Update semiconductor dynamics" && git pull --rebase && git push)
