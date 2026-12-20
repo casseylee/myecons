@@ -9,6 +9,7 @@ export default {
     main.innerHTML = `<h2 class="h">Macro & policy</h2>
       <p class="lede">Prices, the ringgit, the external balance, credit and the public finances; the quality of governance; and the policy decisions that shaped them.</p>
       <div class="grid" id="g"></div>
+      <h2 class="h">Federal government finances since 1970</h2><div class="grid" id="fed"></div>
       <h2 class="h">Public finances and spending priorities</h2><div class="grid" id="pf"></div>
       <h2 class="h">Governance and institutions</h2><div class="grid" id="gov"></div>
       <h2 class="h">Policy timeline</h2><div id="tl"></div>
@@ -22,6 +23,21 @@ export default {
     ctx.line(g, { title: "Government revenue and expense", ids: ["GC.REV.XGRT.GD.ZS", "GC.XPN.TOTL.GD.ZS"], names: ["Revenue", "Expense"] });
     const ev = (ctx.events.events || []).slice().sort((a, b) => a.date.localeCompare(b.date));
     main.querySelector("#tl").innerHTML = `<ol class="timeline">${ev.map(e => `<li class="${e.type}"><time>${e.date.slice(0, 7)}</time><span>${e.title}</span></li>`).join("")}</ol>`;
+
+    // Federal finances (BNM)
+    const fed = main.querySelector("#fed");
+    ctx.line(fed, { title: "Federal revenue and spending", ids: ["bnm_rev_gdp_a", "bnm_opex_gdp_a", "bnm_devex_gdp_a"], names: ["Revenue", "Operating expenditure", "Development expenditure"], subtitle: "% of GDP", bands: true, events: true, wide: true });
+    ctx.line(fed, { title: "Federal overall and current balance", ids: ["bnm_balance_gdp_a", "bnm_curbal_gdp_a"], names: ["Overall balance", "Current balance"], subtitle: "% of GDP", bands: true, events: true });
+    ctx.line(fed, { title: "Where federal revenue comes from", ids: ["bnm_rev_direct_sh_a", "bnm_rev_indirect_sh_a", "bnm_rev_nontax_sh_a"], names: ["Direct taxes", "Indirect taxes", "Non-tax revenue"], subtitle: "% of federal revenue", events: true });
+    ctx.line(fed, { title: "Dependence on oil and gas", ids: ["bnm_rev_petro_sh_a", "bnm_rev_inv_sh_a"], names: ["Petroleum income tax and royalty", "Investment income (incl. PETRONAS dividend)"], subtitle: "% of federal revenue", events: true, note: "Petroleum-related revenue is understated by the first line alone: the PETRONAS dividend is recorded under investment income." });
+    ctx.line(fed, { title: "What the operating budget pays for", ids: ["bnm_opex_emoluments_sh_a", "bnm_opex_retirement_charges_sh_a", "bnm_opex_debt_service_charges_sh_a", "bnm_opex_subsidies_social_assistance_sh_a"], names: ["Emoluments", "Retirement charges", "Debt service", "Subsidies and social assistance"], subtitle: "% of operating expenditure", events: true });
+    ctx.line(fed, { title: "Debt service and federal debt", ids: ["bnm_dsc_rev_a"], subtitle: "debt service charges, % of federal revenue", events: true });
+    const fdh = [["bnm_fdh_employees_provident_fund_q", "EPF"], ["bnm_fdh_banking_institutions_q", "Banks"], ["bnm_fdh_foreign_holders_q", "Foreign holders"], ["bnm_fdh_kwap_q", "KWAP"], ["bnm_fdh_insurance_companies_q", "Insurers"], ["bnm_fdh_central_bank_q", "Bank Negara Malaysia"], ["bnm_fdh_development_financial_institutions_q", "Development finance institutions"], ["bnm_fdh_non_bank_financial_institutions_q", "Other non-banks"], ["bnm_fdh_others_q", "Others"]].map(([id, n]) => ({ n, p: ctx.latest(id) })).filter(d => d.p);
+    if (fdh.length) {
+      const c = ctx.card(fed, { title: `Who holds federal government debt, ${fdh[0].p.label}`, subtitle: "% of domestic federal debt outstanding", note: "Source: Bank Negara Malaysia." });
+      ctx.barChart(c, fdh.map(d => ({ name: d.n, value: d.p.value })), { unit: "% of federal debt", file: "federal_debt_holders" });
+    }
+    ctx.line(fed, { title: "Federal debt held by foreigners and by EPF", ids: ["bnm_fdh_foreign_holders_q", "bnm_fdh_employees_provident_fund_q"], names: ["Foreign holders", "EPF"], subtitle: "% of domestic federal debt", events: true });
 
     const [cat, vd, ph, phj, meta] = await Promise.all(["indicators.json", "vdem_sea.csv", "policy_horizons_panel.csv", "policy_horizons.json", "meta.json"].map(f => ctx.seasc(f)));
     const info = Object.fromEntries((cat?.indicators || []).map(i => [i.id, i]));

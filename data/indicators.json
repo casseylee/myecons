@@ -891,7 +891,7 @@
   },
   {
    "id": "bnm_fedebt_dom_gdp_a",
-   "label": "Federal government debt (end-year)",
+   "label": "Federal government domestic debt (end-year)",
    "unit": "% of GDP",
    "freq": "A",
    "section": "macro",

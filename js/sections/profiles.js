@@ -18,6 +18,7 @@ export default {
       ctx.bars(g, { title: "Absolute poverty by state", id: "poverty_abs_state", geos: states });
       ctx.bars(g, { title: "Real GDP growth by state", id: "gdp_state_real_yoy", geos: states, subtitle: "% on the previous year, latest year" });
       ctx.bars(g, { title: "Income inequality by state", id: "gini_state", geos: states });
+      ctx.bars(g, { title: "Where bank lending goes", id: "bnm_loans_state_share_m", geos: states, note: "Loans outstanding by location of the borrower." });
       return;
     }
     const dists = (ctx.geo.districts[state] || []).map(d => state + "|" + d);
@@ -26,7 +27,7 @@ export default {
       <div class="tiles" id="t"></div><div class="grid" id="g"></div>
       <h2 class="h">Districts of ${state}</h2><div class="grid" id="d"></div><div id="dt"></div>`;
     const tile = (id, l, pre = "", suf = "") => { const p = ctx.latest(id, state); return `<div class="tile"><b>${p ? pre + ctx.fmt(p.value, ctx.ind[id].unit) + suf : "–"}</b><span>${l}${p ? `<br><small>${p.label}</small>` : ""}</span></div>`; };
-    main.querySelector("#t").innerHTML = tile("gdp_state_real_yoy", "real GDP growth", "", "%") + tile("hh_income_median_state", "median household income a month", "RM") + tile("poverty_abs_state", "households in absolute poverty", "", "%") + tile("gini_state", "Gini coefficient");
+    main.querySelector("#t").innerHTML = tile("gdp_state_real_yoy", "real GDP growth", "", "%") + tile("hh_income_median_state", "median household income a month", "RM") + tile("poverty_abs_state", "households in absolute poverty", "", "%") + tile("gini_state", "Gini coefficient") + tile("bnm_loans_state_share_m", "share of Malaysia's bank loans", "", "%");
     const g = main.querySelector("#g");
     ctx.line(g, { title: `Real GDP, ${state}`, ids: ["gdp_state_real"], geos: [state] });
     ctx.line(g, { title: `Household income, ${state}`, ids: ["hh_income_mean_state", "hh_income_median_state"], geos: [state], names: ["Mean", "Median"], subtitle: "RM a month" });
