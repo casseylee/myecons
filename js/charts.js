@@ -376,3 +376,80 @@ export function groupedBars(c, items, groups, opts = {}) {
   plot.after(lg);
   attachTableAndCsv(c, items.map(d => [d.name, ...d.values]), ["Name", ...groups], opts.file || "grouped");
 }
+
+// Supply-chain flow diagram: suppliers (left) → Malaysia's stages (centre) → buyers (right).
+// flows: [[stage, exporter, importer, size]], hub: code of the centre economy.
+export function chainFlow(c, { flows, stages, hub, names, k, topN = 7, unit = "" }) {
+  const plot = c.querySelector(".plot");
+  const inF = flows.filter(f => f[2] === hub && f[1] !== hub), outF = flows.filter(f => f[1] === hub && f[2] !== hub);
+  const side = (F, key) => {
+    const tot = {}; F.forEach(f => tot[f[key]] = (tot[f[key]] || 0) + f[3]);
+    const top = Object.entries(tot).filter(([p]) => p !== "ROW").sort((a, b) => b[1] - a[1]).slice(0, topN).map(([p]) => p);
+    const agg = {}; F.forEach(f => { const p = top.includes(f[key]) ? f[key] : "OTH"; const kk = p + "|" + f[0]; agg[kk] = (agg[kk] || 0) + f[3]; });
+    const nodes = [...top, "OTH"].map(p => ({ p, v: Object.entries(agg).filter(([kk]) => kk.startsWith(p + "|")).reduce((s, [, v]) => s + v, 0) })).filter(n => n.v > 0);
+    const links = Object.entries(agg).map(([kk, v]) => { const [p, s] = kk.split("|"); return { p, s: +s, v }; });
+    return { nodes, links, total: nodes.reduce((s, n) => s + n.v, 0) };
+  };
+  const L = side(inF, 1), R = side(outF, 2);
+  let narrow = false;
+  const SHORT = { USA: "US", EU: "EU", OTH: "Others", HKG: "Hong Kong" };
+  const nm = p => narrow && SHORT[p] ? SHORT[p] : p === "OTH" ? "All others" : (names[p] || p);
+  const SST = ["Materials", "Wafers, tools", "Chips", "Components", "Final goods"];
+  const draw = () => {
+    plot.innerHTML = "";
+    const W = Math.max(plot.clientWidth || 800, 480); narrow = W < 760;
+    const lw = narrow ? 90 : 150, cw = narrow ? 96 : 190, nw = 10, gap = 7, sg = 14, minBox = 24;
+    const cx0 = (W - cw) / 2, xL = lw, xR = W - lw - nw;
+    const stIn = stages.map((_, i) => L.links.filter(l => l.s === i).reduce((s, l) => s + l.v, 0));
+    const stOut = stages.map((_, i) => R.links.filter(l => l.s === i).reduce((s, l) => s + l.v, 0));
+    const boxH = stages.map((_, i) => Math.max(minBox, k * Math.max(stIn[i], stOut[i])));
+    const H = Math.max(boxH.reduce((a, b) => a + b, 0) + sg * (stages.length - 1), ...[L, R].map(S => S.nodes.reduce((s, n) => s + Math.max(2, n.v * k), 0) + gap * (S.nodes.length - 1))) + 30;
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
+    const head = (x, t, a) => { const e = el("text", { x, y: 11, class: "tick", "text-anchor": a, style: "font-weight:600" }, svg); e.textContent = t; };
+    head(xL + nw, narrow ? "From" : "Where inputs come from", "end"); head(W / 2, names[hub] || hub, "middle"); head(xR, narrow ? "To" : "Where output goes", "start");
+    const top = 22;
+    // centre boxes
+    let y = top + (H - top - boxH.reduce((a, b) => a + b, 0) - sg * (stages.length - 1)) / 2;
+    const box = stages.map((s, i) => { const b = { y, h: boxH[i], inY: y + (boxH[i] - stIn[i] * k) / 2, outY: y + (boxH[i] - stOut[i] * k) / 2 }; y += boxH[i] + sg; return b; });
+    // side nodes
+    const place = S => { const hs = S.nodes.map(n => Math.max(2, n.v * k)); let yy = top + (H - top - hs.reduce((a, b) => a + b, 0) - gap * (hs.length - 1)) / 2; return S.nodes.map((n, i) => { const o = { ...n, y: yy, h: hs[i], cur: yy }; yy += hs[i] + gap; return o; }); };
+    const LN = place(L), RN = place(R);
+    const ribbon = (x1, a1, b1, x2, a2, b2) => { const m = (x1 + x2) / 2; return `M${x1},${a1}C${m},${a1} ${m},${a2} ${x2},${a2}L${x2},${b2}C${m},${b2} ${m},${b1} ${x1},${b1}Z`; };
+    const bands = el("g", {}, svg);
+    const tip = (l, dir, tot) => `<div class="tt">${dir === "in" ? `${nm(l.p)} → ${names[hub]}` : `${names[hub]} → ${nm(l.p)}`}</div><div><i style="background:${SERIES[l.s % 8]}"></i>${stages[l.s]}</div><div>Size: <b>${fmt(l.v)}</b> <span class="tu">${unit}</span></div><div>${fmt(100 * l.v / tot)}% of ${names[hub]}'s ${dir === "in" ? "imports" : "exports"} in the chain</div>`;
+    const drawSide = (S, NN, dir) => {
+      const cur = box.map(b => dir === "in" ? b.inY : b.outY);
+      NN.forEach(n => {
+        S.links.filter(l => l.p === n.p).sort((a, b) => a.s - b.s).forEach(l => {
+          const h = l.v * k; if (h < 0.15) return;
+          const d = dir === "in" ? ribbon(xL + nw, n.cur, n.cur + h, cx0, cur[l.s], cur[l.s] + h) : ribbon(cx0 + cw, cur[l.s], cur[l.s] + h, xR, n.cur, n.cur + h);
+          const p = el("path", { d, style: `fill:${SERIES[l.s % 8]};fill-opacity:.42` }, bands);
+          p.addEventListener("mousemove", e => { p.style.fillOpacity = .8; showTip(tip(l, dir, S.total), e); });
+          p.addEventListener("mouseleave", () => { p.style.fillOpacity = .42; hideTip(); });
+          n.cur += h; cur[l.s] += h;
+        });
+        const x = dir === "in" ? xL : xR;
+        el("rect", { x, y: n.y, width: nw, height: n.h, rx: 2, style: "fill:var(--text2);opacity:.55" }, svg);
+        const t = el("text", { x: dir === "in" ? x - 6 : x + nw + 6, y: n.y + n.h / 2 + 4, class: "tick", "text-anchor": dir === "in" ? "end" : "start" }, svg);
+        t.innerHTML = `${nm(n.p)} <tspan class="small" style="fill:var(--text2)">${Math.round(100 * n.v / S.total)}%</tspan>`;
+      });
+    };
+    drawSide(L, LN, "in"); drawSide(R, RN, "out");
+    box.forEach((b, i) => {
+      el("rect", { x: cx0, y: b.y, width: cw, height: b.h, rx: 5, style: `fill:var(--surface);stroke:${SERIES[i % 8]};stroke-width:2` }, svg);
+      const t = el("text", { x: cx0 + cw / 2, y: b.y + b.h / 2 + 4, class: "tick", "text-anchor": "middle", style: "font-weight:600" }, svg);
+      t.textContent = narrow && stages.length === SST.length ? SST[i] : stages[i].replace(/ \(.*\)/, "");
+      const r = el("rect", { x: cx0, y: b.y, width: cw, height: b.h, style: "fill:transparent" }, svg);
+      r.addEventListener("mousemove", e => showTip(`<div class="tt">${stages[i]}</div><div>Imports: <b>${fmt(stIn[i])}</b></div><div>Exports: <b>${fmt(stOut[i])}</b></div><div>Net: <b>${fmt(stOut[i] - stIn[i])}</b></div><div class="tu">${unit}</div>`, e));
+      r.addEventListener("mouseleave", hideTip);
+    });
+  };
+  draw();
+  new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
+  plot.parentElement.querySelectorAll(".legend").forEach(e => e.remove());
+  const lg = document.createElement("div"); lg.className = "legend";
+  lg.innerHTML = stages.map((s, i) => `<span><i style="background:${SERIES[i % 8]}"></i>${s.replace(/ \(.*\)/, "")}</span>`).join("");
+  plot.after(lg);
+  const rows = [...inF.map(f => ["import", stages[f[0]], names[f[1]] || f[1], f[3]]), ...outF.map(f => ["export", stages[f[0]], names[f[2]] || f[2], f[3]])];
+  attachTableAndCsv(c, rows, ["Direction", "Stage", "Partner", "Size"], "malaysia_chip_chain_flows");
+}

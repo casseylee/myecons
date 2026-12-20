@@ -23,7 +23,7 @@ export default {
       <h2 class="h">Chips</h2><div class="grid" id="ch"></div>
       <h2 class="h">Along the value chain <small>from materials to finished electronics</small></h2><div class="grid" id="vc"></div>
       <h2 class="h">The innovation gap</h2><div class="grid" id="inn"></div>
-      <h2 class="h">Trading partners in the chain</h2><div class="grid" id="fl"></div>
+      <h2 class="h">Trading partners in the chain</h2><div id="flmap"></div><div class="grid" id="fl"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
       <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
@@ -84,6 +84,28 @@ export default {
     // Flows
     const flEl = $("#fl"), ch0 = fl?.chains?.elec;
     if (ch0) {
+      // Flow diagram: how Malaysia's stages link suppliers to buyers
+      const yrsAll = Object.keys(ch0.years).sort();
+      const need = y => { const F = ch0.years[y].flows; return ch0.stages.reduce((s, _, i) => s + Math.max(...["in", "out"].map(d => F.filter(f => f[0] === i && (d === "in" ? f[2] === "MYS" && f[1] !== "MYS" : f[1] === "MYS" && f[2] !== "MYS")).reduce((a, f) => a + f[3], 0))), 0); };
+      const kk = 380 / Math.max(...yrsAll.map(need));
+      const host = $("#flmap");
+      const drawMap = y => {
+        host.innerHTML = "";
+        const F = ch0.years[y].flows;
+        const share = (st, dir, p) => { const f = F.filter(x => x[0] === st && (dir === "in" ? x[2] === "MYS" : x[1] === "MYS")); const t = f.reduce((a, x) => a + x[3], 0); return 100 * f.filter(x => (dir === "in" ? x[1] : x[2]) === p).reduce((a, x) => a + x[3], 0) / t; };
+        const topOf = (st, dir) => { const f = F.filter(x => x[0] === st && (dir === "in" ? x[2] === "MYS" : x[1] === "MYS") && (dir === "in" ? x[1] : x[2]) !== "ROW").sort((a, b) => b[3] - a[3]); return f[0] ? (dir === "in" ? f[0][1] : f[0][2]) : null; };
+        const the = c => (["USA", "EU"].includes(c) ? "the " : "") + NODE[c];
+        const cin = topOf(2, "in"), cout = topOf(2, "out");
+        const sumS = (st, dir) => F.filter(x => x[0] === st && (dir === "in" ? x[2] === "MYS" && x[1] !== "MYS" : x[1] === "MYS" && x[2] !== "MYS")).reduce((a, x) => a + x[3], 0);
+        const cc = ctx.card(host, { title: "How Malaysia sits in the electronics and chip supply chain", subtitle: `imports by supplier (left) and exports by buyer (right) at each stage of the chain, ${y}`, wide: true,
+          note: `In ${y}, Malaysia's chip exports were ${ctx.fmt(sumS(2, "out") / sumS(2, "in"))} times its chip imports. ${the(cin).replace(/^the/, "The")} was the largest source of imported chips (${Math.round(share(2, "in", cin))}%), and ${the(cout)} the largest buyer (${Math.round(share(2, "out", cout))}%). Chips arrive as wafers and dies, are assembled, tested and packaged, and leave mostly for China, Singapore, Hong Kong and the United States for building into boards and finished goods. Band width is the size of the flow, measured as a % of world trade in final electronic goods so that stages and years are comparable; percentages beside each partner are its share of Malaysia's chain imports or exports. Hover over a band for details. "All others" includes the rest of the world. Bilateral trade computed by SEASC from UN Comtrade (importer-reported; Taiwan mirrored; EU as one).` });
+        const ctl = document.createElement("div"); ctl.className = "controls";
+        ctl.innerHTML = `<label>Year <select>${yrsAll.map(v => `<option ${v === y ? "selected" : ""}>${v}</option>`).join("")}</select></label>`;
+        cc.querySelector(".plot").before(ctl);
+        ctl.querySelector("select").onchange = e => drawMap(e.target.value);
+        ctx.chainFlow(cc, { flows: F, stages: ch0.stages, hub: "MYS", names: NODE, k: kk, unit: "% of world final-goods electronics trade" });
+      };
+      drawMap(yrsAll[yrsAll.length - 1]);
       const yrs = Object.keys(ch0.years).sort(), yl = yrs[yrs.length - 1], F = ch0.years[yl].flows;
       const stg = ch0.stages;
       const tbl = (dir) => stg.map((s, i) => {
