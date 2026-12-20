@@ -109,3 +109,7 @@ select { font: inherit; font-size: 14px; padding: 5px 8px; border: 1px solid var
 .panel { margin-top: 14px; }
 .from-seasc { font-size: 12px; color: var(--text2); }
 td:first-child { white-space: nowrap; }
+.st { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-right: 4px; }
+.st-ok { background: #e3f4e6; color: #0a6b1c; } .st-watch { background: #fdf0d2; color: #8a5a00; } .st-high { background: #fde2e2; color: #a61b1b; }
+@media (prefers-color-scheme: dark) { .st-ok { background: #123d1a; color: #8fe0a0; } .st-watch { background: #4a3605; color: #f5cf7a; } .st-high { background: #4d1414; color: #f6a3a3; } }
+ul.plain { padding-left: 18px; margin: 4px 0; } ul.plain li { margin: 4px 0; }

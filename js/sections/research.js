@@ -10,7 +10,7 @@ export default {
       ["Sub-national convergence", "Whether poorer states and districts are catching up, and how fast.", "Distribution"],
       ["Trade, technology goods and value chains", "What Malaysia exports, its share of world electronics trade, its place in Asian production networks and its exposure to demand abroad.", "Linkages", "#linkages"],
       ["Servicification", "Services embodied in Malaysian manufacturing (ADB MRIO).", "Linkages"],
-      ["Crisis look-back and shock watch", "How past crises unfolded and how exposed the economy is now.", "Shocks & resilience"],
+      ["Crisis look-back and shock watch", "How past crises unfolded, how exposed the economy is now, and how current shocks reach Malaysia.", "Shocks & resilience", "#shocks"],
     ];
     main.innerHTML = `<h2 class="h">Research</h2>
       <p class="lede">The analysis behind the observatory. Each module is documented here with its method, data and findings, and feeds one or more sections of the site.</p>

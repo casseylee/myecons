@@ -126,7 +126,7 @@ export function lineChart(c, series, opts = {}) {
       el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: t === 0 ? "zero" : "grid" }, svg);
       const tx = el("text", { x: m.l - 6, y: Y(t) + 4, class: "tick", "text-anchor": "end" }, svg); tx.textContent = tickFmt(t, yt.step);
     });
-    const xt = niceTicks(x0, x1, Math.max(3, Math.floor((W - m.l - m.r) / 70))).filter(t => t >= x0 && t <= x1 && (Number.isInteger(t) || x1 - x0 < 4));
+    const xt = niceTicks(x0, x1, Math.max(3, Math.floor((W - m.l - m.r) / 70))).filter(t => t >= x0 && t <= x1 && (Number.isInteger(t) || x1 - x0 < 1.5));
     xt.forEach(t => { const tx = el("text", { x: X(t), y: H - 8, class: "tick", "text-anchor": "middle" }, svg); tx.textContent = Number.isInteger(t) ? t : t.toFixed(1); });
     (opts.events || []).forEach(e => {
       if (e.x < x0 || e.x > x1) return;
