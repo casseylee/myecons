@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-20",
+ "synced": "2026-12-21",
  "source": "seasc.org (casseylee/scsea-dashboard)",
  "economies": [
   "MYS",
@@ -13,7 +13,7 @@
   "agreement_members.csv (360 rows)",
   "agreements.csv (100 rows)",
   "agreements_wdi_totals.csv (456 rows)",
-  "breaks.csv (4101 rows)",
+  "breaks.csv (4160 rows)",
   "breaks_review.csv (0 rows)",
   "climate_series.csv (960 rows)",
   "cpi_series.csv (84 rows)",
@@ -43,7 +43,7 @@
   "potential.csv (288 rows)",
   "potential_backtest.csv (66 rows)",
   "rp_rates.csv (240 rows)",
-  "series.csv (22656 rows)",
+  "series.csv (22977 rows)",
   "shock_energy.csv (18 rows)",
   "shock_energy_sectors.csv (617 rows)",
   "tech_cycles.csv (522 rows)",
@@ -67,6 +67,7 @@
   "crisis.json",
   "diagnostics.json",
   "disasters.json",
+  "driver_importance.json",
   "events.json",
   "ext_meta.json",
   "findings.json",
