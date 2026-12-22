@@ -33,9 +33,9 @@ API = "https://dataverse.harvard.edu/api"
 UA = {"User-Agent": "myecons-bot"}
 
 
-def get(url, timeout=900):
+def get(url, timeout=900, tries=3):
     import time
-    for attempt in range(6):
+    for attempt in range(tries):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
         except Exception as e:
@@ -181,7 +181,7 @@ def build(agree, ip, source):
     out = {"updated": date.today().isoformat(), "source": source,
            "years": [years[0], years[-1]], "rule": "Position on the US–China axis from voting agreement: p = (agreement with the US − US–China agreement) ÷ [(agreement with the US − US–China agreement) + (agreement with China − US–China agreement)], over the period; the US scores 1 and China 0. US-aligned p ≥ 2/3, China-aligned p ≤ 1/3, otherwise non-aligned.",
            "assumed": {"HKG": "China-aligned (part of China; does not vote separately)", "TWN": "US-aligned (not a UN member; placed by assumption)"},
-           "periods": {}}
+           "groupings": groupings(), "periods": {}}
     for lab, lo, hi in PERIODS:
         ys = [y for y in years if lo <= y <= hi]
         if not ys:
