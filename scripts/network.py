@@ -160,6 +160,15 @@ def layout(f):
         w = v / tot
         U.add_edge(e, i, weight=U[e][i]["weight"] + w if U.has_edge(e, i) else w)
     pos = nx.spring_layout(U, weight="weight", seed=7, k=0.6, iterations=300)
+    # spread the dense core: radial square-root transform around the trade-weighted centre
+    st = {k: sum(w for _, _, w in U.edges(k, data="weight")) for k in U}
+    cx = sum(pos[k][0] * st[k] for k in U) / sum(st.values()); cy = sum(pos[k][1] * st[k] for k in U) / sum(st.values())
+    rmax = max(np.hypot(p[0] - cx, p[1] - cy) for p in pos.values())
+    for k, p in pos.items():
+        dx, dy = p[0] - cx, p[1] - cy; rr = np.hypot(dx, dy)
+        if rr > 0:
+            f = np.sqrt(rr / rmax) * rmax / rr
+            pos[k] = (cx + dx * f, cy + dy * f)
     xs = np.array([p[0] for p in pos.values()]); ys = np.array([p[1] for p in pos.values()])
     return {k: [round(float((p[0] - xs.min()) / (xs.max() - xs.min())), 4), round(float((p[1] - ys.min()) / (ys.max() - ys.min())), 4)] for k, p in pos.items()}
 

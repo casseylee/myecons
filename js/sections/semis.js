@@ -27,6 +27,7 @@ export default {
       <h2 class="h">Supply-chain dynamics <small>what monthly co-movement says about how the chain is organised</small></h2><div id="dyn"></div>
       <h2 class="h">AI hardware through Malaysia <small>following AI chips, boards and servers by proxy</small></h2><div id="aih"></div>
       <h2 class="h">Gravity: Malaysia in the world chip-trade network <small>what drives trade between economies, and where Malaysia stands out</small></h2><div id="grav"></div>
+      <h2 class="h">Network analysis: the trade web <small>centrality, communities and backbone, under HS and BEC classifications</small></h2><div id="net"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
       <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
@@ -224,6 +225,7 @@ export default {
     await dynamics(ctx, $("#dyn"));
     await aiHardware(ctx, $("#aih"));
     await gravity(ctx, $("#grav"));
+    await network(ctx, $("#net"));
     if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia; industry census, patents, policy and risk analysis from Cassey Lee and Francis E. Hutchinson, "Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential", Trends in Southeast Asia TRS16/26 (ISEAS, 2026).`;
   },
 };
@@ -521,5 +523,141 @@ async function gravity(ctx, host) {
   }
   const cav = document.createElement("p"); cav.className = "note";
   cav.innerHTML = `<b>Caveats.</b> Trade in parts follows where production happens rather than final demand, so standard gravity fits value-chain trade imperfectly (Baldwin and Taglioni's "gravity chains" point); the exporter-year and importer-year fixed effects absorb much of this. Most chips are tariff-free under the WTO Information Technology Agreement, so agreement effects work through rules of origin, services and investment rather than tariffs. Re-exports through Singapore and Hong Kong, consignment processing and memory price swings affect values. Comtrade has no within-country trade for these products, so policies that affect all partners alike are not identified. Taiwan's imports are taken from its partners' export reports.`;
+  host.appendChild(cav);
+}
+
+
+// ---- Social network analysis (MyEcons analysis of annual UN Comtrade data, HS and BEC) ----
+async function network(ctx, host) {
+  const D = await ctx.analysis("network.json");
+  const intro = document.createElement("p"); intro.className = "lede";
+  intro.innerHTML = `Network analysis treats trade as a web: economies are nodes and bilateral flows are links. Instead of asking how much Malaysia trades, it asks where Malaysia sits: how central it is as a supplier and as a buyer, whether it bridges other economies, which trading community it belongs to, and which links form the backbone of the web. The same tools are applied under two classifications. <b>HS</b> follows the semiconductor chain product by product (equipment and wafers, chips, boards and components, computers and phones). <b>BEC</b> (Broad Economic Categories) groups all goods by end use; its parts-and-components category (BEC 42 and 53) is the standard measure of production-network trade, so it shows whether Malaysia's position in chips carries over to manufacturing networks more broadly.`;
+  host.appendChild(intro);
+  if (!D || !D.nodes) {
+    const p = document.createElement("p"); p.className = "note";
+    p.textContent = "Results will appear after the next annual Comtrade download and network run.";
+    host.appendChild(p); return;
+  }
+  const NM = D.names, L = D.layers, CL = D.classification;
+  const layersOf = c => Object.keys(L).filter(k => CL[k] === c);
+  const yearsOf = k => Object.keys(D.nodes[k] || {}).map(Number).sort((a, b) => a - b);
+  const src = `MyEcons network analysis of annual UN Comtrade data for ${Object.keys(D.layout).length} economies (HS product groups; BEC Rev.4 as converted from HS by UN Comtrade). Flows importer-reported where available, otherwise exporter-reported (always for imports into Taiwan). Only derived statistics are published.`;
+  const rankOf = (k, y, m, iso) => { const N = D.nodes[k][y]; return Object.keys(N).sort((a, b) => (N[b][m] ?? -1) - (N[a][m] ?? -1)).indexOf(iso) + 1; };
+  const MET = { out: "Export share (out-strength)", in: "Import share (in-strength)", pr_exp: "PageRank, export side", pr_imp: "PageRank, import side", hub: "Hub score (HITS)", auth: "Authority score (HITS)", btw: "Betweenness", clus: "Weighted clustering" };
+
+  // findings
+  const fx = [];
+  const kc = "hs_chips", ky = yearsOf(kc);
+  if (ky.length) {
+    const y0 = ky[0], y1 = ky[ky.length - 1];
+    fx.push(["Chips", `Malaysia ranks ${rankOf(kc, y1, "pr_exp", "MYS")} of ${Object.keys(D.nodes[kc][y1]).length} as a chip supplier`, `By export-side PageRank in ${y1} (${rankOf(kc, y0, "pr_exp", "MYS")} in ${y0}); ${rankOf(kc, y1, "pr_imp", "MYS")} on the import side. Export share ${ctx.fmt(100 * D.nodes[kc][y1].MYS.out)}% of chip trade among these economies.`]);
+    const hr = rankOf(kc, y1, "hub", "MYS"), ar = rankOf(kc, y1, "auth", "MYS"), br = rankOf(kc, y1, "btw", "MYS");
+    fx.push(["Role", hr <= ar ? "More a supplier to central buyers than a buyer from central suppliers" : "More a buyer from central suppliers than a supplier to central buyers", `Hub rank ${hr}, authority rank ${ar} in chips (${y1}). Betweenness rank ${br}: ${br <= 5 ? "one of the main bridges in the chip web" : br <= 12 ? "a secondary bridge" : "not a major bridge"}.`]);
+    const cm = (D.communities[kc][y1] || []).find(c => c.includes("MYS")), c0 = (D.communities[kc][y0] || []).find(c => c.includes("MYS"));
+    if (cm) fx.push(["Community", `In chips, Malaysia's trading community has ${cm.length} members`, `${y1}: ${cm.filter(x => x !== "MYS").map(x => NM[x]).slice(0, 10).join(", ")}${cm.length > 11 ? " and others" : ""}.${c0 ? ` In ${y0}: ${c0.filter(x => x !== "MYS").map(x => NM[x]).slice(0, 8).join(", ")}${c0.length > 9 ? " and others" : ""}.` : ""} Communities are groups that trade more among themselves than with the rest (Louvain method).`]);
+  }
+  const kp = "bec_parts", py = yearsOf(kp);
+  if (py.length) { const y1 = py[py.length - 1]; fx.push(["HS against BEC", `In all parts and components (BEC), Malaysia ranks ${rankOf(kp, y1, "pr_exp", "MYS")} as a supplier`, `Against ${ky.length ? rankOf(kc, ky[ky.length - 1], "pr_exp", "MYS") : "–"} in chips (HS). ${rankOf(kp, y1, "pr_exp", "MYS") > (ky.length ? rankOf(kc, ky[ky.length - 1], "pr_exp", "MYS") : 99) ? "Malaysia's position is stronger in chips than in production-network trade overall: a specialised node." : "Malaysia's position in chips is matched by its place in production-network trade overall."}`]); }
+  const kf = document.createElement("div"); kf.className = "findings";
+  kf.innerHTML = fx.map(([h, b, t]) => `<div class="card finding"><span class="kicker">${h}</span><h3>${b}</h3><p>${t}</p></div>`).join("");
+  host.appendChild(kf);
+
+  // shared controls
+  const ctl = document.createElement("div"); ctl.className = "controls";
+  ctl.innerHTML = `<label>Classification <select class="cl"><option value="HS">HS: semiconductor chain</option>${layersOf("BEC").length ? `<option value="BEC">BEC: goods by end use</option>` : ""}</select></label> <label>Layer <select class="ly"></select></label> <label>Year <select class="yr"></select></label>`;
+  host.appendChild(ctl);
+  const $c = q => ctl.querySelector(q);
+  const g = document.createElement("div"); g.className = "grid"; host.appendChild(g);
+  const cG = ctx.card(g, { title: "The trade web", subtitle: "backbone of bilateral flows; node size = total trade, colour = community", wide: true, note: `Links shown are the backbone: flows that are large relative to both partners' other flows (disparity filter, α = ${D.alpha}; up to 120 strongest). Node size reflects exports plus imports within the layer; colours mark communities found by the Louvain method (the largest eight coloured, others grey). Positions are fixed across layers and years (force-directed layout on the latest whole-chain trade), so movements in colour and size can be compared. Hover over an economy to highlight its links. Backbones are stored for the first year, 2015, 2019, 2022 and the latest year. ${src}` });
+  const cT = ctx.card(g, { title: "Centrality ranking", subtitle: "the 15 most central economies and Malaysia", wide: true, note: `Export and import shares: the economy's share of trade among the sample in the layer. PageRank: centrality that counts links to central partners more (export side: supplying central buyers; import side: buying from central suppliers). HITS hubs supply authorities; authorities buy from hubs. Betweenness: how often the economy lies on the strongest paths between others (distance = 1 ÷ flow). ${src}` });
+  const ctlT = document.createElement("div"); ctlT.className = "controls";
+  ctlT.innerHTML = `<label>Rank by <select>${Object.entries(MET).map(([k, v]) => `<option value="${k}" ${k === "pr_exp" ? "selected" : ""}>${v}</option>`).join("")}</select></label>`;
+  cT.querySelector(".plot").before(ctlT); cT.querySelector(".btns").hidden = true;
+  const cM = ctx.card(g, { title: "Malaysia's position over time", subtitle: "rank among the sample economies (1 = most central)", note: `Lower is more central. ${src}` });
+  const ctlM = document.createElement("div"); ctlM.className = "controls";
+  ctlM.innerHTML = `<label>Measure <select>${Object.entries(MET).map(([k, v]) => `<option value="${k}" ${k === "pr_exp" ? "selected" : ""}>${v}</option>`).join("")}</select></label>`;
+  cM.querySelector(".plot").before(ctlM);
+  const cN = ctx.card(g, { title: "How the web itself has changed", subtitle: "network-level indicators by layer", note: `Density: share of possible links with a flow of at least ${100 * D.threshold}% of the layer's total. Reciprocity: share of such links that run both ways. Clustering: how far an economy's partners trade with each other (weighted). Concentration: Herfindahl index of export strength (1 = a single supplier). Modularity: how sharply the web divides into communities. ${src}` });
+  const NETM = { density: "Density", reciprocity: "Reciprocity", clustering: "Weighted clustering", hhi_exp: "Concentration of exports (HHI)", hhi_imp: "Concentration of imports (HHI)", modularity: "Modularity" };
+  const ctlN = document.createElement("div"); ctlN.className = "controls";
+  ctlN.innerHTML = `<label>Indicator <select>${Object.entries(NETM).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>`;
+  cN.querySelector(".plot").before(ctlN);
+  const cC = ctx.card(g, { title: "Malaysia's trading community", subtitle: "members of the community Malaysia belongs to, by year", note: `Louvain communities on the undirected, weighted web (seed fixed for reproducibility). Community boundaries can shift from year to year with small changes in flows; look for persistent members. ${src}` });
+  cC.querySelector(".btns").hidden = true;
+  const cH = ctx.card(g, { title: "HS against BEC: where Malaysia ranks", subtitle: "rank by PageRank in the latest year (1 = most central)", note: `Compares Malaysia's centrality in each semiconductor-chain layer (HS) with its place in trade by end use (BEC). ${src}` });
+
+  const pal = i => i < 8 ? `var(--s${i + 1})` : "var(--text2)";
+  const drawGraph = (k, y) => {
+    const plot = cG.querySelector(".plot"); plot.innerHTML = "";
+    const N = D.nodes[k]?.[y], E = D.edges[k]?.[y];
+    if (!N || !E) { plot.innerHTML = `<p class="empty">No backbone stored for ${y}; choose ${Object.keys(D.edges[k] || {}).join(", ")}.</p>`; return; }
+    const W = Math.max(plot.clientWidth || 900, 320), H = Math.min(620, Math.max(380, W * 0.6)), pad = 34;
+    const X = x => pad + x * (W - 2 * pad), Y = v => pad + v * (H - 2 * pad);
+    const NS = "http://www.w3.org/2000/svg", el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const [kk, v] of Object.entries(a)) e.setAttribute(kk, v); p && p.appendChild(e); return e; };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": "Trade network" }, plot);
+    const tot = iso => (N[iso]?.out || 0) + (N[iso]?.in || 0), maxT = Math.max(...Object.keys(N).map(tot));
+    const rad = iso => 3 + 22 * Math.sqrt(tot(iso) / maxT), maxW = Math.max(...E.map(e => e[2]));
+    const gE = el("g", {}, svg), gN = el("g", {}, svg);
+    const lines = E.map(([u, v, w]) => { const a = D.layout[u], b = D.layout[v]; if (!a || !b) return null;
+      const ln = el("line", { x1: X(a[0]), y1: Y(a[1]), x2: X(b[0]), y2: Y(b[1]), style: `stroke:${u === "MYS" || v === "MYS" ? "var(--s1)" : "var(--text2)"};stroke-opacity:${u === "MYS" || v === "MYS" ? 0.7 : 0.25};stroke-width:${0.5 + 5 * Math.sqrt(w / maxW)}` }, gE);
+      ln.dataset.u = u; ln.dataset.v = v; return ln; }).filter(Boolean);
+    const order = Object.keys(N).sort((a, b) => tot(b) - tot(a)), lab = new Set(), boxes = [];
+    ["MYS", ...order.slice(0, 20)].forEach(iso => { const p = D.layout[iso]; if (!p || lab.has(iso)) return;
+      const w = 6.2 * NM[iso].length, x = X(p[0]) - w / 2, y = Y(p[1]) - rad(iso) - 14;
+      if (boxes.some(b => x < b[0] + b[2] && x + w > b[0] && y < b[1] + 13 && y + 13 > b[1])) return;
+      boxes.push([x, y, w]); lab.add(iso); });
+    order.slice().reverse().forEach(iso => { const p = D.layout[iso]; if (!p) return;
+      const c = el("circle", { cx: X(p[0]), cy: Y(p[1]), r: rad(iso), style: `fill:${pal(N[iso].comm)};fill-opacity:.85;stroke:${iso === "MYS" ? "var(--text)" : "var(--surface)"};stroke-width:${iso === "MYS" ? 3 : 1}` }, gN);
+      if (lab.has(iso)) { const t = el("text", { x: X(p[0]), y: Y(p[1]) - rad(iso) - 3, class: "tick", "text-anchor": "middle", style: iso === "MYS" ? "font-weight:700" : "" }, gN); t.textContent = NM[iso]; }
+      c.addEventListener("mousemove", ev => { lines.forEach(l => { const on = l.dataset.u === iso || l.dataset.v === iso; l.style.strokeOpacity = on ? 0.9 : 0.05; });
+        const tip = document.querySelector(".tip") || (() => { const t = document.createElement("div"); t.className = "tip"; document.body.appendChild(t); return t; })();
+        const n = N[iso]; tip.innerHTML = `<div class="tt">${NM[iso]}</div><div>Export share <b>${ctx.fmt(100 * n.out)}%</b>, import share <b>${ctx.fmt(100 * n.in)}%</b></div><div>PageRank rank: export ${rankOf(k, y, "pr_exp", iso)}, import ${rankOf(k, y, "pr_imp", iso)}</div><div>Betweenness rank ${rankOf(k, y, "btw", iso)}; community ${n.comm + 1}</div><div class="tu">Backbone links: ${E.filter(e => e[0] === iso).map(e => NM[e[1]]).slice(0, 6).join(", ") || "none"} (out) · ${E.filter(e => e[1] === iso).map(e => NM[e[0]]).slice(0, 6).join(", ") || "none"} (in)</div>`;
+        tip.style.display = "block"; tip.style.left = Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.min(ev.clientY + 14, innerHeight - tip.offsetHeight - 8) + "px"; });
+      c.addEventListener("mouseleave", () => { lines.forEach(l => { const m = l.dataset.u === "MYS" || l.dataset.v === "MYS"; l.style.strokeOpacity = m ? 0.7 : 0.25; }); const t = document.querySelector(".tip"); if (t) t.style.display = "none"; });
+    });
+    cG.querySelectorAll(".legend").forEach(e => e.remove());
+    const lg = document.createElement("div"); lg.className = "legend";
+    const comms = D.communities[k][y] || [];
+    lg.innerHTML = comms.slice(0, 8).map((c, i) => `<span><i style="background:${pal(i)}"></i>${c.slice().sort((a, b) => tot(b) - tot(a)).slice(0, 3).map(x => NM[x]).join(", ")}${c.length > 3 ? ` +${c.length - 3}` : ""}</span>`).join("");
+    plot.after(lg);
+    const rows = E.map(([u, v, w]) => [NM[u], NM[v], Math.round(1e4 * w) / 100]);
+    const wrap = cG.querySelector(".tablewrap");
+    cG.querySelector(".btn-table").onclick = e => { const on = wrap.hidden; wrap.hidden = !on; plot.hidden = on; e.target.textContent = on ? "Chart" : "Table";
+      if (on) wrap.innerHTML = `<table><thead><tr><th>From</th><th>To</th><th>% of layer trade</th></tr></thead><tbody>${rows.map(r => `<tr>${r.map(v => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table>`; };
+    cG.querySelector(".btn-csv").onclick = () => { const csv = [["from", "to", "share_pct"], ...rows].map(r => r.join(",")).join("\n"); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = `backbone_${k}_${y}.csv`; a.click(); };
+  };
+  const drawTable = (k, y, m) => {
+    const N = D.nodes[k]?.[y]; if (!N) return;
+    const order = Object.keys(N).sort((a, b) => (N[b][m] ?? -1) - (N[a][m] ?? -1));
+    const top = order.slice(0, 15); if (!top.includes("MYS")) top.push("MYS");
+    const f = (v, pct) => v == null ? "–" : pct ? ctx.fmt(100 * v) + "%" : ctx.fmt(v);
+    cT.querySelector(".plot").innerHTML = `<div class="scroll"><table><thead><tr><th>#</th><th>Economy</th><th>Export share</th><th>Import share</th><th>PageRank (exp.)</th><th>PageRank (imp.)</th><th>Hub</th><th>Authority</th><th>Betweenness</th><th>Community</th></tr></thead><tbody>${
+      top.map(iso => { const n = N[iso]; return `<tr${iso === "MYS" ? ' style="font-weight:700"' : ""}><td>${order.indexOf(iso) + 1}</td><td>${NM[iso]}</td><td>${f(n.out, 1)}</td><td>${f(n.in, 1)}</td><td>${f(n.pr_exp)}</td><td>${f(n.pr_imp)}</td><td>${f(n.hub)}</td><td>${f(n.auth)}</td><td>${f(n.btw)}</td><td><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${pal(n.comm)}"></i> ${n.comm + 1}</td></tr>`; }).join("")}</tbody></table></div>`;
+  };
+  const drawM = (c, m) => { const p = cM.querySelector(".plot"); p.innerHTML = ""; cM.querySelectorAll(".legend").forEach(e => e.remove());
+    ctx.lineChart(cM, layersOf(c).map(k => ({ name: L[k].replace(/ \(BEC.*\)/, ""), points: yearsOf(k).map(y => ({ x: y, label: String(y), value: rankOf(k, y, m, "MYS") })) })), { unit: "rank", zero: false, file: `malaysia_rank_${m}` }); };
+  const drawN = (c, m) => { const p = cN.querySelector(".plot"); p.innerHTML = ""; cN.querySelectorAll(".legend").forEach(e => e.remove());
+    ctx.lineChart(cN, layersOf(c).map(k => ({ name: L[k].replace(/ \(BEC.*\)/, ""), points: Object.entries(D.net[k] || {}).map(([y, v]) => ({ x: +y, label: y, value: v[m] })).filter(q => q.value != null) })), { unit: NETM[m], zero: false, file: `network_${m}` }); };
+  const drawC = k => { const ys = yearsOf(k); cC.querySelector(".plot").innerHTML = `<div class="scroll"><table><thead><tr><th>Year</th><th>Members</th></tr></thead><tbody>${ys.slice().reverse().map(y => { const c = (D.communities[k][y] || []).find(x => x.includes("MYS")) || []; return `<tr><td>${y}</td><td>${c.filter(x => x !== "MYS").map(x => NM[x]).join(", ")}</td></tr>`; }).join("")}</tbody></table></div>`; };
+  const drawH = () => { cH.querySelector(".plot").innerHTML = ""; cH.querySelectorAll(".legend").forEach(e => e.remove());
+    ctx.groupedBars(cH, Object.keys(L).filter(k => yearsOf(k).length).map(k => { const y = yearsOf(k).slice(-1)[0]; return { name: `${CL[k]}: ${L[k].replace(/ \(BEC.*\)/, "")}`, values: [rankOf(k, y, "pr_exp", "MYS"), rankOf(k, y, "pr_imp", "MYS")] }; }), ["Export side", "Import side"], { unit: "rank", file: "malaysia_rank_hs_bec" }); };
+
+  const update = (what) => {
+    const c = $c(".cl").value;
+    if (what === "cl") { $c(".ly").innerHTML = layersOf(c).map(k => `<option value="${k}" ${k === (c === "HS" ? "hs_chips" : "bec_parts") ? "selected" : ""}>${L[k]}</option>`).join(""); }
+    const k = $c(".ly").value;
+    if (what !== "yr") { const ys = Object.keys(D.edges[k] || {}).map(Number).sort((a, b) => a - b); const cur = +$c(".yr").value; $c(".yr").innerHTML = ys.map(y => `<option ${y === (ys.includes(cur) ? cur : ys[ys.length - 1]) ? "selected" : ""}>${y}</option>`).join(""); }
+    const y = +$c(".yr").value;
+    drawGraph(k, y); drawTable(k, y, ctlT.querySelector("select").value);
+    if (what !== "yr") { drawC(k); }
+    if (what === "cl") { drawM(c, ctlM.querySelector("select").value); drawN(c, ctlN.querySelector("select").value); }
+  };
+  $c(".cl").onchange = () => update("cl"); $c(".ly").onchange = () => update("ly"); $c(".yr").onchange = () => update("yr");
+  ctlT.querySelector("select").onchange = () => drawTable($c(".ly").value, +$c(".yr").value, ctlT.querySelector("select").value);
+  ctlM.querySelector("select").onchange = e => drawM($c(".cl").value, e.target.value);
+  ctlN.querySelector("select").onchange = e => drawN($c(".cl").value, e.target.value);
+  update("cl"); drawH();
+  const cav = document.createElement("p"); cav.className = "note";
+  cav.innerHTML = `<b>Caveats.</b> The web covers about 50 economies that account for most semiconductor trade, not the whole world, so centralities are relative to this sample. Re-exports through Singapore and Hong Kong inflate their centrality, and trade values mix volumes with prices (especially memory). BEC categories are converted from HS by UN Comtrade; "parts and components" covers all industries, not only electronics. Community detection and the backbone depend on chosen settings (Louvain resolution 1; disparity filter α = ${D.alpha}); results that persist across years are the ones to rely on.`;
   host.appendChild(cav);
 }
