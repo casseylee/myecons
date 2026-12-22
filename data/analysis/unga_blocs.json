@@ -1,0 +1,1476 @@
+{
+ "updated": "2026-12-22",
+ "source": "UN Digital Library, General Assembly voting data (2026_10_15_votes_ga.csv)",
+ "years": [
+  2010,
+  2026
+ ],
+ "rule": "Position on the US\u2013China axis from voting agreement: p = (agreement with the US \u2212 US\u2013China agreement) \u00f7 [(agreement with the US \u2212 US\u2013China agreement) + (agreement with China \u2212 US\u2013China agreement)], over the period; the US scores 1 and China 0. US-aligned p \u2265 2/3, China-aligned p \u2264 1/3, otherwise non-aligned.",
+ "assumed": {
+  "HKG": "China-aligned (part of China; does not vote separately)",
+  "TWN": "US-aligned (not a UN member; placed by assumption)"
+ },
+ "groupings": {
+  "MYS": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "SGP": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "THA": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "IDN": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "PHL": {
+   "pax_silica": "signatory",
+   "pax_since": "2026-04",
+   "waico": false
+  },
+  "VNM": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "KHM": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "CHN": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "JPN": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "KOR": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "IND": {
+   "pax_silica": "signatory",
+   "pax_since": "2026-02",
+   "waico": false
+  },
+  "USA": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "CAN": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "MEX": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "BRA": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "CRI": {
+   "pax_silica": "signatory",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "CHL": {
+   "pax_silica": "signatory",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "ARG": {
+   "pax_silica": "signatory",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "DEU": {
+   "pax_silica": "signatory",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "FRA": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "ITA": {
+   "pax_silica": "signatory",
+   "pax_since": "2026",
+   "waico": false
+  },
+  "NLD": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "BEL": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "IRL": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "GBR": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "ESP": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "POL": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "CZE": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "HUN": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "AUT": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "CHE": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "SWE": {
+   "pax_silica": "signatory",
+   "pax_since": "2026",
+   "waico": false
+  },
+  "FIN": {
+   "pax_silica": "signatory",
+   "pax_since": "2026",
+   "waico": false
+  },
+  "DNK": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "SVK": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "ROU": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "MLT": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "NOR": {
+   "pax_silica": "signatory",
+   "pax_since": "2026",
+   "waico": false
+  },
+  "PRT": {
+   "pax_silica": "via the EU",
+   "pax_since": "2026-06",
+   "waico": false
+  },
+  "ISR": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "TUR": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "ARE": {
+   "pax_silica": "signatory",
+   "pax_since": "2026",
+   "waico": false
+  },
+  "SAU": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "MAR": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "ZAF": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "AUS": {
+   "pax_silica": "signatory",
+   "pax_since": "2025-12",
+   "waico": false
+  },
+  "NZL": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": false
+  },
+  "RUS": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  },
+  "TWN": {
+   "pax_silica": "participant",
+   "pax_since": null,
+   "waico": false
+  },
+  "HKG": {
+   "pax_silica": null,
+   "pax_since": null,
+   "waico": true
+  }
+ },
+ "periods": {
+  "2010\u201314": {
+   "ARE": {
+    "ideal": null,
+    "p": 0.018,
+    "agree_usa": 0.262,
+    "agree_chn": 0.917,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "ARG": {
+    "ideal": null,
+    "p": 0.101,
+    "agree_usa": 0.321,
+    "agree_chn": 0.88,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "AUS": {
+    "ideal": null,
+    "p": 0.564,
+    "agree_usa": 0.651,
+    "agree_chn": 0.561,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "AUT": {
+    "ideal": null,
+    "p": 0.379,
+    "agree_usa": 0.519,
+    "agree_chn": 0.689,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "BEL": {
+    "ideal": null,
+    "p": 0.442,
+    "agree_usa": 0.561,
+    "agree_chn": 0.642,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "BRA": {
+    "ideal": null,
+    "p": 0.026,
+    "agree_usa": 0.268,
+    "agree_chn": 0.918,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CAN": {
+    "ideal": null,
+    "p": 0.777,
+    "agree_usa": 0.802,
+    "agree_chn": 0.408,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "CHE": {
+    "ideal": null,
+    "p": 0.364,
+    "agree_usa": 0.507,
+    "agree_chn": 0.7,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "CHL": {
+    "ideal": null,
+    "p": 0.082,
+    "agree_usa": 0.306,
+    "agree_chn": 0.881,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CHN": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.25,
+    "agree_chn": 1.0,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CRI": {
+    "ideal": null,
+    "p": 0.089,
+    "agree_usa": 0.311,
+    "agree_chn": 0.875,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CZE": {
+    "ideal": null,
+    "p": 0.46,
+    "agree_usa": 0.581,
+    "agree_chn": 0.639,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "DEU": {
+    "ideal": null,
+    "p": 0.447,
+    "agree_usa": 0.566,
+    "agree_chn": 0.64,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "DNK": {
+    "ideal": null,
+    "p": 0.442,
+    "agree_usa": 0.565,
+    "agree_chn": 0.647,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ESP": {
+    "ideal": null,
+    "p": 0.419,
+    "agree_usa": 0.551,
+    "agree_chn": 0.668,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "FIN": {
+    "ideal": null,
+    "p": 0.419,
+    "agree_usa": 0.547,
+    "agree_chn": 0.661,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "FRA": {
+    "ideal": null,
+    "p": 0.528,
+    "agree_usa": 0.638,
+    "agree_chn": 0.597,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "GBR": {
+    "ideal": null,
+    "p": 0.584,
+    "agree_usa": 0.678,
+    "agree_chn": 0.555,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "HUN": {
+    "ideal": null,
+    "p": 0.448,
+    "agree_usa": 0.571,
+    "agree_chn": 0.646,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "IDN": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.25,
+    "agree_chn": 0.928,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "IND": {
+    "ideal": null,
+    "p": 0.023,
+    "agree_usa": 0.265,
+    "agree_chn": 0.904,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "IRL": {
+    "ideal": null,
+    "p": 0.392,
+    "agree_usa": 0.527,
+    "agree_chn": 0.681,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ISR": {
+    "ideal": null,
+    "p": 0.977,
+    "agree_usa": 0.928,
+    "agree_chn": 0.265,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "ITA": {
+    "ideal": null,
+    "p": 0.426,
+    "agree_usa": 0.552,
+    "agree_chn": 0.658,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "JPN": {
+    "ideal": null,
+    "p": 0.38,
+    "agree_usa": 0.523,
+    "agree_chn": 0.697,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "KHM": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.234,
+    "agree_chn": 0.937,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "KOR": {
+    "ideal": null,
+    "p": 0.394,
+    "agree_usa": 0.537,
+    "agree_chn": 0.691,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "MAR": {
+    "ideal": null,
+    "p": 0.026,
+    "agree_usa": 0.267,
+    "agree_chn": 0.91,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "MEX": {
+    "ideal": null,
+    "p": 0.105,
+    "agree_usa": 0.321,
+    "agree_chn": 0.863,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "MLT": {
+    "ideal": null,
+    "p": 0.358,
+    "agree_usa": 0.503,
+    "agree_chn": 0.703,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "MYS": {
+    "ideal": null,
+    "p": 0.025,
+    "agree_usa": 0.267,
+    "agree_chn": 0.926,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "NLD": {
+    "ideal": null,
+    "p": 0.449,
+    "agree_usa": 0.566,
+    "agree_chn": 0.638,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "NOR": {
+    "ideal": null,
+    "p": 0.413,
+    "agree_usa": 0.544,
+    "agree_chn": 0.667,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "NZL": {
+    "ideal": null,
+    "p": 0.378,
+    "agree_usa": 0.517,
+    "agree_chn": 0.689,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "PHL": {
+    "ideal": null,
+    "p": 0.026,
+    "agree_usa": 0.267,
+    "agree_chn": 0.913,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "POL": {
+    "ideal": null,
+    "p": 0.446,
+    "agree_usa": 0.566,
+    "agree_chn": 0.643,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "PRT": {
+    "ideal": null,
+    "p": 0.423,
+    "agree_usa": 0.553,
+    "agree_chn": 0.664,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ROU": {
+    "ideal": null,
+    "p": 0.433,
+    "agree_usa": 0.56,
+    "agree_chn": 0.657,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "RUS": {
+    "ideal": null,
+    "p": 0.132,
+    "agree_usa": 0.341,
+    "agree_chn": 0.854,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SAU": {
+    "ideal": null,
+    "p": 0.009,
+    "agree_usa": 0.255,
+    "agree_chn": 0.908,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SGP": {
+    "ideal": null,
+    "p": 0.038,
+    "agree_usa": 0.276,
+    "agree_chn": 0.926,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SVK": {
+    "ideal": null,
+    "p": 0.446,
+    "agree_usa": 0.567,
+    "agree_chn": 0.644,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "SWE": {
+    "ideal": null,
+    "p": 0.406,
+    "agree_usa": 0.539,
+    "agree_chn": 0.672,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "THA": {
+    "ideal": null,
+    "p": 0.052,
+    "agree_usa": 0.286,
+    "agree_chn": 0.907,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "TUR": {
+    "ideal": null,
+    "p": 0.301,
+    "agree_usa": 0.457,
+    "agree_chn": 0.731,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "USA": {
+    "ideal": null,
+    "p": 1.0,
+    "agree_usa": 1.0,
+    "agree_chn": 0.25,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "VNM": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.228,
+    "agree_chn": 0.935,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "ZAF": {
+    "ideal": null,
+    "p": 0.008,
+    "agree_usa": 0.255,
+    "agree_chn": 0.905,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "HKG": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.25,
+    "agree_chn": 1.0,
+    "bloc": "China-aligned",
+    "cluster": 3,
+    "assumed": true
+   },
+   "TWN": {
+    "ideal": null,
+    "p": null,
+    "agree_usa": null,
+    "agree_chn": null,
+    "bloc": "US-aligned",
+    "assumed": true
+   }
+  },
+  "2015\u201319": {
+   "ARE": {
+    "ideal": null,
+    "p": 0.023,
+    "agree_usa": 0.254,
+    "agree_chn": 0.865,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "ARG": {
+    "ideal": null,
+    "p": 0.091,
+    "agree_usa": 0.301,
+    "agree_chn": 0.85,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "AUS": {
+    "ideal": null,
+    "p": 0.592,
+    "agree_usa": 0.665,
+    "agree_chn": 0.533,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "AUT": {
+    "ideal": null,
+    "p": 0.372,
+    "agree_usa": 0.485,
+    "agree_chn": 0.653,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "BEL": {
+    "ideal": null,
+    "p": 0.443,
+    "agree_usa": 0.56,
+    "agree_chn": 0.642,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "BRA": {
+    "ideal": null,
+    "p": 0.09,
+    "agree_usa": 0.298,
+    "agree_chn": 0.835,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CAN": {
+    "ideal": null,
+    "p": 0.695,
+    "agree_usa": 0.739,
+    "agree_chn": 0.459,
+    "bloc": "US-aligned",
+    "cluster": 2
+   },
+   "CHE": {
+    "ideal": null,
+    "p": 0.352,
+    "agree_usa": 0.477,
+    "agree_chn": 0.676,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "CHL": {
+    "ideal": null,
+    "p": 0.056,
+    "agree_usa": 0.276,
+    "agree_chn": 0.846,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CHN": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.24,
+    "agree_chn": 1.0,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CRI": {
+    "ideal": null,
+    "p": 0.075,
+    "agree_usa": 0.288,
+    "agree_chn": 0.831,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "CZE": {
+    "ideal": null,
+    "p": 0.481,
+    "agree_usa": 0.589,
+    "agree_chn": 0.616,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "DEU": {
+    "ideal": null,
+    "p": 0.469,
+    "agree_usa": 0.579,
+    "agree_chn": 0.623,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "DNK": {
+    "ideal": null,
+    "p": 0.455,
+    "agree_usa": 0.568,
+    "agree_chn": 0.633,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ESP": {
+    "ideal": null,
+    "p": 0.439,
+    "agree_usa": 0.556,
+    "agree_chn": 0.645,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "FIN": {
+    "ideal": null,
+    "p": 0.411,
+    "agree_usa": 0.531,
+    "agree_chn": 0.658,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "FRA": {
+    "ideal": null,
+    "p": 0.526,
+    "agree_usa": 0.625,
+    "agree_chn": 0.587,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "GBR": {
+    "ideal": null,
+    "p": 0.568,
+    "agree_usa": 0.655,
+    "agree_chn": 0.556,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "HUN": {
+    "ideal": null,
+    "p": 0.488,
+    "agree_usa": 0.594,
+    "agree_chn": 0.611,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "IDN": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.233,
+    "agree_chn": 0.879,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "IND": {
+    "ideal": null,
+    "p": 0.063,
+    "agree_usa": 0.283,
+    "agree_chn": 0.885,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "IRL": {
+    "ideal": null,
+    "p": 0.368,
+    "agree_usa": 0.484,
+    "agree_chn": 0.66,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ISR": {
+    "ideal": null,
+    "p": 0.964,
+    "agree_usa": 0.932,
+    "agree_chn": 0.265,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "ITA": {
+    "ideal": null,
+    "p": 0.441,
+    "agree_usa": 0.556,
+    "agree_chn": 0.64,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "JPN": {
+    "ideal": null,
+    "p": 0.368,
+    "agree_usa": 0.504,
+    "agree_chn": 0.694,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "KHM": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.212,
+    "agree_chn": 0.91,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "KOR": {
+    "ideal": null,
+    "p": 0.42,
+    "agree_usa": 0.551,
+    "agree_chn": 0.671,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "MAR": {
+    "ideal": null,
+    "p": 0.031,
+    "agree_usa": 0.26,
+    "agree_chn": 0.868,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "MEX": {
+    "ideal": null,
+    "p": 0.114,
+    "agree_usa": 0.313,
+    "agree_chn": 0.811,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "MLT": {
+    "ideal": null,
+    "p": 0.35,
+    "agree_usa": 0.469,
+    "agree_chn": 0.665,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "MYS": {
+    "ideal": null,
+    "p": 0.006,
+    "agree_usa": 0.243,
+    "agree_chn": 0.867,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "NLD": {
+    "ideal": null,
+    "p": 0.448,
+    "agree_usa": 0.562,
+    "agree_chn": 0.636,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "NOR": {
+    "ideal": null,
+    "p": 0.412,
+    "agree_usa": 0.536,
+    "agree_chn": 0.661,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "NZL": {
+    "ideal": null,
+    "p": 0.349,
+    "agree_usa": 0.472,
+    "agree_chn": 0.673,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "PHL": {
+    "ideal": null,
+    "p": 0.02,
+    "agree_usa": 0.253,
+    "agree_chn": 0.871,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "POL": {
+    "ideal": null,
+    "p": 0.471,
+    "agree_usa": 0.586,
+    "agree_chn": 0.629,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "PRT": {
+    "ideal": null,
+    "p": 0.424,
+    "agree_usa": 0.548,
+    "agree_chn": 0.658,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ROU": {
+    "ideal": null,
+    "p": 0.458,
+    "agree_usa": 0.577,
+    "agree_chn": 0.638,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "RUS": {
+    "ideal": null,
+    "p": 0.131,
+    "agree_usa": 0.332,
+    "agree_chn": 0.849,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SAU": {
+    "ideal": null,
+    "p": 0.054,
+    "agree_usa": 0.275,
+    "agree_chn": 0.85,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SGP": {
+    "ideal": null,
+    "p": 0.035,
+    "agree_usa": 0.263,
+    "agree_chn": 0.878,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SVK": {
+    "ideal": null,
+    "p": 0.453,
+    "agree_usa": 0.568,
+    "agree_chn": 0.636,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "SWE": {
+    "ideal": null,
+    "p": 0.377,
+    "agree_usa": 0.495,
+    "agree_chn": 0.66,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "THA": {
+    "ideal": null,
+    "p": 0.04,
+    "agree_usa": 0.266,
+    "agree_chn": 0.862,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "TUR": {
+    "ideal": null,
+    "p": 0.335,
+    "agree_usa": 0.479,
+    "agree_chn": 0.714,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "USA": {
+    "ideal": null,
+    "p": 1.0,
+    "agree_usa": 1.0,
+    "agree_chn": 0.24,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "VNM": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.223,
+    "agree_chn": 0.889,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "ZAF": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.233,
+    "agree_chn": 0.874,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "HKG": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.24,
+    "agree_chn": 1.0,
+    "bloc": "China-aligned",
+    "cluster": 3,
+    "assumed": true
+   },
+   "TWN": {
+    "ideal": null,
+    "p": null,
+    "agree_usa": null,
+    "agree_chn": null,
+    "bloc": "US-aligned",
+    "assumed": true
+   }
+  },
+  "2020 on": {
+   "ARE": {
+    "ideal": null,
+    "p": 0.058,
+    "agree_usa": 0.258,
+    "agree_chn": 0.871,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "ARG": {
+    "ideal": null,
+    "p": 0.438,
+    "agree_usa": 0.539,
+    "agree_chn": 0.63,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "AUS": {
+    "ideal": null,
+    "p": 0.476,
+    "agree_usa": 0.572,
+    "agree_chn": 0.607,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "AUT": {
+    "ideal": null,
+    "p": 0.374,
+    "agree_usa": 0.48,
+    "agree_chn": 0.656,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "BEL": {
+    "ideal": null,
+    "p": 0.406,
+    "agree_usa": 0.521,
+    "agree_chn": 0.662,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "BRA": {
+    "ideal": null,
+    "p": 0.139,
+    "agree_usa": 0.314,
+    "agree_chn": 0.819,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "CAN": {
+    "ideal": null,
+    "p": 0.515,
+    "agree_usa": 0.603,
+    "agree_chn": 0.58,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "CHE": {
+    "ideal": null,
+    "p": 0.338,
+    "agree_usa": 0.462,
+    "agree_chn": 0.696,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "CHL": {
+    "ideal": null,
+    "p": 0.119,
+    "agree_usa": 0.3,
+    "agree_chn": 0.83,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "CHN": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.218,
+    "agree_chn": 1.0,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "CRI": {
+    "ideal": null,
+    "p": 0.134,
+    "agree_usa": 0.31,
+    "agree_chn": 0.819,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "CZE": {
+    "ideal": null,
+    "p": 0.474,
+    "agree_usa": 0.573,
+    "agree_chn": 0.612,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "DEU": {
+    "ideal": null,
+    "p": 0.433,
+    "agree_usa": 0.543,
+    "agree_chn": 0.644,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "DNK": {
+    "ideal": null,
+    "p": 0.425,
+    "agree_usa": 0.537,
+    "agree_chn": 0.649,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ESP": {
+    "ideal": null,
+    "p": 0.39,
+    "agree_usa": 0.51,
+    "agree_chn": 0.675,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "FIN": {
+    "ideal": null,
+    "p": 0.403,
+    "agree_usa": 0.517,
+    "agree_chn": 0.66,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "FRA": {
+    "ideal": null,
+    "p": 0.453,
+    "agree_usa": 0.558,
+    "agree_chn": 0.628,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "GBR": {
+    "ideal": null,
+    "p": 0.499,
+    "agree_usa": 0.593,
+    "agree_chn": 0.594,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "HUN": {
+    "ideal": null,
+    "p": 0.485,
+    "agree_usa": 0.584,
+    "agree_chn": 0.606,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "IDN": {
+    "ideal": null,
+    "p": 0.032,
+    "agree_usa": 0.24,
+    "agree_chn": 0.885,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "IND": {
+    "ideal": null,
+    "p": 0.103,
+    "agree_usa": 0.291,
+    "agree_chn": 0.862,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "IRL": {
+    "ideal": null,
+    "p": 0.337,
+    "agree_usa": 0.455,
+    "agree_chn": 0.683,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ISR": {
+    "ideal": null,
+    "p": 0.922,
+    "agree_usa": 0.903,
+    "agree_chn": 0.276,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "ITA": {
+    "ideal": null,
+    "p": 0.425,
+    "agree_usa": 0.537,
+    "agree_chn": 0.65,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "JPN": {
+    "ideal": null,
+    "p": 0.35,
+    "agree_usa": 0.48,
+    "agree_chn": 0.705,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "KHM": {
+    "ideal": null,
+    "p": 0.037,
+    "agree_usa": 0.244,
+    "agree_chn": 0.887,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "KOR": {
+    "ideal": null,
+    "p": 0.392,
+    "agree_usa": 0.513,
+    "agree_chn": 0.675,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "MAR": {
+    "ideal": null,
+    "p": 0.061,
+    "agree_usa": 0.26,
+    "agree_chn": 0.865,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "MEX": {
+    "ideal": null,
+    "p": 0.124,
+    "agree_usa": 0.303,
+    "agree_chn": 0.823,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "MLT": {
+    "ideal": null,
+    "p": 0.335,
+    "agree_usa": 0.452,
+    "agree_chn": 0.684,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "MYS": {
+    "ideal": null,
+    "p": 0.045,
+    "agree_usa": 0.248,
+    "agree_chn": 0.871,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "NLD": {
+    "ideal": null,
+    "p": 0.413,
+    "agree_usa": 0.527,
+    "agree_chn": 0.657,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "NOR": {
+    "ideal": null,
+    "p": 0.381,
+    "agree_usa": 0.503,
+    "agree_chn": 0.683,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "NZL": {
+    "ideal": null,
+    "p": 0.353,
+    "agree_usa": 0.467,
+    "agree_chn": 0.675,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "PHL": {
+    "ideal": null,
+    "p": 0.079,
+    "agree_usa": 0.272,
+    "agree_chn": 0.855,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "POL": {
+    "ideal": null,
+    "p": 0.433,
+    "agree_usa": 0.54,
+    "agree_chn": 0.64,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "PRT": {
+    "ideal": null,
+    "p": 0.392,
+    "agree_usa": 0.512,
+    "agree_chn": 0.674,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "ROU": {
+    "ideal": null,
+    "p": 0.435,
+    "agree_usa": 0.543,
+    "agree_chn": 0.641,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "RUS": {
+    "ideal": null,
+    "p": 0.053,
+    "agree_usa": 0.251,
+    "agree_chn": 0.818,
+    "bloc": "China-aligned",
+    "cluster": 3
+   },
+   "SAU": {
+    "ideal": null,
+    "p": 0.079,
+    "agree_usa": 0.273,
+    "agree_chn": 0.856,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "SGP": {
+    "ideal": null,
+    "p": 0.098,
+    "agree_usa": 0.287,
+    "agree_chn": 0.859,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "SVK": {
+    "ideal": null,
+    "p": 0.433,
+    "agree_usa": 0.542,
+    "agree_chn": 0.643,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "SWE": {
+    "ideal": null,
+    "p": 0.395,
+    "agree_usa": 0.509,
+    "agree_chn": 0.663,
+    "bloc": "Non-aligned",
+    "cluster": 2
+   },
+   "THA": {
+    "ideal": null,
+    "p": 0.077,
+    "agree_usa": 0.271,
+    "agree_chn": 0.862,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "TUR": {
+    "ideal": null,
+    "p": 0.315,
+    "agree_usa": 0.45,
+    "agree_chn": 0.724,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "USA": {
+    "ideal": null,
+    "p": 1.0,
+    "agree_usa": 1.0,
+    "agree_chn": 0.218,
+    "bloc": "US-aligned",
+    "cluster": 1
+   },
+   "VNM": {
+    "ideal": null,
+    "p": 0.035,
+    "agree_usa": 0.242,
+    "agree_chn": 0.886,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "ZAF": {
+    "ideal": null,
+    "p": 0.059,
+    "agree_usa": 0.258,
+    "agree_chn": 0.863,
+    "bloc": "China-aligned",
+    "cluster": 2
+   },
+   "HKG": {
+    "ideal": null,
+    "p": 0.0,
+    "agree_usa": 0.218,
+    "agree_chn": 1.0,
+    "bloc": "China-aligned",
+    "cluster": 2,
+    "assumed": true
+   },
+   "TWN": {
+    "ideal": null,
+    "p": null,
+    "agree_usa": null,
+    "agree_chn": null,
+    "bloc": "US-aligned",
+    "assumed": true
+   }
+  }
+ }
+}
