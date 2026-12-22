@@ -26,11 +26,15 @@ COUNTRIES = {458: "MYS", 702: "SGP", 764: "THA", 360: "IDN", 608: "PHL", 704: "V
              376: "ISR", 792: "TUR", 784: "ARE", 682: "SAU", 504: "MAR", 710: "ZAF",
              36: "AUS", 554: "NZL", 643: "RUS"}
 CODES = ["8486", "381800", "8541", "8542", "8534", "8473", "8471", "8517"]
+# BEC Rev.4 (Broad Economic Categories) at its most detailed level, for the network module:
+# all goods by end use, from which parts and components (42, 53), capital goods (41, 521),
+# consumption goods and industrial supplies are built.
+BEC_CODES = ["111", "112", "121", "122", "21", "22", "31", "321", "322", "41", "42", "51", "521", "522", "53", "61", "62", "63", "7"]
 
 
-def get(params, periods):
+def get(params, periods, cl="HS"):
     q = {"partner2Code": 0, "customsCode": "C00", "motCode": 0, "includeDesc": "false", **params, "period": ",".join(map(str, periods))}
-    url = "https://comtradeapi.un.org/data/v1/get/C/A/HS?" + urllib.parse.urlencode(q)
+    url = f"https://comtradeapi.un.org/data/v1/get/C/A/{cl}?" + urllib.parse.urlencode(q)
     hdr = {"User-Agent": "myecons-bot", "Ocp-Apim-Subscription-Key": KEY}
     for attempt in range(6):
         try:
@@ -57,33 +61,34 @@ def main():
     years = list(range(FIRST, this))
     partners = ",".join(str(c) for c in COUNTRIES)
     calls = 0
-    for code, iso in COUNTRIES.items():
-        if code == 490:
-            continue
-        f = f"{CACHE}/{iso}.json"
-        old = json.load(open(f)) if os.path.exists(f) else None
-        if old and old.get("v") == VERSION:
-            todo = [y for y in years if y >= this - 3 or str(y) not in old.get("years_seen", [])]
-            rows = [r for r in old["rows"] if r[0] not in todo]
-            seen = [y for y in old.get("years_seen", []) if int(y) not in todo]
-        else:
-            todo, rows, seen = years, [], []
-        if not todo:
-            continue
-        got = []
-        for i in range(0, len(todo), 12):
-            ps = todo[i:i + 12]
-            d = get({"reporterCode": code, "flowCode": "M,X", "partnerCode": partners, "cmdCode": ",".join(CODES)}, ps)
-            calls += 1
-            if d is None:
-                print(f"{iso}: failed for {ps[0]}-{ps[-1]}"); continue
-            got += [[int(r["refYear"]), r["flowCode"], int(r["partnerCode"]), str(r["cmdCode"]), r.get("primaryValue") or 0]
-                    for r in d if r.get("flowCode") in ("M", "X")]
-        yrs = sorted({r[0] for r in got})
-        rows += got
-        seen = sorted(set(seen) | {str(y) for y in yrs})
-        json.dump({"v": VERSION, "iso": iso, "years_seen": seen, "rows": rows}, open(f, "w"))
-        print(f"{iso}: {len(got)} rows, years {yrs[0] if yrs else '-'}-{yrs[-1] if yrs else '-'}")
+    for cl, codes, suffix in (("HS", CODES, ""), ("B4", BEC_CODES, "_bec")):
+        for code, iso in COUNTRIES.items():
+            if code == 490:
+                continue
+            f = f"{CACHE}/{iso}{suffix}.json"
+            old = json.load(open(f)) if os.path.exists(f) else None
+            if old and old.get("v") == VERSION:
+                todo = [y for y in years if y >= this - 3 or str(y) not in old.get("years_seen", [])]
+                rows = [r for r in old["rows"] if r[0] not in todo]
+                seen = [y for y in old.get("years_seen", []) if int(y) not in todo]
+            else:
+                todo, rows, seen = years, [], []
+            if not todo:
+                continue
+            got = []
+            for i in range(0, len(todo), 12):
+                ps = todo[i:i + 12]
+                d = get({"reporterCode": code, "flowCode": "M,X", "partnerCode": partners, "cmdCode": ",".join(codes)}, ps, cl)
+                calls += 1
+                if d is None:
+                    print(f"{iso} {cl}: failed for {ps[0]}-{ps[-1]}"); continue
+                got += [[int(r["refYear"]), r["flowCode"], int(r["partnerCode"]), str(r["cmdCode"]), r.get("primaryValue") or 0]
+                        for r in d if r.get("flowCode") in ("M", "X")]
+            yrs = sorted({r[0] for r in got})
+            rows += got
+            seen = sorted(set(seen) | {str(y) for y in yrs})
+            json.dump({"v": VERSION, "iso": iso, "cl": cl, "years_seen": seen, "rows": rows}, open(f, "w"))
+            print(f"{iso} {cl}: {len(got)} rows, years {yrs[0] if yrs else '-'}-{yrs[-1] if yrs else '-'}")
     print(f"done with {calls} calls")
 
 

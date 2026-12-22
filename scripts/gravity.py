@@ -72,6 +72,8 @@ def geodist():
 def load_panel():
     rows = []
     for f in glob.glob(f"{ACACHE}/*.json"):
+        if f.endswith("_bec.json"):
+            continue
         d = json.load(open(f))
         rows += [(d["iso"], *r) for r in d["rows"]]
     df = pd.DataFrame(rows, columns=["rep", "year", "flow", "partner", "cmd", "value"])
