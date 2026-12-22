@@ -28,6 +28,7 @@ export default {
       <h2 class="h">AI hardware through Malaysia <small>following AI chips, boards and servers by proxy</small></h2><div id="aih"></div>
       <h2 class="h">Gravity: Malaysia in the world chip-trade network <small>what drives trade between economies, and where Malaysia stands out</small></h2><div id="grav"></div>
       <h2 class="h">Network analysis: the trade web <small>centrality, communities and backbone, under HS and BEC classifications</small></h2><div id="net"></div>
+      <h2 class="h">Fragmentation: is the chip trade web splitting into blocs? <small>UN voting, Pax Silica and WAICO, and the US–China pair</small></h2><div id="frag"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
       <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
@@ -226,6 +227,7 @@ export default {
     await aiHardware(ctx, $("#aih"));
     await gravity(ctx, $("#grav"));
     await network(ctx, $("#net"));
+    await fragmentation(ctx, $("#frag"));
     if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia; industry census, patents, policy and risk analysis from Cassey Lee and Francis E. Hutchinson, "Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential", Trends in Southeast Asia TRS16/26 (ISEAS, 2026).`;
   },
 };
@@ -659,5 +661,99 @@ async function network(ctx, host) {
   update("cl"); drawH();
   const cav = document.createElement("p"); cav.className = "note";
   cav.innerHTML = `<b>Caveats.</b> The web covers about 50 economies that account for most semiconductor trade, not the whole world, so centralities are relative to this sample. Re-exports through Singapore and Hong Kong inflate their centrality, and trade values mix volumes with prices (especially memory). BEC categories are converted from HS by UN Comtrade; "parts and components" covers all industries, not only electronics. Community detection and the backbone depend on chosen settings (Louvain resolution 1; disparity filter α = ${D.alpha}); results that persist across years are the ones to rely on.`;
+  host.appendChild(cav);
+}
+
+
+// ---- Fragmentation (MyEcons analysis of annual UN Comtrade data and UN voting) ----
+async function fragmentation(ctx, host) {
+  const D = await ctx.analysis("fragmentation.json");
+  const intro = document.createElement("p"); intro.className = "lede";
+  intro.innerHTML = `If geopolitics is splitting the semiconductor supply chain, trade between economies on opposite sides should fall relative to trade within each side, once each economy's overall trade and each pair's normal level are allowed for. This module runs that test, the standard one in the fragmentation literature, under three definitions of the sides: <b>UN voting</b> (the US and its allies against the Global South, from General Assembly votes); <b>technology alignment</b> (members of the US-led Pax Silica initiative against members of China's World AI Cooperation Organization, WAICO, with a third group in neither); and the <b>US–China pair</b> alone. If trade splits more along technology lines than along UN votes, fragmentation is being driven by technology policy rather than by general foreign-policy alignment.`;
+  host.appendChild(intro);
+  if (!D || !D.event) {
+    const p = document.createElement("p"); p.className = "note";
+    p.textContent = "Results will appear after the next estimation run.";
+    host.appendChild(p); return;
+  }
+  const NM = D.names, ST = D.stages, SK = Object.keys(ST);
+  const star = p => p < 0.01 ? "***" : p < 0.05 ? "**" : p < 0.1 ? "*" : "";
+  const pc = c => c ? `${c.pct > 0 ? "+" : ""}${ctx.fmt(c.pct)}%${star(c.p)}` : "–";
+  const DEF = { UN: "UN voting", TECH: "Technology alignment", USCN: "US–China" };
+  const PT = { between: "Between blocs", pax_waico: "Pax Silica ↔ WAICO", pax_neither: "Pax Silica ↔ neither", waico_neither: "WAICO ↔ neither" };
+  const src = `MyEcons estimates from annual UN Comtrade data, ${D.years[0]}–${D.years[1]}; UN voting from ${D.un_source}; Pax Silica membership from the US State Department, WAICO from its founding agreement (July 2026). Membership is fixed at its latest state and applied to all years. PPML with exporter-year, importer-year and country-pair fixed effects; standard errors clustered by pair. * p < 0.1, ** p < 0.05, *** p < 0.01.`;
+
+  // findings
+  const fx = [], P = D.pooled;
+  const by = (d, k, per) => SK.map(st => [st, P[d]?.[st]?.[`${k}_x_${per}`]]).filter(([, c]) => c);
+  const list = arr => arr.map(([st, c]) => `${ST[st].toLowerCase()} ${pc(c)}`).join("; ");
+  const ua = P.USCN?.all?.between_x_2022_on;
+  if (ua) fx.push(["US–China", `Trade between the US and China across the chain since 2022: ${pc(ua)}`, `Relative to 2010–18 and to what both economies' overall trade would predict. By stage: ${list(by("USCN", "between", "2022_on").filter(([st]) => st !== "all"))}. The cut is concentrated in boards, components and finished electronics; chips are not significantly affected.`]);
+  const tw = by("TECH", "pax_waico", "2022_on");
+  if (tw.length) fx.push(["Technology blocs", `Pax Silica ↔ WAICO trade since 2022: whole chain ${pc(P.TECH.all?.pax_waico_x_2022_on)}`, `By stage: ${list(tw.filter(([st]) => st !== "all"))}. Fragmentation along technology lines shows up in boards and components, not yet in chips or the chain as a whole.`]);
+  const uw = by("UN", "between", "2022_on");
+  if (uw.length) fx.push(["UN voting blocs", `Western ↔ Global South trade since 2022: whole chain ${pc(P.UN.all?.between_x_2022_on)}`, `By stage: ${list(uw.filter(([st]) => st !== "all"))}. Equipment trade across the UN voting divide has been falling since 2019, consistent with export controls on chip-making tools.`]);
+  const my = D.connectors?.MYS;
+  if (my) { const a = my.inputs_from_china.slice(-1)[0], b = my.outputs_to_pax.slice(-1)[0], a0 = my.inputs_from_china.find(x => x[0] === 2017), b0 = my.outputs_to_pax.find(x => x[0] === 2017);
+    fx.push(["Malaysia as connector", `${ctx.fmt(a[1])}% of chip-chain inputs from China and Hong Kong; ${ctx.fmt(b[1])}% of output to Pax Silica economies`, `${a[0]}, against ${a0 ? ctx.fmt(a0[1]) : "–"}% and ${b0 ? ctx.fmt(b0[1]) : "–"}% in 2017. Malaysia is a WAICO founder that sells mostly to the Pax Silica side.`]); }
+  const kf = document.createElement("div"); kf.className = "findings";
+  kf.innerHTML = fx.map(([h, b, t]) => `<div class="card finding"><span class="kicker">${h}</span><h3>${b}</h3><p>${t}</p></div>`).join("");
+  host.appendChild(kf);
+
+  const g = document.createElement("div"); g.className = "grid"; host.appendChild(g);
+  // bloc membership table
+  const cB = ctx.card(g, { title: "Who is in which bloc", subtitle: "the ~50 economies of the trade panel under each definition", wide: true, note: `${Object.values(D.definitions).join(" ")} ${src}` });
+  const groups = (m) => { const o = {}; Object.entries(m).forEach(([c, b]) => (o[b] = o[b] || []).push(c)); return o; };
+  cB.querySelector(".plot").innerHTML = `<div class="scroll"><table><thead><tr><th>Definition</th><th>Groups and members</th></tr></thead><tbody>${Object.entries(D.blocs).map(([k, m]) => `<tr><td><b>${DEF[k]}</b></td><td>${Object.entries(groups(m)).map(([b, cs]) => `<b>${b}</b> (${cs.length}): ${cs.map(c => NM[c] || c).sort().join(", ")}`).join("<br>")}</td></tr>`).join("")}</tbody></table></div>`;
+  cB.querySelector(".btns").hidden = true;
+  // pooled table
+  const cP = ctx.card(g, { title: "Has trade across bloc lines fallen?", subtitle: "% change in trade between blocs relative to within blocs, against 2010–18", wide: true, note: `Each cell compares trade between economies on opposite sides with trade within sides, in 2019–21 and from 2022, relative to 2010–18. Negative = fragmentation. ${src}` });
+  const rows = [];
+  for (const d of ["UN", "TECH", "USCN"]) for (const k of Object.keys(PT)) for (const per of ["2019_21", "2022_on"]) { const nm = `${k}_x_${per}`; if (SK.some(s => P[d]?.[s]?.[nm])) rows.push([d, k, per, nm]); }
+  const shade = c => { if (!c || c.p >= 0.1) return ""; const a = Math.min(60, Math.round(Math.abs(Math.log1p(c.pct / 100)) * 90)); return ` style="background:color-mix(in srgb, ${c.pct > 0 ? "var(--s1)" : "var(--s2)"} ${a}%, transparent)"`; };
+  cP.querySelector(".plot").innerHTML = `<div class="scroll"><table class="matrix"><thead><tr><th>Definition</th><th>Pairs</th><th>Period</th>${SK.map(s => `<th>${ST[s]}</th>`).join("")}</tr></thead><tbody>${rows.map(([d, k, per, nm]) => `<tr><td>${DEF[d]}</td><td>${PT[k]}</td><td>${per === "2019_21" ? "2019–21" : "2022 on"}</td>${SK.map(s => { const c = P[d]?.[s]?.[nm]; return `<td class="mx"${shade(c)}>${pc(c)}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+  cP.querySelector(".btns").hidden = true;
+  // event study chart
+  const cE = ctx.card(g, { title: "Fragmentation year by year", subtitle: `between-bloc trade relative to within-bloc trade, % difference from ${D.base}`, wide: true, note: `Coefficients on "between blocs × year", converted to % (exp(b) − 1); ${D.base} = 0. 95% intervals in the table view. Markers: US tariffs on China (2018), US export controls (Oct 2022), Pax Silica (Dec 2025). ${src}` });
+  const ctl = document.createElement("div"); ctl.className = "controls";
+  ctl.innerHTML = `<label>Stage <select class="s">${SK.map(s => `<option value="${s}" ${s === "chips" ? "selected" : ""}>${ST[s]}</option>`).join("")}</select></label>`;
+  cE.querySelector(".plot").before(ctl);
+  const drawE = () => { const s = ctl.querySelector(".s").value, plot = cE.querySelector(".plot"); plot.innerHTML = ""; cE.querySelectorAll(".legend").forEach(e => e.remove());
+    const series = [];
+    for (const d of ["UN", "TECH", "USCN"]) for (const [k, pts] of Object.entries(D.event[d]?.[s] || {})) if (k !== "pax_neither" && k !== "waico_neither")
+      series.push({ name: d === "TECH" ? "Pax Silica ↔ WAICO" : d === "UN" ? "UN voting blocs" : "US ↔ China", points: pts.map(([y, b]) => ({ x: y, label: String(y), value: Math.round(1000 * (Math.exp(b) - 1)) / 10 })) });
+    ctx.lineChart(cE, series, { unit: `% vs ${D.base}`, zero: false, file: "fragmentation_event_" + s, events: [{ x: 2018.5, title: "US tariffs on China" }, { x: 2022.8, title: "US export controls" }, { x: 2025.95, title: "Pax Silica launched" }] });
+    const rowsT = []; for (const d of ["UN", "TECH", "USCN"]) for (const [k, pts] of Object.entries(D.event[d]?.[s] || {})) pts.forEach(([y, b, se]) => rowsT.push([DEF[d], PT[k], y, Math.round(1000 * (Math.exp(b) - 1)) / 10, Math.round(1000 * (Math.exp(b - 1.96 * se) - 1)) / 10, Math.round(1000 * (Math.exp(b + 1.96 * se) - 1)) / 10]));
+    const wrap = cE.querySelector(".tablewrap");
+    cE.querySelector(".btn-table").onclick = e => { const on = wrap.hidden; wrap.hidden = !on; plot.hidden = on; e.target.textContent = on ? "Chart" : "Table";
+      if (on) wrap.innerHTML = `<table><thead><tr><th>Definition</th><th>Pairs</th><th>Year</th><th>%</th><th>95% low</th><th>95% high</th></tr></thead><tbody>${rowsT.map(r => `<tr>${r.map(v => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table>`; };
+    cE.querySelector(".btn-csv").onclick = () => { const csv = [["definition", "pairs", "year", "pct", "low95", "high95"], ...rowsT].map(r => r.join(",")).join("\n"); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = `fragmentation_${s}.csv`; a.click(); };
+  };
+  ctl.querySelector("select").onchange = drawE; drawE();
+  // shares
+  const cS = ctx.card(g, { title: "Share of trade crossing bloc lines", subtitle: "% of chip-chain trade among the panel economies", note: `Raw shares, before allowing for growth in each economy's trade: they move with the rise of particular producers as well as with fragmentation. ${src}` });
+  const ctlS = document.createElement("div"); ctlS.className = "controls";
+  ctlS.innerHTML = `<label>Stage <select>${SK.map(s => `<option value="${s}" ${s === "all" ? "selected" : ""}>${ST[s]}</option>`).join("")}</select></label>`;
+  cS.querySelector(".plot").before(ctlS);
+  const drawS = s => { cS.querySelector(".plot").innerHTML = ""; cS.querySelectorAll(".legend").forEach(e => e.remove());
+    const series = [];
+    for (const d of ["UN", "TECH", "USCN"]) for (const [k, pts] of Object.entries(D.shares[d]?.[s] || {})) if (k !== "pax_neither" && k !== "waico_neither")
+      series.push({ name: d === "TECH" ? "Pax Silica ↔ WAICO" : d === "UN" ? "UN voting blocs" : "US ↔ China", points: pts.map(([y, v]) => ({ x: y, label: String(y), value: v })) });
+    ctx.lineChart(cS, series, { unit: "% of panel trade", file: "between_bloc_share_" + s }); };
+  ctlS.querySelector("select").onchange = e => drawS(e.target.value); drawS("all");
+  // connectors
+  if (D.connectors) {
+    const cC = ctx.card(g, { title: "Connectors: inputs from China, output to Pax Silica", subtitle: "chip-chain inputs bought from China and Hong Kong (%), and chip-chain output sold to Pax Silica economies (%)", note: `Inputs: equipment, chips, boards and components. Output: chips, boards and components, computers and phones. An economy high on both is positioned between the two sides. ${src}` });
+    const ctlC = document.createElement("div"); ctlC.className = "controls";
+    ctlC.innerHTML = `<label>Economy <select>${Object.entries(D.connectors).map(([c, v]) => `<option value="${c}">${v.name} (${v.tech})</option>`).join("")}</select></label>`;
+    cC.querySelector(".plot").before(ctlC);
+    const drawC = c => { const v = D.connectors[c]; cC.querySelector(".plot").innerHTML = ""; cC.querySelectorAll(".legend").forEach(e => e.remove());
+      ctx.lineChart(cC, [{ name: "Inputs from China and HK", points: v.inputs_from_china.map(([y, x]) => ({ x: y, label: String(y), value: x })) },
+        { name: "Output to Pax Silica", points: v.outputs_to_pax.map(([y, x]) => ({ x: y, label: String(y), value: x })) },
+        { name: "Output to the US", points: v.outputs_to_us.map(([y, x]) => ({ x: y, label: String(y), value: x })) }], { unit: "%", file: "connector_" + c }); };
+    ctlC.querySelector("select").onchange = e => drawC(e.target.value); drawC("MYS");
+  }
+  const cav = document.createElement("p"); cav.className = "note";
+  cav.innerHTML = `<b>Reading these results.</b> Bloc membership is fixed at its latest state, so the test asks whether economies that ended up on opposite sides have been trading progressively less with each other; it does not claim that Pax Silica or WAICO caused changes before they existed (December 2025 and July 2026). Both groupings are recent, so their own effects can show only in the last year or two. UN voting mostly reflects North–South issues, which is why many US security partners fall in the Global South group. The US–China pair dominates trade between blocs under the technology definition, so the two results are not independent. Re-exports through Singapore and Hong Kong, memory price swings and the AI boom all affect values.`;
   host.appendChild(cav);
 }
