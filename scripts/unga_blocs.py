@@ -33,6 +33,29 @@ API = "https://dataverse.harvard.edu/api"
 UA = {"User-Agent": "myecons-bot"}
 
 
+# Membership of the two rival AI and technology-supply-chain groupings (as of December 2026).
+# Pax Silica: US State Department initiative, declaration signed from 12 Dec 2025 (state.gov/pax-silica);
+# the EU signed as a bloc in June 2026; Taiwan endorsed the principles as a non-signatory participant.
+# WAICO: World AI Cooperation Organization, founding agreement signed in Shanghai on 16 July 2026 by
+# 29 countries (nine more signed later and are not all named in public sources).
+PAX_SILICA = {"USA": "2025-12", "AUS": "2025-12", "JPN": "2025-12", "KOR": "2025-12", "GBR": "2025-12", "SGP": "2025-12", "ISR": "2025-12",
+              "NLD": "2025-12", "QAT": "2026-01", "ARE": "2026", "IND": "2026-02", "SWE": "2026", "FIN": "2026", "PHL": "2026-04", "NOR": "2026",
+              "ITA": "2026", "GRC": "2026", "ARG": "2026-06", "CHL": "2026-06", "CRI": "2026-06", "SLV": "2026-06", "DEU": "2026-06",
+              "KAZ": "2026-06", "PAN": "2026-06", "PRY": "2026", "EU": "2026-06"}
+WAICO = ["DZA", "BLR", "BRA", "KHM", "CMR", "CHN", "COG", "CUB", "ETH", "IDN", "KAZ", "KEN", "KGZ", "LAO", "LSO", "MYS", "MOZ", "MMR",
+         "NIC", "OMN", "PAK", "RUS", "SEN", "SRB", "ZAF", "TJK", "UZB", "ZMB"]
+EU_MEMBERS = ["DEU", "FRA", "ITA", "NLD", "BEL", "IRL", "ESP", "POL", "CZE", "HUN", "AUT", "SWE", "FIN", "DNK", "SVK", "ROU", "MLT", "PRT"]
+
+
+def groupings():
+    g = {}
+    for c in list(COW) + ["TWN", "HKG"]:
+        pax = "signatory" if c in PAX_SILICA else "via the EU" if c in EU_MEMBERS else "participant" if c == "TWN" else None
+        g[c] = {"pax_silica": pax, "pax_since": PAX_SILICA.get(c) or (PAX_SILICA["EU"] if c in EU_MEMBERS else None),
+                "waico": c in WAICO or c == "HKG"}
+    return g
+
+
 def get(url, timeout=900, tries=3):
     import time
     for attempt in range(tries):
@@ -63,7 +86,7 @@ def undl_agreement():
     import gzip, tempfile
     ua = {"User-Agent": "Mozilla/5.0 (compatible; myecons-bot)"}
     try:
-        html = urllib.request.urlopen(urllib.request.Request(REC + "/files", headers=ua), timeout=120).read().decode("utf-8", "ignore")
+        html = urllib.request.urlopen(urllib.request.Request(REC, headers=ua), timeout=120).read().decode("utf-8", "ignore")
     except Exception as e:
         print("UN Digital Library page not reached:", e); html = ""
     links = sorted(set(re.findall(r'(?:https://digitallibrary\.un\.org)?/record/4060887/files/[^"\'?#\s<>]+\.csv', html)))
@@ -222,6 +245,7 @@ def build(agree, ip, source):
         out["periods"][lab] = rows
         for b in ("US-aligned", "Non-aligned", "China-aligned"):
             print(lab, b, sorted([k for k, r in rows.items() if r["bloc"] == b], key=lambda k: -(rows[k]["p"] or 0)))
+        print(lab, "p:", {k: r["p"] for k, r in sorted(rows.items(), key=lambda x: -(x[1]["p"] or 0))})
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(out, open(OUT, "w"), indent=1)
     print("wrote", OUT)
