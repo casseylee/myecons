@@ -90,9 +90,9 @@ def undl_agreement():
     except Exception as e:
         print("UN Digital Library page not reached:", e); html = ""
     links = sorted(set(re.findall(r'(?:https://digitallibrary\.un\.org)?/record/4060887/files/[^"\'?#\s<>]+\.csv', html)))
-    url = ("https://digitallibrary.un.org" + links[-1]) if links and links[-1].startswith("/") else (links[-1] if links else None)
-    if not url:
-        print("no UN DL csv link"); return None, None
+    print("record page:", len(html), "bytes;", len(links), "csv links")
+    # the page lists the file with JavaScript; fall back to the latest known release (Oct 2026)
+    url = ("https://digitallibrary.un.org" + links[-1]) if links and links[-1].startswith("/") else (links[-1] if links else REC + "/files/2026_10_15_votes_ga.csv")
     print("UNGA voting file:", url)
     try:
         resp = urllib.request.urlopen(urllib.request.Request(url, headers={**ua, "Accept": "text/csv,*/*"}), timeout=900)
