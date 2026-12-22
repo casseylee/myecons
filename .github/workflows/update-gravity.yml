@@ -14,6 +14,7 @@ on:
       - scripts/fetch_comtrade_annual.py
       - scripts/gravity.py
       - scripts/network.py
+      - scripts/fragmentation.py
       - .github/workflows/update-gravity.yml
 
 permissions:
@@ -64,9 +65,13 @@ jobs:
         run: python scripts/network.py
         env:
           PYTHONUNBUFFERED: "1"
+      - name: Fragmentation tests (UN, technology and US-China blocs)
+        run: python scripts/fragmentation.py
+        env:
+          PYTHONUNBUFFERED: "1"
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/analysis/gravity.json data/analysis/network.json data/gravity/geodist.csv || true
+          git add data/analysis/gravity.json data/analysis/network.json data/analysis/fragmentation.json data/gravity/geodist.csv || true
           git diff --cached --quiet || (git commit -m "Update gravity estimates" && git pull --rebase && git push)
