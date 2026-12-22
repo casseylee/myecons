@@ -53,7 +53,81 @@ def fetch(fid):
     return rd, {c.lower().strip('"'): c for c in rd.fieldnames}
 
 
+REC = "https://digitallibrary.un.org/record/4060887"
+VOTE = {"Y": 1.0, "YES": 1.0, "N": -1.0, "NO": -1.0, "A": 0.0, "ABSTAIN": 0.0, "ABSTENTION": 0.0}
+
+
+def undl_agreement():
+    """Agreement scores computed from the UN Digital Library's roll-call voting file
+    (all recorded General Assembly votes): 1 = same vote, 0.5 = one abstains, 0 = opposite."""
+    import gzip, tempfile
+    ua = {"User-Agent": "Mozilla/5.0 (compatible; myecons-bot)"}
+    try:
+        html = urllib.request.urlopen(urllib.request.Request(REC + "/files", headers=ua), timeout=120).read().decode("utf-8", "ignore")
+    except Exception as e:
+        print("UN Digital Library page not reached:", e); html = ""
+    links = sorted(set(re.findall(r'(?:https://digitallibrary\.un\.org)?/record/4060887/files/[^"\'?#\s<>]+\.csv', html)))
+    url = ("https://digitallibrary.un.org" + links[-1]) if links and links[-1].startswith("/") else (links[-1] if links else None)
+    if not url:
+        print("no UN DL csv link"); return None, None
+    print("UNGA voting file:", url)
+    try:
+        resp = urllib.request.urlopen(urllib.request.Request(url, headers={**ua, "Accept": "text/csv,*/*"}), timeout=900)
+        fd, tmp = tempfile.mkstemp(suffix=".csv")
+        with os.fdopen(fd, "wb") as fh:
+            while True:
+                b = resp.read(1 << 20)
+                if not b:
+                    break
+                fh.write(b)
+    except Exception as e:
+        print("download failed:", e); return None, None
+    head = open(tmp, "rb").read(300)
+    if head[:2] == b"\x1f\x8b":
+        with gzip.open(tmp, "rb") as g, open(tmp + ".u", "wb") as o:
+            o.write(g.read())
+        tmp = tmp + ".u"
+    if os.path.getsize(tmp) < 1_000_000 or b"<html" in open(tmp, "rb").read(300).lower():
+        print("not a csv"); return None, None
+    fh = open(tmp, encoding="utf-8-sig", errors="ignore", newline="")
+    rd = csv.DictReader(fh)
+    cols = {c.lower(): c for c in (rd.fieldnames or [])}
+    print("columns:", rd.fieldnames)
+    pick = lambda *names: next((cols[n] for n in names if n in cols), None)
+    c_iso, c_vote, c_date, c_res = pick("ms_code", "iso3", "country_code"), pick("ms_vote", "vote"), pick("date", "vote_date"), pick("undl_id", "resolution", "rcid")
+    if not all([c_iso, c_vote, c_date, c_res]):
+        print("unexpected columns"); return None, None
+    want = set(COW)
+    votes = defaultdict(dict)
+    for r in rd:
+        iso = (r[c_iso] or "").strip().upper()
+        if iso not in want:
+            continue
+        v = VOTE.get((r[c_vote] or "").strip().upper())
+        m = re.search(r"(19|20)\d\d", r[c_date] or "")
+        if v is None or not m or int(m.group(0)) < 2010:
+            continue
+        votes[(int(m.group(0)), r[c_res])][iso] = v
+    agree = defaultdict(list)
+    for (y, _), d in votes.items():
+        ks = sorted(d)
+        for i, a in enumerate(ks):
+            for b in ks[i + 1:]:
+                agree[(a, b, y)].append(1 - abs(d[a] - d[b]) / 2)
+    agree = {k: [float(np.mean(v))] for k, v in agree.items() if len(v) >= 5}
+    years = sorted({k[2] for k in agree})
+    print("UN DL agreement years", years[0], years[-1], len(agree), "dyad-years")
+    return agree, "UN Digital Library, General Assembly voting data (" + url.rsplit("/", 1)[-1] + ")"
+
+
 def main():
+    agree, src = undl_agreement()
+    if agree:
+        return build(agree, None, src)
+    main_dataverse()
+
+
+def main_dataverse():
     meta = json.loads(get(API + "/datasets/:persistentId/?persistentId=doi:10.7910/DVN/LEJUQZ", 120))
     v = meta["data"]["latestVersion"]
     lic = (v.get("license") or {}).get("name") or v.get("termsOfUse") or ""
@@ -97,25 +171,34 @@ def main():
             continue
         if a in ISO_OF and b in ISO_OF and y >= 2010:
             agree[(ISO_OF[a], ISO_OF[b], y)].append(g)
+    return build(agree, ip, "Bailey, Strezhnev and Voeten, United Nations General Assembly Voting Data, Harvard Dataverse (doi:10.7910/DVN/LEJUQZ), " + ip_f[-1][1])
+
+
+def build(agree, ip, source):
     isos = sorted(COW)
-    out = {"updated": date.today().isoformat(), "source": "Bailey, Strezhnev and Voeten, United Nations General Assembly Voting Data, Harvard Dataverse (doi:10.7910/DVN/LEJUQZ), " + ip_f[-1][1],
-           "years": [years[0], years[-1]], "rule": "Relative position p = (ideal point − China's) ÷ (US's − China's), averaged over the period; US-aligned p ≥ 2/3, China-aligned p ≤ 1/3, otherwise non-aligned.",
+    years = sorted({k[2] for k in agree})
+    A = lambda a, b, ys: [g for y in ys for g in agree.get((a, b, y), []) + agree.get((b, a, y), [])]
+    out = {"updated": date.today().isoformat(), "source": source,
+           "years": [years[0], years[-1]], "rule": "Position on the US–China axis from voting agreement: p = (agreement with the US − US–China agreement) ÷ [(agreement with the US − US–China agreement) + (agreement with China − US–China agreement)], over the period; the US scores 1 and China 0. US-aligned p ≥ 2/3, China-aligned p ≤ 1/3, otherwise non-aligned.",
            "assumed": {"HKG": "China-aligned (part of China; does not vote separately)", "TWN": "US-aligned (not a UN member; placed by assumption)"},
            "periods": {}}
     for lab, lo, hi in PERIODS:
         ys = [y for y in years if lo <= y <= hi]
         if not ys:
             continue
-        mean_ip = {c: np.mean([ip[c][y] for y in ys if y in ip[c]]) for c in isos if any(y in ip[c] for y in ys)}
-        us, cn = mean_ip["USA"], mean_ip["CHN"]
+        uc = np.mean(A("USA", "CHN", ys))
         rows = {}
-        for c, x in mean_ip.items():
-            p = (x - cn) / (us - cn)
-            ag_us = np.mean([g for y in ys for g in agree.get((c, "USA", y), []) + agree.get(("USA", c, y), [])] or [np.nan])
-            ag_cn = np.mean([g for y in ys for g in agree.get((c, "CHN", y), []) + agree.get(("CHN", c, y), [])] or [np.nan])
+        for c in isos:
+            ag_us = 1.0 if c == "USA" else (np.mean(A(c, "USA", ys)) if A(c, "USA", ys) else np.nan)
+            ag_cn = 1.0 if c == "CHN" else (np.mean(A(c, "CHN", ys)) if A(c, "CHN", ys) else np.nan)
+            if np.isnan(ag_us) or np.isnan(ag_cn):
+                continue
+            du, dc = max(ag_us - uc, 0), max(ag_cn - uc, 0)
+            p = du / (du + dc) if du + dc > 0 else 0.5
             bloc = "US-aligned" if p >= 2 / 3 else "China-aligned" if p <= 1 / 3 else "Non-aligned"
-            rows[c] = {"ideal": round(float(x), 3), "p": round(float(p), 3), "agree_usa": None if np.isnan(ag_us) else round(float(ag_us), 3),
-                       "agree_chn": None if np.isnan(ag_cn) else round(float(ag_cn), 3), "bloc": bloc}
+            x = np.mean([ip[c][y] for y in ys if y in ip.get(c, {})]) if ip and any(y in ip.get(c, {}) for y in ys) else None
+            rows[c] = {"ideal": None if x is None else round(float(x), 3), "p": round(float(p), 3), "agree_usa": round(float(ag_us), 3),
+                       "agree_chn": round(float(ag_cn), 3), "bloc": bloc}
         # cross-check: average-linkage clustering of the agreement matrix
         try:
             from scipy.cluster.hierarchy import linkage, fcluster
@@ -125,7 +208,7 @@ def main():
             for i, a in enumerate(ks):
                 for j, b in enumerate(ks):
                     if i != j:
-                        gs = [g for y in ys for g in agree.get((a, b, y), []) + agree.get((b, a, y), [])]
+                        gs = A(a, b, ys)
                         M[i, j] = np.mean(gs) if gs else 0.5
             D = 1 - (M + M.T) / 2
             np.fill_diagonal(D, 0)
