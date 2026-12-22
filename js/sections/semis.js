@@ -26,6 +26,7 @@ export default {
       <h2 class="h">Trading partners in the chain</h2><div id="flmap"></div><div class="grid" id="fl"></div>
       <h2 class="h">Supply-chain dynamics <small>what monthly co-movement says about how the chain is organised</small></h2><div id="dyn"></div>
       <h2 class="h">AI hardware through Malaysia <small>following AI chips, boards and servers by proxy</small></h2><div id="aih"></div>
+      <h2 class="h">Gravity: Malaysia in the world chip-trade network <small>what drives trade between economies, and where Malaysia stands out</small></h2><div id="grav"></div>
       <h2 class="h">The electrical and electronics industry in the economy</h2><div class="grid" id="io"></div>
       <h2 class="h">Exposure to Taiwan</h2><div class="grid" id="tw"></div>
       <h2 class="h">Policy: NIMP 2030 and the National Semiconductor Strategy</h2><div class="grid" id="pol"></div>
@@ -222,6 +223,7 @@ export default {
     }
     await dynamics(ctx, $("#dyn"));
     await aiHardware(ctx, $("#aih"));
+    await gravity(ctx, $("#grav"));
     if (meta) $("#src").textContent = `Technology trade, supply-chain flows, input–output and Taiwan-scenario analysis are by SEASC (seasc.org), synced to MyEcons on ${meta.synced}; lending data from Bank Negara Malaysia; industry census, patents, policy and risk analysis from Cassey Lee and Francis E. Hutchinson, "Malaysia's Semiconductor Industry: Performance, Pitfalls and Potential", Trends in Southeast Asia TRS16/26 (ISEAS, 2026).`;
   },
 };
@@ -424,5 +426,100 @@ async function aiHardware(ctx, host) {
   }
   const cav = document.createElement("p"); cav.className = "note";
   cav.innerHTML = `<b>What this can and cannot show.</b> These are proxies: every code used also carries non-AI goods, so growth over 2021 and rising unit values are evidence of AI hardware, not a count of it. Malaysia's own contribution in AI chip packaging cannot be separated, because chips enter and leave under the same code and much assembly and test work is done on consignment. Export-controlled chips cannot be told apart from others. Unit values depend on the units reported; mirror gaps also reflect timing, valuation and classification differences. References: Epoch AI, customs-based estimates of AI-chip trade (2025–26); WTO working paper ERSD-2026-09 on measuring AI-enabling goods.`;
+  host.appendChild(cav);
+}
+
+
+// ---- Gravity (MyEcons analysis of annual and monthly UN Comtrade data) ----
+async function gravity(ctx, host) {
+  const D = await ctx.analysis("gravity.json");
+  const intro = document.createElement("p"); intro.className = "lede";
+  intro.innerHTML = `The gravity model is the workhorse of trade analysis: trade between two economies rises with their size and falls with the distance and barriers between them. Estimated for about 50 economies that trade chips, stage by stage, it shows how much geography matters for each part of the chain, what trade agreements and the US–China conflict did to trade flows, which of Malaysia's links are stronger or weaker than geography alone predicts, and how Malaysia's weight as a supplier has moved against its rivals. Estimates follow the structural gravity approach of the WTO/UNCTAD <em>Advanced Guide to Trade Policy Analysis</em> (Yotov and others, 2016): PPML with exporter-year and importer-year fixed effects, and country-pair fixed effects for policy effects.`;
+  host.appendChild(intro);
+  if (!D || !D.covariates) {
+    const p = document.createElement("p"); p.className = "note";
+    p.textContent = "Estimates will appear after the first annual Comtrade download and estimation run.";
+    host.appendChild(p); return;
+  }
+  const ST = D.stages, SK = Object.keys(ST), NM = D.names;
+  const src = `MyEcons estimates from annual UN Comtrade data for ${D.economies} economies, ${D.years[0]}–${D.years[1]}. ${D.method}`;
+  const star = p => p < 0.01 ? "***" : p < 0.05 ? "**" : p < 0.1 ? "*" : "";
+  const pc = c => c ? `${c.pct > 0 ? "+" : ""}${ctx.fmt(c.pct)}%${star(c.p)}` : "–";
+  const cov = s => D.covariates[s]?.coef || {}, str = s => D.structural[s]?.coef || {};
+
+  // findings
+  const fx = [];
+  const dist = SK.map(s => [s, cov(s).ldist]).filter(([, c]) => c);
+  if (dist.length) { const lo = dist.slice().sort((a, b) => b[1].b - a[1].b)[0], hi = dist.slice().sort((a, b) => a[1].b - b[1].b)[0];
+    fx.push(["Geography", `Distance matters least for ${ST[lo[0]].toLowerCase()}, most for ${ST[hi[0]].toLowerCase()}`, `Distance elasticities: ${dist.map(([s, c]) => `${ST[s].toLowerCase()} ${ctx.fmt(c.b)}`).join("; ")}. A value of −0.5 means 10% more distance cuts trade by about 5%. High-value, light goods such as chips and chip-making tools mostly travel by air, so distance weighs less on them than on bulkier finished electronics.`]); }
+  const mu = SK.map(s => [s, str(s).to_usa_MYS]).filter(([, c]) => c);
+  if (mu.length) fx.push(["US–China conflict", `Malaysia's exports to the US after 2019: ${mu.map(([s, c]) => `${ST[s].toLowerCase()} ${pc(c)}`).join(", ")}`, `Change in Malaysia's exports to the US from 2019, beyond what Malaysia's overall export growth and the US's overall import growth explain (pair, exporter-year and importer-year fixed effects). * p < 0.1, ** p < 0.05, *** p < 0.01.`]);
+  const ec = SK.map(s => [s, str(s).export_controls]).filter(([s, c]) => c && (s === "equip" || s === "chips"));
+  if (ec.length) fx.push(["Export controls", `US, Japanese and Dutch exports to China from 2023: ${ec.map(([s, c]) => `${ST[s].toLowerCase()} ${pc(c)}`).join(", ")}`, `Relative to what these exporters' and China's overall trade would predict.`]);
+  const exS = D.excess?.chips?.find(x => x.role === "exports");
+  if (exS?.rows?.length) { const r = exS.rows.slice().sort((a, b) => b.ratio - a.ratio); fx.push(["Malaysia's links", `Strongest chip export link against the benchmark: ${r[0].partner} (${ctx.fmt(r[0].ratio)}× predicted)`, `Weakest among the main partners: ${r[r.length - 1].partner} (${ctx.fmt(r[r.length - 1].ratio)}×). Actual trade over the last three years divided by what distance, ties and the two economies' overall trade predict.`]); }
+  const kf = document.createElement("div"); kf.className = "findings";
+  kf.innerHTML = fx.map(([h, b, t]) => `<div class="card finding"><span class="kicker">${h}</span><h3>${b}</h3><p>${t}</p></div>`).join("");
+  host.appendChild(kf);
+
+  const g = document.createElement("div"); g.className = "grid"; host.appendChild(g);
+  // covariates table
+  const ROWS_A = [["ldist", "Distance (elasticity)"], ["contig", "Shared border"], ["comlang_off", "Common official language"], ["colony", "Colonial tie"], ["rcep", "RCEP"], ["cptpp", "CPTPP"], ["rta_new", "Other agreements since 2010"]];
+  const cA = ctx.card(g, { title: "What drives chip-chain trade", subtitle: "PPML gravity estimates by stage, exporter-year and importer-year fixed effects", wide: true, note: `Distance: elasticity (coefficient on log distance). Other rows: % difference in trade. Agreements are identified here partly from differences between country pairs; the next table uses within-pair changes only. Observations: ${SK.map(s => `${ST[s].toLowerCase()} ${D.covariates[s].n.toLocaleString("en-GB")}`).join(", ")}. * p < 0.1, ** p < 0.05, *** p < 0.01. ${src}` });
+  cA.querySelector(".plot").innerHTML = `<div class="scroll"><table><thead><tr><th></th>${SK.map(s => `<th>${ST[s]}</th>`).join("")}</tr></thead><tbody>${ROWS_A.map(([k, l]) => `<tr><td>${l}</td>${SK.map(s => { const c = cov(s)[k]; return `<td>${!c ? "–" : k === "ldist" ? `${ctx.fmt(c.b)}${star(c.p)} <span class="tu">(${ctx.fmt(c.se)})</span>` : pc(c)}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+  cA.querySelector(".btns").hidden = true;
+  // policy table
+  const ROWS_B = [["rcep", "RCEP in force"], ["cptpp", "CPTPP in force"], ["rta_new", "Other new agreements"], ["brexit", "UK–EU after Brexit"], ["chn_usa", "China → US, from 2019"], ["usa_chn", "US → China, from 2019"],
+    ...["MYS", "VNM", "THA", "TWN", "MEX", "IND", "SGP", "PHL", "KOR"].map(c => [`to_usa_${c}`, `${NM[c]} → US, from 2019`]),
+    ...["MYS", "VNM", "THA", "MEX"].map(c => [`from_chn_${c}`, `China → ${NM[c]}, from 2019`]), ["export_controls", "US, Japan, Netherlands → China, from 2023"], ["mys_permit", "Malaysia → China and Hong Kong, 2025"]];
+  const cB = ctx.card(g, { title: "Policies and shocks: effects on trade", subtitle: "% change in trade, PPML with exporter-year, importer-year and country-pair fixed effects", wide: true, note: `Each row compares a pair's trade after the event with before, beyond the exporter's and the importer's overall trade in that year. "→ US, from 2019" rows measure whether an economy gained in the US market after the US tariffs on China, relative to its other markets and to the US's other suppliers: a positive value is consistent with trade diversion ("connector" economies). "China → X" rows test whether Chinese inputs into connectors rose at the same time. The 2025 Malaysia row covers one year only. Very large percentages (several hundred or more) reflect small starting values, for example India's chip exports to the US. * p < 0.1, ** p < 0.05, *** p < 0.01. ${src}` });
+  const shade = c => { if (!c || c.p >= 0.1) return ""; const a = Math.min(60, Math.round(Math.abs(Math.log1p(c.pct / 100)) * 60)); return ` style="background:color-mix(in srgb, ${c.pct > 0 ? "var(--s1)" : "var(--s2)"} ${a}%, transparent)"`; };
+  cB.querySelector(".plot").innerHTML = `<div class="scroll"><table class="matrix"><thead><tr><th></th>${SK.map(s => `<th>${ST[s]}</th>`).join("")}</tr></thead><tbody>${ROWS_B.map(([k, l]) => `<tr><td>${l}</td>${SK.map(s => { const c = str(s)[k]; return `<td class="mx"${shade(c)}>${pc(c)}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+  cB.querySelector(".btns").hidden = true;
+  // connectors chart
+  const cC = ctx.card(g, { title: "Who gained in the US market after 2019?", subtitle: "% change in exports to the US from 2019, by stage", note: `Bars with no star are not significantly different from zero at 10%. ${src}` });
+  const ctlC = document.createElement("div"); ctlC.className = "controls";
+  ctlC.innerHTML = `<label>Stage <select>${SK.map(s => `<option value="${s}" ${s === "chips" ? "selected" : ""}>${ST[s]}</option>`).join("")}</select></label>`;
+  cC.querySelector(".plot").before(ctlC);
+  const drawC = s => { cC.querySelector(".plot").innerHTML = "";
+    ctx.barChart(cC, ["MYS", "VNM", "THA", "TWN", "MEX", "IND", "SGP", "PHL", "KOR"].map(c => [c, str(s)[`to_usa_${c}`]]).filter(([, v]) => v).map(([c, v]) => ({ name: `${NM[c]}${star(v.p) ? " " + star(v.p) : ""}`, value: v.pct, highlight: c === "MYS", extra: `<div>Coefficient ${ctx.fmt(v.b)} (s.e. ${ctx.fmt(v.se)}), p = ${ctx.fmt(v.p)}</div>` })), { unit: "% change", file: "connectors_" + s }); };
+  ctlC.querySelector("select").onchange = e => drawC(e.target.value); drawC("chips");
+  // excess links
+  if (D.excess) {
+    const cE = ctx.card(g, { title: "Malaysia's links against the gravity benchmark", subtitle: "actual trade ÷ trade predicted by the gravity model, last three years (1 = as predicted)", note: `Prediction from the model with exporter-year and importer-year fixed effects, distance, shared border, language, colonial ties and agreements. Above 1: Malaysia trades more with the partner than geography and the two economies' overall trade would suggest, often the mark of multinational production networks. Malaysia's 15 largest partners in each stage. ${src}` });
+    const ctl = document.createElement("div"); ctl.className = "controls";
+    ctl.innerHTML = `<label>Stage <select class="s">${SK.map(s => `<option value="${s}" ${s === "chips" ? "selected" : ""}>${ST[s]}</option>`).join("")}</select></label> <label>Flow <select class="f"><option value="exports">Malaysia's exports</option><option value="imports">Malaysia's imports</option></select></label>`;
+    cE.querySelector(".plot").before(ctl);
+    const drawE = () => { const s = ctl.querySelector(".s").value, f = ctl.querySelector(".f").value, x = (D.excess[s] || []).find(z => z.role === f);
+      cE.querySelector(".plot").innerHTML = ""; if (!x) return;
+      ctx.barChart(cE, x.rows.map(r => ({ name: r.partner, value: r.ratio })).sort((a, b) => b.value - a.value), { unit: "× predicted", sort: false, file: `malaysia_vs_gravity_${s}_${f}` }); };
+    ctl.querySelectorAll("select").forEach(e => e.onchange = drawE); drawE();
+  }
+  // hubs
+  if (D.hubs && Object.keys(D.hubs).length) {
+    const cH = ctx.card(g, { title: "Supplier weight, net of geography", subtitle: "exporter-year fixed effects as % of the sample total, by year", note: `The exporter-year fixed effect measures an economy's export capacity in a stage after allowing for distance, ties and each market's demand. Shown as a share of the sum across the ~50 economies in each year; the selected economies are shown. ${src}` });
+    const ctl = document.createElement("div"); ctl.className = "controls";
+    ctl.innerHTML = `<label>Stage <select>${SK.filter(s => D.hubs[s]).map(s => `<option value="${s}" ${s === "chips" ? "selected" : ""}>${ST[s]}</option>`).join("")}</select></label>`;
+    cH.querySelector(".plot").before(ctl);
+    const keep = ["MYS", "SGP", "THA", "VNM", "PHL", "CHN", "TWN", "KOR"];
+    const drawH = s => { cH.querySelector(".plot").innerHTML = ""; cH.querySelectorAll(".legend").forEach(e => e.remove());
+      ctx.lineChart(cH, D.hubs[s].filter(h => keep.includes(h.iso)).map(h => ({ name: h.name, points: h.points.map(([y, v]) => ({ x: y, label: String(y), value: v })) })), { unit: "% of sample", file: "hubs_" + s }); };
+    ctl.querySelector("select").onchange = e => drawH(e.target.value); drawH(D.hubs.chips ? "chips" : Object.keys(D.hubs)[0]);
+  }
+  // event study
+  if (D.event) {
+    for (const [flow, title] of [["exports", "Malaysia's exports by destination"], ["imports", "Malaysia's imports by source"]]) {
+      const E = D.event[flow]; if (!E) continue;
+      const c = ctx.card(g, { title: `Event study: ${title}`, subtitle: `% difference from ${D.event.base}, beyond what is common to all partners in each month`, note: `${D.event.note} Converted to % (exp(b) − 1). 95% intervals are in the table view. Markers: US tariffs on China (2018), US export controls (Oct 2022), Malaysia's permit rule (July 2025). MyEcons estimates from monthly UN Comtrade data.` });
+      ctx.lineChart(c, Object.entries(E).map(([gname, pts]) => ({ name: gname, points: pts.map(([y, b]) => ({ x: y, label: String(y), value: Math.round(1000 * (Math.exp(b) - 1)) / 10 })) })), { unit: "% vs " + D.event.base, file: "event_" + flow,
+        events: [{ x: 2018.5, title: "US tariffs on China" }, { x: 2022.8, title: "US export controls" }, { x: 2025.5, title: "Malaysia's AI-chip permit rule" }] });
+      const rows = Object.entries(E).flatMap(([gname, pts]) => pts.map(([y, b, se]) => [gname, y, Math.round(1000 * (Math.exp(b) - 1)) / 10, Math.round(1000 * (Math.exp(b - 1.96 * se) - 1)) / 10, Math.round(1000 * (Math.exp(b + 1.96 * se) - 1)) / 10]));
+      const wrap = c.querySelector(".tablewrap"), plot = c.querySelector(".plot");
+      c.querySelector(".btn-table").onclick = e => { const on = wrap.hidden; wrap.hidden = !on; plot.hidden = on; e.target.textContent = on ? "Chart" : "Table";
+        if (on) wrap.innerHTML = `<table><thead><tr><th>Group</th><th>Year</th><th>% vs ${D.event.base}</th><th>95% low</th><th>95% high</th></tr></thead><tbody>${rows.map(r => `<tr>${r.map(v => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table>`; };
+    }
+  }
+  const cav = document.createElement("p"); cav.className = "note";
+  cav.innerHTML = `<b>Caveats.</b> Trade in parts follows where production happens rather than final demand, so standard gravity fits value-chain trade imperfectly (Baldwin and Taglioni's "gravity chains" point); the exporter-year and importer-year fixed effects absorb much of this. Most chips are tariff-free under the WTO Information Technology Agreement, so agreement effects work through rules of origin, services and investment rather than tariffs. Re-exports through Singapore and Hong Kong, consignment processing and memory price swings affect values. Comtrade has no within-country trade for these products, so policies that affect all partners alike are not identified. Taiwan's imports are taken from its partners' export reports.`;
   host.appendChild(cav);
 }
