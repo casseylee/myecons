@@ -33,8 +33,18 @@ API = "https://dataverse.harvard.edu/api"
 UA = {"User-Agent": "myecons-bot"}
 
 
+def get(url, timeout=900):
+    import time
+    for attempt in range(6):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+        except Exception as e:
+            print(f"  {e}; retry {attempt + 1}"); time.sleep(20 * (attempt + 1))
+    sys.exit("Dataverse not reachable.")
+
+
 def fetch(fid):
-    raw = urllib.request.urlopen(urllib.request.Request(f"{API}/access/datafile/{fid}?format=original", headers=UA), timeout=900).read()
+    raw = get(f"{API}/access/datafile/{fid}?format=original")
     if raw[:2] == b"\x1f\x8b":
         import gzip; raw = gzip.decompress(raw)
     txt = raw.decode("utf-8", "ignore")
@@ -44,7 +54,7 @@ def fetch(fid):
 
 
 def main():
-    meta = json.load(urllib.request.urlopen(urllib.request.Request(API + "/datasets/:persistentId/?persistentId=doi:10.7910/DVN/LEJUQZ", headers=UA), timeout=120))
+    meta = json.loads(get(API + "/datasets/:persistentId/?persistentId=doi:10.7910/DVN/LEJUQZ", 120))
     v = meta["data"]["latestVersion"]
     lic = (v.get("license") or {}).get("name") or v.get("termsOfUse") or ""
     print("Dataverse version", v.get("versionNumber"), v.get("releaseTime"), "licence:", lic)
