@@ -3,6 +3,7 @@ import { card, lineChart, barChart, stackedBars, heatmap, scatter, groupedBars, 
 
 import home from "./sections/home.js";
 import profiles from "./sections/profiles.js";
+import constituencies from "./sections/constituencies.js";
 import longrun from "./sections/longrun.js";
 import growth from "./sections/growth.js";
 import distribution from "./sections/distribution.js";
@@ -16,7 +17,7 @@ import research from "./sections/research.js";
 import methods from "./sections/methods.js";
 import download from "./sections/download.js";
 
-const SECTIONS = [home, profiles, longrun, growth, distribution, linkages, semis, macro, finance, shocks, current, research, methods, download];
+const SECTIONS = [home, profiles, constituencies, longrun, growth, distribution, linkages, semis, macro, finance, shocks, current, research, methods, download];
 export const GEO_NAMES = { MYS: "Malaysia", THA: "Thailand", IDN: "Indonesia", PHL: "Philippines", VNM: "Vietnam", SGP: "Singapore", KOR: "Korea", CHN: "China" };
 
 function xOf(period, freq) {
@@ -29,6 +30,7 @@ function xOf(period, freq) {
 function parseCSV(text) {
   const lines = text.trim().split(/\r?\n/), head = lines.shift().split(",");
   return lines.map(l => {
+    if (!l.includes('"')) { const v = l.split(","); return Object.fromEntries(head.map((h, i) => [h, v[i]])); }
     // geo may contain commas only if quoted
     const out = []; let cur = "", q = false;
     for (const ch of l) { if (ch === '"') q = !q; else if (ch === "," && !q) { out.push(cur); cur = ""; } else cur += ch; }
@@ -41,6 +43,17 @@ async function getJSON(path, fallback) {
   try { const r = await fetch(path, { cache: "no-cache" }); if (!r.ok) throw 0; return await r.json(); } catch { return fallback; }
 }
 
+// Adds long-format rows (geo,indicator,freq,period,value) to the series map.
+function addSeries(byKey, csv) {
+  const added = new Map();
+  if (csv) for (const r of parseCSV(csv)) {
+    const k = r.indicator + "|" + r.geo;
+    if (!added.has(k)) added.set(k, []);
+    added.get(k).push({ x: xOf(r.period, r.freq), label: r.period, value: +r.value });
+  }
+  for (const [k, arr] of added) byKey.set(k, arr.sort((a, b) => a.x - b.x));
+}
+
 async function load() {
   const [cat, meta, events, geo, csv] = await Promise.all([
     getJSON("data/indicators.json", { indicators: [], comparators: [] }),
@@ -50,12 +63,7 @@ async function load() {
     fetch("data/series.csv", { cache: "no-cache" }).then(r => r.ok ? r.text() : "").catch(() => ""),
   ]);
   const byKey = new Map();
-  if (csv) for (const r of parseCSV(csv)) {
-    const k = r.indicator + "|" + r.geo;
-    if (!byKey.has(k)) byKey.set(k, []);
-    byKey.get(k).push({ x: xOf(r.period, r.freq), label: r.period, value: +r.value });
-  }
-  for (const arr of byKey.values()) arr.sort((a, b) => a.x - b.x);
+  addSeries(byKey, csv);
   const ind = Object.fromEntries(cat.indicators.map(s => [s.id, s]));
   return { cat, ind, meta, events, geo, byKey };
 }
@@ -69,7 +77,7 @@ export function makeCtx(D) {
     bands: () => D.events.eras || [],
     eventMarks: () => (D.events.events || []).map(e => ({ x: +e.date.slice(0, 4) + (+e.date.slice(5, 7) - 1) / 12, title: `${e.date.slice(0, 7)} · ${e.title}` })),
     sourceNote: ids => {
-      const src = [...new Set(ids.map(i => D.ind[i]?.source).filter(Boolean))].map(s => s === "DOSM" ? "DOSM (OpenDOSM)" : s === "WDI" ? "World Bank WDI" : s === "BNM" ? "Bank Negara Malaysia" : s === "MyEcons" ? "MyEcons analysis of DOSM data" : s);
+      const src = [...new Set(ids.map(i => D.ind[i]?.source).filter(Boolean))].map(s => s === "DOSM" ? "DOSM (OpenDOSM)" : s === "WDI" ? "World Bank WDI" : s === "BNM" ? "Bank Negara Malaysia" : s === "MOE" ? "Ministry of Education (data.gov.my)" : s === "PDRM" ? "Royal Malaysia Police and DOSM (data.gov.my)" : s === "DOA" ? "Department of Agriculture and DOSM (data.gov.my)" : s === "MyEcons" ? "MyEcons analysis of " + ([...new Set(ids.map(i => D.ind[i]).filter(i => i?.source === "MyEcons").map(i => i.basis || "DOSM data"))].join(" and ")) : s);
       return src.length ? "Source: " + src.join("; ") : "";
     },
     // A line chart card for one indicator across geographies, or several indicators for one geography.
@@ -100,6 +108,14 @@ export function makeCtx(D) {
       return c;
     },
     card, lineChart, barChart, stackedBars, heatmap, scatter, groupedBars, chainFlow, empty, fmt,
+    // District ("district") or constituency ("parlimen") series: loaded on demand, then available through get/latest.
+    local: (() => {
+      const cache = {};
+      return level => cache[level] || (cache[level] = fetch(`data/local_${level}_series.csv`, { cache: "no-cache" })
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(t => { addSeries(D.byKey, t); return true; })
+        .catch(() => { delete cache[level]; return false; }));
+    })(),
     manual: f => fetch("data/manual/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     analysis: f => fetch("data/analysis/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     // Results synced from SEASC (data/seasc/); loaded on demand and cached.
@@ -136,7 +152,7 @@ async function main() {
     main.innerHTML = "";
     document.title = (sec.id === "home" ? "" : sec.title + " · ") + "MyEcons: Malaysia Economic Observatory";
     sec.render(main, ctx, rest.map(decodeURIComponent));
-    if (!rest.length) window.scrollTo(0, 0);
+    if (!rest.length || sec.id === "profiles" || sec.id === "constituencies") window.scrollTo(0, 0);
   };
   addEventListener("hashchange", route);
   route();

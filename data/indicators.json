@@ -1159,22 +1159,13 @@
    "source": "DOSM",
    "dataset": "population_state",
    "filter": {
-    "age": [
-     "overall",
-     "overall_age"
-    ],
-    "sex": [
-     "both",
-     "overall",
-     "overall_sex"
-    ],
-    "ethnicity": [
-     "overall",
-     "overall_ethnicity"
-    ]
+    "sex": "both",
+    "age": "overall",
+    "ethnicity": "overall"
    },
    "value": "population",
-   "geo_col": "state"
+   "geo_col": "state",
+   "url": "https://storage.dosm.gov.my/population/population_state.csv"
   },
   {
    "id": "gdp_state_real_agr",
@@ -1583,6 +1574,1364 @@
    "freq": "M",
    "section": "semis",
    "source": "BNM"
+  },
+  {
+   "id": "pop65_state",
+   "label": "Population aged 65 and over by state",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "population_state",
+   "url": "https://storage.dosm.gov.my/population/population_state.csv",
+   "filter": {
+    "sex": "both",
+    "age": [
+     "65-69",
+     "70-74",
+     "75-79",
+     "80-84",
+     "80+",
+     "85+",
+     "70+"
+    ],
+    "ethnicity": "overall"
+   },
+   "value": "population",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "lfs_u_state_a",
+   "label": "Unemployment rate by state",
+   "unit": "% of labour force",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "lfs_state_sex",
+   "url": "https://storage.dosm.gov.my/labour/lfs_state_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "u_rate",
+   "geo_col": "state",
+   "max": 100
+  },
+  {
+   "id": "lfs_p_state_a",
+   "label": "Labour force participation rate by state",
+   "unit": "% of population aged 15 to 64",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "lfs_state_sex",
+   "url": "https://storage.dosm.gov.my/labour/lfs_state_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "p_rate",
+   "geo_col": "state",
+   "max": 100
+  },
+  {
+   "id": "lfs_emp_state_a",
+   "label": "Employed persons by state",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "lfs_state_sex",
+   "url": "https://storage.dosm.gov.my/labour/lfs_state_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "lf_employed",
+   "geo_col": "state"
+  },
+  {
+   "id": "births_state",
+   "label": "Live births by state",
+   "unit": "births",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "births_annual_state",
+   "url": "https://storage.dosm.gov.my/demography/birth_state.csv",
+   "value": "abs",
+   "geo_col": "state"
+  },
+  {
+   "id": "birth_rate_state",
+   "label": "Birth rate by state",
+   "unit": "births per 1,000 people",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "births_annual_state",
+   "url": "https://storage.dosm.gov.my/demography/birth_state.csv",
+   "value": "rate",
+   "geo_col": "state"
+  },
+  {
+   "id": "deaths_state",
+   "label": "Deaths by state",
+   "unit": "deaths",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "deaths_state",
+   "url": "https://storage.dosm.gov.my/demography/death_state.csv",
+   "value": "abs",
+   "geo_col": "state"
+  },
+  {
+   "id": "death_rate_state",
+   "label": "Death rate by state",
+   "unit": "deaths per 1,000 people",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "deaths_state",
+   "url": "https://storage.dosm.gov.my/demography/death_state.csv",
+   "value": "rate",
+   "geo_col": "state"
+  },
+  {
+   "id": "life_exp_state",
+   "label": "Life expectancy at birth by state",
+   "unit": "years",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "life_expectancy_state",
+   "url": "https://storage.dosm.gov.my/demography/life_expectancy_state.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "life_expectancy",
+   "geo_col": "state"
+  },
+  {
+   "id": "water_state",
+   "label": "Households with piped water by state",
+   "unit": "% of households",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hh_access_amenities",
+   "url": "https://storage.dosm.gov.my/hies/hh_access_amenities.csv",
+   "filter": {
+    "district": [
+     "All Districts",
+     "Perlis",
+     "W.P. Kuala Lumpur",
+     "W.P. Labuan",
+     "W.P. Putrajaya"
+    ]
+   },
+   "value": "piped_water",
+   "geo_col": "state"
+  },
+  {
+   "id": "water_district",
+   "label": "Households with piped water by district",
+   "unit": "% of households",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hh_access_amenities",
+   "url": "https://storage.dosm.gov.my/hies/hh_access_amenities.csv",
+   "value": "piped_water",
+   "geo_col": "district"
+  },
+  {
+   "id": "schools_pri_state",
+   "label": "Government primary schools by state",
+   "unit": "schools",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "schools_district",
+   "url": "https://storage.data.gov.my/education/schools_district.csv",
+   "filter": {
+    "district": "All Districts",
+    "stage": "primary"
+   },
+   "value": "schools",
+   "geo_col": "state",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "schools_sec_state",
+   "label": "Government secondary schools by state",
+   "unit": "schools",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "schools_district",
+   "url": "https://storage.data.gov.my/education/schools_district.csv",
+   "filter": {
+    "district": "All Districts",
+    "stage": "secondary"
+   },
+   "value": "schools",
+   "geo_col": "state",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "schools_pri_district",
+   "label": "Government primary schools by education district",
+   "unit": "schools",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "schools_district",
+   "url": "https://storage.data.gov.my/education/schools_district.csv",
+   "filter": {
+    "stage": "primary"
+   },
+   "value": "schools",
+   "geo_col": "district",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "schools_sec_district",
+   "label": "Government secondary schools by education district",
+   "unit": "schools",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "schools_district",
+   "url": "https://storage.data.gov.my/education/schools_district.csv",
+   "filter": {
+    "stage": "secondary"
+   },
+   "value": "schools",
+   "geo_col": "district",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "teachers_state",
+   "label": "Teachers in government schools by state",
+   "unit": "teachers",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "teachers_district",
+   "url": "https://storage.data.gov.my/education/teachers_district.csv",
+   "filter": {
+    "district": "All Districts",
+    "sex": "both"
+   },
+   "value": "teachers",
+   "geo_col": "state",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "teachers_district",
+   "label": "Teachers in government schools by education district",
+   "unit": "teachers",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "teachers_district",
+   "url": "https://storage.data.gov.my/education/teachers_district.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "teachers",
+   "geo_col": "district",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "students_state",
+   "label": "Pupils in government schools by state",
+   "unit": "pupils",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "enrolment_school_district",
+   "url": "https://storage.data.gov.my/education/enrolment_school_district.csv",
+   "filter": {
+    "district": "All Districts",
+    "sex": "both"
+   },
+   "value": "students",
+   "geo_col": "state",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "students_district",
+   "label": "Pupils in government schools by education district",
+   "unit": "pupils",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "enrolment_school_district",
+   "url": "https://storage.data.gov.my/education/enrolment_school_district.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "students",
+   "geo_col": "district",
+   "agg": "sum",
+   "drop_zero": true
+  },
+  {
+   "id": "completion_primary_state",
+   "label": "Primary school completion rate by state",
+   "unit": "% of starting cohort",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "completion_school_state",
+   "url": "https://storage.data.gov.my/education/completion_school_state.csv",
+   "filter": {
+    "stage": "primary",
+    "sex": "both"
+   },
+   "value": "completion",
+   "geo_col": "state"
+  },
+  {
+   "id": "completion_secondary_lower_state",
+   "label": "Lower secondary school completion rate by state",
+   "unit": "% of starting cohort",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "completion_school_state",
+   "url": "https://storage.data.gov.my/education/completion_school_state.csv",
+   "filter": {
+    "stage": "secondary_lower",
+    "sex": "both"
+   },
+   "value": "completion",
+   "geo_col": "state"
+  },
+  {
+   "id": "completion_secondary_upper_state",
+   "label": "Upper secondary school completion rate by state",
+   "unit": "% of starting cohort",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "completion_school_state",
+   "url": "https://storage.data.gov.my/education/completion_school_state.csv",
+   "filter": {
+    "stage": "secondary_upper",
+    "sex": "both"
+   },
+   "value": "completion",
+   "geo_col": "state"
+  },
+  {
+   "id": "crime_state",
+   "label": "Recorded crimes by state",
+   "unit": "crimes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "PDRM",
+   "dataset": "crime_district",
+   "url": "https://storage.data.gov.my/publicsafety/crime_district.csv",
+   "filter": {
+    "district": "All",
+    "type": "all"
+   },
+   "value": "crimes",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crime_assault_state",
+   "label": "Violent crimes by state",
+   "unit": "crimes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "PDRM",
+   "dataset": "crime_district",
+   "url": "https://storage.data.gov.my/publicsafety/crime_district.csv",
+   "filter": {
+    "district": "All",
+    "type": "all",
+    "category": "assault"
+   },
+   "value": "crimes",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crime_property_state",
+   "label": "Property crimes by state",
+   "unit": "crimes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "PDRM",
+   "dataset": "crime_district",
+   "url": "https://storage.data.gov.my/publicsafety/crime_district.csv",
+   "filter": {
+    "district": "All",
+    "type": "all",
+    "category": "property"
+   },
+   "value": "crimes",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crime_district",
+   "label": "Recorded crimes by police district",
+   "unit": "crimes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "PDRM",
+   "dataset": "crime_district",
+   "url": "https://storage.data.gov.my/publicsafety/crime_district.csv",
+   "filter": {
+    "type": "all"
+   },
+   "value": "crimes",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crime_assault_district",
+   "label": "Violent crimes by police district",
+   "unit": "crimes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "PDRM",
+   "dataset": "crime_district",
+   "url": "https://storage.data.gov.my/publicsafety/crime_district.csv",
+   "filter": {
+    "type": "all",
+    "category": "assault"
+   },
+   "value": "crimes",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crime_property_district",
+   "label": "Property crimes by police district",
+   "unit": "crimes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "PDRM",
+   "dataset": "crime_district",
+   "url": "https://storage.data.gov.my/publicsafety/crime_district.csv",
+   "filter": {
+    "type": "all",
+    "category": "property"
+   },
+   "value": "crimes",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_state",
+   "label": "Crop area by state (excluding paddy, flowers, oil palm and rubber)",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": [
+     "cash_crops",
+     "fruits",
+     "herbs",
+     "industrial_crops",
+     "spices",
+     "vegetables"
+    ]
+   },
+   "value": "planted_area",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_cash_state",
+   "label": "Cash crops: planted area by state",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "cash_crops"
+   },
+   "value": "planted_area",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_fruit_state",
+   "label": "Fruit: planted area by state",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "fruits"
+   },
+   "value": "planted_area",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_industrial_state",
+   "label": "Industrial crops: planted area by state",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "industrial_crops"
+   },
+   "value": "planted_area",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_veg_state",
+   "label": "Vegetables: planted area by state",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "vegetables"
+   },
+   "value": "planted_area",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_paddy_state",
+   "label": "Paddy: planted area by state",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "paddy"
+   },
+   "value": "planted_area",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_cash_state",
+   "label": "Cash crops: production by state",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "cash_crops"
+   },
+   "value": "production",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_fruit_state",
+   "label": "Fruit: production by state",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "fruits"
+   },
+   "value": "production",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_industrial_state",
+   "label": "Industrial crops: production by state",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "industrial_crops"
+   },
+   "value": "production",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_veg_state",
+   "label": "Vegetables: production by state",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "vegetables"
+   },
+   "value": "production",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_paddy_state",
+   "label": "Paddy: production by state",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_state",
+   "url": "https://storage.data.gov.my/agriculture/crops_state.csv",
+   "filter": {
+    "crop_type": "paddy"
+   },
+   "value": "production",
+   "geo_col": "state",
+   "agg": "sum"
+  },
+  {
+   "id": "pop_district",
+   "label": "Population by district",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "population_district",
+   "url": "https://storage.dosm.gov.my/population/population_district.csv",
+   "filter": {
+    "sex": "both",
+    "age": "overall",
+    "ethnicity": "overall"
+   },
+   "value": "population",
+   "geo_col": "district"
+  },
+  {
+   "id": "pop65_district",
+   "label": "Population aged 65 and over by district",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "population_district",
+   "url": "https://storage.dosm.gov.my/population/population_district.csv",
+   "filter": {
+    "sex": "both",
+    "age": [
+     "65-69",
+     "70-74",
+     "75-79",
+     "80-84",
+     "80+",
+     "85+",
+     "70+"
+    ],
+    "ethnicity": "overall"
+   },
+   "value": "population",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "lfs_u_district",
+   "label": "Unemployment rate by district",
+   "unit": "% of labour force",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "lfs_district",
+   "url": "https://storage.dosm.gov.my/labour/lfs_district.csv",
+   "value": "u_rate",
+   "geo_col": "district",
+   "max": 100
+  },
+  {
+   "id": "lfs_p_district",
+   "label": "Labour force participation rate by district",
+   "unit": "% of population aged 15 to 64",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "lfs_district",
+   "url": "https://storage.dosm.gov.my/labour/lfs_district.csv",
+   "value": "p_rate",
+   "geo_col": "district",
+   "max": 100
+  },
+  {
+   "id": "lfs_emp_district",
+   "label": "Employed persons by district",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "lfs_district",
+   "url": "https://storage.dosm.gov.my/labour/lfs_district.csv",
+   "value": "lf_employed",
+   "geo_col": "district"
+  },
+  {
+   "id": "births_district",
+   "label": "Live births by district",
+   "unit": "births",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "births_district_sex",
+   "url": "https://storage.dosm.gov.my/demography/birth_district_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "abs",
+   "geo_col": "district"
+  },
+  {
+   "id": "birth_rate_district",
+   "label": "Birth rate by district",
+   "unit": "births per 1,000 people",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "births_district_sex",
+   "url": "https://storage.dosm.gov.my/demography/birth_district_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "rate",
+   "geo_col": "district"
+  },
+  {
+   "id": "deaths_district",
+   "label": "Deaths by district",
+   "unit": "deaths",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "deaths_district_sex",
+   "url": "https://storage.dosm.gov.my/demography/death_district_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "abs",
+   "geo_col": "district"
+  },
+  {
+   "id": "death_rate_district",
+   "label": "Death rate by district",
+   "unit": "deaths per 1,000 people",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "deaths_district_sex",
+   "url": "https://storage.dosm.gov.my/demography/death_district_sex.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "rate",
+   "geo_col": "district"
+  },
+  {
+   "id": "life_exp_district",
+   "label": "Life expectancy at birth by district",
+   "unit": "years",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "life_expectancy_district",
+   "url": "https://storage.dosm.gov.my/demography/life_expectancy_district.csv",
+   "filter": {
+    "sex": "both"
+   },
+   "value": "life_expectancy",
+   "geo_col": "district"
+  },
+  {
+   "id": "completion_primary_district",
+   "label": "Primary school completion rate by education district",
+   "unit": "% of starting cohort",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "completion_school_district",
+   "url": "https://storage.data.gov.my/education/completion_school_district.csv",
+   "filter": {
+    "stage": "primary"
+   },
+   "value": "completion",
+   "geo_col": "district"
+  },
+  {
+   "id": "completion_secondary_lower_district",
+   "label": "Lower secondary school completion rate by education district",
+   "unit": "% of starting cohort",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "completion_school_district",
+   "url": "https://storage.data.gov.my/education/completion_school_district.csv",
+   "filter": {
+    "stage": "secondary_lower"
+   },
+   "value": "completion",
+   "geo_col": "district"
+  },
+  {
+   "id": "completion_secondary_upper_district",
+   "label": "Upper secondary school completion rate by education district",
+   "unit": "% of starting cohort",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MOE",
+   "dataset": "completion_school_district",
+   "url": "https://storage.data.gov.my/education/completion_school_district.csv",
+   "filter": {
+    "stage": "secondary_upper"
+   },
+   "value": "completion",
+   "geo_col": "district"
+  },
+  {
+   "id": "crop_area_district",
+   "label": "Crop area by district (excluding paddy, flowers, oil palm and rubber)",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_area",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_area.csv",
+   "filter": {
+    "crop_type": [
+     "cash_crops",
+     "fruit",
+     "herbs",
+     "industrial_crops",
+     "spices",
+     "vegetables"
+    ]
+   },
+   "value": "planted_area",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_cash_district",
+   "label": "Cash crops: planted area by district",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_area",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_area.csv",
+   "filter": {
+    "crop_type": "cash_crops"
+   },
+   "value": "planted_area",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_fruit_district",
+   "label": "Fruit: planted area by district",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_area",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_area.csv",
+   "filter": {
+    "crop_type": "fruit"
+   },
+   "value": "planted_area",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_industrial_district",
+   "label": "Industrial crops: planted area by district",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_area",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_area.csv",
+   "filter": {
+    "crop_type": "industrial_crops"
+   },
+   "value": "planted_area",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_area_veg_district",
+   "label": "Vegetables: planted area by district",
+   "unit": "hectares",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_area",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_area.csv",
+   "filter": {
+    "crop_type": "vegetables"
+   },
+   "value": "planted_area",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_cash_district",
+   "label": "Cash crops: production by district",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_production",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_production.csv",
+   "filter": {
+    "crop_type": "cash_crops"
+   },
+   "value": "production",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_fruit_district",
+   "label": "Fruit: production by district",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_production",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_production.csv",
+   "filter": {
+    "crop_type": "fruit"
+   },
+   "value": "production",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_industrial_district",
+   "label": "Industrial crops: production by district",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_production",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_production.csv",
+   "filter": {
+    "crop_type": "industrial_crops"
+   },
+   "value": "production",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "crop_prod_veg_district",
+   "label": "Vegetables: production by district",
+   "unit": "tonnes",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOA",
+   "dataset": "crops_district_production",
+   "url": "https://storage.data.gov.my/agriculture/crops_district_production.csv",
+   "filter": {
+    "crop_type": "vegetables"
+   },
+   "value": "production",
+   "geo_col": "district",
+   "agg": "sum"
+  },
+  {
+   "id": "gdp_district",
+   "label": "Real GDP by district",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_district_real_supply",
+   "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+   "filter": {
+    "series": "abs",
+    "sector": "p0"
+   },
+   "value": "value",
+   "geo_col": "district"
+  },
+  {
+   "id": "gdp_district_agr",
+   "label": "Real GDP by district: agriculture",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_district_real_supply",
+   "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+   "filter": {
+    "series": "abs",
+    "sector": "p1"
+   },
+   "value": "value",
+   "geo_col": "district"
+  },
+  {
+   "id": "gdp_district_min",
+   "label": "Real GDP by district: mining and quarrying",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_district_real_supply",
+   "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+   "filter": {
+    "series": "abs",
+    "sector": "p2"
+   },
+   "value": "value",
+   "geo_col": "district"
+  },
+  {
+   "id": "gdp_district_mfg",
+   "label": "Real GDP by district: manufacturing",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_district_real_supply",
+   "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+   "filter": {
+    "series": "abs",
+    "sector": "p3"
+   },
+   "value": "value",
+   "geo_col": "district"
+  },
+  {
+   "id": "gdp_district_con",
+   "label": "Real GDP by district: construction",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_district_real_supply",
+   "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+   "filter": {
+    "series": "abs",
+    "sector": "p4"
+   },
+   "value": "value",
+   "geo_col": "district"
+  },
+  {
+   "id": "gdp_district_srv",
+   "label": "Real GDP by district: services",
+   "unit": "RM million, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "gdp_district_real_supply",
+   "url": "https://storage.dosm.gov.my/gdp/gdp_district_real_supply.csv",
+   "filter": {
+    "series": "abs",
+    "sector": "p5"
+   },
+   "value": "value",
+   "geo_col": "district"
+  },
+  {
+   "id": "hh_exp_mean_district",
+   "label": "Mean monthly household spending by district",
+   "unit": "RM",
+   "freq": "A",
+   "section": "profiles",
+   "source": "DOSM",
+   "dataset": "hies_district",
+   "url": "https://storage.dosm.gov.my/hies/hies_district.csv",
+   "value": "expenditure_mean",
+   "geo_col": "district"
+  },
+  {
+   "id": "pop_parlimen",
+   "label": "Population by constituency",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "population_parlimen",
+   "url": "https://storage.dosm.gov.my/population/population_parlimen.csv",
+   "filter": {
+    "sex": "both",
+    "age": "overall",
+    "ethnicity": "overall"
+   },
+   "value": "population",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "pop_noncit_parlimen",
+   "label": "Non-citizen population by constituency",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "population_parlimen",
+   "url": "https://storage.dosm.gov.my/population/population_parlimen.csv",
+   "filter": {
+    "sex": "both",
+    "age": "overall",
+    "ethnicity": "noncitizen"
+   },
+   "value": "population",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "lfs_u_parlimen",
+   "label": "Unemployment rate by constituency",
+   "unit": "% of labour force",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "lfs_parlimen",
+   "url": "https://storage.dosm.gov.my/labour/lfs_parlimen.csv",
+   "value": "u_rate",
+   "geo_col": "parlimen",
+   "max": 100
+  },
+  {
+   "id": "lfs_p_parlimen",
+   "label": "Labour force participation rate by constituency",
+   "unit": "% of population aged 15 to 64",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "lfs_parlimen",
+   "url": "https://storage.dosm.gov.my/labour/lfs_parlimen.csv",
+   "value": "p_rate",
+   "geo_col": "parlimen",
+   "max": 100
+  },
+  {
+   "id": "lfs_emp_parlimen",
+   "label": "Employed persons by constituency",
+   "unit": "thousand persons",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "lfs_parlimen",
+   "url": "https://storage.dosm.gov.my/labour/lfs_parlimen.csv",
+   "value": "lf_employed",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "hh_income_median_parlimen",
+   "label": "Median monthly household gross income by constituency",
+   "unit": "RM",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "hh_income_parlimen",
+   "url": "https://storage.dosm.gov.my/hies/hh_income_parlimen.csv",
+   "value": "income_median",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "hh_income_mean_parlimen",
+   "label": "Mean monthly household gross income by constituency",
+   "unit": "RM",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "hh_income_parlimen",
+   "url": "https://storage.dosm.gov.my/hies/hh_income_parlimen.csv",
+   "value": "income_mean",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "hh_exp_mean_parlimen",
+   "label": "Mean monthly household spending by constituency",
+   "unit": "RM",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "hh_expenditure_parlimen",
+   "url": "https://storage.dosm.gov.my/hies/hh_expenditure_parlimen.csv",
+   "value": "expenditure",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "poverty_abs_parlimen",
+   "label": "Absolute poverty rate by constituency",
+   "unit": "% of households",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "hh_poverty_parlimen",
+   "url": "https://storage.dosm.gov.my/hies/hh_poverty_parlimen.csv",
+   "value": "poverty_absolute",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "gini_parlimen",
+   "label": "Gini coefficient (household income) by constituency",
+   "unit": "index, 0 to 1",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "DOSM",
+   "dataset": "hh_inequality_parlimen",
+   "url": "https://storage.dosm.gov.my/hies/hh_inequality_parlimen.csv",
+   "value": "gini",
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "pop65_share_state",
+   "label": "Share of population aged 65 and over by state",
+   "unit": "% of population",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "state"
+  },
+  {
+   "id": "pupils_per_teacher_state",
+   "label": "Pupils per teacher by state",
+   "unit": "pupils",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "state",
+   "basis": "Ministry of Education data"
+  },
+  {
+   "id": "pop65_share_district",
+   "label": "Share of population aged 65 and over by district",
+   "unit": "% of population",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "pupils_per_teacher_district",
+   "label": "Pupils per teacher by education district",
+   "unit": "pupils",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district",
+   "basis": "Ministry of Education data"
+  },
+  {
+   "id": "gdppc_district",
+   "label": "Real GDP per head by district",
+   "unit": "RM, 2015 prices",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "share_district_agr",
+   "label": "Agriculture share of district GDP",
+   "unit": "% of district real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "share_district_min",
+   "label": "Mining share of district GDP",
+   "unit": "% of district real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "share_district_mfg",
+   "label": "Manufacturing share of district GDP",
+   "unit": "% of district real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "share_district_con",
+   "label": "Construction share of district GDP",
+   "unit": "% of district real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "share_district_srv",
+   "label": "Services share of district GDP",
+   "unit": "% of district real GDP",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "district"
+  },
+  {
+   "id": "pop_noncit_share_parlimen",
+   "label": "Non-citizens as a share of population by constituency",
+   "unit": "% of population",
+   "freq": "A",
+   "section": "constituencies",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "parlimen"
+  },
+  {
+   "id": "crime_rate_state",
+   "label": "Recorded crimes per 100,000 people by state",
+   "unit": "per 100,000 people",
+   "freq": "A",
+   "section": "profiles",
+   "source": "MyEcons",
+   "derived": true,
+   "geo_col": "state",
+   "basis": "police and DOSM data"
   }
  ]
 }

@@ -122,3 +122,4 @@ svg text.small { font-size: 10px; }
 table.matrix td.mx { text-align: center; font-variant-numeric: tabular-nums; min-width: 58px; }
 table.matrix td.mx sup { color: var(--text2); font-size: 10px; margin-left: 2px; }
 table.matrix td.na { background: transparent; }
+.tablewrap.places { max-height: 460px; } .places th { position: sticky; top: 0; background: var(--surface); vertical-align: bottom; } .places small { font-weight: 400; }

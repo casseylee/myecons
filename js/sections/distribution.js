@@ -7,7 +7,7 @@ export default {
       <div class="grid" id="g"></div>
       <h2 class="h">Who gains from growth? <small>income groups, MyEcons analysis</small></h2>
       <div class="findings" id="gf"></div><div class="grid" id="ig"></div>
-      <h2 class="h">Parliament and state seats <small>median household income by constituency</small></h2><div class="grid" id="seat"></div>
+      <h2 class="h">Parliament and state seats <small>median household income by constituency; more on the <a href="#constituencies">Constituencies</a> tab</small></h2><div class="grid" id="seat"></div>
       <h2 class="h">Are poorer states catching up? <small>MyEcons analysis</small></h2>
       <div class="findings" id="kf"></div><div class="grid" id="cv"></div>
       <h2 class="h">Districts <small>where inequality lies</small></h2><div class="grid" id="ds"></div>

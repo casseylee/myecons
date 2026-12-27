@@ -1,4 +1,5 @@
-"""Fetch every indicator whose source is DOSM from the OpenDOSM / data.gov.my API.
+"""Fetch every indicator whose source is DOSM from the OpenDOSM / data.gov.my API
+(catalogue rows with a "url" are handled by fetch_local.py instead).
 
 Writes:
   data/dosm_series.csv   long format geo,indicator,freq,period,value
@@ -16,6 +17,8 @@ import urllib.request
 from pathlib import Path
 
 import pandas as pd
+
+from place_names import clean_districts, clean_geo
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -75,7 +78,7 @@ def schema_of(df):
 
 def main():
     cat = json.loads((DATA / "indicators.json").read_text())["indicators"]
-    specs = [s for s in cat if s["source"] == "DOSM"]
+    specs = [s for s in cat if s["source"] == "DOSM" and not s.get("url")]  # rows with a url: fetch_local.py
     old_path = DATA / "dosm_series.csv"
     old = pd.read_csv(old_path, dtype={"period": str}) if old_path.exists() else pd.DataFrame(
         columns=["geo", "indicator", "freq", "period", "value"])
@@ -104,6 +107,7 @@ def main():
                 raise KeyError(f"value column '{s['value']}' not in {ds}")
             geo_col = s.get("geo_col")
             if geo_col == "district":
+                d = clean_districts(d)
                 d["geo"] = d["state"].astype(str) + "|" + d["district"].astype(str)
                 for st, di in zip(d["state"], d["district"]):
                     districts.setdefault(str(st), set()).add(str(di))
@@ -129,7 +133,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  ! {s['id']} skipped: {e}")
             failed.append(s["id"])
-            parts.append(old[old["indicator"] == s["id"]])
+            parts.append(old[old["indicator"] == s["id"]].assign(geo=lambda x: x["geo"].map(clean_geo)))
 
     rawdir = DATA / "dosm_raw"
     rawdir.mkdir(exist_ok=True)

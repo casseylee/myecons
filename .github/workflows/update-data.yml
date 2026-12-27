@@ -17,6 +17,8 @@ on:
       - data/indicators.json
       - data/manual_series.csv
       - scripts/fetch_opendosm.py
+      - scripts/fetch_local.py
+      - scripts/place_names.py
       - scripts/fetch_wdi.py
       - scripts/build_series.py
       - scripts/sync_seasc.py
@@ -45,6 +47,10 @@ jobs:
       - run: pip install --quiet pandas
       - name: Fetch OpenDOSM
         run: python scripts/fetch_opendosm.py || echo "OpenDOSM fetch failed; keeping previous values"
+        env:
+          PYTHONUNBUFFERED: "1"
+      - name: Fetch state, district and constituency files (storage.dosm.gov.my, storage.data.gov.my)
+        run: python scripts/fetch_local.py || echo "Local data fetch failed; keeping previous values"
         env:
           PYTHONUNBUFFERED: "1"
       - name: Fetch World Bank WDI
