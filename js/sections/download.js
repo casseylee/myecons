@@ -1,6 +1,10 @@
 export default {
   id: "data", title: "Data & download",
-  render(main, ctx) {
+  async render(main, ctx) {
+    main.innerHTML = `<h2 class="h">Data & download</h2><p class="empty">Loading…</p>`;
+    const at = location.hash;
+    await Promise.all([ctx.local("district"), ctx.local("parlimen")]);
+    if (location.hash !== at) return; // the reader moved to another tab meanwhile
     const rows = ctx.cat.indicators.map(s => {
       const keys = [...ctx.byKey.keys()].filter(k => k.startsWith(s.id + "|"));
       const pts = keys.flatMap(k => ctx.byKey.get(k));
@@ -8,8 +12,8 @@ export default {
       return { s, n: pts.length, geos: keys.length, span: lab.length ? `${lab[0]} – ${lab[lab.length - 1]}` : "–" };
     });
     main.innerHTML = `<h2 class="h">Data & download</h2>
-      <p class="lede">Every series on the site, in one long-format file: <code>geo, indicator, freq, period, value</code>.</p>
-      <p><a class="btn" href="data/series.csv" download>Download all data (CSV)</a> <a class="btn ghost" href="data/indicators.json" download>Indicator catalogue (JSON)</a></p>
+      <p class="lede">Every series on the site, in long format: <code>geo, indicator, freq, period, value</code>. National and state series are in one file; most district series and all constituency series have their own.</p>
+      <p><a class="btn" href="data/series.csv" download>National and state data (CSV)</a> <a class="btn" href="data/local_district_series.csv" download>District data (CSV)</a> <a class="btn" href="data/local_parlimen_series.csv" download>Constituency data (CSV)</a> <a class="btn ghost" href="data/indicators.json" download>Indicator catalogue (JSON)</a></p>
       <input id="q" class="search" placeholder="Filter indicators…" aria-label="Filter indicators">
       <div class="card scroll"><table id="t"><thead><tr><th>Indicator</th><th>Unit</th><th>Frequency</th><th>Coverage</th><th>Geographies</th><th>Values</th><th>Source</th><th></th></tr></thead><tbody>${
         rows.map(r => `<tr data-q="${(r.s.label + " " + r.s.id + " " + r.s.section).toLowerCase()}"><td>${r.s.label}</td><td>${r.s.unit}</td><td>${{ A: "Annual", Q: "Quarterly", M: "Monthly" }[r.s.freq]}</td><td>${r.span}</td><td>${r.geos}</td><td>${r.n}</td><td>${r.s.source}</td><td>${r.n ? `<button data-id="${r.s.id}">CSV</button>` : ""}</td></tr>`).join("")}</tbody></table></div>`;

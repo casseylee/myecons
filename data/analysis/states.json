@@ -1055,7 +1055,7 @@
      "cv": 0.1102,
      "max_min": 1.31,
      "richest": "Barat Daya",
-     "poorest": "S.P.Utara"
+     "poorest": "Seberang Perai Utara"
     },
     "Sabah": {
      "n": 28,
@@ -1090,89 +1090,89 @@
  },
  "gdppc_beta": {
   "from": 2020,
-  "to": 2023,
+  "to": 2025,
   "n": 15,
-  "beta": 0.631,
-  "se": 0.889,
-  "t": 0.71,
-  "r2": 0.037,
-  "speed": -0.62,
+  "beta": 1.045,
+  "se": 0.739,
+  "t": 1.41,
+  "r2": 0.133,
+  "speed": -1.02,
   "half_life": null,
   "points": [
    {
     "state": "Johor",
     "y0": 31941,
-    "growth": 4.23
+    "growth": 4.828
    },
    {
     "state": "Kedah",
     "y0": 21602,
-    "growth": 3.124
+    "growth": 3.145
    },
    {
     "state": "Kelantan",
     "y0": 14052,
-    "growth": 1.949
+    "growth": 2.109
    },
    {
     "state": "Melaka",
     "y0": 41096,
-    "growth": 3.476
+    "growth": 3.022
    },
    {
     "state": "Negeri Sembilan",
     "y0": 38613,
-    "growth": 3.129
+    "growth": 2.987
    },
    {
     "state": "Pahang",
     "y0": 34491,
-    "growth": 4.576
+    "growth": 4.091
    },
    {
     "state": "Perak",
     "y0": 29753,
-    "growth": 2.994
+    "growth": 3.567
    },
    {
     "state": "Perlis",
     "y0": 20306,
-    "growth": 2.176
+    "growth": 2.032
    },
    {
     "state": "Pulau Pinang",
     "y0": 53258,
-    "growth": 6.88
+    "growth": 6.088
    },
    {
     "state": "Sabah",
     "y0": 22768,
-    "growth": 0.673
+    "growth": 0.755
    },
    {
     "state": "Sarawak",
     "y0": 51985,
-    "growth": 3.004
+    "growth": 3.101
    },
    {
     "state": "Selangor",
     "y0": 46724,
-    "growth": 6.307
+    "growth": 5.691
    },
    {
     "state": "Terengganu",
     "y0": 29575,
-    "growth": 2.223
+    "growth": 1.939
    },
    {
     "state": "W.P. Kuala Lumpur",
-    "y0": 109705,
-    "growth": 2.62
+    "y0": 103977,
+    "growth": 4.118
    },
    {
     "state": "W.P. Labuan",
     "y0": 80056,
-    "growth": 0.66
+    "growth": 1.485
    }
   ]
  }

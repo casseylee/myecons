@@ -146,6 +146,86 @@ Sabah,conv_dist_cv_state,A,2024,0.211
 Sarawak,conv_dist_cv_state,A,2024,0.2788
 Selangor,conv_dist_cv_state,A,2024,0.156
 Terengganu,conv_dist_cv_state,A,2024,0.0953
+Johor,gdppc_state_real,A,2015,30469.0
+Kedah,gdppc_state_real,A,2015,18865.0
+Kelantan,gdppc_state_real,A,2015,12159.0
+Melaka,gdppc_state_real,A,2015,40582.0
+Negeri Sembilan,gdppc_state_real,A,2015,36908.0
+Pahang,gdppc_state_real,A,2015,30754.0
+Perak,gdppc_state_real,A,2015,25609.0
+Perlis,gdppc_state_real,A,2015,21541.0
+Pulau Pinang,gdppc_state_real,A,2015,46020.0
+Sabah,gdppc_state_real,A,2015,19830.0
+Sarawak,gdppc_state_real,A,2015,45007.0
+Selangor,gdppc_state_real,A,2015,43513.0
+Terengganu,gdppc_state_real,A,2015,26808.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2015,97062.0
+W.P. Labuan,gdppc_state_real,A,2015,63083.0
+MYS,conv_gdppc_sdlog,A,2015,0.5027
+Johor,gdppc_state_real,A,2016,31952.0
+Kedah,gdppc_state_real,A,2016,19416.0
+Kelantan,gdppc_state_real,A,2016,12509.0
+Melaka,gdppc_state_real,A,2016,41852.0
+Negeri Sembilan,gdppc_state_real,A,2016,37998.0
+Pahang,gdppc_state_real,A,2016,31275.0
+Perak,gdppc_state_real,A,2016,26574.0
+Perlis,gdppc_state_real,A,2016,22190.0
+Pulau Pinang,gdppc_state_real,A,2016,48025.0
+Sabah,gdppc_state_real,A,2016,20384.0
+Sarawak,gdppc_state_real,A,2016,45464.0
+Selangor,gdppc_state_real,A,2016,44797.0
+Terengganu,gdppc_state_real,A,2016,27153.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2016,102258.0
+W.P. Labuan,gdppc_state_real,A,2016,66240.0
+MYS,conv_gdppc_sdlog,A,2016,0.508
+Johor,gdppc_state_real,A,2017,33422.0
+Kedah,gdppc_state_real,A,2017,20088.0
+Kelantan,gdppc_state_real,A,2017,12849.0
+Melaka,gdppc_state_real,A,2017,44716.0
+Negeri Sembilan,gdppc_state_real,A,2017,39332.0
+Pahang,gdppc_state_real,A,2017,33146.0
+Perak,gdppc_state_real,A,2017,27810.0
+Perlis,gdppc_state_real,A,2017,22598.0
+Pulau Pinang,gdppc_state_real,A,2017,49749.0
+Sabah,gdppc_state_real,A,2017,21731.0
+Sarawak,gdppc_state_real,A,2017,47055.0
+Selangor,gdppc_state_real,A,2017,47359.0
+Terengganu,gdppc_state_real,A,2017,28128.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2017,109627.0
+W.P. Labuan,gdppc_state_real,A,2017,69568.0
+MYS,conv_gdppc_sdlog,A,2017,0.5156
+Johor,gdppc_state_real,A,2018,34828.0
+Kedah,gdppc_state_real,A,2018,20714.0
+Kelantan,gdppc_state_real,A,2018,12976.0
+Melaka,gdppc_state_real,A,2018,45941.0
+Negeri Sembilan,gdppc_state_real,A,2018,40693.0
+Pahang,gdppc_state_real,A,2018,33814.0
+Perak,gdppc_state_real,A,2018,29171.0
+Perlis,gdppc_state_real,A,2018,23216.0
+Pulau Pinang,gdppc_state_real,A,2018,51755.0
+Sabah,gdppc_state_real,A,2018,21807.0
+Sarawak,gdppc_state_real,A,2018,47645.0
+Selangor,gdppc_state_real,A,2018,49917.0
+Terengganu,gdppc_state_real,A,2018,28363.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2018,116765.0
+W.P. Labuan,gdppc_state_real,A,2018,73181.0
+MYS,conv_gdppc_sdlog,A,2018,0.5275
+Johor,gdppc_state_real,A,2019,35687.0
+Kedah,gdppc_state_real,A,2019,21549.0
+Kelantan,gdppc_state_real,A,2019,13525.0
+Melaka,gdppc_state_real,A,2019,46945.0
+Negeri Sembilan,gdppc_state_real,A,2019,42651.0
+Pahang,gdppc_state_real,A,2019,34961.0
+Perak,gdppc_state_real,A,2019,30290.0
+Perlis,gdppc_state_real,A,2019,24218.0
+Pulau Pinang,gdppc_state_real,A,2019,53508.0
+Sabah,gdppc_state_real,A,2019,21935.0
+Sarawak,gdppc_state_real,A,2019,48738.0
+Selangor,gdppc_state_real,A,2019,53028.0
+Terengganu,gdppc_state_real,A,2019,28928.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2019,123950.0
+W.P. Labuan,gdppc_state_real,A,2019,76770.0
+MYS,conv_gdppc_sdlog,A,2019,0.5336
 Johor,gdppc_state_real,A,2020,31941.0
 Kedah,gdppc_state_real,A,2020,21602.0
 Kelantan,gdppc_state_real,A,2020,14052.0
@@ -159,9 +239,9 @@ Sabah,gdppc_state_real,A,2020,22768.0
 Sarawak,gdppc_state_real,A,2020,51985.0
 Selangor,gdppc_state_real,A,2020,46724.0
 Terengganu,gdppc_state_real,A,2020,29575.0
-W.P. Kuala Lumpur,gdppc_state_real,A,2020,109705.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2020,103977.0
 W.P. Labuan,gdppc_state_real,A,2020,80056.0
-MYS,conv_gdppc_sdlog,A,2020,0.5185
+MYS,conv_gdppc_sdlog,A,2020,0.511
 Johor,gdppc_state_real,A,2021,32648.0
 Kedah,gdppc_state_real,A,2021,22078.0
 Kelantan,gdppc_state_real,A,2021,14226.0
@@ -175,9 +255,9 @@ Sabah,gdppc_state_real,A,2021,23150.0
 Sarawak,gdppc_state_real,A,2021,53372.0
 Selangor,gdppc_state_real,A,2021,49055.0
 Terengganu,gdppc_state_real,A,2021,30098.0
-W.P. Kuala Lumpur,gdppc_state_real,A,2021,111957.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2021,105754.0
 W.P. Labuan,gdppc_state_real,A,2021,79684.0
-MYS,conv_gdppc_sdlog,A,2021,0.522
+MYS,conv_gdppc_sdlog,A,2021,0.5141
 Johor,gdppc_state_real,A,2022,35342.0
 Kedah,gdppc_state_real,A,2022,23569.0
 Kelantan,gdppc_state_real,A,2022,14714.0
@@ -191,26 +271,60 @@ Sabah,gdppc_state_real,A,2022,24044.0
 Sarawak,gdppc_state_real,A,2022,56882.0
 Selangor,gdppc_state_real,A,2022,54630.0
 Terengganu,gdppc_state_real,A,2022,31480.0
-W.P. Kuala Lumpur,gdppc_state_real,A,2022,122638.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2022,115734.0
 W.P. Labuan,gdppc_state_real,A,2022,82172.0
-MYS,conv_gdppc_sdlog,A,2022,0.535
-Johor,gdppc_state_real,A,2023,36263.0
-Kedah,gdppc_state_real,A,2023,23724.0
-Kelantan,gdppc_state_real,A,2023,14898.0
-Melaka,gdppc_state_real,A,2023,45613.0
-Negeri Sembilan,gdppc_state_real,A,2023,42414.0
-Pahang,gdppc_state_real,A,2023,39566.0
-Perak,gdppc_state_real,A,2023,32550.0
-Perlis,gdppc_state_real,A,2023,21676.0
-Pulau Pinang,gdppc_state_real,A,2023,65468.0
-Sabah,gdppc_state_real,A,2023,23233.0
-Sarawak,gdppc_state_real,A,2023,56888.0
-Selangor,gdppc_state_real,A,2023,56456.0
-Terengganu,gdppc_state_real,A,2023,31615.0
-W.P. Kuala Lumpur,gdppc_state_real,A,2023,118676.0
-W.P. Labuan,gdppc_state_real,A,2023,81658.0
-W.P. Putrajaya,gdppc_state_real,A,2023,109297.0
-MYS,conv_gdppc_sdlog,A,2023,0.5688
+MYS,conv_gdppc_sdlog,A,2022,0.5269
+Johor,gdppc_state_real,A,2023,36207.0
+Kedah,gdppc_state_real,A,2023,23705.0
+Kelantan,gdppc_state_real,A,2023,14880.0
+Melaka,gdppc_state_real,A,2023,45578.0
+Negeri Sembilan,gdppc_state_real,A,2023,42393.0
+Pahang,gdppc_state_real,A,2023,39554.0
+Perak,gdppc_state_real,A,2023,32539.0
+Perlis,gdppc_state_real,A,2023,21646.0
+Pulau Pinang,gdppc_state_real,A,2023,65431.0
+Sabah,gdppc_state_real,A,2023,23208.0
+Sarawak,gdppc_state_real,A,2023,57052.0
+Selangor,gdppc_state_real,A,2023,56422.0
+Terengganu,gdppc_state_real,A,2023,31599.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2023,118256.0
+W.P. Labuan,gdppc_state_real,A,2023,82070.0
+W.P. Putrajaya,gdppc_state_real,A,2023,109665.0
+MYS,conv_gdppc_sdlog,A,2023,0.5696
+Johor,gdppc_state_real,A,2024,37843.0
+Kedah,gdppc_state_real,A,2024,24402.0
+Kelantan,gdppc_state_real,A,2024,15149.0
+Melaka,gdppc_state_real,A,2024,46665.0
+Negeri Sembilan,gdppc_state_real,A,2024,43836.0
+Pahang,gdppc_state_real,A,2024,41227.0
+Perak,gdppc_state_real,A,2024,33712.0
+Perlis,gdppc_state_real,A,2024,22051.0
+Pulau Pinang,gdppc_state_real,A,2024,67446.0
+Sabah,gdppc_state_real,A,2024,22583.0
+Sarawak,gdppc_state_real,A,2024,58864.0
+Selangor,gdppc_state_real,A,2024,58800.0
+Terengganu,gdppc_state_real,A,2024,32441.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2024,121861.0
+W.P. Labuan,gdppc_state_real,A,2024,84853.0
+W.P. Putrajaya,gdppc_state_real,A,2024,113903.0
+MYS,conv_gdppc_sdlog,A,2024,0.5769
+Johor,gdppc_state_real,A,2025,40662.0
+Kedah,gdppc_state_real,A,2025,25281.0
+Kelantan,gdppc_state_real,A,2025,15615.0
+Melaka,gdppc_state_real,A,2025,47800.0
+Negeri Sembilan,gdppc_state_real,A,2025,44833.0
+Pahang,gdppc_state_real,A,2025,42320.0
+Perak,gdppc_state_real,A,2025,35562.0
+Perlis,gdppc_state_real,A,2025,22477.0
+Pulau Pinang,gdppc_state_real,A,2025,72207.0
+Sabah,gdppc_state_real,A,2025,23645.0
+Sarawak,gdppc_state_real,A,2025,60703.0
+Selangor,gdppc_state_real,A,2025,62105.0
+Terengganu,gdppc_state_real,A,2025,32587.0
+W.P. Kuala Lumpur,gdppc_state_real,A,2025,127749.0
+W.P. Labuan,gdppc_state_real,A,2025,86226.0
+W.P. Putrajaya,gdppc_state_real,A,2025,119022.0
+MYS,conv_gdppc_sdlog,A,2025,0.5809
 Johor,share_state_agr,A,2015,14.19
 Kedah,share_state_agr,A,2015,13.71
 Kelantan,share_state_agr,A,2015,23.83

@@ -1,7 +1,7 @@
 """Merge the source files into data/series.csv, the single file the site reads, and write
 data/meta.json (last refresh, counts per source and the latest period of every indicator).
 
-Inputs (any may be missing): data/dosm_series.csv, data/wdi_series.csv,
+Inputs (any may be missing): data/dosm_series.csv, data/local_state_series.csv, data/wdi_series.csv,
 data/manual_series.csv (hand-entered or other sources; kept on every rebuild)."""
 import json
 from datetime import datetime, timezone
@@ -15,7 +15,7 @@ COLS = ["geo", "indicator", "freq", "period", "value"]
 
 def main():
     parts = []
-    for name in ["dosm_series.csv", "wdi_series.csv", "bnm_series.csv", "analysis_series.csv", "analysis_income_series.csv", "manual_series.csv"]:
+    for name in ["dosm_series.csv", "local_state_series.csv", "wdi_series.csv", "bnm_series.csv", "analysis_series.csv", "analysis_income_series.csv", "manual_series.csv"]:
         p = DATA / name
         if p.exists():
             df = pd.read_csv(p, dtype={"period": str})
@@ -29,6 +29,11 @@ def main():
     latest = {}
     for ind, g in df.groupby("indicator"):
         latest[ind] = str(g["period"].max())
+    # District and constituency files are loaded by the site when needed, so they stay separate.
+    for name in ["local_district_series.csv", "local_parlimen_series.csv"]:
+        p = DATA / name
+        if p.exists():
+            latest.update(pd.read_csv(p, dtype={"period": str}).groupby("indicator")["period"].max().to_dict())
     meta = {
         "last_refresh": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "rows": int(len(df)),

@@ -1,6 +1,7 @@
 """MyEcons analysis on DOSM sub-national data: are Malaysia's states and districts converging?
 
-Reads data/dosm_series.csv (written by fetch_opendosm.py) and writes
+Reads data/dosm_series.csv (written by fetch_opendosm.py) and data/local_state_series.csv
+(fetch_local.py, for state population) and writes
   data/analysis_series.csv     derived series (geo,indicator,freq,period,value), merged into series.csv
   data/analysis/states.json    convergence tests, district dispersion and decomposition, for the site
 
@@ -71,7 +72,8 @@ def theil(v):
 
 
 def main():
-    s = pd.read_csv(D / "dosm_series.csv", dtype={"period": str})
+    s = pd.concat([pd.read_csv(D / f, dtype={"period": str}) for f in ("dosm_series.csv", "local_state_series.csv") if (D / f).exists()],
+                  ignore_index=True).drop_duplicates(["geo", "indicator", "period"], keep="last")
     out = {"note": "MyEcons analysis of DOSM Household Income Survey and state GDP data."}
 
     # --- sigma and beta convergence of median household income
@@ -131,6 +133,11 @@ def main():
     if not gdp.empty and not pop.empty:
         cols = [c for c in gdp.columns if c in pop.columns]
         yrs = [y for y in gdp.index if y in pop.index]
+        # Before 2023 DOSM counts Putrajaya's output under Kuala Lumpur, so count its people there too.
+        KL, PJ = "W.P. Kuala Lumpur", "W.P. Putrajaya"
+        if KL in cols and PJ in pop:
+            joint = [y for y in yrs if PJ not in gdp or pd.isna(gdp.loc[y, PJ])]
+            pop.loc[joint, KL] += pop.loc[joint, PJ].fillna(0)
         pc = gdp.loc[yrs, cols] * 1e6 / (pop.loc[yrs, cols] * 1e3)  # RM per person, 2015 prices
         for y, row in pc.iterrows():
             for st, v in row.dropna().items():
@@ -138,6 +145,9 @@ def main():
             v = row.dropna()
             if len(v) >= 8:
                 add("conv_gdppc_sdlog", y, float(np.log(v).std(ddof=0)))
+        # State population estimates were not revised back when they were reset to the 2020 census (Selangor
+        # steps up 7.5% that year), so growth per head is only comparable from 2020.
+        yrs = [y for y in yrs if int(y) >= 2020]
         if len(yrs) >= 3:
             out["gdppc_beta"] = beta_test(pc, int(yrs[0]), int(yrs[-1]), [c for c in cols if pc[c].notna().all()])
     for k in ["agr", "min", "mfg", "con", "srv"]:

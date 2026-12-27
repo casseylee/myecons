@@ -5175,7 +5175,7 @@ Perak|Perak Tengah,hh_income_mean_district,A,2022,5956.0
 Perak|Perak Tengah,hh_income_mean_district,A,2024,6027.0
 Perak|Selama,hh_income_mean_district,A,2022,4439.0
 Perak|Selama,hh_income_mean_district,A,2024,5019.0
-Perak|Larut & Matang,hh_income_mean_district,A,2024,6024.0
+Perak|Larut dan Matang,hh_income_mean_district,A,2024,6024.0
 Perlis|Perlis,hh_income_mean_district,A,2019,5476.0
 Perlis|Perlis,hh_income_mean_district,A,2022,5664.0
 Pulau Pinang|Barat Daya,hh_income_mean_district,A,2019,8393.0
@@ -5190,9 +5190,9 @@ Pulau Pinang|Seberang Perai Utara,hh_income_mean_district,A,2022,7330.0
 Pulau Pinang|Timur Laut,hh_income_mean_district,A,2019,8493.0
 Pulau Pinang|Timur Laut,hh_income_mean_district,A,2022,8727.0
 Pulau Pinang|Timur Laut,hh_income_mean_district,A,2024,9993.0
-Pulau Pinang|S.P.Tengah,hh_income_mean_district,A,2024,8413.0
-Pulau Pinang|S.P.Utara,hh_income_mean_district,A,2024,8101.0
-Pulau Pinang|S.P. Selatan,hh_income_mean_district,A,2024,8234.0
+Pulau Pinang|Seberang Perai Tengah,hh_income_mean_district,A,2024,8413.0
+Pulau Pinang|Seberang Perai Utara,hh_income_mean_district,A,2024,8101.0
+Pulau Pinang|Seberang Perai Selatan,hh_income_mean_district,A,2024,8234.0
 Sabah|Beaufort,hh_income_mean_district,A,2019,4861.0
 Sabah|Beaufort,hh_income_mean_district,A,2022,4902.0
 Sabah|Beaufort,hh_income_mean_district,A,2024,5048.0
@@ -5393,7 +5393,7 @@ Sarawak|Tebedu,hh_income_mean_district,A,2024,3375.0
 Sarawak|Telang Usan,hh_income_mean_district,A,2019,4415.0
 Sarawak|Telang Usan,hh_income_mean_district,A,2022,4692.0
 Sarawak|Telang Usan,hh_income_mean_district,A,2024,4795.0
-Sarawak|Lubok antu,hh_income_mean_district,A,2024,4820.0
+Sarawak|Lubok Antu,hh_income_mean_district,A,2024,4820.0
 Sarawak|Gedong,hh_income_mean_district,A,2024,5013.0
 Sarawak|Sebuyau,hh_income_mean_district,A,2024,3603.0
 Sarawak|Siburan,hh_income_mean_district,A,2024,6368.0
@@ -5449,7 +5449,7 @@ Terengganu|Marang,hh_income_mean_district,A,2024,6807.0
 Terengganu|Setiu,hh_income_mean_district,A,2019,5600.0
 Terengganu|Setiu,hh_income_mean_district,A,2022,6030.0
 Terengganu|Setiu,hh_income_mean_district,A,2024,6359.0
-Terengganu|Hulu,hh_income_mean_district,A,2024,6360.0
+Terengganu|Hulu Terengganu,hh_income_mean_district,A,2024,6360.0
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,hh_income_mean_district,A,2019,13257.0
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,hh_income_mean_district,A,2022,13325.0
 W.P. Labuan|W.P. Labuan,hh_income_mean_district,A,2019,8319.0
@@ -5655,7 +5655,7 @@ Perak|Perak Tengah,hh_income_median_district,A,2022,4564.0
 Perak|Perak Tengah,hh_income_median_district,A,2024,4685.0
 Perak|Selama,hh_income_median_district,A,2022,3673.0
 Perak|Selama,hh_income_median_district,A,2024,3827.0
-Perak|Larut & Matang,hh_income_median_district,A,2024,4843.0
+Perak|Larut dan Matang,hh_income_median_district,A,2024,4843.0
 Perlis|Perlis,hh_income_median_district,A,2019,4594.0
 Perlis|Perlis,hh_income_median_district,A,2022,4713.0
 Pulau Pinang|Barat Daya,hh_income_median_district,A,2019,6576.0
@@ -5670,9 +5670,9 @@ Pulau Pinang|Seberang Perai Utara,hh_income_median_district,A,2022,6103.0
 Pulau Pinang|Timur Laut,hh_income_median_district,A,2019,6902.0
 Pulau Pinang|Timur Laut,hh_income_median_district,A,2022,6714.0
 Pulau Pinang|Timur Laut,hh_income_median_district,A,2024,7745.0
-Pulau Pinang|S.P.Tengah,hh_income_median_district,A,2024,6892.0
-Pulau Pinang|S.P.Utara,hh_income_median_district,A,2024,6810.0
-Pulau Pinang|S.P. Selatan,hh_income_median_district,A,2024,6822.0
+Pulau Pinang|Seberang Perai Tengah,hh_income_median_district,A,2024,6892.0
+Pulau Pinang|Seberang Perai Utara,hh_income_median_district,A,2024,6810.0
+Pulau Pinang|Seberang Perai Selatan,hh_income_median_district,A,2024,6822.0
 Sabah|Beaufort,hh_income_median_district,A,2019,3765.0
 Sabah|Beaufort,hh_income_median_district,A,2022,4018.0
 Sabah|Beaufort,hh_income_median_district,A,2024,4070.0
@@ -5873,7 +5873,7 @@ Sarawak|Tebedu,hh_income_median_district,A,2024,3024.0
 Sarawak|Telang Usan,hh_income_median_district,A,2019,3375.0
 Sarawak|Telang Usan,hh_income_median_district,A,2022,3870.0
 Sarawak|Telang Usan,hh_income_median_district,A,2024,4281.0
-Sarawak|Lubok antu,hh_income_median_district,A,2024,4169.0
+Sarawak|Lubok Antu,hh_income_median_district,A,2024,4169.0
 Sarawak|Gedong,hh_income_median_district,A,2024,3329.0
 Sarawak|Sebuyau,hh_income_median_district,A,2024,2717.0
 Sarawak|Siburan,hh_income_median_district,A,2024,5217.0
@@ -5929,7 +5929,7 @@ Terengganu|Marang,hh_income_median_district,A,2024,6246.0
 Terengganu|Setiu,hh_income_median_district,A,2019,4231.0
 Terengganu|Setiu,hh_income_median_district,A,2022,5211.0
 Terengganu|Setiu,hh_income_median_district,A,2024,6125.0
-Terengganu|Hulu,hh_income_median_district,A,2024,6134.0
+Terengganu|Hulu Terengganu,hh_income_median_district,A,2024,6134.0
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,hh_income_median_district,A,2019,10549.0
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,hh_income_median_district,A,2022,10234.0
 W.P. Labuan|W.P. Labuan,hh_income_median_district,A,2019,6726.0
@@ -6135,7 +6135,7 @@ Perak|Perak Tengah,poverty_abs_district,A,2022,11.1
 Perak|Perak Tengah,poverty_abs_district,A,2024,10.2
 Perak|Selama,poverty_abs_district,A,2022,5.3
 Perak|Selama,poverty_abs_district,A,2024,10.4
-Perak|Larut & Matang,poverty_abs_district,A,2024,9.0
+Perak|Larut dan Matang,poverty_abs_district,A,2024,9.0
 Perlis|Perlis,poverty_abs_district,A,2019,3.9
 Perlis|Perlis,poverty_abs_district,A,2022,4.0
 Pulau Pinang|Barat Daya,poverty_abs_district,A,2019,1.0
@@ -6150,9 +6150,9 @@ Pulau Pinang|Seberang Perai Utara,poverty_abs_district,A,2022,3.7
 Pulau Pinang|Timur Laut,poverty_abs_district,A,2019,0.5
 Pulau Pinang|Timur Laut,poverty_abs_district,A,2022,0.7
 Pulau Pinang|Timur Laut,poverty_abs_district,A,2024,0.4
-Pulau Pinang|S.P.Tengah,poverty_abs_district,A,2024,2.8
-Pulau Pinang|S.P.Utara,poverty_abs_district,A,2024,3.9
-Pulau Pinang|S.P. Selatan,poverty_abs_district,A,2024,3.0
+Pulau Pinang|Seberang Perai Tengah,poverty_abs_district,A,2024,2.8
+Pulau Pinang|Seberang Perai Utara,poverty_abs_district,A,2024,3.9
+Pulau Pinang|Seberang Perai Selatan,poverty_abs_district,A,2024,3.0
 Sabah|Beaufort,poverty_abs_district,A,2019,21.0
 Sabah|Beaufort,poverty_abs_district,A,2022,19.8
 Sabah|Beaufort,poverty_abs_district,A,2024,20.4
@@ -6353,7 +6353,7 @@ Sarawak|Tebedu,poverty_abs_district,A,2024,25.8
 Sarawak|Telang Usan,poverty_abs_district,A,2019,13.6
 Sarawak|Telang Usan,poverty_abs_district,A,2022,6.0
 Sarawak|Telang Usan,poverty_abs_district,A,2024,1.3
-Sarawak|Lubok antu,poverty_abs_district,A,2024,13.0
+Sarawak|Lubok Antu,poverty_abs_district,A,2024,13.0
 Sarawak|Gedong,poverty_abs_district,A,2024,16.7
 Sarawak|Sebuyau,poverty_abs_district,A,2024,21.4
 Sarawak|Siburan,poverty_abs_district,A,2024,4.2
@@ -6409,7 +6409,7 @@ Terengganu|Marang,poverty_abs_district,A,2024,7.3
 Terengganu|Setiu,poverty_abs_district,A,2019,6.5
 Terengganu|Setiu,poverty_abs_district,A,2022,7.5
 Terengganu|Setiu,poverty_abs_district,A,2024,4.7
-Terengganu|Hulu,poverty_abs_district,A,2024,6.6
+Terengganu|Hulu Terengganu,poverty_abs_district,A,2024,6.6
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,poverty_abs_district,A,2019,0.2
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,poverty_abs_district,A,2022,1.4
 W.P. Labuan|W.P. Labuan,poverty_abs_district,A,2019,3.1
@@ -6615,7 +6615,7 @@ Perak|Perak Tengah,gini_district,A,2022,0.391
 Perak|Perak Tengah,gini_district,A,2024,0.354
 Perak|Selama,gini_district,A,2022,0.299
 Perak|Selama,gini_district,A,2024,0.337
-Perak|Larut & Matang,gini_district,A,2024,0.335
+Perak|Larut dan Matang,gini_district,A,2024,0.335
 Perlis|Perlis,gini_district,A,2019,0.334
 Perlis|Perlis,gini_district,A,2022,0.336
 Pulau Pinang|Barat Daya,gini_district,A,2019,0.361
@@ -6630,9 +6630,9 @@ Pulau Pinang|Seberang Perai Utara,gini_district,A,2022,0.35
 Pulau Pinang|Timur Laut,gini_district,A,2019,0.356
 Pulau Pinang|Timur Laut,gini_district,A,2022,0.38
 Pulau Pinang|Timur Laut,gini_district,A,2024,0.398
-Pulau Pinang|S.P.Tengah,gini_district,A,2024,0.346
-Pulau Pinang|S.P.Utara,gini_district,A,2024,0.343
-Pulau Pinang|S.P. Selatan,gini_district,A,2024,0.352
+Pulau Pinang|Seberang Perai Tengah,gini_district,A,2024,0.346
+Pulau Pinang|Seberang Perai Utara,gini_district,A,2024,0.343
+Pulau Pinang|Seberang Perai Selatan,gini_district,A,2024,0.352
 Sabah|Beaufort,gini_district,A,2019,0.362
 Sabah|Beaufort,gini_district,A,2022,0.338
 Sabah|Beaufort,gini_district,A,2024,0.373
@@ -6833,7 +6833,7 @@ Sarawak|Tebedu,gini_district,A,2024,0.249
 Sarawak|Telang Usan,gini_district,A,2019,0.358
 Sarawak|Telang Usan,gini_district,A,2022,0.311
 Sarawak|Telang Usan,gini_district,A,2024,0.229
-Sarawak|Lubok antu,gini_district,A,2024,0.311
+Sarawak|Lubok Antu,gini_district,A,2024,0.311
 Sarawak|Gedong,gini_district,A,2024,0.392
 Sarawak|Sebuyau,gini_district,A,2024,0.31
 Sarawak|Siburan,gini_district,A,2024,0.335
@@ -6889,77 +6889,13 @@ Terengganu|Marang,gini_district,A,2024,0.281
 Terengganu|Setiu,gini_district,A,2019,0.329
 Terengganu|Setiu,gini_district,A,2022,0.275
 Terengganu|Setiu,gini_district,A,2024,0.214
-Terengganu|Hulu,gini_district,A,2024,0.255
+Terengganu|Hulu Terengganu,gini_district,A,2024,0.255
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,gini_district,A,2019,0.35
 W.P. Kuala Lumpur|W.P. Kuala Lumpur,gini_district,A,2022,0.38
 W.P. Labuan|W.P. Labuan,gini_district,A,2019,0.333
 W.P. Labuan|W.P. Labuan,gini_district,A,2022,0.3
 W.P. Putrajaya|W.P. Putrajaya,gini_district,A,2019,0.361
 W.P. Putrajaya|W.P. Putrajaya,gini_district,A,2022,0.368
-Johor,pop_state,A,2020,4009.7
-Kedah,pop_state,A,2020,2131.4
-Kelantan,pop_state,A,2020,1792.5
-Melaka,pop_state,A,2020,998.4
-Negeri Sembilan,pop_state,A,2020,1200.0
-Pahang,pop_state,A,2020,1591.3
-Perak,pop_state,A,2020,2496.0
-Perlis,pop_state,A,2020,284.9
-Pulau Pinang,pop_state,A,2020,1740.4
-Sabah,pop_state,A,2020,3418.8
-Sarawak,pop_state,A,2020,2453.7
-Selangor,pop_state,A,2020,6994.4
-Terengganu,pop_state,A,2020,1149.4
-W.P. Kuala Lumpur,pop_state,A,2020,1982.1
-W.P. Labuan,pop_state,A,2020,95.1
-W.P. Putrajaya,pop_state,A,2020,109.2
-Johor,pop_state,A,2021,4020.0
-Kedah,pop_state,A,2021,2151.7
-Kelantan,pop_state,A,2021,1812.3
-Melaka,pop_state,A,2021,1004.5
-Negeri Sembilan,pop_state,A,2021,1204.2
-Pahang,pop_state,A,2021,1601.5
-Perak,pop_state,A,2021,2515.8
-Perlis,pop_state,A,2021,287.6
-Pulau Pinang,pop_state,A,2021,1740.0
-Sabah,pop_state,A,2021,3412.6
-Sarawak,pop_state,A,2021,2465.6
-Selangor,pop_state,A,2021,7014.7
-Terengganu,pop_state,A,2021,1170.7
-W.P. Kuala Lumpur,pop_state,A,2021,1964.0
-W.P. Labuan,pop_state,A,2021,96.0
-W.P. Putrajaya,pop_state,A,2021,115.2
-Johor,pop_state,A,2022,4028.3
-Kedah,pop_state,A,2022,2163.1
-Kelantan,pop_state,A,2022,1830.6
-Melaka,pop_state,A,2022,1008.6
-Negeri Sembilan,pop_state,A,2022,1207.9
-Pahang,pop_state,A,2022,1614.3
-Perak,pop_state,A,2022,2514.4
-Perlis,pop_state,A,2022,289.8
-Pulau Pinang,pop_state,A,2022,1740.9
-Sabah,pop_state,A,2022,3414.9
-Sarawak,pop_state,A,2022,2473.5
-Selangor,pop_state,A,2022,7050.3
-Terengganu,pop_state,A,2022,1186.6
-W.P. Kuala Lumpur,pop_state,A,2022,1961.2
-W.P. Labuan,pop_state,A,2022,96.9
-W.P. Putrajaya,pop_state,A,2022,117.0
-Johor,pop_state,A,2023,4100.9
-Kedah,pop_state,A,2023,2187.5
-Kelantan,pop_state,A,2023,1857.6
-Melaka,pop_state,A,2023,1027.5
-Negeri Sembilan,pop_state,A,2023,1224.3
-Pahang,pop_state,A,2023,1642.7
-Perak,pop_state,A,2023,2540.4
-Perlis,pop_state,A,2023,292.7
-Pulau Pinang,pop_state,A,2023,1771.6
-Sabah,pop_state,A,2023,3592.8
-Sarawak,pop_state,A,2023,2509.5
-Selangor,pop_state,A,2023,7205.3
-Terengganu,pop_state,A,2023,1209.4
-W.P. Kuala Lumpur,pop_state,A,2023,1998.6
-W.P. Labuan,pop_state,A,2023,99.5
-W.P. Putrajaya,pop_state,A,2023,119.2
 Johor,gdp_state_real_agr,A,2015,15610.314
 Kedah,gdp_state_real_agr,A,2015,5423.368
 Kelantan,gdp_state_real_agr,A,2015,5101.864
