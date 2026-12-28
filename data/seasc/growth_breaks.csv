@@ -1,0 +1,11 @@
+country,year,kind,before,after,shift,last,duration,ongoing,p_any
+IDN,1968,up,2.0,6.8,4.8,1996,29,False,0.405
+IDN,1997,collapse,6.8,0.2,-6.7,2001,5,False,0.405
+IDN,2002,up,0.2,4.9,4.8,2025,24,True,0.405
+MYS,1998,slower,7.4,4.3,-3.1,2025,28,True,0.042
+PHL,1981,collapse,5.4,-1.0,-6.4,1985,5,False,0.821
+PHL,1986,up,-1.0,4.4,5.4,2025,40,True,0.821
+SGP,1998,slower,8.6,4.6,-4.0,2025,28,True,0.058
+THA,1997,slower,7.7,2.7,-4.9,2025,29,True,0.008
+VNM,1992,up,4.8,8.8,3.9,1997,6,False,0.401
+VNM,1998,slower,8.8,6.3,-2.5,2025,28,True,0.401
