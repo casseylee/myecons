@@ -4,6 +4,7 @@ import { card, lineChart, barChart, stackedBars, heatmap, scatter, groupedBars, 
 import home from "./sections/home.js";
 import profiles from "./sections/profiles.js";
 import constituencies from "./sections/constituencies.js";
+import elections from "./sections/elections.js";
 import longrun from "./sections/longrun.js";
 import growth from "./sections/growth.js";
 import distribution from "./sections/distribution.js";
@@ -17,7 +18,7 @@ import research from "./sections/research.js";
 import methods from "./sections/methods.js";
 import download from "./sections/download.js";
 
-const SECTIONS = [home, profiles, constituencies, longrun, growth, distribution, linkages, semis, macro, finance, shocks, current, research, methods, download];
+const SECTIONS = [home, profiles, constituencies, elections, longrun, growth, distribution, linkages, semis, macro, finance, shocks, current, research, methods, download];
 export const GEO_NAMES = { MYS: "Malaysia", THA: "Thailand", IDN: "Indonesia", PHL: "Philippines", VNM: "Vietnam", SGP: "Singapore", KOR: "Korea", CHN: "China" };
 
 function xOf(period, freq) {
@@ -116,6 +117,9 @@ export function makeCtx(D) {
         .then(t => { addSeries(D.byKey, t); return true; })
         .catch(() => { delete cache[level]; return false; }));
     })(),
+    // Federal election results (data/elections/, built by scripts/build_elections.py).
+    elections: f => fetch("data/elections/" + f, { cache: "no-cache" }).then(async r => !r.ok ? Promise.reject(r.status) : f.endsWith(".csv") ? parseCSV(await r.text()) : r.json())
+      .catch(() => (f.endsWith(".csv") ? [] : null)),
     manual: f => fetch("data/manual/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     analysis: f => fetch("data/analysis/" + f).then(r => r.ok ? r.json() : null).catch(() => null),
     // Results synced from SEASC (data/seasc/); loaded on demand and cached.

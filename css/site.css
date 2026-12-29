@@ -5,7 +5,7 @@
   --text: #191919; --text2: #666666; --accent: #1b64be;
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
   --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
-  --band1: rgba(37,125,224,.05); --band2: rgba(0,0,0,.025);
+  --none: #a8a6a1; --band1: rgba(37,125,224,.05); --band2: rgba(0,0,0,.025);
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -14,7 +14,7 @@
     --text: #efefef; --text2: #9c9c9c; --accent: #6aabf1;
     --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
     --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
-    --band1: rgba(51,140,237,.08); --band2: rgba(255,255,255,.03);
+    --none: #6f6e6b; --band1: rgba(51,140,237,.08); --band2: rgba(255,255,255,.03);
   }
 }
 * { box-sizing: border-box; }
@@ -114,6 +114,7 @@ td:first-child { white-space: nowrap; }
 @media (prefers-color-scheme: dark) { .st-ok { background: #123d1a; color: #8fe0a0; } .st-watch { background: #4a3605; color: #f5cf7a; } .st-high { background: #4d1414; color: #f6a3a3; } }
 ul.plain { padding-left: 18px; margin: 4px 0; } ul.plain li { margin: 4px 0; }
 svg circle.sdot { fill: var(--s1); stroke: var(--surface); stroke-width: 2; cursor: default; }
+svg circle.sdot.quiet { stroke-width: 1; }
 svg line.fit { stroke: var(--s2); stroke-width: 2; stroke-dasharray: 6 4; }
 svg text.small { font-size: 10px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .grid2 h4 { margin: 6px 0; }
