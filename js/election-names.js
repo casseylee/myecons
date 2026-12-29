@@ -1,0 +1,55 @@
+// Full names behind the abbreviations on the Elections page. Names follow the Malaysian Election
+// Corpus lookup tables; "stood" lists the federal elections and parties recorded there.
+// Coalitions: [abbreviation, name, in English, federal elections, parties and notes]
+export const COALITIONS = [
+  ["Shown by name in the charts", [
+    ["Alliance", "Parti Perikatan", "Alliance Party", "1955–1969", "UMNO, MCA and MIC, with partners in Sabah and Sarawak in 1969. Became BN."],
+    ["BN", "Barisan Nasional", "National Front", "1974–2022", "Led by UMNO, with MCA, MIC and others. PAS was a member in 1974. Included the Sarawak parties now in GPS up to the 2018 election."],
+    ["BA", "Barisan Alternatif", "Alternative Front", "1999, 2004", "PAS and PKN (later PKR), with DAP and PRM in 1999."],
+    ["PR", "Pakatan Rakyat", "People’s Pact", "2008, 2013", "PKR, DAP and PAS. Formed just after the 2008 election; the source counts the three parties together for that year."],
+    ["PH", "Pakatan Harapan", "Alliance of Hope", "2018, 2022", "PKR, DAP and AMANAH, with BERSATU in 2018, and MUDA and UPKO in 2022."],
+    ["PN", "Perikatan Nasional", "National Alliance", "2022", "BERSATU, PAS and GERAKAN. Not the same as Parti Perikatan (the Alliance)."],
+    ["GPS", "Gabungan Parti Sarawak", "Sarawak Parties Alliance", "2022", "PBB, SUPP, PRS and PDP."],
+    ["GRS", "Gabungan Rakyat Sabah", "Sabah People’s Alliance", "2022", "PBS, STAR and SAPP, and six candidates recorded without a party."],
+  ]],
+  ["Grouped as “Other coalitions”", [
+    ["SF", "Barisan Sosialis", "Socialist Front", "1959, 1964", "Labour Party of Malaya and Parti Rakyat, joined by the National Convention Party in 1964."],
+    ["HAK", "Harakah Keadilan Rakyat", "People’s Justice Movement", "1986", "PAS and three smaller parties."],
+    ["APU", "Angkatan Perpaduan Ummah", "Muslim Unity Force", "1990, 1995", "Semangat 46 and PAS, with HAMIM in 1990. Semangat 46 also worked with GR; the source counts it here."],
+    ["GR", "Gagasan Rakyat", "People’s Might", "1990, 1995", "DAP, PBS and PRM, with the All Malaysian Indian Progressive Front in 1990."],
+    ["GS", "Gagasan Sejahtera", "", "2018", "Led by PAS, which stood in all but two of its seats."],
+    ["USA", "Gabungan Sabah Bersatu", "United Sabah Alliance", "2018", "STAR, SAPP and two other Sabah parties."],
+    ["GTA", "Gerakan Tanah Air", "Homeland Movement", "2022", "PEJUANG, PUTRA and three smaller parties. Won no seats."],
+  ]],
+];
+// Parties: [abbreviation, name, in English]
+export const PARTIES = [
+  ["AMANAH", "Parti Amanah Negara", "National Trust Party"],
+  ["BEBAS", "Bebas", "Independent: a candidate with no party"],
+  ["BERSATU", "Parti Pribumi Bersatu Malaysia", "Malaysian United Indigenous Party"],
+  ["DAP", "Parti Tindakan Demokratik", "Democratic Action Party"],
+  ["GERAKAN", "Parti Gerakan Rakyat Malaysia", "Malaysian People’s Movement Party"],
+  ["HAMIM", "Parti Hizbul Muslimin Malaysia", "Malaysian Muslim People’s Party"],
+  ["KDM", "Parti Kesejahteraan Demokratik Masyarakat", "People’s Solidarity Democracy Party"],
+  ["MCA", "Persatuan Cina Malaysia", "Malaysian Chinese Association"],
+  ["MIC", "Kongres India Se-Malaysia", "Malaysian Indian Congress"],
+  ["MUDA", "Ikatan Demokratik Malaysia", "Malaysian United Democratic Alliance"],
+  ["PAS", "Parti Islam Se-Malaysia", "Pan-Malaysian Islamic Party"],
+  ["PBB", "Parti Pesaka Bumiputera Bersatu", "United Bumiputera Heritage Party (Sarawak)"],
+  ["PBM", "Parti Bangsa Malaysia", "Malaysian Nation Party"],
+  ["PBRS", "Parti Bersatu Rakyat Sabah", "United Sabah People’s Party"],
+  ["PBS", "Parti Bersatu Sabah", "United Sabah Party"],
+  ["PDP", "Parti Demokratik Progresif", "Progressive Democratic Party (Sarawak)"],
+  ["PEJUANG", "Parti Pejuang Tanah Air", "Homeland Fighters’ Party"],
+  ["PKN", "Parti Keadilan Nasional", "National Justice Party; merged with PRM in 2003 to form PKR"],
+  ["PKR", "Parti Keadilan Rakyat", "People’s Justice Party"],
+  ["PRM", "Parti Rakyat Malaysia", "Malaysian People’s Party"],
+  ["PRS", "Parti Rakyat Sarawak", "Sarawak People’s Party"],
+  ["PUTRA", "Parti Bumiputera Perkasa Malaysia", "Malaysian Sovereign Bumiputera Party"],
+  ["SAPP", "Parti Maju Sabah", "Sabah Progressive Party"],
+  ["STAR", "Parti Solidariti Tanah Airku", "Homeland Solidarity Party (Sabah)"],
+  ["SUPP", "Parti Rakyat Bersatu Sarawak", "Sarawak United Peoples’ Party"],
+  ["UMNO", "Pertubuhan Kebangsaan Melayu Bersatu", "United Malays National Organisation"],
+  ["UPKO", "United Progressive Kinabalu Organisation", "Sabah party"],
+  ["WARISAN", "Parti Warisan Sabah", "Heritage Party (Sabah)"],
+];

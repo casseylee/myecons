@@ -85,6 +85,8 @@ th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line
 td:not(:first-child) { font-variant-numeric: tabular-nums; }
 th { color: var(--text2); font-weight: 600; cursor: default; }
 table.sortable th { cursor: pointer; }
+.names { overflow-x: auto; } .names td { vertical-align: top; } .names tbody th { padding-top: 14px; } .names table { min-width: 560px; }
+summary { cursor: pointer; font-size: 14px; margin: 12px 0 6px; }
 .tablewrap { max-height: 320px; overflow: auto; }
 .scroll { overflow-x: auto; }
 .crumb { font-size: 13px; color: var(--text2); margin: 0; }
