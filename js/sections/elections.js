@@ -2,6 +2,7 @@
 // state, and the 2022 result set against income, poverty and jobs in the same 222 seats.
 // Data: data/elections/, built by scripts/build_elections.py from the Malaysian Election Corpus.
 import { placeTable, tile } from "../places.js";
+import { COALITIONS, PARTIES } from "../election-names.js";
 
 const COLOR = { BN: "var(--s1)", PH: "var(--s8)", PN: "var(--s3)", BORNEO: "var(--s4)", OTHER: "var(--s5)", NONE: "var(--none)" };
 const PARTY_COLOR = { UMNO: "var(--s1)", PAS: "var(--s3)", DAP: "var(--s8)", PKR: "var(--s4)" };
@@ -56,8 +57,9 @@ export default {
         tile(f(now.turnout) + "%", `turnout<br><small>${now.year}; ${f(M[M.length - 2].turnout)}% in ${M[M.length - 2].year}</small>`)}${tile(f(now.voters), `registered voters<br><small>${now.year}; ${f(M[M.length - 2].voters)} in ${M[M.length - 2].year}</small>`)}${
         tile(f(last.largest / last.smallest) + " times", `as many voters in the largest seat as in the smallest<br><small>${now.year}</small>`)}</div>
       <h2 class="h">Results since ${first.year}</h2>
-      <div class="controls"><label>Show <select id="place">${Object.keys(D.geo).sort((a, b) => (b === "Malaysia") - (a === "Malaysia") || a.localeCompare(b)).map(g => `<option>${g}</option>`).join("")}</select></label></div>
+      <div class="controls"><label>Show <select id="place">${Object.keys(D.geo).sort((a, b) => (b === "Malaysia") - (a === "Malaysia") || a.localeCompare(b)).map(g => `<option>${g}</option>`).join("")}</select></label><button type="button" id="abbr">What do the abbreviations mean?</button></div>
       <div class="grid" id="hist"></div>
+      <h2 class="h" id="names">Coalitions and parties <small>what the abbreviations mean</small></h2>${names()}
       <h2 class="h">Votes and seats <small>Malaysia</small></h2><div class="grid" id="bias"></div>
       <h2 class="h">The 2022 result and the local economy</h2>
       <p class="lede">Each dot is one constituency. The patterns are between places. They do not show how richer or poorer people voted, or that one thing caused the other.</p>
@@ -68,6 +70,7 @@ export default {
     const pick = root.querySelector("#place");
     pick.onchange = () => history_(ctx, root.querySelector("#hist"), D, pick.value);
     pick.onchange();
+    root.querySelector("#abbr").onclick = () => { const t = root.querySelector("#names"); scrollTo(0, t.getBoundingClientRect().top + scrollY - document.querySelector("header.top").offsetHeight - 8); };
     bias(ctx, root.querySelector("#bias"), D);
     const eco = root.querySelector("#eco");
     if (!seats.length) { eco.innerHTML = root.querySelector("#tab").innerHTML = `<p class="empty">The 2022 seat results could not be loaded.</p>`; return; }
@@ -77,14 +80,20 @@ export default {
   },
 };
 
-const blocName = (D, k) => D.blocs.find(b => b.id === k).name;
+function names() {
+  const row = r => `<tr>${r.map((v, i) => i ? `<td>${v || "–"}</td>` : `<td><strong>${v}</strong></td>`).join("")}</tr>`;
+  return `<div class="card"><h3>Coalitions</h3><div class="names"><table><thead><tr><th>Short</th><th>Name</th><th>In English</th><th>Federal elections</th><th>Parties</th></tr></thead><tbody>${
+    COALITIONS.map(([group, rows]) => `<tr><th colspan="5">${group}</th></tr>${rows.map(row).join("")}`).join("")}</tbody></table></div>
+    <details><summary>Party abbreviations (${PARTIES.length})</summary><div class="names"><table><thead><tr><th>Short</th><th>Name</th><th>In English</th></tr></thead><tbody>${PARTIES.map(row).join("")}</tbody></table></div></details>
+    <p class="note">“No coalition” means independents and parties standing outside any coalition. Elections and main parties are those recorded in the Malaysian Election Corpus (MECo).</p></div>`;
+}
 
 function history_(ctx, g, D, place) {
   g.innerHTML = "";
   const R = D.geo[place], cats = R.map(r => String(r.year)), at = place === "Malaysia" ? "" : `, ${place}`;
   const used = D.blocs.filter(b => R.some(r => r.seats[b.id] || r.votes[b.id]));
   const parts = m => used.map(b => ({ name: b.name, color: COLOR[b.id], values: R.map(r => r[m][b.id] ?? 0) }));
-  const group = "Alliance / BN and BA / PR / PH join each coalition with its successors. PAS was in BA and PR, then in PN from 2020. GPS parties were part of BN until 2018.";
+  const group = "Alliance / BN and BA / PR / PH join each coalition with its successors. PAS was in BN in 1974, later in BA and PR, then in PN from 2020. GPS parties were part of BN until 2018.";
   ctx.stackedBars(ctx.card(g, { title: `Seats won${at}`, subtitle: "Number of seats, by coalition", note: `${group} ${SRC}` }), cats, parts("seats"), { unit: "seats", file: `seats_${place}` });
   const unc = R.filter(r => r.uncontested).map(r => `${r.uncontested} in ${r.year}`);
   ctx.stackedBars(ctx.card(g, { title: `Votes won${at}`, subtitle: "% of valid votes, by coalition", note: `${unc.length ? `Uncontested seats, which add no votes: ${unc.join(", ")}. ` : ""}${SRC}` }), cats, parts("votes"), { unit: "% of valid votes", max: 100, file: `votes_${place}` });

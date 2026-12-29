@@ -13,6 +13,7 @@ site served by GitHub Pages, with no server, no database and no build step, refr
 | `js/app.js` | Loads the data, builds the navigation, routes between sections; chart helpers `ctx.line` and `ctx.bars`. |
 | `js/charts.js` | Small SVG chart library (line and bar charts, tooltips, table view, CSV download). |
 | `js/places.js` | Sortable place table, ranking picker and place-against-state chart for the district and constituency pages. |
+| `js/election-names.js` | Full names of the coalitions and parties abbreviated on the Elections page. Edit by hand. |
 | `js/sections/*.js` | One file per site section. Add a chart by adding one `ctx.line(...)` or `ctx.bars(...)` call. |
 | `data/indicators.json` | Catalogue of indicators and comparator economies. **Add a row here to add an indicator.** |
 | `data/series.csv` | All series, long format `geo,indicator,freq,period,value`. Rebuilt by the workflow; do not edit. |
