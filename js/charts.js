@@ -104,7 +104,7 @@ export function lineChart(c, series, opts = {}) {
     plot.innerHTML = "";
     const W = Math.max(plot.clientWidth || 600, 280), H = opts.height || 260;
     const direct = series.length > 1 && series.length <= 4;
-    const m = { l: 46, r: direct ? Math.min(130, 10 + 6.4 * Math.max(...series.map(s => s.name.length))) : 14, t: opts.bands ? 18 : 10, b: 26 };
+    const m = { l: 46, r: direct ? Math.min(130, 10 + Math.max(...series.map(s => s.name.length * (s.name === s.name.toUpperCase() ? 8.5 : 6.4)))) : 14, t: opts.bands ? 18 : 10, b: 26 };
     const xs = series.flatMap(s => s.points.map(p => p.x)), ys = series.flatMap(s => s.points.map(p => p.value));
     let x0 = Math.min(...xs), x1 = Math.max(...xs);
     if (x0 === x1) { x0 -= 1; x1 += 1; }
@@ -234,9 +234,10 @@ export function stackedBars(c, cats, parts, opts = {}) {
       parts.forEach(s => { const v = s.values[j] || 0; if (v > 0) p += v; else n += v; });
       hi = Math.max(hi, p, opts.total ? opts.total.values[j] ?? 0 : 0); lo = Math.min(lo, n, opts.total ? opts.total.values[j] ?? 0 : 0);
     });
+    if (opts.max) hi = Math.min(hi, opts.max); // shares that add to 100.01 after rounding
     const yt = niceTicks(lo, hi); lo = Math.min(lo, yt[0]); hi = Math.max(hi, yt[yt.length - 1]);
     const Y = v => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
-    const bw = (W - m.l - m.r) / cats.length, w = Math.min(46, bw * 0.62);
+    const bw = (W - m.l - m.r) / cats.length, w = Math.min(46, bw * 0.62), every = Math.ceil((Math.max(...cats.map(t => String(t).length)) * 6 + 4) / bw);
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": c.querySelector("h3").textContent }, plot);
     yt.forEach(t => {
       el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: t === 0 ? "zero" : "grid" }, svg);
@@ -253,7 +254,7 @@ export function stackedBars(c, cats, parts, opts = {}) {
         el("rect", { x: cx - w / 2, y: Y(b) + 1, width: w, height: Math.max(0, Y(a) - Y(b) - 2), style: `fill:${s.color || SERIES[i % 8]}` }, g);
       });
       if (opts.total && opts.total.values[j] != null) el("circle", { cx, cy: Y(opts.total.values[j]), r: 4.5, class: "totdot" }, g);
-      const tx = el("text", { x: cx, y: H - 8, class: "tick", "text-anchor": "middle" }, svg); tx.textContent = cat;
+      if ((cats.length - 1 - j) % every === 0) { const tx = el("text", { x: cx, y: H - 8, class: "tick", "text-anchor": "middle" }, svg); tx.textContent = cat; }
       const hit = el("rect", { x: cx - bw / 2, y: m.t, width: bw, height: H - m.t - m.b, fill: "transparent" }, svg);
       hit.addEventListener("mousemove", evt => showTip(`<div class="tt">${cat}</div>${opts.total ? `<div><b>${opts.total.name}: ${fmt(opts.total.values[j])}</b></div>` : ""}${
         parts.map((s, i) => `<div><i style="background:${s.color || SERIES[i % 8]}"></i>${s.name}: ${fmt(s.values[j])}</div>`).join("")}${opts.unit ? `<div class="tu">${opts.unit}</div>` : ""}`, evt));
@@ -309,6 +310,8 @@ export function heatmap(c, rows, years, cells, opts = {}) {
   attachTableAndCsv(c, flat, ["Indicator", "Code", "Break year", "Status"], opts.file || "breaks");
 }
 
+// quiet: many points, so smaller dots named only on hover; points may carry a color and an extra tooltip line,
+// and legend: [{name, color}] explains the colors.
 // Scatter with labelled points and an optional fitted line {a, b} (y = a + b*x on the x scale given by xf).
 export function scatter(c, pts, opts = {}) {
   if (!pts.length) return empty(c);
@@ -316,7 +319,7 @@ export function scatter(c, pts, opts = {}) {
   const xf = opts.logx ? Math.log : (v => v);
   const draw = () => {
     plot.innerHTML = "";
-    const W = Math.max(plot.clientWidth || 600, 280), H = opts.height || 300, m = { l: 46, r: 80, t: 10, b: 34 };
+    const W = Math.max(plot.clientWidth || 600, 280), H = opts.height || 300, m = { l: 46, r: opts.quiet ? 14 : 80, t: 10, b: 34 };
     const xs = pts.map(p => xf(p.x)), ys = pts.map(p => p.y);
     let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
     const px = (x1 - x0) * 0.06, py = (y1 - y0) * 0.1 || 1; x0 -= px; x1 += px; y0 -= py; y1 += py;
@@ -330,14 +333,19 @@ export function scatter(c, pts, opts = {}) {
     if (opts.fit) el("line", { x1: X(x0), x2: X(x1), y1: Y(opts.fit.a + opts.fit.b * x0), y2: Y(opts.fit.a + opts.fit.b * x1), class: "fit" }, svg);
     pts.forEach(p => {
       const cx = X(xf(p.x)), cy = Y(p.y);
-      const d = el("circle", { cx, cy, r: 5, class: "sdot" }, svg);
-      const t = el("text", { x: cx + 7, y: cy + 4, class: "tick small" }, svg); t.textContent = p.label.replace("W.P. ", "");
-      d.addEventListener("mousemove", evt => showTip(`<div class="tt">${p.label}</div><div>${opts.xname || "x"}: <b>${fmt(p.x)}</b></div><div>${opts.yname || "y"}: <b>${fmt(p.y)}</b></div>`, evt));
+      const d = el("circle", { cx, cy, r: opts.quiet ? 4.5 : 5, class: "sdot" + (opts.quiet ? " quiet" : ""), ...(p.color ? { style: `fill:${p.color}` } : {}) }, svg);
+      if (!opts.quiet) { const t = el("text", { x: cx + 7, y: cy + 4, class: "tick small" }, svg); t.textContent = p.label.replace("W.P. ", ""); }
+      d.addEventListener("mousemove", evt => showTip(`<div class="tt">${p.label}</div><div>${opts.xname || "x"}: <b>${fmt(p.x)}</b></div><div>${opts.yname || "y"}: <b>${fmt(p.y)}</b></div>${p.extra ? `<div class="tu">${p.extra}</div>` : ""}`, evt));
       d.addEventListener("mouseleave", hideTip);
     });
   };
   draw();
   new ResizeObserver(() => { if (!plot.hidden) draw(); }).observe(plot);
+  if (opts.legend) {
+    const lg = document.createElement("div"); lg.className = "legend";
+    lg.innerHTML = opts.legend.map(k => `<span><i style="background:${k.color}"></i>${k.name}</span>`).join("");
+    plot.after(lg);
+  }
   attachTableAndCsv(c, pts.map(p => [p.label, p.x, p.y]), ["Name", opts.xname || "x", opts.yname || "y"], opts.file || "scatter");
 }
 

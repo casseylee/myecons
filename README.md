@@ -22,12 +22,14 @@ site served by GitHub Pages, with no server, no database and no build step, refr
 | `data/local_district_series.csv`, `data/local_parlimen_series.csv` | District and parliamentary-constituency series. Kept out of `series.csv`; the site loads them only on the pages that need them. |
 | `data/dosm_schema.json` | Columns and category values of every OpenDOSM dataset fetched, for checking and extending the catalogue. |
 | `data/geo.json` | States and districts found in the data. |
+| `data/elections/` | Federal general election results, 1955 on, built from the Malaysian Election Corpus (CC0). |
 | `data/events.json` | Policy eras (shaded bands) and events (markers). Edit by hand. |
 | `data/meta.json` | Last refresh date and latest period of each indicator. |
 | `scripts/fetch_opendosm.py` | Pulls every `DOSM` indicator from the OpenDOSM / data.gov.my API. |
 | `scripts/fetch_local.py` | Pulls state, district and constituency indicators (catalogue rows with a `url`) from the bulk files on storage.dosm.gov.my and storage.data.gov.my, and computes ratios such as district GDP per head. |
 | `scripts/place_names.py` | One spelling per district across sources and years. |
 | `scripts/fetch_wdi.py` | Pulls every `WDI` indicator from the World Bank API for Malaysia and comparators. |
+| `scripts/build_elections.py` | Builds `data/elections/`. Run by hand after a general election; not part of the weekly refresh. |
 | `scripts/build_series.py` | Merges the source files into `series.csv` and writes `meta.json`. |
 | `figures/registry.csv` | Book figure registry: ID, chapter, title, indicators, geographies, status, site section. |
 | `scripts/export_figure.py` | Draws print versions (PDF + 300 dpi PNG, greyscale-safe) of registry figures into `figures/out/`. |

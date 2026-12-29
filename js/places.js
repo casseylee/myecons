@@ -3,13 +3,13 @@
 
 const num = td => { const v = td.dataset.v; return v === undefined ? NaN : parseFloat(v); };
 
-// cols: [{id, label}]; places: [{key, name, href, extra: [text, ...]}]; extraCols: headings for extra
+// cols: [{id, label}], or {label, unit, get: key => ({value, label})} for data kept outside the catalogue; places: [{key, name, href, extra: [text, ...]}]; extraCols: headings for extra
 export function placeTable(ctx, parent, { title, places, cols, extraCols = [], first = "District", note = "", search = "", file = "places" }) {
   const box = document.createElement("div");
   box.className = "card";
-  const latest = places.map(p => cols.map(c => ctx.latest(c.id, p.key)));
+  const latest = places.map(p => cols.map(c => c.get ? c.get(p.key) : ctx.latest(c.id, p.key)));
   const years = cols.map((_, j) => latest.map(r => r[j]?.label).filter(Boolean).sort().pop() || "");
-  const cell = (p, c, j) => p ? `<td data-v="${p.value}">${ctx.fmt(p.value, ctx.ind[c.id].unit)}${p.label !== years[j] ? ` <small>(${p.label})</small>` : ""}</td>` : `<td data-v="">–</td>`;
+  const cell = (p, c, j) => p ? `<td data-v="${p.value}">${ctx.fmt(p.value, c.unit ?? ctx.ind[c.id].unit)}${p.label !== years[j] ? ` <small>(${p.label})</small>` : ""}</td>` : `<td data-v="">–</td>`;
   box.innerHTML = `<h3>${title}</h3>
     ${search ? `<input class="search" placeholder="${search}" aria-label="${search}">` : ""}
     <div class="tablewrap places"><table class="sortable"><thead><tr><th>${first}</th>${extraCols.map(h => `<th>${h}</th>`).join("")}${
